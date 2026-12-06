@@ -10,7 +10,8 @@
     "noUnusedParameters": true,
     "skipLibCheck": true,
     "noEmit": true,
-    "paths": { "3d-robot-agent-deck": ["./src/index.ts"] }
+    "types": ["vite/client", "node"],
+    "paths": { "3d-robot-agent-deck": ["./Robot Agent Deck/src/index.ts"] }
   },
-  "include": ["src", "examples", "vite.config.ts"]
+  "include": ["src", "vite.config.ts", "modelsPlugin.ts"]
 }

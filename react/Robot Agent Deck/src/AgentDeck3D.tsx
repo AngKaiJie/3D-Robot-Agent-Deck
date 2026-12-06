@@ -7,7 +7,7 @@ import type { OrbitControls as OrbitControlsImpl } from "three-stdlib"
 import { PACKET_MIN, PACKET_SPEED, THROW, UNITS, layoutOf, lengthOf, newEvents, pointAlong, unitState, type DeckEvent, type DeckRun, type LineId, type Place, type Spot, type Station, type Unit, type XZ } from "./deck3d.js"
 import { HUB_CAMERA, HUB_NODES } from "./deckHub.js"
 
-// The five robots and the wheel station they work on, modelled in Blender (see Agent Deck/assets/agent-deck-3d/README.md): the lead
+// The five robots and the wheel station they work on, modelled in Blender (see 3D Agent Deck/assets/agent-deck-3d/README.md): the lead
 // on the hub, four spokes out to the ring's rooms, a lit line down each spoke, floating in space with a few ships and the
 // Earth. The station is modelled to the hub layout's nodes (deckHub.ts), which place the robots.
 type Assets = { robot: (u: Unit) => string; station: string; ships: string; earth: string }
@@ -52,7 +52,7 @@ type Controls = { current: OrbitControlsImpl | null }
 export type AgentDeck3DProps = {
   /** The latest snapshot of the run to show; undefined shows the robots on standby. */
   run: DeckRun | undefined
-  /** Where the models are served from: copy the repo's `Agent Deck/assets/agent-deck-3d` into your public folder. Default "/agent-deck-3d". */
+  /** Where the models are served from: copy the repo's `3D Agent Deck/assets/agent-deck-3d` into your public folder. Default "/agent-deck-3d". */
   assetBase?: string
   /** Your names for the roles and for whoever receives the finished result ("analyst"). The robots keep their look. */
   names?: Partial<Record<Place, string>>

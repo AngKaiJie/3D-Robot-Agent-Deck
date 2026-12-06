@@ -1,4 +1,4 @@
-// A made-up agent system for the example: a lead that sends work to its four specialists, one live run after another.
+// A made-up agent system for the gallery's Agent Deck: a lead that sends work to its four specialists, one live run after another.
 // It stands in for your own system; the deck only ever sees the snapshots it emits.
 import type { DeckCall, DeckRun, Specialist } from "3d-robot-agent-deck"
 

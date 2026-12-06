@@ -1,0 +1,31 @@
+{
+  "name": "3d-designs-gallery",
+  "private": true,
+  "description": "Browse every 3D model in this repository, and try the interactive designs, in one React app.",
+  "license": "MIT",
+  "type": "module",
+  "workspaces": [
+    "Robot Agent Deck"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit && npm run typecheck --workspaces",
+    "test": "npm test --workspaces"
+  },
+  "devDependencies": {
+    "@react-three/drei": "10.7.9",
+    "@react-three/fiber": "9.8.1",
+    "@types/node": "^22.15.30",
+    "@types/react": "19.1.6",
+    "@types/react-dom": "19.1.6",
+    "@types/three": "0.186.0",
+    "@vitejs/plugin-react": "4.5.1",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "three": "0.186.1",
+    "typescript": "5.8.3",
+    "vite": "6.4.6"
+  }
+}

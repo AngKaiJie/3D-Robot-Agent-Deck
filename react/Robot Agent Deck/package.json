@@ -7,7 +7,7 @@
   "repository": {
     "type": "git",
     "url": "https://github.com/AngKaiJie/3D-Robot-Agent-Deck.git",
-    "directory": "Agent Deck/react"
+    "directory": "react/Robot Agent Deck"
   },
   "keywords": [
     "react",
@@ -35,7 +35,6 @@
     "*.css"
   ],
   "scripts": {
-    "dev": "vite",
     "build": "tsc -p tsconfig.build.json",
     "typecheck": "tsc --noEmit",
     "test": "node --test \"tests/*.test.mjs\"",
@@ -51,17 +50,14 @@
   "devDependencies": {
     "@react-three/drei": "10.7.9",
     "@react-three/fiber": "9.8.1",
-    "@types/node": "^22.15.30",
     "@types/react": "19.1.6",
     "@types/react-dom": "19.1.6",
     "@types/three": "0.186.0",
-    "@vitejs/plugin-react": "4.5.1",
     "esbuild": "0.25.12",
     "react": "19.1.0",
     "react-dom": "19.1.0",
     "three": "0.186.1",
     "three-stdlib": "2.36.1",
-    "typescript": "5.8.3",
-    "vite": "6.4.3"
+    "typescript": "5.8.3"
   }
 }

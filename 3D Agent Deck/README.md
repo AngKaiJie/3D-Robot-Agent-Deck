@@ -1,4 +1,4 @@
-# Agent Deck
+# 3D Agent Deck
 
 Part of the [3D designs collection](../README.md).
 
@@ -25,23 +25,24 @@ done, the finished result is thrown into the docking bay.
 
 ### 1. Build the package
 
-The React package is in [react/](react/). Clone this repo, then build it into a package file:
+The React package is in [react/Robot Agent Deck/](../react/Robot%20Agent%20Deck/), one of the workspaces of the repo's
+[React app](../react/). Clone this repo, then build it into a package file:
 
 ```sh
 git clone https://github.com/AngKaiJie/3D-Robot-Agent-Deck.git
-cd "3D-Robot-Agent-Deck/Agent Deck/react"
+cd 3D-Robot-Agent-Deck/react
 npm install
-npm pack
+npm pack -w "Robot Agent Deck"
 ```
 
-`npm pack` writes `3d-robot-agent-deck-0.1.0.tgz` in that folder.
+`npm pack` writes `3d-robot-agent-deck-0.1.0.tgz` in `react/`.
 
 ### 2. Install it in your app
 
 It needs React 19, three.js, React Three Fiber 9 and drei 10. In your app:
 
 ```sh
-npm install "<path to the clone>/Agent Deck/react/3d-robot-agent-deck-0.1.0.tgz"
+npm install "<path to the clone>/react/3d-robot-agent-deck-0.1.0.tgz"
 npm install react react-dom three @react-three/fiber @react-three/drei
 ```
 
@@ -53,13 +54,13 @@ The deck loads eight `.glb` files (7.4 MB in total) at run time from [assets/age
 Copy that folder where your app serves static files, e.g. `public/` in Vite, Next.js or Create React App:
 
 ```sh
-cp -r "<path to the clone>/Agent Deck/assets/agent-deck-3d" public/
+cp -r "<path to the clone>/3D Agent Deck/assets/agent-deck-3d" public/
 ```
 
 On Windows (PowerShell):
 
 ```powershell
-Copy-Item -Recurse "<path to the clone>/Agent Deck/assets/agent-deck-3d" public/
+Copy-Item -Recurse "<path to the clone>/3D Agent Deck/assets/agent-deck-3d" public/
 ```
 
 The deck looks for them at `/agent-deck-3d/` by default. Somewhere else (a CDN, a sub-path)? Pass `assetBase`.
@@ -143,7 +144,7 @@ export function useDeckRun(id: string) {
 ```
 
 If your backend already keeps the whole run's state, map it to a `DeckRun` instead and pass that every time it changes.
-[react/examples/mecha-triage/adapter.ts](react/examples/mecha-triage/adapter.ts) does this for Mecha-Triage, the DFIR triage app
+[examples/mecha-triage/adapter.ts](../react/Robot%20Agent%20Deck/examples/mecha-triage/adapter.ts) does this for Mecha-Triage, the DFIR triage app
 the deck was first built for.
 
 ### 6. Map your agents onto the five roles
@@ -177,7 +178,7 @@ hand-overs and name plates, if you want the same logic elsewhere (a log, a 2D vi
 
 ## Styling
 
-[`react/style.css`](react/style.css) styles the frame around the 3D view: the header, name plates and status line. Change its colours, radius
+[`style.css`](../react/Robot%20Agent%20Deck/style.css) styles the frame around the 3D view: the header, name plates and status line. Change its colours, radius
 and fonts by overriding its variables:
 
 ```css
@@ -207,33 +208,38 @@ The 3D scene itself (space, station, robots) stays dark.
 
 - Import `3d-robot-agent-deck/style.css` once, anywhere in your app.
 
-## Run the example
+## See it running
+
+The deck runs in the repo's React app, with a made-up agent system sending it one case after another:
 
 ```sh
-cd "Agent Deck/react"
+cd react
 npm install
-npm run dev        # the example app at http://127.0.0.1:5174, with a made-up agent system running live
+npm run dev        # open http://127.0.0.1:5174/#agent-deck
 npm test           # the layout, hand-over and model checks
 npm run typecheck
-npm run build      # dist/: the package
 ```
 
-The example's agents ([react/examples/demo/fakeAgents.ts](react/examples/demo/fakeAgents.ts)) are made up: a lead
-that sends work to its specialists, one run after another, as a stand-in for your own system.
+The made-up agents ([react/src/fakeAgents.ts](../react/src/fakeAgents.ts)) are a lead that sends work to its
+specialists, one run after another, as a stand-in for your own system. To build only the package (into
+`react/Robot Agent Deck/dist/`), run `npm run build -w "Robot Agent Deck"`.
 
-## What's in this folder
+## Where everything is
 
 | Path | What it is |
 |---|---|
-| `react/src/AgentDeck3D.tsx` | The component: scene, robots, packets, camera, name plates |
-| `react/src/deck3d.ts` | Snapshot types, hand-overs between snapshots, name-plate states, the layout reader |
-| `react/src/deckHub.ts` | The station's layout: every room, desk, terminal and line, by name |
-| `react/style.css` | The frame's styles |
-| `react/examples/demo/` | The example app and its made-up agents |
-| `react/examples/mecha-triage/` | How Mecha-Triage maps its runs to the deck |
-| `react/tests/` | Node tests: hand-overs, layout rules, and the models held to what the code expects |
-| `assets/agent-deck-3d/` | The models, and how they were built |
-| `docs/` | The GIF and screenshots used here |
+| `3D Agent Deck/assets/agent-deck-3d/` | The models, and how they were built |
+| `3D Agent Deck/docs/` | The GIF and screenshots used here |
+| `react/Robot Agent Deck/src/AgentDeck3D.tsx` | The component: scene, robots, packets, camera, name plates |
+| `react/Robot Agent Deck/src/deck3d.ts` | Snapshot types, hand-overs between snapshots, name-plate states, the layout reader |
+| `react/Robot Agent Deck/src/deckHub.ts` | The station's layout: every room, desk, terminal and line, by name |
+| `react/Robot Agent Deck/style.css` | The frame's styles |
+| `react/Robot Agent Deck/examples/mecha-triage/` | How Mecha-Triage maps its runs to the deck |
+| `react/Robot Agent Deck/tests/` | Node tests: hand-overs, layout rules, and the models held to what the code expects |
+| `react/src/fakeAgents.ts` | The made-up agents the React app runs the deck with |
+
+The five robots are also in [3D Character Models/Robot](../3D%20Character%20Models/Robot/), on their own, with a picture
+of each and how to use them in other apps and engines.
 
 ## License
 
