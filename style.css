@@ -1,0 +1,41 @@
+/* The agent deck's frame: header, name plates and status line. Override the --agent-deck-* variables to match your app. */
+.agent-deck {
+  --agent-deck-surface: #151514;
+  --agent-deck-line: rgba(255, 255, 255, 0.075);
+  --agent-deck-ink: #f4f3ee;
+  --agent-deck-ink2: #c3c2b7;
+  --agent-deck-ink3: #8f8d86;
+  --agent-deck-radius: 12px;
+  --agent-deck-badge-radius: 6px;
+  --agent-deck-font: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --agent-deck-mono: "IBM Plex Mono", ui-monospace, "Cascadia Code", monospace;
+  overflow: hidden;
+  border: 1px solid var(--agent-deck-line);
+  border-radius: var(--agent-deck-radius);
+  background: var(--agent-deck-surface);
+  color: var(--agent-deck-ink);
+  font-family: var(--agent-deck-font);
+}
+.agent-deck *, .agent-deck *::before, .agent-deck *::after { box-sizing: border-box; }
+.agent-deck__bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 8px 12px; border-bottom: 1px solid var(--agent-deck-line); }
+.agent-deck__title { font-size: 13px; font-weight: 600; }
+.agent-deck__badge { padding: 2px 6px; border: 1px solid var(--agent-deck-line); border-radius: var(--agent-deck-badge-radius); font-size: 11px; color: var(--agent-deck-ink2); }
+.agent-deck__hint { margin-left: auto; font-size: 11px; color: var(--agent-deck-ink3); }
+.agent-deck__chips { display: flex; align-items: center; gap: 4px; }
+.agent-deck__chip { padding: 2px 6px; border: 1px solid var(--agent-deck-line); border-radius: var(--agent-deck-badge-radius); background: transparent;
+  font: 10.5px var(--agent-deck-mono); color: var(--agent-deck-ink2); cursor: pointer; }
+.agent-deck__chip:hover { color: var(--agent-deck-ink); }
+.agent-deck__chip[aria-pressed="true"] { border-color: transparent; color: #000; }
+.agent-deck__button { padding: 4px 10px; border: 1px solid var(--agent-deck-line); border-radius: 8px; background: rgba(255, 255, 255, 0.04);
+  font: 12px var(--agent-deck-font); color: var(--agent-deck-ink); cursor: pointer; }
+.agent-deck__button:hover { background: rgba(255, 255, 255, 0.08); }
+.agent-deck__view { position: relative; aspect-ratio: 3 / 2; overflow: hidden; background: #04040a; }
+.agent-deck__plate { position: absolute; left: 0; top: 0; padding: 2px 6px; border: 1px solid var(--agent-deck-line); border-radius: var(--agent-deck-badge-radius);
+  background: color-mix(in srgb, var(--agent-deck-surface) 90%, transparent); box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+  font: 10.5px var(--agent-deck-mono); color: var(--agent-deck-ink2); white-space: nowrap; cursor: pointer; }
+.agent-deck__plate--working { border-color: transparent; color: #000; }
+.agent-deck__plate--bay { pointer-events: none; }
+.agent-deck__loading { position: absolute; bottom: 12px; left: 12px; font-size: 12px; color: #a9a6b4; }
+.agent-deck__nogl { display: flex; height: 100%; align-items: center; justify-content: center; padding: 0 24px; text-align: center; font-size: 13px; color: var(--agent-deck-ink3); }
+.agent-deck__status { min-height: 38px; padding: 8px 12px; border-top: 1px solid var(--agent-deck-line); font-size: 12px; color: var(--agent-deck-ink2); }
+.agent-deck__muted { color: var(--agent-deck-ink3); }
