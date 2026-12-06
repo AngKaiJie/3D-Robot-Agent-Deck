@@ -6,7 +6,8 @@
   "type": "module",
   "repository": {
     "type": "git",
-    "url": "https://github.com/AngKaiJie/3D-Robot-Agent-Deck.git"
+    "url": "https://github.com/AngKaiJie/3D-Robot-Agent-Deck.git",
+    "directory": "Agent Deck/react"
   },
   "keywords": [
     "react",
@@ -28,8 +29,7 @@
   },
   "files": [
     "dist",
-    "style.css",
-    "assets"
+    "style.css"
   ],
   "sideEffects": [
     "*.css"

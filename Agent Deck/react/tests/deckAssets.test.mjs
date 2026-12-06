@@ -4,13 +4,13 @@ import { test } from "node:test"
 import { fileURLToPath } from "node:url"
 import { build } from "esbuild"
 
-// The Blender models the 3D agent deck loads, held to what the app relies on (assets/agent-deck-3d/README.md).
+// The Blender models the 3D agent deck loads, held to what the app relies on (Agent Deck/assets/agent-deck-3d/README.md).
 const result = await build({ entryPoints: [fileURLToPath(new URL("../src/deckHub.ts", import.meta.url))], bundle: true, platform: "node", format: "esm", write: false })
 const { HUB_NODES } = await import(`data:text/javascript;base64,${Buffer.from(result.outputFiles[0].text).toString("base64")}`)
 
 /** A GLB's JSON chunk and its size. */
 function glb(path) {
-  const buf = readFileSync(fileURLToPath(new URL(`../assets/agent-deck-3d/${path}`, import.meta.url)))
+  const buf = readFileSync(fileURLToPath(new URL(`../../assets/agent-deck-3d/${path}`, import.meta.url)))
   assert.equal(buf.toString("latin1", 0, 4), "glTF", `${path} is a GLB`)
   assert.equal(buf.readUInt32LE(8), buf.length, `${path} is complete`)
   const size = buf.readUInt32LE(12)
