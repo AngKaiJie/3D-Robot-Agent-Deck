@@ -7,8 +7,6 @@ done, the finished result is thrown into the docking bay.
 
 ![The agent deck during a run](docs/deck.gif)
 
-**[Watch the 42-second demo video](docs/demo.mp4)** 
-
 | Calls running live | Click a robot to follow it | Run delivered |
 |---|---|---|
 | ![Two Investigation calls running, the lead coordinating](docs/screenshot-live.jpg) | ![The camera following the Judge at its desk](docs/screenshot-follow.jpg) | ![Every robot complete, the result delivered](docs/screenshot-delivered.jpg) |
