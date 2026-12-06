@@ -7,8 +7,7 @@ done, the finished result is thrown into the docking bay.
 
 ![The agent deck during a run](docs/deck.gif)
 
-**[Watch the 42-second demo video](docs/demo.mp4)** (1080p, made with [Remotion](https://www.remotion.dev) from the
-example app in this repo).
+**[Watch the 42-second demo video](docs/demo.mp4)** 
 
 | Calls running live | Click a robot to follow it | Run delivered |
 |---|---|---|
