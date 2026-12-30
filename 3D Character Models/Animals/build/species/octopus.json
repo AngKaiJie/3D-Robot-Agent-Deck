@@ -1,0 +1,35 @@
+{
+  "id": "octopus",
+  "name": "Common octopus",
+  "scientific_name": "Octopus vulgaris",
+  "generator": "soft-body",
+  "options": [],
+  "folder": "Molluscs and Others",
+  "pilot": true,
+  "sex": "either",
+  "size": {
+    "length_m": 0.6,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": 0.9,
+    "mass_kg": 2.0
+  },
+  "size_notes": "Total length with arms usually 0.3-0.9 m (up to 1.2-1.3 m). Mantle commonly 10-20 cm (up to about 25 cm), arms up to 1 m. Mass commonly 1-3 kg (up to 10 kg). No published arm span: about 0.9 m with the arms spread, estimated from the arm length.",
+  "pose": "Rests on the seabed with its rounded mantle raised slightly behind the head, all eight arms spread out flat on the ground around it with their tips gently curled, eyes facing straight ahead.",
+  "anatomy": "Eight arms, each with two rows of round suckers on the underside, joined at the base by a short web of skin. A soft rounded mantle (the body sac) behind the head, two eyes on raised bumps on the sides of the head, one short funnel (siphon) under one eye. No fins, no tentacles beyond the eight arms.",
+  "features": "A big, smooth, bulb-shaped mantle above and behind the eyes, a short head with bulging eyes and eight thick arms tapering to thin curled tips, the side arms the longest.",
+  "colours": [
+    {"zone": "mantle, head and tops of the arms", "colour": "warm reddish brown", "hex": "#c4623a"},
+    {"zone": "suckers and undersides of the arms", "colour": "pale peach cream", "hex": "#f2d2b8"},
+    {"zone": "round mottled spots on the mantle and arms", "colour": "light tan", "hex": "#dd9b68"}
+  ],
+  "eyes": null,
+  "segmented": "eight arms",
+  "extra_views": [],
+  "avoid": "Natural octopus posture, resting on the ground with the arms spread out, never standing up on its arms. No smile, no humanlike face, no mouth on the face.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Common_octopus",
+    "https://animaldiversity.org/accounts/Octopus_vulgaris/",
+    "https://www.fao.org/fishery/docs/CDrom/ARTFIMED/ArtFiWeb/descript/Species/OCTOCVUL.HTML"
+  ]
+}

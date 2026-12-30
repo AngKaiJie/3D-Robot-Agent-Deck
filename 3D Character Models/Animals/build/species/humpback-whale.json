@@ -1,0 +1,36 @@
+{
+  "id": "humpback-whale",
+  "name": "Humpback whale",
+  "scientific_name": "Megaptera novaeangliae",
+  "generator": "marine-mammal",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 14.5,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 30000
+  },
+  "size_notes": "Adults typically 14-15 m (up to 16-17 m); females are 1-1.5 m longer than males. Average mass about 30 t, up to about 40 t. Each flipper is up to about a third of the body length.",
+  "pose": "Swims level just below the surface with its body straight, the long flippers relaxed out to the sides and slightly back, flukes level and straight behind it and head facing straight ahead along the body.",
+  "anatomy": "Two very long flippers (each up to a third of the body length) with bumps along the front edge, one small dorsal fin on a low hump, two broad tail flukes with a wavy, jagged rear edge, two blowholes, rows of round knobs (tubercles) on the top of the head and the jaw, and 14-35 throat grooves from the chin to the navel.",
+  "features": "A stocky body, a flat head covered with rows of round knobs, very long white wing-like flippers, a small dorsal fin on a hump, and broad flukes with a jagged rear edge.",
+  "colours": [
+    {"zone": "back, sides, head, dorsal fin and top of the flukes", "colour": "blue-black", "hex": "#23272e"},
+    {"zone": "flippers (both, all over)", "colour": "white", "hex": "#f4f5f3"},
+    {"zone": "throat grooves and a patch on the belly", "colour": "white", "hex": "#eceff0"},
+    {"zone": "underside of the flukes, with a black rear edge", "colour": "white", "hex": "#f2f3f1"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Mouth closed, no baleen showing.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Humpback_whale",
+    "https://www.fisheries.noaa.gov/species/humpback-whale",
+    "https://animaldiversity.org/accounts/Megaptera_novaeangliae/"
+  ]
+}

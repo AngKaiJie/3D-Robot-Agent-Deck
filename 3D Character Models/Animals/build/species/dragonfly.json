@@ -1,0 +1,37 @@
+{
+  "id": "dragonfly",
+  "name": "Emperor dragonfly",
+  "scientific_name": "Anax imperator",
+  "generator": "arthropod",
+  "options": ["winged"],
+  "folder": "Insects and Arachnids",
+  "pilot": false,
+  "sex": "male",
+  "size": {
+    "length_m": 0.078,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": 0.105,
+    "mass_kg": null
+  },
+  "size_notes": "A male, which has the bright blue abdomen. Body length 73-82 mm, males slightly longer (male abdomen 53-61 mm, female 49-51 mm). Wingspan about 104-106 mm, hindwing 45-51 mm. No published mass.",
+  "pose": "Perches with its long body level and low on six legs, all four wings held open and flat out to the sides at right angles to the body, head facing straight ahead, abdomen held straight out behind.",
+  "anatomy": "Six legs, held forward close under the thorax, two very short bristle-like antennae, four long clear wings (two forewings and two slightly broader hindwings), a big rounded head with two huge compound eyes that meet on top, and a long, thin abdomen of ten segments with two small claspers at the tip.",
+  "features": "Huge wraparound eyes on a round head, a chunky green thorax, a very long, slim, bright blue abdomen with a black line along the top, and four long, narrow, clear wings held flat, each with a small brown spot near the tip.",
+  "colours": [
+    {"zone": "abdomen", "colour": "bright sky blue", "hex": "#3fa8e8"},
+    {"zone": "thorax and face", "colour": "apple green", "hex": "#8cc63f"},
+    {"zone": "line along the top of the abdomen, and legs", "colour": "black", "hex": "#1c1a1a"},
+    {"zone": "wings, with fine dark veins", "colour": "clear pale grey", "hex": "#e4ecf0"},
+    {"zone": "spot near each wing tip", "colour": "amber brown", "hex": "#b07a3a"}
+  ],
+  "eyes": null,
+  "segmented": "six legs",
+  "extra_views": [],
+  "avoid": "Natural dragonfly posture with the body level and the wings flat out to the sides, never standing upright. No smile, no humanlike face, no hands.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Emperor_dragonfly",
+    "https://www.delta-intkey.com/britin/odo/www/imperato.htm",
+    "https://www.wildlifetrusts.org/node/675"
+  ]
+}

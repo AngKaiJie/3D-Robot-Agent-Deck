@@ -1,0 +1,35 @@
+{
+  "id": "caterpillar",
+  "name": "Monarch butterfly caterpillar",
+  "scientific_name": "Danaus plexippus",
+  "generator": "limbless",
+  "options": [],
+  "folder": "Insects and Arachnids",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.045,
+    "height_m": 0.0075,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 0.0015
+  },
+  "size_notes": "Final-stage (fifth instar) caterpillar 2.5-4.5 cm long, about 4.5 cm when fully grown and up to 5 cm; body 7-8 mm thick; mass about 1.5 g.",
+  "pose": "Lies along the ground in a gentle S-curve, not coiled, with all its legs on the ground and the head end raised slightly and facing straight ahead.",
+  "anatomy": "A small round head and 13 body segments behind it. Six short, pointed true legs in three pairs just behind the head, and five pairs of stubby prolegs further back (four pairs in the middle of the body and one pair at the rear end). Two pairs of long, soft, black filaments: a longer pair on top just behind the head and a shorter pair near the rear end.",
+  "features": "A plump, smooth, tube-shaped body ringed with bold black, yellow and white stripes, and two pairs of long black filaments, one near each end.",
+  "colours": [
+    {"zone": "body between the stripes, and dots on the prolegs", "colour": "white", "hex": "#f7f5ec"},
+    {"zone": "broad stripe around each segment, the filaments, the true legs and the prolegs", "colour": "black", "hex": "#1c1b1f"},
+    {"zone": "stripe around each segment and stripes on the face", "colour": "bright yellow", "hex": "#f6c515"}
+  ],
+  "eyes": null,
+  "segmented": "body sections",
+  "extra_views": [],
+  "avoid": "Natural caterpillar posture lying along the ground, never standing up on its rear end; no humanlike face; a black, yellow and white striped body only, no green body and no red head.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Monarch_butterfly",
+    "https://monarchwatch.org/biology/",
+    "https://archive.journeynorth.org/jnorth/tm/monarch/sl/28/text.html"
+  ]
+}

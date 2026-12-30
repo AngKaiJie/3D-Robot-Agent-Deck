@@ -1,0 +1,35 @@
+{
+  "id": "goat",
+  "name": "Boer goat",
+  "scientific_name": "Capra hircus (Boer)",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "male",
+  "size": {
+    "length_m": 1.45,
+    "height_m": 0.94,
+    "tail_m": 0.15,
+    "span_m": null,
+    "mass_kg": 114.0
+  },
+  "size_notes": "Bucks average about 114 kg and 94 cm at the withers, does about 94 kg and 78 cm; domestic goats are 115-170 cm long overall; nose to tail base about 1.45 m and tail about 15 cm (estimates).",
+  "pose": "Stands square on all four legs with the legs straight under its body, head level and facing straight ahead, short tail held up.",
+  "anatomy": "Four legs, each ending in a cloven hoof of two toes. Two dark horns that curve backwards over the neck, two long broad drooping ears, a short beard under the chin, one short upturned tail.",
+  "features": "A white, stocky, muscular body, a red-brown head with a white blaze down the face, a strongly arched (Roman) nose, long broad drooping ears and backward-curving horns.",
+  "colours": [
+    {"zone": "body, legs, tail and a blaze down the face", "colour": "white", "hex": "#f4f1ea"},
+    {"zone": "head, ears, beard and upper neck", "colour": "red-brown", "hex": "#a9502a"},
+    {"zone": "horns", "colour": "dark grey-brown", "hex": "#4a4038"},
+    {"zone": "hooves", "colour": "charcoal", "hex": "#3a3634"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Horns curve backwards over the neck, not spiralled or straight up; ears droop down beside the face; natural adult goat proportions.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Boer_goat",
+    "https://animaldiversity.org/accounts/Capra_hircus/"
+  ]
+}

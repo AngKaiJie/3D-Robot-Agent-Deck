@@ -1,0 +1,35 @@
+{
+  "id": "python",
+  "name": "Burmese python",
+  "scientific_name": "Python bivittatus",
+  "generator": "limbless",
+  "options": [],
+  "folder": "Reptiles",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 3.7,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 25.0
+  },
+  "size_notes": "Wild adults average about 3.7 m total length (other sources 3-4.9 m), minimum adult size about 2.35 m; females are slightly longer and much heavier: males about 7-18 kg at 3 m, females about 29-40 kg at 3.5-4.5 m, so a typical adult is about 25 kg (estimated).",
+  "pose": "Lies along the ground in a gentle S-curve, not coiled, with the head and neck raised slightly off the ground and the head facing straight ahead.",
+  "anatomy": "No legs. One very long, heavy, thick body that tapers to a short tail; a broad, wedge-shaped head, wider than the neck; a row of small heat-sensing pits along the lips.",
+  "features": "A very thick, heavy body, a broad wedge-shaped head with a dark arrowhead mark on top, and big dark brown blotches outlined in black and gold along a tan body.",
+  "colours": [
+    {"zone": "body and head", "colour": "light caramel tan", "hex": "#d6aa64"},
+    {"zone": "large blotches along the back and sides and an arrowhead mark on top of the head", "colour": "rich chestnut brown", "hex": "#8a5a2e"},
+    {"zone": "outlines around the blotches", "colour": "black-brown", "hex": "#2a1f18"},
+    {"zone": "belly", "colour": "cream", "hex": "#f1e7cd"}
+  ],
+  "eyes": null,
+  "segmented": "body and tail",
+  "extra_views": [],
+  "avoid": "No hypnotic or spiral eyes and no grin; natural snake posture lying along the ground.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Burmese_python",
+    "https://nationalzoo.si.edu/animals/burmese-rock-python"
+  ]
+}

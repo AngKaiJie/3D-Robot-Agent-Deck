@@ -1,0 +1,34 @@
+{
+  "id": "axolotl",
+  "name": "Axolotl",
+  "scientific_name": "Ambystoma mexicanum (leucistic)",
+  "generator": "sprawler",
+  "options": ["swimmer"],
+  "folder": "Amphibians",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.12,
+    "height_m": null,
+    "tail_m": 0.11,
+    "span_m": null,
+    "mass_kg": 0.085
+  },
+  "size_notes": "Mature adults 15-45 cm total length, typically about 23 cm, rarely over 30 cm; the tail is a little under half the total (estimated), so snout-vent about 12 cm; mass about 60-110 g.",
+  "pose": "Rests flat on the bottom with its belly down, the four thin legs splayed out to the sides with the toes spread, head level and facing straight ahead, the feathery gills fanned out on both sides of the head, the tail straight behind.",
+  "anatomy": "Four thin legs; four long thin toes on each front foot and five on each back foot; one flat paddle tail, with a fin that runs from behind the head along the back to the tail tip and back along the underside of the tail; three feathery gill stalks sticking out on each side of the head behind the eyes (six in all); a wide, flat head with a wide mouth and small lidless eyes.",
+  "features": "A wide, flat, rounded head, three feathery gill stalks on each side like a frilly crown, small eyes, a soft plump body and a long finned tail.",
+  "colours": [
+    {"zone": "body, head, legs and tail", "colour": "pale pink-white", "hex": "#f8e0df"},
+    {"zone": "gill stalks and their feathery fringes", "colour": "bright pink", "hex": "#ef6f89"},
+    {"zone": "fin along the back and tail", "colour": "very pale pink", "hex": "#fdf0ef"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "No smile or curved grin line; the gills are soft feathery stalks, not hair or a blocky crown; natural flat-on-the-bottom posture.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Axolotl",
+    "https://animaldiversity.org/accounts/Ambystoma_mexicanum/"
+  ]
+}

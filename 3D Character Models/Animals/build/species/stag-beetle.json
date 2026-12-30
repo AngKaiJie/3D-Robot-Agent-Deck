@@ -1,0 +1,36 @@
+{
+  "id": "stag-beetle",
+  "name": "European stag beetle",
+  "scientific_name": "Lucanus cervus",
+  "generator": "arthropod",
+  "options": ["winged"],
+  "folder": "Insects and Arachnids",
+  "pilot": false,
+  "sex": "male",
+  "size": {
+    "length_m": 0.04,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 0.004
+  },
+  "size_notes": "A male. Males are 35-75 mm long including the mandibles (females 30-50 mm). In one measured 71.5 mm male the mandibles were 20.1 mm, 28% of the length, so a typical male body without them is about 25-55 mm. Mass 2-6 g. No published wingspan.",
+  "pose": "Stands low and level on all six legs, legs splayed wide and planted, head facing straight ahead with the big antler-like mandibles held forward and slightly open.",
+  "anatomy": "Six long legs, two elbowed antennae with comb-like tips, two huge antler-like mandibles, each with a small fork at the tip and a tooth on the inner edge. Four wings: two hard wing cases (elytra) and two flying wings folded under them.",
+  "features": "A broad, flat head carrying very large, curved, reddish-brown mandibles shaped like a stag's antlers, a wide, shiny black thorax plate and long, smooth, chestnut-brown wing cases.",
+  "colours": [
+    {"zone": "wing cases", "colour": "chestnut brown", "hex": "#8a4226"},
+    {"zone": "mandibles", "colour": "glossy red-brown", "hex": "#b04a2c"},
+    {"zone": "head, thorax plate, legs, antennae and underside", "colour": "black", "hex": "#1c1818"},
+    {"zone": "flying wings (seen in the wings-spread view)", "colour": "smoky amber", "hex": "#d9c8a8"}
+  ],
+  "eyes": null,
+  "segmented": "six legs and two antennae",
+  "extra_views": [],
+  "avoid": "Natural beetle posture, low on its six legs, never rearing up or standing upright. The mandibles are a pair of jaws at the front, not a horn. No smile, no humanlike face, no hands.",
+  "sources": [
+    "https://www.nhm.ac.uk/discover/stag-beetles.html",
+    "https://en.wikipedia.org/wiki/Lucanus_cervus",
+    "https://complete.bioone.org/journals/annales-zoologici/volume-74/issue-3/00034541ANZ2024.74.3.016/3D-Morphometrics-of-Lucanus-cervus-cervus-Linnaeus-1758-Coleoptera/10.3161/00034541ANZ2024.74.3.016.full"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "kiwi",
+  "name": "North Island brown kiwi",
+  "scientific_name": "Apteryx mantelli",
+  "generator": "bird",
+  "options": [
+    "flightless"
+  ],
+  "folder": "Birds",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.4,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 2.4
+  },
+  "size_notes": "Length about 40 cm; males about 2 kg (1.44-3.06 kg), females about 2.7 kg (2.06-3.85 kg) and larger; bill 13-20.5 cm.",
+  "pose": "Stands on the ground on both feet with its round body level and tilted slightly forward, head facing straight ahead with the long bill pointing forward and down.",
+  "anatomy": "Two short, thick legs, each foot with four toes: three forward and one small toe behind; two tiny wings hidden in the plumage; no visible tail; a long, thin, slightly downcurved bill with the nostrils at its tip; long whisker-like bristles at the base of the bill.",
+  "features": "A round, pear-shaped brown bird with no visible wings or tail, shaggy dark brown plumage streaked with reddish brown, a very long thin pale bill, whiskers at the bill base, and short, sturdy dark legs.",
+  "colours": [
+    {"zone": "body and head", "colour": "dark brown", "hex": "#6b4a33"},
+    {"zone": "streaks on the body", "colour": "reddish brown", "hex": "#9a5a3a"},
+    {"zone": "bill", "colour": "pale ivory", "hex": "#e8dcc4"},
+    {"zone": "legs and feet", "colour": "dark grey", "hex": "#55504c"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": null,
+  "sources": [
+    "https://en.wikipedia.org/wiki/North_Island_brown_kiwi",
+    "https://nzbirdsonline.org.nz/species/north-island-brown-kiwi"
+  ]
+}

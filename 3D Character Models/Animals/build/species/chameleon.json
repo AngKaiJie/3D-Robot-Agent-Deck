@@ -1,0 +1,36 @@
+{
+  "id": "chameleon",
+  "name": "Veiled chameleon",
+  "scientific_name": "Chamaeleo calyptratus",
+  "generator": "sprawler",
+  "options": [],
+  "folder": "Reptiles",
+  "pilot": false,
+  "sex": "male",
+  "size": {
+    "length_m": 0.25,
+    "height_m": null,
+    "tail_m": 0.25,
+    "span_m": null,
+    "mass_kg": 0.15
+  },
+  "size_notes": "Males 43-61 cm total length, females up to about 35 cm; the tail is about half the total, so a male is about 21-30 cm snout-vent; males about 100-200 g, females about 80-120 g. The casque grows to about 5 cm tall in large males.",
+  "pose": "Stands low on all four legs, which reach out to the sides with the tong-like feet gripping, body flattened from side to side, head facing straight ahead, the tail held out behind in a gentle curve with only its tip rolled into a small loose coil.",
+  "anatomy": "Four legs, each foot with five toes fused into two opposing bundles (one of two toes, one of three) like tongs; one prehensile tail that curls at the tip; a tall helmet-like casque on top of the head; two eyes set in round, scaly, cone-shaped turrets with the glossy eye showing in the centre; a low saw-tooth ridge along the back.",
+  "features": "A very tall casque rising from the back of the head like a helmet, turret eyes, a body flattened side to side, tong-like feet and a tail that curls at the tip.",
+  "colours": [
+    {"zone": "body, head, casque and legs", "colour": "bright leaf green", "hex": "#4dbb48"},
+    {"zone": "three or four broad bands down the flanks and rings on the tail", "colour": "golden yellow", "hex": "#f3b62e"},
+    {"zone": "patches between the bands and stripes on the casque", "colour": "turquoise", "hex": "#2fb4ae"},
+    {"zone": "throat, belly ridge and mouth line", "colour": "pale cream", "hex": "#f3ecc6"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Natural lizard posture on all four legs, never standing upright; no humanlike face.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Veiled_chameleon",
+    "https://animaldiversity.org/accounts/Chamaeleo_calyptratus/",
+    "https://www.bgsu.edu/arts-and-sciences/biological-sciences/facilities-and-resources/bgsu-herpetarium/animals/reptiles/veiled-chameleon.html"
+  ]
+}

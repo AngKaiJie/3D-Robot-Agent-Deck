@@ -1,0 +1,37 @@
+{
+  "id": "bearded-dragon",
+  "name": "Central bearded dragon",
+  "scientific_name": "Pogona vitticeps",
+  "generator": "sprawler",
+  "options": [],
+  "folder": "Reptiles",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.2,
+    "height_m": null,
+    "tail_m": 0.28,
+    "span_m": null,
+    "mass_kg": 0.35
+  },
+  "size_notes": "Snout-vent up to about 25 cm (adult males average about 23 cm); total length 33-60 cm, with the tail a little over half of it; wild adults about 300-350 g, up to about 520 g. Males are larger, with bigger heads.",
+  "pose": "Lies low with its wide flat belly close to the ground, legs splayed out to the sides with elbows and knees bent, head raised a little and facing straight ahead, the tapering tail lying straight behind.",
+  "anatomy": "Four legs, each foot with five clawed toes; one long tapering tail; a wide, flat body; a beard of spiky scales under the throat; rows of soft spines along each side of the body and around the back of the head.",
+  "features": "A broad triangular head ringed with spikes, a spiky beard under the chin, a wide flat body edged with rows of soft spines, and a long tapering tail.",
+  "colours": [
+    {"zone": "body, head, legs and tail", "colour": "sandy tan", "hex": "#d8a660"},
+    {"zone": "paired blotches down the back and bands around the tail", "colour": "rusty brown", "hex": "#a9693a"},
+    {"zone": "spines along the sides and around the head", "colour": "pale golden cream", "hex": "#f0d9a4"},
+    {"zone": "beard under the chin", "colour": "grey-brown", "hex": "#7d6650"},
+    {"zone": "belly", "colour": "pale cream", "hex": "#f3e5c4"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": null,
+  "sources": [
+    "https://en.wikipedia.org/wiki/Central_bearded_dragon",
+    "https://australian.museum/learn/animals/reptiles/central-bearded-dragon/",
+    "https://animaldiversity.org/accounts/Pogona_vitticeps/"
+  ]
+}

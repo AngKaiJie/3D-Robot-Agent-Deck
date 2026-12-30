@@ -1,0 +1,35 @@
+{
+  "id": "slug",
+  "name": "Pacific banana slug",
+  "scientific_name": "Ariolimax columbianus",
+  "generator": "soft-body",
+  "options": [],
+  "folder": "Molluscs and Others",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.2,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": null
+  },
+  "size_notes": "Length up to 25 cm (18.5-26 cm in one table for the species); length_m is the extended foot. Weight up to 115 g; no typical mass found.",
+  "pose": "Glides low along the ground on its long, flat foot, body stretched out straight, head forward with both pairs of tentacles out, facing straight ahead.",
+  "anatomy": "One long, soft body with no shell, a smooth, saddle-shaped mantle over the front third of the back with a breathing hole on its right side, four tentacles on the head: two long upper tentacles with the eyes at their tips and two short lower feelers.",
+  "features": "A long, plump, banana-shaped slug, bright yellow with scattered black spots that crowd together towards the tail, a smooth mantle hump behind the head and a tapering, pointed tail.",
+  "colours": [
+    {"zone": "body", "colour": "banana yellow", "hex": "#f2d23a"},
+    {"zone": "spots and blotches, more of them on the tail", "colour": "black-brown", "hex": "#2e2620"},
+    {"zone": "tentacles and edge of the foot", "colour": "pale olive yellow", "hex": "#d8c86a"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Natural slug posture, gliding flat on its foot, never upright. A real slug shape with a mantle and tentacles, not a banana. The eyes sit on the tips of the two long tentacles, not on the face. No smile, no humanlike face, no mouth on the face.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Ariolimax_columbianus",
+    "https://animaldiversity.org/accounts/Ariolimax_columbianus/",
+    "https://en.wikipedia.org/wiki/Banana_slug"
+  ]
+}

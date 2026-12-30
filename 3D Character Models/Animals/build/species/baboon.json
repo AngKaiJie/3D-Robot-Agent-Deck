@@ -1,0 +1,34 @@
+{
+  "id": "baboon",
+  "name": "Olive baboon",
+  "scientific_name": "Papio anubis",
+  "generator": "upright",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.82,
+    "height_m": 0.62,
+    "tail_m": 0.48,
+    "span_m": null,
+    "mass_kg": 20.0
+  },
+  "size_notes": "Head-body 50-114 cm (average about 85 cm), tail 38-58 cm, shoulder height on all fours: males about 70 cm, females about 55 cm; mass 10-37 kg (males average 24 kg, females 14.7 kg).",
+  "pose": "Stands on all fours on the palms of its hands and the soles of its feet with the fingers flat, arms straight so the shoulders sit a little higher than the hips, long muzzle level and facing straight ahead. The tail rises from the rump for its first quarter and then drops sharply down.",
+  "anatomy": "Two arms with hands of four fingers and a thumb, two legs with feet that have a thumb-like big toe. One long tail with a sharp bend near the base. Two small ears, a long dog-like muzzle with the nostrils at the tip.",
+  "features": "A long, dog-like muzzle, a heavy brow, a mane of longer hair over the shoulders, an olive-grey body, a bare dark face and a tail that looks broken where it bends down.",
+  "colours": [
+    {"zone": "body, limbs, head, mane and tail", "colour": "olive grey", "hex": "#8f8c5b"},
+    {"zone": "cheeks, chest and belly", "colour": "light olive buff", "hex": "#bdb48c"},
+    {"zone": "face and muzzle", "colour": "dark charcoal", "hex": "#3d3939"},
+    {"zone": "hands, feet and rump patch", "colour": "dark grey", "hex": "#4c4846"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Natural animal posture on all fours, no bright red or blue face colours, no bright red rump.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Olive_baboon"
+  ]
+}

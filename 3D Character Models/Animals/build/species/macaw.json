@@ -1,0 +1,38 @@
+{
+  "id": "macaw",
+  "name": "Scarlet macaw",
+  "scientific_name": "Ara macao",
+  "generator": "bird",
+  "options": [],
+  "folder": "Birds",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.86,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 1.05
+  },
+  "size_notes": "Total length about 81-96 cm (84-89 cm on average), more than half of it tail; mass about 0.9-1.2 kg. No wingspan in the sources used (informal sources give about 1.0-1.2 m).",
+  "pose": "Stands on the ground on both feet with its body tilted up at about 45 degrees, wings folded, the long pointed tail sloping down behind it, head facing straight ahead.",
+  "anatomy": "Two short legs, each foot with four toes: two forward and two back; two folded wings; one long, tapering, pointed tail longer than the body; a large hooked bill.",
+  "features": "Like the macaw in the style image: scarlet all over, a broad yellow band across each folded wing with blue flight feathers below it, a bare white face patch around the eye, a big hooked bill with a pale cream upper half and a black lower half, and a very long pointed tail.",
+  "colours": [
+    {"zone": "body, head and tail", "colour": "scarlet", "hex": "#d9232b"},
+    {"zone": "band across the wing coverts", "colour": "yellow", "hex": "#f6c418"},
+    {"zone": "flight feathers, rump and tail tip", "colour": "royal blue", "hex": "#2856b8"},
+    {"zone": "bare face patch", "colour": "white", "hex": "#f4f2ec"},
+    {"zone": "upper bill", "colour": "pale cream", "hex": "#efe2c4"},
+    {"zone": "lower bill and feet", "colour": "charcoal grey", "hex": "#3c3c40"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": null,
+  "sources": [
+    "https://en.wikipedia.org/wiki/Scarlet_macaw",
+    "https://animaldiversity.org/accounts/Ara_macao/",
+    "https://parrots.org/encyclopedia/scarlet-macaw"
+  ]
+}

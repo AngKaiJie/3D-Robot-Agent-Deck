@@ -1,0 +1,34 @@
+{
+  "id": "bottlenose-dolphin",
+  "name": "Common bottlenose dolphin",
+  "scientific_name": "Tursiops truncatus",
+  "generator": "marine-mammal",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": true,
+  "sex": "either",
+  "size": {
+    "length_m": 3.0,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 350
+  },
+  "size_notes": "Adults in most regions are 2.5-3.5 m long and weigh 200-500 kg (full range 2-4 m and 150-650 kg); males are usually larger.",
+  "pose": "Swims level just below the surface with its body straight, flippers relaxed slightly out from the sides, flukes level and straight behind it and head facing straight ahead along the body.",
+  "anatomy": "Two pectoral flippers, one curved (hooked) dorsal fin in the middle of the back, two horizontal tail flukes with a notch between them, one blowhole on top of the head. No ear flaps and no hind limbs.",
+  "features": "A sleek, torpedo-shaped body, a rounded forehead (melon) with a clear crease above a short, thick beak, a curved dorsal fin and slim pointed flippers.",
+  "colours": [
+    {"zone": "back, top of the head and beak, dorsal fin, flippers and flukes", "colour": "dark grey", "hex": "#5e6b78"},
+    {"zone": "sides", "colour": "light grey", "hex": "#a9b4bd"},
+    {"zone": "throat and belly", "colour": "pale grey-white", "hex": "#eef0f1"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Mouth closed with a natural, straight mouth line; no teeth showing.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Common_bottlenose_dolphin",
+    "https://www.fisheries.noaa.gov/species/common-bottlenose-dolphin"
+  ]
+}

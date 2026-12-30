@@ -1,0 +1,35 @@
+{
+  "id": "wild-boar",
+  "name": "Wild boar",
+  "scientific_name": "Sus scrofa",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "male",
+  "size": {
+    "length_m": 1.5,
+    "height_m": 0.78,
+    "tail_m": 0.25,
+    "span_m": null,
+    "mass_kg": 88.0
+  },
+  "size_notes": "In most of Europe males average 75-100 kg, 75-80 cm at the shoulder and about 150 cm in body length; females 60-80 kg, 70 cm and 140 cm; tail 15-40 cm; across its whole range the species spans 44-320 kg.",
+  "pose": "Stands on all four legs with the legs straight under its body, head held level and slightly low, facing straight ahead, tail hanging straight down.",
+  "anatomy": "Four legs, each ending in a cloven hoof of two toes with two small dewclaws behind. Four tusks: two long lower tusks curving up out of the mouth and two shorter upper tusks curving up beside them. Two upright hairy ears, a flat round snout disc, a bristly mane along the spine, one straight tail ending in a tuft.",
+  "features": "A wedge-shaped head, heavy high shoulders tapering to slimmer hindquarters, a ridge of long bristles along the back, curved tusks and a straight tufted tail.",
+  "colours": [
+    {"zone": "body and head", "colour": "grey-brown", "hex": "#6a5442"},
+    {"zone": "legs, mane ridge, ears, snout and tail tuft", "colour": "near-black brown", "hex": "#2e2622"},
+    {"zone": "cheeks and sides of the muzzle", "colour": "pale grizzled grey", "hex": "#9c8a78"},
+    {"zone": "tusks", "colour": "ivory", "hex": "#efe6d2"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Not a warthog: no face warts; a straight tufted tail, not curly like a farm pig's; bristles as smooth sculpted shapes.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Wild_boar",
+    "https://www.ultimateungulate.com/Artiodactyla/Sus_scrofa.html"
+  ]
+}

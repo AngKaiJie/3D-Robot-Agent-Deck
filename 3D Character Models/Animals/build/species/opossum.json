@@ -1,0 +1,34 @@
+{
+  "id": "opossum",
+  "name": "Virginia opossum",
+  "scientific_name": "Didelphis virginiana",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.44,
+    "height_m": null,
+    "tail_m": 0.39,
+    "span_m": null,
+    "mass_kg": 2.3
+  },
+  "size_notes": "Head-body 33-55 cm (snout to the base of the tail), tail 25-54 cm, mass 1.9-2.8 kg (males 2.1-2.8 kg, females 1.9-2.1 kg).",
+  "pose": "Stands on all four short legs with its back gently arched and its hips a little higher than its shoulders, long pointed snout level and facing straight ahead. The long bare tail lies out behind it with the tip curled slightly.",
+  "anatomy": "Four short legs with five toes on each foot; each hind foot has a clawless, thumb-like big toe that sticks out to the side. One long, bare, gripping tail, two rounded hairless ears, a long pointed snout with a pink nose.",
+  "features": "A white pointed face with a pink nose, thin, round, bare black ears, a grey body, black legs and a long bare tail that is dark at the base and pale for the rest of its length.",
+  "colours": [
+    {"zone": "body and top of the head", "colour": "light grey", "hex": "#acaaa7"},
+    {"zone": "face and cheeks", "colour": "white", "hex": "#f6f3ed"},
+    {"zone": "ears, legs and tail base", "colour": "black", "hex": "#1f1c1d"},
+    {"zone": "nose, toes and the rest of the tail", "colour": "pale pink", "hex": "#eab8b1"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Natural animal posture on all four feet, not playing dead, not hanging by its tail.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Virginia_opossum"
+  ]
+}

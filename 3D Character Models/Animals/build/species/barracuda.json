@@ -1,0 +1,36 @@
+{
+  "id": "barracuda",
+  "name": "Great barracuda",
+  "scientific_name": "Sphyraena barracuda",
+  "generator": "fish",
+  "options": [],
+  "folder": "Fish",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.8,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 5.5
+  },
+  "size_notes": "Mature fish usually 60-100 cm and 2.5-9 kg; exceptional fish exceed 1.5 m and 23 kg.",
+  "pose": "Swims level with its long body straight, fins relaxed, tail fin straight behind it and head facing straight ahead along the body.",
+  "anatomy": "Two widely separated dorsal fins (a spiny first fin and a small second fin above the anal fin), two pectoral fins set low on the sides, two pelvic fins, one anal fin and one forked tail fin. A jutting lower jaw.",
+  "features": "A long, slim, cigar-shaped body, a long pointed pike-like head with a jutting lower jaw, a row of dark bars along the upper sides, a few black blotches on the lower sides, and a dark forked tail with white tips.",
+  "colours": [
+    {"zone": "sides", "colour": "silver", "hex": "#d3dbe0"},
+    {"zone": "back and top of the head", "colour": "blue-grey", "hex": "#5d7488"},
+    {"zone": "belly", "colour": "white", "hex": "#f5f6f4"},
+    {"zone": "row of short bars along the upper sides", "colour": "dark grey", "hex": "#3c4a57"},
+    {"zone": "scattered blotches on the lower sides", "colour": "black", "hex": "#1b1c1f"},
+    {"zone": "second dorsal, anal and tail fins, with white tips", "colour": "dark violet-black", "hex": "#2d2638"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Mouth closed, with at most a few small teeth showing along the jaw line; no snarl.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Great_barracuda"
+  ]
+}

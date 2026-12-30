@@ -1,0 +1,35 @@
+{
+  "id": "lynx",
+  "name": "Eurasian lynx",
+  "scientific_name": "Lynx lynx",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.9,
+    "height_m": 0.65,
+    "tail_m": 0.18,
+    "span_m": null,
+    "mass_kg": 20.0
+  },
+  "size_notes": "Head-body 73-106 cm, tail 11-25 cm, shoulder height 55-75 cm, mass 7-32 kg (12-32 kg in Russia, smaller in western Europe); males larger than females.",
+  "pose": "Stands on its four long legs placed straight under its body, the hind legs slightly longer so the rump sits a little higher than the shoulders, head level and facing straight ahead, short tail pointing down behind it.",
+  "anatomy": "Four long legs with big furry paws and four toes showing on each foot, one short stubby tail with a black tip, two upright pointed ears each topped with a black tuft, a short muzzle with a pink-brown nose.",
+  "features": "A medium-sized, long-legged cat with large furry paws, a short bobbed tail with a solid black tip, black tufts on the tips of the ears and a ruff of fur framing the face like side whiskers.",
+  "colours": [
+    {"zone": "body, head, legs and tail", "colour": "warm grey-tawny", "hex": "#b98f66"},
+    {"zone": "facial ruff, muzzle, chin, throat, belly and inner legs", "colour": "cream white", "hex": "#efe8dc"},
+    {"zone": "spots over the body and legs", "colour": "dark brown", "hex": "#5a3e2b"},
+    {"zone": "ear tufts, ear edges and tail tip", "colour": "black", "hex": "#1e1a1a"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "A short bobbed tail only, never long; the ear tufts always show; natural adult proportions and no human posture.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Eurasian_lynx",
+    "https://animaldiversity.org/accounts/Lynx_lynx/"
+  ]
+}

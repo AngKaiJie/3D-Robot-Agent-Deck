@@ -1,0 +1,35 @@
+{
+  "id": "squirrel",
+  "name": "Eurasian red squirrel",
+  "scientific_name": "Sciurus vulgaris",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.21,
+    "height_m": null,
+    "tail_m": 0.175,
+    "span_m": null,
+    "mass_kg": 0.3
+  },
+  "size_notes": "Head-body 19-23 cm, tail 15-20 cm, mass 250-350 g. The ear tufts are longest in the winter coat and almost gone by summer.",
+  "pose": "Stands on all four feet with the hind legs bent under its raised haunches and the front legs straight, head raised and facing straight ahead. The bushy tail curves up behind it in a loose S, clear of its back.",
+  "anatomy": "Four legs: four clawed toes on each front foot and five on each hind foot. One large bushy tail, two upright ears each topped with a long pointed tuft, a short rounded muzzle.",
+  "features": "Tall ears with long tufts, a bushy tail almost as long as the body, a rounded head with a short muzzle, a cream belly and big hind feet.",
+  "colours": [
+    {"zone": "back, sides, head, legs and ears", "colour": "russet red", "hex": "#c8521f"},
+    {"zone": "tail and ear tufts", "colour": "deep russet", "hex": "#a63f18"},
+    {"zone": "belly, chest and throat", "colour": "cream white", "hex": "#f4ecd8"},
+    {"zone": "nose and claws", "colour": "dark brown", "hex": "#3b2a22"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Natural animal posture on all four feet, no buck teeth, no grey colouring.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Red_squirrel",
+    "https://mammal.org.uk/british-mammals/red-squirrel"
+  ]
+}

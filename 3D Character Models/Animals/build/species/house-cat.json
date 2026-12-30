@@ -1,0 +1,35 @@
+{
+  "id": "house-cat",
+  "name": "Domestic shorthair cat",
+  "scientific_name": "Felis catus (grey tabby domestic shorthair)",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.46,
+    "height_m": 0.24,
+    "tail_m": 0.3,
+    "span_m": null,
+    "mass_kg": 4.5
+  },
+  "size_notes": "Head-body about 46 cm, tail about 30 cm, height 23-25 cm, mass typically 4-5 kg; males larger than females.",
+  "pose": "Stands on all four feet with its legs straight under its body, head level and facing straight ahead, tail held out behind it and rising in a gentle upward curve.",
+  "anatomy": "Four legs with four toes showing on each foot, one long tail, two upright triangular ears, a short muzzle with a small pink nose.",
+  "features": "A neat, compact cat with a rounded head, a short muzzle, upright triangular ears, a short smooth coat in a grey striped tabby pattern and an M-shaped mark on the forehead.",
+  "colours": [
+    {"zone": "body, head, legs and tail", "colour": "silver grey", "hex": "#a9aaa7"},
+    {"zone": "narrow stripes down the sides, rings on the legs and tail, an M on the forehead, a line from each eye across the cheek, and the tail tip", "colour": "charcoal", "hex": "#3e3e42"},
+    {"zone": "chin, throat, chest and belly", "colour": "pale grey-white", "hex": "#e7e5df"},
+    {"zone": "nose and insides of the ears", "colour": "dusty pink", "hex": "#d08f89"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Grey tabby only, never orange; natural adult cat proportions, no grin and no human posture.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Cat",
+    "https://en.wikipedia.org/wiki/Tabby_cat"
+  ]
+}

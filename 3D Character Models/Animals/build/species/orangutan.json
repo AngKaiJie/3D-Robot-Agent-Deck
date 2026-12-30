@@ -1,0 +1,36 @@
+{
+  "id": "orangutan",
+  "name": "Bornean orangutan",
+  "scientific_name": "Pongo pygmaeus",
+  "generator": "upright",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.88,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": 2.0,
+    "mass_kg": 55.0
+  },
+  "size_notes": "Body length about 78 cm (females) to 97 cm (males); standing upright about 1.15 m (females) to 1.37 m (males), not its resting pose; arm span about 2 m in adult males; mass 30-100 kg (males average 75-87 kg, females about 37 kg). No tail. The legs are a little over half the length of the arms.",
+  "pose": "Stands on all fours the way orangutans walk on the ground: very long straight arms resting on the closed fists, short bent legs with the feet curled and resting on their outer edges. The shoulders are well above the hips and the head faces straight ahead.",
+  "anatomy": "Two very long arms with hooked hands of four long fingers and a short thumb, two short legs with hand-like feet that have a thumb-like big toe. No tail. Two very small ears close to the head, a bare face with a pushed-out muzzle and a small flat nose.",
+  "features": "Very long arms, almost twice the length of the legs, long orange-red hair hanging from the arms and body as smooth rounded shapes, a bare grey face, small ears and a high domed head.",
+  "colours": [
+    {"zone": "body hair, arms, legs and head", "colour": "rust orange", "hex": "#c4551f"},
+    {"zone": "face, hands and feet", "colour": "slate grey", "hex": "#615b59"},
+    {"zone": "rims around the eyes and the muzzle", "colour": "light tan", "hex": "#cca98d"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Natural ape posture on all fours, not standing upright like a person, no large cheek pads or throat sac.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Bornean_orangutan",
+    "https://en.wikipedia.org/wiki/Orangutan",
+    "https://animaldiversity.org/accounts/Pongo_pygmaeus/",
+    "https://ielc.libguides.com/sdzg/factsheets/orangutans/characteristics"
+  ]
+}

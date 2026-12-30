@@ -1,0 +1,35 @@
+{
+  "id": "narwhal",
+  "name": "Narwhal",
+  "scientific_name": "Monodon monoceros",
+  "generator": "marine-mammal",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "male",
+  "size": {
+    "length_m": 4.3,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 1500
+  },
+  "size_notes": "Adults 3.0-5.5 m and 800-1,600 kg; males are about 70 cm longer and 75% heavier than females (NOAA: males up to 4.8 m and 1,600 kg). The male's tusk adds 1.5-3 m; length_m is the body without the tusk.",
+  "pose": "Swims level just below the surface with its body straight, flippers relaxed slightly out from the sides, flukes level and straight behind it, head facing straight ahead along the body and the tusk pointing straight forward.",
+  "anatomy": "One long straight tusk with a left-hand spiral, growing forward from the left side of the upper jaw; no dorsal fin, only a low ridge along the back; two short, blunt, upcurved flippers; two tail flukes with a curved rear edge and a deep central notch; one blowhole. No beak.",
+  "features": "A plump, rounded body, a small rounded head with a bulging forehead (melon) and no beak, a single long spiral tusk pointing straight ahead, no dorsal fin, and a mottled, dark-spotted back over a white belly.",
+  "colours": [
+    {"zone": "body and head", "colour": "pale grey-white", "hex": "#e6e9ea"},
+    {"zone": "mottled blotches over the back, head, flippers and flukes", "colour": "dark slate", "hex": "#3d454c"},
+    {"zone": "belly and throat", "colour": "white", "hex": "#f8f8f6"},
+    {"zone": "tusk", "colour": "ivory", "hex": "#efe3c4"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Exactly one tusk, straight and spiralled, coming from the left side of the mouth, not a horn on the forehead. Mouth closed.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Narwhal",
+    "https://www.fisheries.noaa.gov/species/narwhal"
+  ]
+}

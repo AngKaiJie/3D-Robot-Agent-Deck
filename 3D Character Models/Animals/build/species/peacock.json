@@ -1,0 +1,39 @@
+{
+  "id": "peacock",
+  "name": "Indian peafowl",
+  "scientific_name": "Pavo cristatus",
+  "generator": "bird",
+  "options": [],
+  "folder": "Birds",
+  "pilot": false,
+  "sex": "male",
+  "size": {
+    "length_m": 2.15,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": 1.5,
+    "mass_kg": 4.6
+  },
+  "size_notes": "Males 100-120 cm from bill to tail and 200-230 cm to the end of the full train (length_m includes the train, which is about 1.2 m long); wingspan 1.4-1.6 m; male mass 4.1-5.2 kg. Male shown.",
+  "pose": "Stands on the ground on both feet with its body level, wings folded, the long train closed and trailing straight out behind it along the ground, neck upright, head facing straight ahead with the crest up.",
+  "anatomy": "Two long legs, each with a spur and four toes: three forward and one back; two folded wings; one long train of tail-cover feathers covered in eyespots, lying over a short tail; a fan-shaped crest of thin bare-shafted feathers with blue-green tips.",
+  "features": "An adult male: a shining blue head, neck and breast, a small fan crest, white stripes above and below the eye, a bronze-green scaly back, buff wings with chestnut flight feathers, and a long green train covered in round eyespots.",
+  "colours": [
+    {"zone": "head, neck and breast", "colour": "royal blue", "hex": "#1f5fd0"},
+    {"zone": "back and train", "colour": "bronze green", "hex": "#2f8a4a"},
+    {"zone": "rings of the eyespots on the train", "colour": "bronze gold", "hex": "#c99a3a"},
+    {"zone": "centres of the eyespots", "colour": "deep navy", "hex": "#1f2a66"},
+    {"zone": "stripes above and below the eye", "colour": "white", "hex": "#f7f6f1"},
+    {"zone": "folded wings, bill and legs", "colour": "light brown", "hex": "#b49a74"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [
+    "a view of the train fanned out in display"
+  ],
+  "avoid": "Only the display view fans the train. In every other view, the wings-spread view included, the train is closed and trails straight out behind, never raised or fanned. Real peacock colours: a blue neck and a green train with eyespots, not a rainbow-coloured fan.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Indian_peafowl",
+    "https://animaldiversity.org/accounts/Pavo_cristatus/"
+  ]
+}

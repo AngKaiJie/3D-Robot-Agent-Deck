@@ -1,0 +1,36 @@
+{
+  "id": "goose",
+  "name": "Canada goose",
+  "scientific_name": "Branta canadensis",
+  "generator": "bird",
+  "options": [
+    "swimmer"
+  ],
+  "folder": "Birds",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.92,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": 1.56,
+    "mass_kg": 3.8
+  },
+  "size_notes": "Total length 75-110 cm, wingspan 127-185 cm; males 2.6-6.5 kg (average 3.9 kg), females 2.4-5.5 kg (average 3.6 kg). Size varies a lot between subspecies.",
+  "pose": "Stands on the ground on both feet with its body level, wings folded, long neck held straight up and slightly forward, head facing straight ahead.",
+  "anatomy": "Two legs with webbed feet, three forward toes joined by webs and a small hind toe; two folded wings; one short tail; a long neck; a flat bill.",
+  "features": "A black head and long black neck with a white chinstrap patch running under the head from cheek to cheek, a pale brown breast, a brown back and wings, a white band above the tail, a white undertail and a short black tail.",
+  "colours": [
+    {"zone": "back and wings", "colour": "brown", "hex": "#8a6e52"},
+    {"zone": "breast and flanks", "colour": "pale brown", "hex": "#c9b49a"},
+    {"zone": "head, neck, tail, bill, legs and feet", "colour": "black", "hex": "#1c1b1d"},
+    {"zone": "chinstrap, band above the tail and undertail", "colour": "white", "hex": "#f5f3ee"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": null,
+  "sources": [
+    "https://en.wikipedia.org/wiki/Canada_goose"
+  ]
+}

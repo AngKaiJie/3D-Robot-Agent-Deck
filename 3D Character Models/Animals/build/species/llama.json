@@ -1,0 +1,37 @@
+{
+  "id": "llama",
+  "name": "Llama",
+  "scientific_name": "Lama glama",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 1.8,
+    "height_m": 1.2,
+    "tail_m": 0.2,
+    "span_m": null,
+    "mass_kg": 150.0
+  },
+  "size_notes": "Height at the shoulder about 1.2 m (0.9-1.3 m), 1.7-1.8 m to the top of the head; mass 130-200 kg in most, up to 272 kg; tail 15-25 cm; head-body about 1.8 m (estimate, between the alpaca's 1.2-2.25 m and the guanaco's 1.55-2.0 m).",
+  "pose": "Stands on all four legs with the legs straight under its body, the long neck held upright, head level at the top facing straight ahead, ears up, short tail down.",
+  "anatomy": "Four legs, each ending in two toes with toenails on soft pads (no hooves). Two long banana-shaped ears that curve inwards at the tips, a long upright neck, one short tail. No hump.",
+  "features": "A long upright neck, long banana-shaped ears, a long slender face, a thick fleece on the body and neck with shorter hair on the face and legs, and slim legs with two-toed padded feet.",
+  "colours": [
+    {"zone": "body, neck and legs", "colour": "cream white", "hex": "#f2ebdd"},
+    {"zone": "head, ears and large patches on the body and neck", "colour": "chestnut brown", "hex": "#94572f"},
+    {"zone": "nose and lips", "colour": "dark grey-brown", "hex": "#4a3e38"},
+    {"zone": "toenails", "colour": "dark grey", "hex": "#3a3330"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "No hump; a long face and long curved ears, not the short face of an alpaca; the fleece as smooth rounded shapes; no blanket, tassels or halter; mouth closed, no buck teeth.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Llama",
+    "https://animaldiversity.org/accounts/Lama_glama/",
+    "https://animaldiversity.org/accounts/Lama_pacos/",
+    "https://ielc.libguides.com/sdzg/factsheets/guanaco/characteristics"
+  ]
+}

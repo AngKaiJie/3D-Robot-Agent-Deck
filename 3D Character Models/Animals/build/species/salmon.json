@@ -1,0 +1,36 @@
+{
+  "id": "salmon",
+  "name": "Atlantic salmon",
+  "scientific_name": "Salmo salar",
+  "generator": "fish",
+  "options": [],
+  "folder": "Fish",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.74,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 4.5
+  },
+  "size_notes": "Sea-run adults after two years at sea average 71-76 cm (28-30 in) and 3.6-5.4 kg (8-12 lb); they can reach about 13.6 kg (30 lb).",
+  "pose": "Swims level with its body straight, fins relaxed, tail fin straight behind it and head facing straight ahead along the body.",
+  "anatomy": "One dorsal fin, one small fleshy adipose fin on the back behind it, two pectoral fins, two pelvic fins, one anal fin and one slightly forked tail fin.",
+  "features": "A long, spindle-shaped body, broad in the middle and tapering at both ends, a pointed head with a small mouth, small black X-shaped spots mainly above the lateral line, and an unspotted tail fin.",
+  "colours": [
+    {"zone": "sides", "colour": "bright silver", "hex": "#cfd8de"},
+    {"zone": "back and top of the head", "colour": "steel blue", "hex": "#4f6f8f"},
+    {"zone": "belly and throat", "colour": "white", "hex": "#f6f7f5"},
+    {"zone": "small X-shaped spots on the back, upper sides and gill covers, above the lateral line", "colour": "black", "hex": "#1c1d20"},
+    {"zone": "fins (the adipose fin plain, the others with darker edges)", "colour": "blue-grey", "hex": "#6b7682"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Bright silver sea-run adult: no red spawning colours and no hooked jaw.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Atlantic_salmon",
+    "https://www.fisheries.noaa.gov/species/atlantic-salmon-protected"
+  ]
+}

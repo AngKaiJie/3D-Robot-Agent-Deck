@@ -1,0 +1,34 @@
+{
+  "id": "salamander",
+  "name": "Fire salamander",
+  "scientific_name": "Salamandra salamandra",
+  "generator": "sprawler",
+  "options": [],
+  "folder": "Amphibians",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.11,
+    "height_m": null,
+    "tail_m": 0.09,
+    "span_m": null,
+    "mass_kg": 0.03
+  },
+  "size_notes": "Total length 15-25 cm, some over 30 cm; the tail is shorter than the body, so snout-vent about 11 cm and tail about 9 cm in a 20 cm adult (estimated); mass about 19 g on average in one source and about 40 g in another.",
+  "pose": "Lies low with its belly on the ground, the four short legs splayed out to the sides with elbows and knees bent, head level and facing straight ahead, the tail lying straight or gently curved behind.",
+  "anatomy": "Four short, stout legs; four toes on each front foot and five on each back foot, with no claws; one round, tapering tail, shorter than the body; a large swollen gland on each side of the head behind the eyes.",
+  "features": "A plump, glossy black body with bold yellow spots and broken stripes, a broad rounded head with bulging gland pads behind the eyes, and short stout legs.",
+  "colours": [
+    {"zone": "body, head, legs and tail", "colour": "glossy black", "hex": "#1d1c1e"},
+    {"zone": "spots and broken stripes on the head, gland pads, back, legs and tail", "colour": "bright yellow", "hex": "#f6c619"},
+    {"zone": "belly", "colour": "dark grey", "hex": "#3c3b3e"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": null,
+  "sources": [
+    "https://en.wikipedia.org/wiki/Fire_salamander",
+    "https://animaldiversity.org/accounts/Salamandra_salamandra/"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "german-shepherd",
+  "name": "German shepherd",
+  "scientific_name": "Canis familiaris (German Shepherd)",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 1.0,
+    "height_m": 0.6,
+    "tail_m": 0.4,
+    "span_m": null,
+    "mass_kg": 31.0
+  },
+  "size_notes": "Shoulder (withers) height: dogs 60-65 cm, bitches 55-60 cm (Kennel Club ideal 63 and 58 cm). Mass: dogs 30-40 kg, bitches 22-32 kg. Nose-to-rump length about 91-108 cm; the body is slightly longer than the dog is tall (10 to 8.5-9). Tail about 40 cm, estimated from the standard's 'reaching at least to the hock'.",
+  "pose": "Stands square on all four feet with its legs straight under its body, back sloping slightly down to the hips, head held up and facing straight ahead, ears erect, bushy tail hanging in a slight curve behind it.",
+  "anatomy": "Four legs with four toes showing on each foot, one bushy tail, two large upright pointed ears, a long wedge-shaped muzzle with a black nose.",
+  "features": "A strong, slightly long dog with a gently sloping back, a wedge-shaped head with a long muzzle, large erect pointed ears and a black saddle over a tan body.",
+  "colours": [
+    {"zone": "head, neck, chest, belly and legs", "colour": "rich tan", "hex": "#c47b36"},
+    {"zone": "saddle over the back and upper sides, and the top of the tail", "colour": "black", "hex": "#1f1b1b"},
+    {"zone": "muzzle mask, nose and backs of the ears", "colour": "black", "hex": "#1f1b1b"},
+    {"zone": "inner legs and underside of the tail", "colour": "pale tan", "hex": "#dcb074"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Ears always fully erect, never floppy; no all-black or sable coat; mouth closed, no tongue hanging out.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/German_Shepherd",
+    "https://www.royalkennelclub.com/breed-standards/pastoral/german-shepherd-dog/",
+    "https://www.dimensions.com/element/german-shepherd-dog"
+  ]
+}

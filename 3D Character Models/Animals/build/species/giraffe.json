@@ -1,0 +1,37 @@
+{
+  "id": "giraffe",
+  "name": "Reticulated giraffe",
+  "scientific_name": "Giraffa camelopardalis reticulata",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 4.4,
+    "height_m": 3.0,
+    "tail_m": 0.9,
+    "span_m": null,
+    "mass_kg": 1000.0
+  },
+  "size_notes": "Total height 4.3-5.7 m, males taller; height at the shoulder about 2.8-3.3 m; head-body about 4.2-4.8 m including the neck; tail 76-101 cm; adult males average 1,192 kg and females 828 kg.",
+  "pose": "Stands on all four long legs with the legs straight under its body, the long neck raised at a natural slant, head level at the top facing straight ahead, tail hanging down.",
+  "anatomy": "Four very long legs, each ending in a large cloven hoof of two toes; the front legs are longer than the hind legs, so the back slopes down to the tail. Two short skin-covered horns (ossicones) on top of the head with tufts of dark hair, two ears, a short upright mane along the neck, one long tail ending in a dark tuft.",
+  "features": "A very long neck, long legs, a back sloping down from high shoulders, large liver-red polygon patches separated by thin bright white lines, and two tufted ossicones.",
+  "colours": [
+    {"zone": "large polygon patches on the body, neck, head and legs, smaller towards the hooves", "colour": "liver red-brown", "hex": "#a65227"},
+    {"zone": "network of thin lines between the patches, and the belly", "colour": "white", "hex": "#f7f2e6"},
+    {"zone": "mane, ossicone tufts and tail tuft", "colour": "dark brown", "hex": "#3a2418"},
+    {"zone": "hooves", "colour": "dark grey", "hex": "#3f3833"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Patches as large crisp polygons separated by thin white lines, not round spots; the neck at a natural slant, not stretched straight up; natural adult proportions, no long eyelashes.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Reticulated_giraffe",
+    "https://en.wikipedia.org/wiki/Giraffe",
+    "https://animaldiversity.org/accounts/Giraffa_camelopardalis/",
+    "https://ielc.libguides.com/sdzg/factsheets/giraffes/characteristics"
+  ]
+}

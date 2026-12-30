@@ -1,0 +1,38 @@
+{
+  "id": "gorilla",
+  "name": "Western lowland gorilla",
+  "scientific_name": "Gorilla gorilla gorilla",
+  "generator": "upright",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "male",
+  "size": {
+    "length_m": 1.05,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": 2.45,
+    "mass_kg": 160.0
+  },
+  "size_notes": "Adult males: head-body about 103-107 cm, standing upright 1.4-1.8 m (not its resting pose, so height is left empty), arm span 2.3-2.6 m, mass 136-181 kg (wild average 140-180 kg). Females are about half the male's weight. No tail.",
+  "pose": "Stands on all fours in a knuckle-walking stance: its massive straight arms rest on the knuckles of the curled fingers and its short legs are bent with the feet flat. The shoulders are much higher than the hips, so the broad back slopes down to the rump, and the head faces straight ahead.",
+  "anatomy": "Two very long, thick arms with hands of four fingers and a thumb, two short legs with feet that have a thumb-like big toe. No tail. Two small ears set close to the head, a tall domed crown, a heavy brow ridge, a flat nose with wide nostrils.",
+  "features": "A huge barrel chest and massive shoulders, a tall cone-shaped crown, a heavy brow ridge, small ears, a broad flat nose and a silver-grey saddle from the shoulders over the back, rump and thighs.",
+  "colours": [
+    {"zone": "body, arms, legs and head hair", "colour": "black", "hex": "#1e1c1e"},
+    {"zone": "saddle across the back, rump and thighs", "colour": "silver grey", "hex": "#ababad"},
+    {"zone": "top of the crown", "colour": "reddish brown", "hex": "#7a3f26"},
+    {"zone": "face, chest, hands and feet", "colour": "dark charcoal", "hex": "#3b383a"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Calm natural ape in a knuckle-walking stance, not standing upright, no chest beating.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Western_lowland_gorilla",
+    "https://en.wikipedia.org/wiki/Gorilla",
+    "https://animaldiversity.org/accounts/Gorilla_gorilla/",
+    "https://ielc.libguides.com/sdzg/factsheets/westernlowlandgorilla/characteristics",
+    "https://tb.plazi.org/GgServer/html/03FA8785400C9F6FFF4EF71BFBBAB8F8"
+  ]
+}

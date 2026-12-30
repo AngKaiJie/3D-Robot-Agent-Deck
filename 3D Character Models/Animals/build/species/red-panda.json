@@ -1,0 +1,37 @@
+{
+  "id": "red-panda",
+  "name": "Red panda",
+  "scientific_name": "Ailurus fulgens",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.57,
+    "height_m": 0.31,
+    "tail_m": 0.4,
+    "span_m": null,
+    "mass_kg": 5.0
+  },
+  "size_notes": "Head-body 51-64 cm, tail 28-48.5 cm, shoulder height about 28-34 cm, mass 3.2-9.4 kg (usually 3.7-6.2 kg).",
+  "pose": "Stands on its four short legs placed straight under its body, head level and facing straight ahead, long bushy ringed tail held out behind it and drooping slightly.",
+  "anatomy": "Four short legs with five toes on each foot, one long bushy ringed tail, two large pointed ears, a short muzzle with a black nose.",
+  "features": "A cat-sized animal with a round face, a short muzzle, large pointed white-edged ears, a white face with red-brown tear marks below the eyes, rusty red fur above, black legs and belly, and a thick tail with about twelve red and buff rings.",
+  "colours": [
+    {"zone": "back, sides, top of the head and tail", "colour": "rusty red", "hex": "#c85424"},
+    {"zone": "muzzle, cheeks, a spot above each eye and the ear edges", "colour": "white", "hex": "#f6f0e4"},
+    {"zone": "legs, belly, chest and nose", "colour": "black-brown", "hex": "#2a1d18"},
+    {"zone": "tear marks from the eyes down to the mouth, and the tail tip", "colour": "dark red-brown", "hex": "#8a3a1c"},
+    {"zone": "rings on the tail", "colour": "buff orange", "hex": "#e3a262"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "On all fours, no standing on hind legs; natural adult proportions, no grin and no human posture.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Red_panda",
+    "https://animaldiversity.org/accounts/Ailurus_fulgens/",
+    "https://www.dimensions.com/element/red-panda-ailurus-fulgens"
+  ]
+}

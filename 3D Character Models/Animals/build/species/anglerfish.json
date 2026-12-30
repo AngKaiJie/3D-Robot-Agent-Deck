@@ -1,0 +1,36 @@
+{
+  "id": "anglerfish",
+  "name": "Humpback anglerfish",
+  "scientific_name": "Melanocetus johnsonii",
+  "generator": "fish",
+  "options": [],
+  "folder": "Fish",
+  "pilot": false,
+  "sex": "female",
+  "size": {
+    "length_m": 0.1,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": null
+  },
+  "size_notes": "Females grow to about 15-18 cm total length; a typical adult female size is not well recorded, so 10 cm is taken as a mid-size adult. The dwarf males are only 1.5-2.9 cm long and have no lure.",
+  "pose": "Hovers level in the dark water with its body relaxed, the small fins spread, mouth closed with the lower jaw jutting, the lure arching forward over the snout, tail fin straight behind it and head facing straight ahead.",
+  "anatomy": "One lure (a fishing-rod spine, the illicium) rising from the snout with one glowing bulb (the esca) at its tip, one soft dorsal fin and one anal fin set far back near the tail, two small pectoral fins, no pelvic fins and one small rounded tail fin. A huge, nearly vertical mouth with long, thin, needle-like teeth. Small eyes.",
+  "features": "A short, round, globe-shaped body with a hump behind the head, a huge head with a wide upturned mouth and a jutting lower jaw, a short lure on the snout ending in a glowing bulb, and soft, smooth black skin.",
+  "colours": [
+    {"zone": "body, head and fins", "colour": "black-brown", "hex": "#2a2428"},
+    {"zone": "long thin teeth along the jaws", "colour": "translucent white", "hex": "#eef0ee"},
+    {"zone": "bulb at the tip of the lure", "colour": "glowing pale cyan", "hex": "#9fe7f2"},
+    {"zone": "stalk of the lure", "colour": "dark grey", "hex": "#3a3438"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Mouth closed, with the thin needle teeth just showing at the lips; no snarl, no gaping jaws and no lights other than the single lure bulb.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Humpback_anglerfish",
+    "https://www.fishbase.se/summary/Melanocetus-johnsonii",
+    "https://australian.museum/learn/animals/fishes/humpback-blackdevil-melanocetus-johnsonii-gunther-1864/"
+  ]
+}

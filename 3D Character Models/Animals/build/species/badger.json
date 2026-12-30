@@ -1,0 +1,34 @@
+{
+  "id": "badger",
+  "name": "European badger",
+  "scientific_name": "Meles meles",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.75,
+    "height_m": 0.28,
+    "tail_m": 0.18,
+    "span_m": null,
+    "mass_kg": 11.0
+  },
+  "size_notes": "Head-body 60-90 cm, tail 12-24 cm, shoulder height 25-30 cm, mass 7-13 kg in spring and summer, rising to 15-17 kg in autumn.",
+  "pose": "Stands on all four short, sturdy legs with its broad body low to the ground and its back level, wedge-shaped head held low but level and facing straight ahead, short tail pointing straight back.",
+  "anatomy": "Four short, powerful legs with five toes on each foot and long digging claws on the front feet. One short tail, two small rounded ears tipped with white, a long tapering snout with a black nose.",
+  "features": "A white head with a broad black stripe running from the nose over each eye to the ear, a wedge-shaped head, a heavy, low, silver-grey body, black legs and a short pale tail.",
+  "colours": [
+    {"zone": "back, sides and tail", "colour": "silver grey", "hex": "#aaa69e"},
+    {"zone": "nose-to-crown stripe, cheeks, throat sides and ear tips", "colour": "white", "hex": "#f4f2ed"},
+    {"zone": "two face stripes, legs, chest, belly and nose", "colour": "black", "hex": "#1f1c1c"},
+    {"zone": "claws", "colour": "pale horn", "hex": "#d3cab9"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": null,
+  "sources": [
+    "https://en.wikipedia.org/wiki/European_badger"
+  ]
+}

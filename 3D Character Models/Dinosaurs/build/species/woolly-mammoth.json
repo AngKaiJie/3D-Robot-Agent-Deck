@@ -1,0 +1,34 @@
+{
+  "id": "woolly-mammoth",
+  "name": "Woolly mammoth",
+  "scientific_name": "Mammuthus primigenius",
+  "generator": "quadruped",
+  "options": ["trunk"],
+  "folder": "Ice Age",
+  "pilot": false,
+  "sex": "male",
+  "size": {
+    "length_m": 5.5,
+    "height_m": 3.1,
+    "tail_m": 0.36,
+    "span_m": null,
+    "mass_kg": 6000.0
+  },
+  "size_notes": "Bulls 2.67-3.49 m at the shoulder and 3.9-8.2 tonnes, cows 2.3-2.6 m and 2.8-4 tonnes; tail about 36 cm; ears about 38 cm long; tusks up to about 4.2 m. Head-body about 5.5 m including the trunk (estimate, by comparison with living elephants).",
+  "pose": "Stands on all four pillar-like legs with the legs straight under its body, head facing straight ahead, trunk hanging straight down in front, tusks curving out and up, short tail down.",
+  "anatomy": "Four pillar-like legs with broad round feet and short toenails along the front. Two very long tusks that spiral out, down and then up and inwards, so the tips point towards each other. One trunk ending in two finger-like tips, two small ears, a tall shoulder hump, one short tail ending in a tuft of hair.",
+  "features": "A high single-domed head, a tall hump at the shoulders and a back sloping steeply down to the hips, long curling tusks, small ears, a short tail and a long shaggy coat that hangs like a skirt from the flanks, shown as smooth vinyl shapes with no fur texture. The colouring is a reconstruction based on preserved hair.",
+  "colours": [
+    {"zone": "body, head, trunk and upper legs", "colour": "reddish brown", "hex": "#86502c"},
+    {"zone": "long hair skirt on the flanks, chin, throat and lower legs, and the tail tuft", "colour": "dark brown", "hex": "#4e2e1e"},
+    {"zone": "tusks", "colour": "ivory", "hex": "#efe3c4"},
+    {"zone": "toenails", "colour": "pale grey", "hex": "#cbbfa8"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "The shaggy coat as a few smooth sculpted vinyl shapes, no fur strands or texture; small ears, not elephant-sized; tusks curving inwards towards each other; natural adult proportions.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Woolly_mammoth"
+  ]
+}

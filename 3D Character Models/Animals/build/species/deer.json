@@ -1,0 +1,35 @@
+{
+  "id": "deer",
+  "name": "Red deer",
+  "scientific_name": "Cervus elaphus",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "male",
+  "size": {
+    "length_m": 2.1,
+    "height_m": 1.12,
+    "tail_m": 0.15,
+    "span_m": null,
+    "mass_kg": 200.0
+  },
+  "size_notes": "Stags: nose to tail base 175-250 cm, tail 12-19 cm, height at the shoulder 95-130 cm, mass 160-240 kg; antlers about 71 cm long.",
+  "pose": "Stands on all four legs with the legs straight under its body, neck raised and head held high facing straight ahead, antlers up, short tail down.",
+  "anatomy": "Four slender legs, each ending in a cloven hoof of two toes. Two branched antlers, each with six tines (a royal stag): a long brow tine and a second tine low down pointing forward, a third tine halfway up, and a crown of three short tines at the top. Two large ears, one short tail.",
+  "features": "Tall branching antlers, a long neck with a short shaggy mane, a long face with a dark nose, a pale rump patch around the short tail and long slender legs.",
+  "colours": [
+    {"zone": "body, head and upper legs", "colour": "red-brown", "hex": "#a85a32"},
+    {"zone": "neck mane and lower legs", "colour": "dark brown", "hex": "#5a3a28"},
+    {"zone": "rump patch, belly and inside the ears", "colour": "cream buff", "hex": "#ead3a6"},
+    {"zone": "antlers", "colour": "light brown", "hex": "#c9ac82"},
+    {"zone": "nose and hooves", "colour": "black", "hex": "#1f1a18"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "An adult stag: no white spots and no fawn proportions; tines branching from a round main beam, not a flat palm.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Red_deer"
+  ]
+}

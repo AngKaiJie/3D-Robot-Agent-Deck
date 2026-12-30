@@ -1,0 +1,36 @@
+{
+  "id": "armadillo",
+  "name": "Nine-banded armadillo",
+  "scientific_name": "Dasypus novemcinctus",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.48,
+    "height_m": 0.2,
+    "tail_m": 0.38,
+    "span_m": null,
+    "mass_kg": 4.5
+  },
+  "size_notes": "Head-body 38-58 cm, tail 26-53 cm, total length 64-107 cm, height to the top of the shell 15-25 cm, mass 2.5-6.5 kg (the largest about 10 kg).",
+  "pose": "Stands on all four short legs with its arched shell high over the body, long pointed snout level and facing straight ahead. The long tapering tail lies straight out behind it.",
+  "anatomy": "Four short legs: four clawed toes on each front foot and five on each hind foot. One long armoured tail that tapers to a point, two upright leaf-shaped ears, a long narrow snout. The shell has a shield over the shoulders, a shield over the hips and nine narrow bands across the middle, plus a small armoured cap on the head.",
+  "features": "A domed shell made of a shoulder shield, nine flexible bands and a hip shield, all smooth moulded plates, an armoured head cap, a long tail ringed with armour, tall bare ears and a long narrow snout.",
+  "colours": [
+    {"zone": "shell, head cap and tail rings", "colour": "grey-tan", "hex": "#ab977f"},
+    {"zone": "lines between the nine bands", "colour": "darker grey-brown", "hex": "#7a6753"},
+    {"zone": "ears, snout, face and legs", "colour": "pinkish tan", "hex": "#dcab92"},
+    {"zone": "belly and underside", "colour": "pale cream-yellow", "hex": "#f0e3c6"},
+    {"zone": "claws", "colour": "dark grey", "hex": "#4a4340"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": null,
+  "sources": [
+    "https://en.wikipedia.org/wiki/Nine-banded_armadillo",
+    "https://animaldiversity.org/accounts/Dasypus_novemcinctus/"
+  ]
+}

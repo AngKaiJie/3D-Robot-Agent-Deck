@@ -1,0 +1,37 @@
+{
+  "id": "crab",
+  "name": "Sally Lightfoot crab",
+  "scientific_name": "Grapsus grapsus",
+  "generator": "arthropod",
+  "options": ["pincers", "flat"],
+  "folder": "Crustaceans",
+  "pilot": true,
+  "sex": "either",
+  "size": {
+    "length_m": 0.06,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": null
+  },
+  "size_notes": "Carapace width 5-8 cm: 5-7 cm in the Caribbean, up to 7.3-8.7 cm in the Galapagos, where the average is about 5 cm. The carapace is about as long as it is wide; length_m is the carapace. No published leg span or mass.",
+  "pose": "Crouches low and flat with its body level, eight walking legs splayed wide to the sides and planted, both claws folded in front of the face, eye stalks raised and facing straight ahead.",
+  "anatomy": "Ten legs: two claws (the right one slightly larger) and eight walking legs, four on each side. Two eyes on short stalks at the front corners of the shell, two short antennae between them. No visible tail: the abdomen is folded flat under the body.",
+  "features": "A flat, almost round, shield-like shell, long flattened walking legs with pointed tips that spread wide like a star, short rounded claws and stalked eyes.",
+  "colours": [
+    {"zone": "shell and walking legs", "colour": "bright scarlet red", "hex": "#e03b26"},
+    {"zone": "speckles and patches on the shell and claws", "colour": "sky blue", "hex": "#5aafe0"},
+    {"zone": "rings at the leg joints and the leg tips", "colour": "yellow orange", "hex": "#f2a832"},
+    {"zone": "underside and inner faces of the claws", "colour": "pale blue-white", "hex": "#dcebf2"}
+  ],
+  "eyes": null,
+  "segmented": "eight walking legs, the arms of both claws and two antennae",
+  "extra_views": [],
+  "avoid": "Natural crab posture, low and flat with the body level, never standing up. No smile, no humanlike face, no mouth on the front of the shell.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Grapsus_grapsus",
+    "https://thecephalopodpage.org/MarineInvertebrateZoology/Grapsusgrapsus.html",
+    "https://galapagosconservation.org.uk/species/sally-lightfoot-crab/",
+    "https://www.sealifebase.ca/Summary/SpeciesSummary.php?id=27217"
+  ]
+}

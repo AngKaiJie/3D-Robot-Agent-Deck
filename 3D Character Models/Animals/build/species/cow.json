@@ -1,0 +1,35 @@
+{
+  "id": "cow",
+  "name": "Holstein Friesian cow",
+  "scientific_name": "Bos taurus (Holstein Friesian)",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "female",
+  "size": {
+    "length_m": 2.4,
+    "height_m": 1.5,
+    "tail_m": 0.9,
+    "span_m": null,
+    "mass_kg": 725.0
+  },
+  "size_notes": "Mature cow: height at the withers about 137-165 cm, mass 680-770 kg; body length about 235-250 cm; tail with its switch about 0.9 m (estimate).",
+  "pose": "Stands square on all four legs with the legs straight under its body, head level and facing straight ahead, tail hanging straight down behind.",
+  "anatomy": "Four legs, each ending in a cloven hoof of two toes. One long tail ending in a tuft (the switch), two ears held out sideways, a large udder with four teats between the hind legs. No horns: dairy cows are usually dehorned as calves.",
+  "features": "A large angular dairy body with prominent hip bones and a straight back, bold black patches on white, a broad pink muzzle, ears held out sideways and a big udder.",
+  "colours": [
+    {"zone": "body base, blaze down the face, belly, lower legs and tail switch", "colour": "white", "hex": "#f6f4ee"},
+    {"zone": "large patches on the body, most of the head and the ears", "colour": "black", "hex": "#1e1c1d"},
+    {"zone": "muzzle and udder", "colour": "pink", "hex": "#efa3a6"},
+    {"zone": "hooves", "colour": "dark grey", "hex": "#3d3a38"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "No horns, bell or collar; patches as a few large bold shapes with crisp edges; standing on all four legs, never upright.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Holstein_Friesian",
+    "https://www.dimensions.com/element/dairy-cows"
+  ]
+}

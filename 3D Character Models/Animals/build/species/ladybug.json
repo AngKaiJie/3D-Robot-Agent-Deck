@@ -1,0 +1,37 @@
+{
+  "id": "ladybug",
+  "name": "Seven-spot ladybird",
+  "scientific_name": "Coccinella septempunctata",
+  "generator": "arthropod",
+  "options": ["winged"],
+  "folder": "Insects and Arachnids",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.007,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 0.000037
+  },
+  "size_notes": "Body length 6.5-7.8 mm (5-8 mm in some sources), width about 4 mm. Lab-reared adults weigh about 35-39 mg. No published wingspan.",
+  "pose": "Stands low and level on all six short legs, legs planted close under the domed body, head facing straight ahead, wing cases closed with the flying wings folded away beneath them.",
+  "anatomy": "Six short legs, two short clubbed antennae, four wings: two hard, domed wing cases (elytra) and two thin, clear flying wings folded under them. Seven black spots: three on each wing case and one shared across the join just behind the head plate.",
+  "features": "A round, high-domed body like half a pea, bright red wing cases with seven round black spots, a black head plate (pronotum) with a white patch at each front corner, and a small black head with two small white spots.",
+  "colours": [
+    {"zone": "wing cases", "colour": "bright red", "hex": "#e3261f"},
+    {"zone": "spots, head, head plate, legs, antennae and underside", "colour": "black", "hex": "#1a1818"},
+    {"zone": "patch at each front corner of the head plate and two small spots on the head", "colour": "white", "hex": "#f6f3ea"},
+    {"zone": "flying wings (seen in the wings-spread view)", "colour": "clear pale grey", "hex": "#e4ecf0"}
+  ],
+  "eyes": null,
+  "segmented": "six legs and two antennae",
+  "extra_views": [],
+  "avoid": "Natural beetle posture, low on its six legs, never standing upright. Exactly seven spots. No smile, no humanlike face, no hands.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Coccinella_septempunctata",
+    "https://www.coleoptera.org.uk/node/13219",
+    "https://www.canr.msu.edu/ipm/uploads/files/Natural_Enemies_PDFs/SevenSpottedLadyBeetles.pdf",
+    "https://search.museums.ualberta.ca/g/2-27087"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "jaguar",
+  "name": "Jaguar",
+  "scientific_name": "Panthera onca",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 1.5,
+    "height_m": 0.69,
+    "tail_m": 0.6,
+    "span_m": null,
+    "mass_kg": 76.0
+  },
+  "size_notes": "Head-body 112-185 cm, tail 45-75 cm (the shortest of any big cat), shoulder height 57-81 cm, mass mostly 56-96 kg; females 10-20% smaller than males.",
+  "pose": "Stands on all four feet with its stocky legs straight under its body, head level and facing straight ahead, fairly short tail hanging down behind it in a gentle curve.",
+  "anatomy": "Four short, thick legs with four toes showing on each foot, one fairly short tail, two small rounded ears, a broad square head with a pink-brown nose.",
+  "features": "A stocky, heavy big cat with a big square head, powerful jaws, thick short legs, a short tail and large black rosettes that each hold one or more small black dots inside.",
+  "colours": [
+    {"zone": "body, head, legs and tail", "colour": "warm golden tan", "hex": "#d79c4b"},
+    {"zone": "insides of the rosettes", "colour": "deeper tan", "hex": "#b97a36"},
+    {"zone": "muzzle, chin, throat, belly and inner legs", "colour": "cream white", "hex": "#f3e9d5"},
+    {"zone": "large rosettes (thick black rings, each with one or more small black dots inside) over the body, solid spots on the head, legs and belly, and bands near the tail tip", "colour": "black", "hex": "#1f1a18"},
+    {"zone": "nose", "colour": "pink-brown", "hex": "#b8786a"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Not a leopard: stockier, with a bigger square head, a shorter tail and bigger rosettes with dots inside; not a black coat; natural adult proportions and no human posture.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Jaguar",
+    "https://animaldiversity.org/accounts/Panthera_onca/"
+  ]
+}

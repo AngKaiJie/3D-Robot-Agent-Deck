@@ -1,0 +1,37 @@
+{
+  "id": "pigeon",
+  "name": "Rock dove",
+  "scientific_name": "Columba livia",
+  "generator": "bird",
+  "options": [],
+  "folder": "Birds",
+  "pilot": true,
+  "sex": "either",
+  "size": {
+    "length_m": 0.33,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": 0.65,
+    "mass_kg": 0.31
+  },
+  "size_notes": "Total length 30-35 cm, wingspan 62-68 cm, mass 238-380 g for wild and feral birds; town birds are often at the heavy end.",
+  "pose": "Stands on the ground on both feet with its body level and the breast slightly raised, wings folded along its sides, tail straight out behind, head up on a short neck and facing straight ahead.",
+  "anatomy": "Two short legs, each foot with three toes forward and one back; two folded wings; one short rounded tail; a short straight bill with a small white cere at its base.",
+  "features": "A plump, round-breasted body, a round head, a short slender bill, two black bars across each folded wing, a black band at the tail tip and a glossy green band around the neck.",
+  "colours": [
+    {"zone": "body, back and folded wings", "colour": "pale blue-grey", "hex": "#aab4c3"},
+    {"zone": "head, neck, breast and tail", "colour": "dark blue-grey", "hex": "#5f6b80"},
+    {"zone": "glossy band around the neck", "colour": "emerald green", "hex": "#2e9e7c"},
+    {"zone": "two wing bars, tail-tip band and bill", "colour": "black", "hex": "#1f1f24"},
+    {"zone": "cere at the base of the bill", "colour": "off-white", "hex": "#f1efe8"},
+    {"zone": "legs and feet", "colour": "coral pink", "hex": "#e5646c"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Real pigeon markings: two black wing bars, a black tail band and a green neck band; not a plain one-colour outline.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Rock_dove",
+    "https://animaldiversity.org/accounts/Columba_livia/"
+  ]
+}

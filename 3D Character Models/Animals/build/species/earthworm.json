@@ -1,0 +1,36 @@
+{
+  "id": "earthworm",
+  "name": "Common earthworm",
+  "scientific_name": "Lumbricus terrestris",
+  "generator": "limbless",
+  "options": [],
+  "folder": "Molluscs and Others",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.15,
+    "height_m": 0.0085,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 0.005
+  },
+  "size_notes": "Length generally 11-20 cm (20-25 cm when stretched out), body 7-10 mm thick, about 120-170 rings (most often 135-150); field adults about 5-6 g (5-11 g in culture). Every adult is both male and female.",
+  "pose": "Lies stretched out along the ground in a gentle S-curve, not coiled, with the front end raised slightly and pointing straight ahead.",
+  "anatomy": "No legs. One long, round body of about 140 narrow rings, with a pointed front end, a smooth, thicker saddle band (the clitellum) about a quarter of the way back from the front, and a flattened rear end.",
+  "features": "A long, smooth, round body made of many narrow rings, a pointed front end, a thick pale saddle band near the front and a slightly flattened tail end.",
+  "colours": [
+    {"zone": "front half of the body", "colour": "reddish brown", "hex": "#b8574e"},
+    {"zone": "rear half of the body", "colour": "rosy pink", "hex": "#e89a92"},
+    {"zone": "saddle band", "colour": "pale salmon orange", "hex": "#f3b597"},
+    {"zone": "underside", "colour": "pale pink", "hex": "#f3c7bf"}
+  ],
+  "eyes": null,
+  "segmented": "body sections",
+  "extra_views": [],
+  "avoid": "A natural worm shape lying along the ground, not standing up on its tail end; no humanlike face.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Lumbricus_terrestris",
+    "https://omeka.uottawa.ca/biodidac/items/show/2892",
+    "https://comptes-rendus.academie-sciences.fr/biologies/articles/10.1016/j.crvi.2006.08.001"
+  ]
+}

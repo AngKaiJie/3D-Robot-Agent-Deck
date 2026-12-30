@@ -1,0 +1,35 @@
+{
+  "id": "heron",
+  "name": "Grey heron",
+  "scientific_name": "Ardea cinerea",
+  "generator": "bird",
+  "options": [],
+  "folder": "Birds",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.93,
+    "height_m": 0.9,
+    "tail_m": null,
+    "span_m": 1.75,
+    "mass_kg": 1.5
+  },
+  "size_notes": "Total length 84-102 cm, standing height up to about 1 m, wingspan 155-195 cm, mass 1.02-2.08 kg.",
+  "pose": "Stands on both long legs on the ground with its body tilted up at about 30 degrees, wings folded, long neck in an S-curve with the head drawn back above the shoulders, facing straight ahead, bill level.",
+  "anatomy": "Two long legs, each foot with four long toes: three forward and one back; two broad folded wings; one short tail; a long S-curved neck; a long straight dagger-like bill; thin black plumes trailing from the back of the head.",
+  "features": "A tall grey heron with a white head and neck, a broad black stripe from above the eye to the back of the head ending in thin black plumes, black streaks down the front of the neck, a long yellow bill and long yellow-brown legs.",
+  "colours": [
+    {"zone": "back and wings", "colour": "ash grey", "hex": "#9aa3ad"},
+    {"zone": "head, neck and underparts", "colour": "white", "hex": "#f4f3ef"},
+    {"zone": "eye stripe, head plumes, neck streaks and flight feathers", "colour": "black", "hex": "#1d1e22"},
+    {"zone": "bill", "colour": "yellow", "hex": "#f0b93a"},
+    {"zone": "legs and feet", "colour": "yellow-brown", "hex": "#b8915a"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": null,
+  "sources": [
+    "https://en.wikipedia.org/wiki/Grey_heron"
+  ]
+}

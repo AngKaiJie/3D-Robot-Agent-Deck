@@ -1,0 +1,33 @@
+{
+  "id": "hammerhead-shark",
+  "name": "Great hammerhead",
+  "scientific_name": "Sphyrna mokarran",
+  "generator": "fish",
+  "options": [],
+  "folder": "Fish",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 4.0,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 340
+  },
+  "size_notes": "Adults typically 3.5-4.6 m and about 230-450 kg; can reach about 6 m. The head is 23-27% as wide as the body is long.",
+  "pose": "Swims level with its body straight, mouth closed, pectoral fins held out to the sides, tail fin straight behind it and head facing straight ahead along the body.",
+  "anatomy": "A wide hammer-shaped head (cephalofoil) with one eye at each end, five gill slits on each side, two pectoral fins, one very tall sickle-shaped first dorsal fin, one fairly large second dorsal fin, two sickle-shaped pelvic fins, one anal fin and one tail fin with a long upper lobe.",
+  "features": "A flat hammer-shaped head with an almost straight front edge and a small notch in the middle, a towering curved first dorsal fin, a slim body and a long upper tail lobe.",
+  "colours": [
+    {"zone": "back, upper sides, top of the head and fins", "colour": "bronze grey", "hex": "#7f817a"},
+    {"zone": "belly, lower sides and underside of the head", "colour": "white", "hex": "#f4f4f0"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Mouth closed, no teeth showing, no grin or frown.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Great_hammerhead",
+    "https://animaldiversity.org/accounts/Sphyrna_mokarran/"
+  ]
+}

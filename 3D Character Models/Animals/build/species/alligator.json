@@ -1,0 +1,34 @@
+{
+  "id": "alligator",
+  "name": "American alligator",
+  "scientific_name": "Alligator mississippiensis",
+  "generator": "sprawler",
+  "options": ["swimmer"],
+  "folder": "Reptiles",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 1.5,
+    "height_m": null,
+    "tail_m": 1.5,
+    "span_m": null,
+    "mass_kg": 120.0
+  },
+  "size_notes": "Mature females usually about 2.6 m (up to about 3.35 m) and up to about 91 kg; mature males usually about 3.4 m (3.4-4.8 m) and up to about 360 kg; field averages in Florida 2.2-2.5 m and 55-73 kg; the tail is about half the total length (estimated).",
+  "pose": "Lies flat with its belly on the ground, short legs splayed out to the sides with elbows and knees bent and feet flat, head low and facing straight ahead with the jaws closed, the long tail lying straight or in a gentle curve behind.",
+  "anatomy": "Four short legs splayed out to the sides; five clawed toes on each front foot and four webbed, clawed toes on each back foot; one long, thick tail flattened from side to side with a saw-tooth crest of scutes; rows of bony scutes along the back; eyes and nostrils raised on top of the head; with the jaws closed only the upper teeth show.",
+  "features": "A broad, rounded U-shaped snout, very dark colouring, raised eyes and nostrils, rows of bumpy ridges down the back and a long tail with a saw-tooth crest.",
+  "colours": [
+    {"zone": "back, head, legs and tail", "colour": "very dark olive black", "hex": "#2f3329"},
+    {"zone": "lower flanks and sides of the jaws", "colour": "dark olive grey", "hex": "#4c5040"},
+    {"zone": "throat, belly and underside of the tail", "colour": "cream", "hex": "#ede3c3"},
+    {"zone": "teeth", "colour": "off-white", "hex": "#f4efdd"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Natural alligator posture on all four legs, never standing upright; jaws closed with no grin.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/American_alligator"
+  ]
+}

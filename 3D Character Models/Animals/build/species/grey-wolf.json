@@ -1,0 +1,37 @@
+{
+  "id": "grey-wolf",
+  "name": "Grey wolf",
+  "scientific_name": "Canis lupus",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 1.3,
+    "height_m": 0.76,
+    "tail_m": 0.4,
+    "span_m": null,
+    "mass_kg": 40.0
+  },
+  "size_notes": "Head-body 105-160 cm, tail 29-52 cm, shoulder height 66-85 cm, mass mostly 25-55 kg (mean about 40 kg); females 2-5 kg lighter than males.",
+  "pose": "Stands on all four feet with its long legs straight under its body, head level with its back and facing straight ahead, bushy tail hanging low and relaxed behind it, clear of the hind legs.",
+  "anatomy": "Four long legs with four toes showing on each foot, one bushy tail, two upright ears with rounded tips, a long muzzle with a black nose.",
+  "features": "A large, deep-chested wild dog on long legs, a broad head with a long muzzle, fairly short triangular ears, a thick ruff of fur around the neck and a straight bushy tail carried low.",
+  "colours": [
+    {"zone": "body, head, upper legs and tail", "colour": "warm grey", "hex": "#8e8984"},
+    {"zone": "saddle over the back and shoulders, top of the tail and tail tip", "colour": "charcoal", "hex": "#3b3838"},
+    {"zone": "lower legs, backs of the ears and sides of the neck", "colour": "tawny buff", "hex": "#c09a6c"},
+    {"zone": "muzzle, cheeks, throat, chest, belly and inner legs", "colour": "cream white", "hex": "#eee8dc"},
+    {"zone": "nose", "colour": "black", "hex": "#1e1a1a"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Mouth closed, no bared teeth or snarl, natural adult proportions, no fairy-tale villain look and no human posture.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Wolf",
+    "https://animaldiversity.org/accounts/Canis_lupus/",
+    "https://www.pbs.org/wnet/nature/episodes/river-of-no-return/gray-wolf-fact-sheet/7659/"
+  ]
+}

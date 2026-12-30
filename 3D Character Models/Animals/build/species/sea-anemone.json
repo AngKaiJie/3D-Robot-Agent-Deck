@@ -1,0 +1,35 @@
+{
+  "id": "sea-anemone",
+  "name": "Beadlet anemone",
+  "scientific_name": "Actinia equina",
+  "generator": "soft-body",
+  "options": [],
+  "folder": "Molluscs and Others",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.03,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": null
+  },
+  "size_notes": "Base usually about 2.5 cm across, up to 5 cm; the animal is usually wider than tall. length_m is the base diameter. No published height, tentacle spread or mass.",
+  "pose": "Sits on a rock on its broad, flat base, the short, squat column under a crown of tentacles that are open and spread evenly outwards from the top.",
+  "anatomy": "One squat column on a broad, sticky base, a flat disc on top with a mouth in its centre, up to 192 short, thick, smooth tentacles in six rings around the disc, and a ring of bright blue beads (acrorhagi) just below the tentacles at the top of the column. It has no real eyes: the toy's two eyes sit on the front of the column, below the blue beads.",
+  "features": "A smooth, glossy, dome-like column in one solid colour, crowned with a dense ring of short, fat, rounded tentacles, and a neat ring of bright blue beads around the rim.",
+  "colours": [
+    {"zone": "column, top disc and tentacles", "colour": "rich cherry red", "hex": "#d02c30"},
+    {"zone": "ring of beads around the rim", "colour": "bright blue", "hex": "#2e8ce8"},
+    {"zone": "mouth in the centre of the top disc", "colour": "dark red", "hex": "#8a1a20"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Natural anemone posture, sitting on its base with the tentacles open. Short, smooth tentacles, not long wavy strands. No fish, no smile, no humanlike face, no mouth drawn on the column.",
+  "sources": [
+    "https://www.marlin.ac.uk/species/detail/1561",
+    "https://animaldiversity.org/accounts/Actinia_equina/",
+    "https://www.wildlifetrusts.org/node/3319"
+  ]
+}

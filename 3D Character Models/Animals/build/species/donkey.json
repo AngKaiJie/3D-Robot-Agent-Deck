@@ -1,0 +1,36 @@
+{
+  "id": "donkey",
+  "name": "Donkey",
+  "scientific_name": "Equus africanus asinus",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 1.8,
+    "height_m": 1.2,
+    "tail_m": 0.45,
+    "span_m": null,
+    "mass_kg": 250.0
+  },
+  "size_notes": "Height at the withers from under 90 cm to about 150 cm depending on breed, 110-140 cm in most; mass about 180-450 kg, average about 250 kg; nose to tail base about 1.8 m (estimate); tail about 42-45 cm as in the wild ass.",
+  "pose": "Stands square on all four legs with the legs straight under its body, head level and facing straight ahead, long ears upright, tail hanging loosely down behind.",
+  "anatomy": "Four legs, each ending in one small solid hoof. Two very long upright ears, a short stiff upright mane, one thin tail ending in a tuft like a cow's. No horns.",
+  "features": "Very long ears on a large head, a pale muzzle and pale rings around the eyes, a dark stripe along the back crossed by a dark stripe over the shoulders, a short upright mane, small narrow hooves and a thin tufted tail.",
+  "colours": [
+    {"zone": "body, head, neck and legs", "colour": "grey", "hex": "#958f89"},
+    {"zone": "muzzle, eye rings, belly, inner legs and inside of the ears", "colour": "off-white", "hex": "#eee9e0"},
+    {"zone": "stripe along the back, shoulder cross, mane, ear tips and edges, tail tuft", "colour": "dark grey-brown", "hex": "#4a4340"},
+    {"zone": "hooves and nostrils", "colour": "charcoal", "hex": "#33302e"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Ears upright and alert, not drooping; head level, not hung low; a calm natural face, mouth closed, no teeth showing; no bow or pin on the tail.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Donkey",
+    "https://animaldiversity.org/accounts/Equus_asinus/",
+    "https://education.nsw.gov.au/teaching-and-learning/animals-in-schools/animals-in-schools-species/donkeys/donkeys-introduction"
+  ]
+}

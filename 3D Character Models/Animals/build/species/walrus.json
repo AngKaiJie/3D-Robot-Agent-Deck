@@ -1,0 +1,35 @@
+{
+  "id": "walrus",
+  "name": "Walrus",
+  "scientific_name": "Odobenus rosmarus",
+  "generator": "marine-mammal",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "male",
+  "size": {
+    "length_m": 3.0,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 1200
+  },
+  "size_notes": "Adults 2.2-3.5 m long; males up to about 3.2 m and mostly 800-1,700 kg (Pacific), females up to about 2.7 m and 560-850 kg. Tusks average about 50 cm and reach 1 m, longer in males. A male is shown.",
+  "pose": "Hauled out on land, resting on its belly with its chest raised on its front flippers, head up and facing straight ahead, tusks pointing down in front of the chest, hind flippers turned forward under the rear of the body.",
+  "anatomy": "Two long ivory tusks growing straight down from the upper jaw, a thick moustache of 400-700 stiff whiskers on a broad muzzle pad, no external ears, small eyes, two front flippers, two hind flippers that turn forward under the body and a tiny tail.",
+  "features": "A huge, heavy, rounded body with thick folds at the neck, a small head with a broad whiskered muzzle, two long downward tusks and wide flat flippers.",
+  "colours": [
+    {"zone": "body, head and neck", "colour": "cinnamon pinkish-brown", "hex": "#c48a6a"},
+    {"zone": "front and hind flippers", "colour": "darker brown", "hex": "#8a5a45"},
+    {"zone": "tusks", "colour": "ivory", "hex": "#efe3c6"},
+    {"zone": "whiskers on the muzzle pad", "colour": "cream", "hex": "#e9dcc0"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Exactly two tusks, pointing straight down; no ear flaps.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Walrus",
+    "https://animaldiversity.org/accounts/Odobenus_rosmarus/"
+  ]
+}

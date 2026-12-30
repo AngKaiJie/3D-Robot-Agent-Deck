@@ -1,0 +1,36 @@
+{
+  "id": "shrimp",
+  "name": "Pacific cleaner shrimp",
+  "scientific_name": "Lysmata amboinensis",
+  "generator": "arthropod",
+  "options": ["swimmer"],
+  "folder": "Crustaceans",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.055,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": null
+  },
+  "size_notes": "Body length 5-6 cm (up to 6 cm), from the head to the tail fan, without the antennae. No published mass.",
+  "pose": "Stands on its walking legs on the seabed with its body level and low, tail stretched out behind with the tail fan spread, long white antennae swept forward and out.",
+  "anatomy": "Ten walking legs (five pairs), the front two pairs ending in tiny pincers, ten small swimming legs (swimmerets) under the tail, two very long antennae plus two shorter forked antennules, two eyes on short stalks, a pointed beak (rostrum) and a tail fan of five plates.",
+  "features": "A slim, gently curved body with a broad scarlet stripe down each side of the back and a thin white stripe along the middle between them, pale golden sides, long white antennae and white spots on the tail fan.",
+  "colours": [
+    {"zone": "sides of the body and legs", "colour": "pale golden amber", "hex": "#f2c060"},
+    {"zone": "broad stripe down each side of the back", "colour": "scarlet red", "hex": "#e0262a"},
+    {"zone": "stripe along the middle of the back, antennae and spots on the tail fan", "colour": "white", "hex": "#f8f6f0"}
+  ],
+  "eyes": null,
+  "segmented": "ten walking legs and two antennae",
+  "extra_views": [],
+  "avoid": "Natural shrimp posture, standing on its legs with the body level, never upright and never curled into a C. No smile, no humanlike face.",
+  "sources": [
+    "https://www.aquariumofpacific.org/onlinelearningcenter/species/pacific_cleaner_shrimp",
+    "https://oceana.org/marine-life/pacific-cleaner-shrimp/",
+    "https://en.wikipedia.org/wiki/Lysmata_amboinensis",
+    "https://reefguide.org/lysmataamboinensis.html"
+  ]
+}

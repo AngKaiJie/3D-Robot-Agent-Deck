@@ -1,0 +1,35 @@
+{
+  "id": "rhinoceros-beetle",
+  "name": "Hercules beetle",
+  "scientific_name": "Dynastes hercules",
+  "generator": "arthropod",
+  "options": ["winged"],
+  "folder": "Insects and Arachnids",
+  "pilot": false,
+  "sex": "male",
+  "size": {
+    "length_m": 0.065,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 0.034
+  },
+  "size_notes": "A male. Body length without the horns about 50-85 mm. Measured from the tip of the thoracic horn, males average about 78 mm and reach 170-180 mm. Male mass averages 34 g (11.5-37.5 g across the species). No published wingspan.",
+  "pose": "Stands low and level on all six legs, legs splayed and planted, head facing straight ahead, the long thoracic horn reaching forward over the shorter head horn.",
+  "anatomy": "Six legs, two short antennae with small fan-shaped tips, two horns: a very long horn growing forward from the thorax and curving down at the tip, and a shorter horn curving up from the head beneath it, together like a pair of tongs. Four wings: two hard wing cases (elytra) and two flying wings folded under them.",
+  "features": "A big, bulky, smooth beetle with olive-yellow wing cases scattered with black spots, a glossy black head, thorax and legs, and two long black horns at the front, the upper one much longer.",
+  "colours": [
+    {"zone": "wing cases", "colour": "olive yellow", "hex": "#c8b552"},
+    {"zone": "spots on the wing cases, head, thorax, both horns, legs and underside", "colour": "glossy black", "hex": "#1a1818"},
+    {"zone": "flying wings (seen in the wings-spread view)", "colour": "smoky amber", "hex": "#d9c8a8"}
+  ],
+  "eyes": null,
+  "segmented": "six legs and two antennae",
+  "extra_views": [],
+  "avoid": "Natural beetle posture, low on its six legs, never rearing up or standing upright. No smile, no humanlike face, no hands.",
+  "sources": [
+    "https://animaldiversity.org/accounts/Dynastes_hercules/",
+    "https://en.wikipedia.org/wiki/Hercules_beetle",
+    "https://www.amnh.org/explore/news-blogs/on-exhibit-posts/an-extreme-beetle"
+  ]
+}

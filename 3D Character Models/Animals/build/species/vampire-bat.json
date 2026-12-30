@@ -1,0 +1,38 @@
+{
+  "id": "vampire-bat",
+  "name": "Common vampire bat",
+  "scientific_name": "Desmodus rotundus",
+  "generator": "bird",
+  "options": [
+    "membrane-wings"
+  ],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.08,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": 0.38,
+    "mass_kg": 0.033
+  },
+  "size_notes": "Head-body 70-90 mm, wingspan 35-40 cm, mass 25-40 g (more right after a blood meal). No tail.",
+  "pose": "Stands on all fours on the ground with its body raised high on its folded forearms and thumbs in front and its hind feet behind, wings folded tightly along the forearms, head raised and facing straight ahead.",
+  "anatomy": "Two wings, each a long forearm with a long padded, clawed thumb and four long fingers inside a dark membrane; two hind legs, strong for a bat, each foot with five clawed toes; no tail; two pointed ears; a short snout with a flat U-shaped nose-leaf.",
+  "features": "A small bat with short grey-brown fur, a silvery-grey belly, a short pug-like snout with a flat nose-leaf, pointed ears, very long thumbs, and dark wings folded tight along its arms.",
+  "colours": [
+    {"zone": "back and head", "colour": "grey-brown", "hex": "#7a6656"},
+    {"zone": "belly and chest", "colour": "silver-grey", "hex": "#c4c1bd"},
+    {"zone": "wing membranes and ears", "colour": "dark brown", "hex": "#3e302a"},
+    {"zone": "nose-leaf and bare face skin", "colour": "pinkish brown", "hex": "#b98a7a"},
+    {"zone": "thumbs, claws and feet", "colour": "dark grey", "hex": "#4b4542"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "No fangs or teeth showing, no cape, nothing spooky; a calm face.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Common_vampire_bat",
+    "https://animaldiversity.org/accounts/Desmodus_rotundus/"
+  ]
+}

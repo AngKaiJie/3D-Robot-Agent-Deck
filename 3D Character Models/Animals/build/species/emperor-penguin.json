@@ -1,0 +1,38 @@
+{
+  "id": "emperor-penguin",
+  "name": "Emperor penguin",
+  "scientific_name": "Aptenodytes forsteri",
+  "generator": "bird",
+  "options": [
+    "flightless",
+    "swimmer"
+  ],
+  "folder": "Birds",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 1.15,
+    "height_m": 0.9,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 34.0
+  },
+  "size_notes": "Length 110-120 cm, standing height about 81-97 cm, mass 22.7-45.4 kg; males are heavier, and weight drops a lot during breeding and fasting.",
+  "pose": "Stands upright on both feet, as penguins really do, flippers held down at its sides, short tail touching the ground behind, head facing straight ahead.",
+  "anatomy": "Two short legs with webbed feet, three forward toes; two stiff flippers instead of wings; one short stiff tail; a long, slender, slightly downcurved bill.",
+  "features": "A tall upright penguin with a black head, chin and throat, bright yellow-orange ear patches that fade into a pale yellow upper breast, a blue-black back and flippers, a white belly, and a slender black bill with a pink-orange stripe along the lower half.",
+  "colours": [
+    {"zone": "back, flippers and tail", "colour": "blue-black", "hex": "#2a3242"},
+    {"zone": "belly and underside of the flippers", "colour": "white", "hex": "#f8f6f0"},
+    {"zone": "head, chin, throat, bill and feet", "colour": "black", "hex": "#18181c"},
+    {"zone": "ear patches and upper breast", "colour": "yellow-orange", "hex": "#f6b42a"},
+    {"zone": "stripe on the lower bill", "colour": "pink-orange", "hex": "#f28a5a"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Flippers rest at its sides with no gestures; a slender pointed bill, not a round stubby beak.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Emperor_penguin"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "horse",
+  "name": "Horse",
+  "scientific_name": "Equus ferus caballus",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 2.4,
+    "height_m": 1.53,
+    "tail_m": 0.9,
+    "span_m": null,
+    "mass_kg": 465.0
+  },
+  "size_notes": "Light riding horse: height at the withers 142-163 cm, mass 380-550 kg; nose to tail base about 2.2-2.8 m; tail with its hair about 0.9 m (estimate).",
+  "pose": "Stands square on all four legs with the legs straight under its body, neck raised in a natural arch, head facing straight ahead, tail hanging loosely down behind.",
+  "anatomy": "Four legs, each ending in one solid hoof. One long hair tail, a mane along the top of the neck with a forelock, two upright pointed ears. No horns.",
+  "features": "A long head with large nostrils, an arched neck with a flowing mane, a deep chest, long slender legs, rounded hindquarters and a long flowing tail.",
+  "colours": [
+    {"zone": "body, head, neck and upper legs", "colour": "bay red-brown", "hex": "#9a5230"},
+    {"zone": "mane, forelock, tail, lower legs (points) and ear rims", "colour": "black", "hex": "#1f1a19"},
+    {"zone": "muzzle", "colour": "dark brown", "hex": "#4a2e22"},
+    {"zone": "hooves", "colour": "dark slate grey", "hex": "#3d3a38"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "A real horse: no horn, no wings, no saddle or bridle; mane and tail plain black, not flowing pastel locks.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Horse",
+    "https://animaldiversity.org/accounts/Equus_caballus/",
+    "https://en.wikipedia.org/wiki/Horse_length"
+  ]
+}

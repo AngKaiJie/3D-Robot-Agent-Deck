@@ -1,0 +1,35 @@
+{
+  "id": "dachshund",
+  "name": "Dachshund",
+  "scientific_name": "Canis familiaris (smooth-haired Dachshund)",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.6,
+    "height_m": 0.22,
+    "tail_m": 0.2,
+    "span_m": null,
+    "mass_kg": 10.5
+  },
+  "size_notes": "Standard size: shoulder (withers) height 20-23 cm, mass 7.3-14.5 kg (Kennel Club ideal 9-12 kg). The body, from breastbone to rear of thigh, is about twice the shoulder height; nose-to-rump length about 55-64 cm. Tail about 20 cm, estimated: it must not touch the ground at rest.",
+  "pose": "Stands on its four short legs placed straight under its long, low body, chest close to the ground, head held up and facing straight ahead, tail continuing the line of the back with a slight downward curve, clear of the ground.",
+  "anatomy": "Four very short legs with four toes showing on each foot, one long tapering tail, two long rounded ears hanging beside the cheeks, a long pointed muzzle with a black nose.",
+  "features": "A very long, low body on very short legs, a deep chest with a prominent breastbone, a long narrow head and muzzle, broad rounded hanging ears and a short, smooth red coat.",
+  "colours": [
+    {"zone": "body, head, legs and tail", "colour": "rich red", "hex": "#c0662f"},
+    {"zone": "ears", "colour": "deep red-brown", "hex": "#93461f"},
+    {"zone": "nose and claws", "colour": "black", "hex": "#1e1a1a"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "A smooth short coat, not long-haired or wire-haired; a natural long, low body, not a stretched tube; mouth closed, no tongue hanging out.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Dachshund",
+    "https://www.royalkennelclub.com/breed-standards/hound/dachshund-smooth-haired/",
+    "https://www.dimensions.com/element/dachshund"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "crayfish",
+  "name": "Red swamp crayfish",
+  "scientific_name": "Procambarus clarkii",
+  "generator": "arthropod",
+  "options": ["pincers"],
+  "folder": "Crustaceans",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.09,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": null
+  },
+  "size_notes": "Adults about 5.5-12 cm long (2.2-4.7 in; 5-13 cm in another source), from the head to the tail fan, without the claws or antennae. No published typical mass.",
+  "pose": "Stands low with its body level, eight walking legs planted, both claws held forward on the ground in front of the head, tail stretched straight out behind with the fan closed, antennae angled forward.",
+  "anatomy": "Ten legs: two long, narrow claws and eight walking legs, four on each side. Two long antennae, two short forked antennules, two eyes on short stalks, a segmented tail ending in a fan of five flat plates.",
+  "features": "A small lobster shape: a long, narrow head shield, long, slim claws covered in raised bumps, a segmented tail with a fan, all dark red, with bright red bumps on the claws and a dark wedge-shaped stripe along the top of the tail.",
+  "colours": [
+    {"zone": "body, claws, legs and antennae", "colour": "dark cherry red", "hex": "#b8262a"},
+    {"zone": "raised bumps on the claws and head shield", "colour": "bright red", "hex": "#f0403a"},
+    {"zone": "wedge-shaped stripe along the top of the tail", "colour": "black", "hex": "#1e1a1a"}
+  ],
+  "eyes": null,
+  "segmented": "eight walking legs, the arms of both claws and two antennae",
+  "extra_views": [],
+  "avoid": "Natural crayfish posture, low and level, never standing on its tail or rearing up with raised claws. No smile, no humanlike face.",
+  "sources": [
+    "https://animaldiversity.org/accounts/Procambarus_clarkii/",
+    "https://mdc.mo.gov/discover-nature/field-guide/red-swamp-crawfish",
+    "https://seagrant.psu.edu/red-swamp-crayfish/",
+    "https://www.fao.org/fishery/docs/CDrom/aquaculture/I1129m/file/en/en_redswampcrawfish.htm"
+  ]
+}

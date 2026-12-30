@@ -1,0 +1,34 @@
+{
+  "id": "ant",
+  "name": "Red wood ant",
+  "scientific_name": "Formica rufa",
+  "generator": "arthropod",
+  "options": [],
+  "folder": "Insects and Arachnids",
+  "pilot": false,
+  "sex": "female",
+  "size": {
+    "length_m": 0.007,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": null
+  },
+  "size_notes": "A worker. Workers vary in size, 4.5-9 mm long (up to 10 mm in the UK, where it is the largest ant). No published leg span or mass.",
+  "pose": "Stands low and level on all six legs, legs splayed out to the sides and planted, head facing straight ahead, elbowed antennae angled forward and down, abdomen level behind the waist.",
+  "anatomy": "Six legs (three pairs, all on the thorax), two elbowed antennae, a pair of small jaws (mandibles), a narrow waist with one small upright scale between the thorax and the abdomen. No wings (workers are wingless) and no stinger (it sprays acid instead).",
+  "features": "Three clear body parts joined by a narrow waist: a large, rounded head, a slim, humped thorax and a round, glossy dark abdomen. Long, thin legs and long elbowed antennae.",
+  "colours": [
+    {"zone": "thorax, cheeks and lower half of the head", "colour": "rusty red", "hex": "#c8532f"},
+    {"zone": "abdomen, patch on top of the head and antennae", "colour": "dark brown-black", "hex": "#2a1e1a"},
+    {"zone": "legs and jaws", "colour": "dark reddish brown", "hex": "#7a3424"}
+  ],
+  "eyes": null,
+  "segmented": "six legs and two antennae",
+  "extra_views": [],
+  "avoid": "Natural ant posture on all six legs, never standing upright. No smile, no humanlike face, no hands.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Formica_rufa",
+    "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/animals/bees-wasps-and-ants/southern-wood-ant/"
+  ]
+}

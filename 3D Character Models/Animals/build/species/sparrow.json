@@ -1,0 +1,36 @@
+{
+  "id": "sparrow",
+  "name": "House sparrow",
+  "scientific_name": "Passer domesticus",
+  "generator": "bird",
+  "options": [],
+  "folder": "Birds",
+  "pilot": false,
+  "sex": "male",
+  "size": {
+    "length_m": 0.16,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": 0.22,
+    "mass_kg": 0.03
+  },
+  "size_notes": "Total length 14-18 cm (typically 16 cm), wingspan 19-25 cm, mass 24-39.5 g (about 30 g in European birds). Male shown.",
+  "pose": "Stands on the ground on both feet with its body tilted slightly up at the front, wings folded, tail straight out behind, head facing straight ahead.",
+  "anatomy": "Two short legs, each foot with three toes forward and one back; two folded wings; one short notched tail; a short, thick, cone-shaped bill.",
+  "features": "An adult male in breeding plumage: a plump little bird with a round head, a thick cone bill, a grey crown, a chestnut band from the eye down the side of the neck, pale cheeks, a black bib on the throat and chest, a brown back streaked with black and a white bar on each wing.",
+  "colours": [
+    {"zone": "back, wings, tail and the band behind the eye", "colour": "warm chestnut brown", "hex": "#a8642e"},
+    {"zone": "crown and rump", "colour": "grey", "hex": "#8a8f96"},
+    {"zone": "cheeks and wing bar", "colour": "off-white", "hex": "#eeece6"},
+    {"zone": "breast and belly", "colour": "pale grey", "hex": "#cfd2d4"},
+    {"zone": "bib, mask around the bill, back streaks and bill", "colour": "black", "hex": "#1e1c1c"},
+    {"zone": "legs and feet", "colour": "pinkish brown", "hex": "#c99a84"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": null,
+  "sources": [
+    "https://en.wikipedia.org/wiki/House_sparrow"
+  ]
+}

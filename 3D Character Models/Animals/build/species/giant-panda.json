@@ -1,0 +1,34 @@
+{
+  "id": "giant-panda",
+  "name": "Giant panda",
+  "scientific_name": "Ailuropoda melanoleuca",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 1.5,
+    "height_m": 0.7,
+    "tail_m": 0.12,
+    "span_m": null,
+    "mass_kg": 100.0
+  },
+  "size_notes": "Length 1.2-1.9 m including the tail (Animal Diversity Web gives 1.5-1.8 m), tail 10-15 cm, shoulder height 60-90 cm, mass 70-125 kg for most adults (average 100-115 kg, males up to 160 kg); females 10-20% smaller than males.",
+  "pose": "Stands on all four feet with its thick legs straight under its body and its soles flat on the ground, head level and facing straight ahead, short tail against the rump.",
+  "anatomy": "Four thick legs with five toes and claws on each foot, one short tail, two rounded ears, a round head with a short muzzle and a black nose.",
+  "features": "A stocky, barrel-shaped bear with a big round head, a short muzzle, round black ears, black patches around the eyes, black legs joined by a black band over the shoulders, and a white body and rump.",
+  "colours": [
+    {"zone": "body, head, rump and tail", "colour": "white", "hex": "#f6f4ef"},
+    {"zone": "all four legs and a band over the shoulders joining the front legs", "colour": "black", "hex": "#1f1c1c"},
+    {"zone": "ears, oval patches around the eyes that slant down at the outer corners, and nose", "colour": "black", "hex": "#1f1c1c"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "On all fours, not sitting; no bamboo, no martial-arts pose, mouth closed, no grin and no human posture.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Giant_panda",
+    "https://animaldiversity.org/accounts/Ailuropoda_melanoleuca/"
+  ]
+}

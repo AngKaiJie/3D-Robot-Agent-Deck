@@ -3,3 +3,12 @@ dist/
 *.tsbuildinfo
 .claude/
 *.tgz
+
+# Model collections (Animals, Dinosaurs): reference images and review renders (see 3D Character Models/Animals/PLAN.md)
+3D Character Models/*/build/.reference/
+3D Character Models/*/build/.renders/
+*.blend1
+
+# Starter packs zipped for other machines, and Blender files saved beside script-built models
+.starter-pack/
+3D Character Models/*/build/.blend/

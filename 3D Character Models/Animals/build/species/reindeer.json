@@ -1,0 +1,38 @@
+{
+  "id": "reindeer",
+  "name": "Reindeer",
+  "scientific_name": "Rangifer tarandus",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "male",
+  "size": {
+    "length_m": 1.9,
+    "height_m": 1.2,
+    "tail_m": 0.14,
+    "span_m": null,
+    "mass_kg": 180.0
+  },
+  "size_notes": "Across the species: head-body 120-220 cm, height at the shoulder 87-140 cm, tail 7-21 cm, with bulls at the large end (about 1.9 m and 1.2 m used here). Bulls usually weigh 150-250 kg (Alaskan bulls average 159-182 kg). Male antlers grow up to 130 cm long.",
+  "pose": "Stands on all four legs with the legs straight under its body, head held level and facing straight ahead, antlers sweeping up and back, short tail down.",
+  "anatomy": "Four legs, each ending in a broad cloven hoof of two large toes with two dewclaws behind. Two large antlers: each main beam sweeps back and up, then curves forward, ending in a flattened top with several points; each antler has a brow tine reaching forward over the face, one of them flattened into a shovel. Two short rounded ears, a fringe of long hair under the neck, one short tail.",
+  "features": "Tall sweeping antlers with a shovel over the face, a thick pale mane hanging under the throat, a broad hairy muzzle, a stocky body on sturdy legs and big broad hooves.",
+  "colours": [
+    {"zone": "body and upper legs", "colour": "clove brown", "hex": "#7e5f48"},
+    {"zone": "neck, neck mane, rump patch, tail and a band above each hoof", "colour": "cream white", "hex": "#f2eee4"},
+    {"zone": "lower legs, face and a band along the lower flank", "colour": "dark brown", "hex": "#4a3829"},
+    {"zone": "antlers", "colour": "pale tan", "hex": "#d6c29e"},
+    {"zone": "nose and hooves", "colour": "near-black", "hex": "#262220"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "A plain dark nose, not red; no harness, bells or reins; natural wild proportions.",
+  "sources": [
+    "https://www.ultimateungulate.com/Artiodactyla/Rangifer_tarandus.html",
+    "https://www.adfg.alaska.gov/index.cfm?adfg=caribou.main",
+    "https://animaldiversity.org/accounts/Rangifer_tarandus/",
+    "https://en.wikipedia.org/wiki/Reindeer"
+  ]
+}

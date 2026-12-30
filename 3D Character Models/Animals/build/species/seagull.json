@@ -1,0 +1,38 @@
+{
+  "id": "seagull",
+  "name": "European herring gull",
+  "scientific_name": "Larus argentatus",
+  "generator": "bird",
+  "options": [
+    "swimmer"
+  ],
+  "folder": "Birds",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.61,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": 1.4,
+    "mass_kg": 1.1
+  },
+  "size_notes": "Total length 55-67 cm (males 60-67 cm, females 55-62 cm), wingspan 125-155 cm, mass 710-1,525 g (males 1,050-1,525 g, females 710-1,100 g).",
+  "pose": "Stands on the ground on both feet with its body level, wings folded so the black tips lie over the tail, head facing straight ahead.",
+  "anatomy": "Two legs with webbed feet, three forward toes joined by webs and a small hind toe; two long folded wings; one short square tail; a strong bill with a hooked tip.",
+  "features": "A big white gull with a pale grey back and wings, black wingtips with small white spots, a stout yellow bill with a red spot near the tip of the lower half, and pink webbed feet.",
+  "colours": [
+    {"zone": "head, neck, underparts and tail", "colour": "white", "hex": "#f8f8f5"},
+    {"zone": "back and wings", "colour": "pale grey", "hex": "#b7c2cc"},
+    {"zone": "wingtips", "colour": "black", "hex": "#1c1c1e"},
+    {"zone": "bill", "colour": "yellow", "hex": "#f5c626"},
+    {"zone": "spot on the lower bill", "colour": "red", "hex": "#e2322a"},
+    {"zone": "legs and feet", "colour": "pink", "hex": "#eb9f9d"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": null,
+  "sources": [
+    "https://en.wikipedia.org/wiki/European_herring_gull"
+  ]
+}

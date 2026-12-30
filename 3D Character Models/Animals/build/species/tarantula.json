@@ -1,0 +1,35 @@
+{
+  "id": "tarantula",
+  "name": "Mexican red-knee tarantula",
+  "scientific_name": "Brachypelma hamorii",
+  "generator": "arthropod",
+  "options": [],
+  "folder": "Insects and Arachnids",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.05,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": 0.135,
+    "mass_kg": null
+  },
+  "size_notes": "Body length (without fangs and spinnerets) 52-54 mm in females, 46-52 mm in males. Leg span typically 12-15 cm (0.14 m in a zoo account); the longest, fourth leg is 67-75 mm. Long confused with Brachypelma smithi, which shares the common name. No reliable published mass.",
+  "pose": "Rests low and level on all eight legs, legs spread wide around the body and planted, the two palps reaching forward, front of the body facing straight ahead.",
+  "anatomy": "Eight thick legs (four pairs), two leg-like palps at the front, two large fangs (chelicerae) under the front of the body, eight eyes: two big glossy front eyes plus six small eyes, grouped on a low bump at the front of the carapace. A round, flat carapace, a round abdomen and two short, finger-like spinnerets at its tip. No antennae, no wings.",
+  "features": "A big, heavy-bodied spider with thick legs, a dark body, bright orange bands at the knees of every leg, a pale-edged carapace and a plump, dark, velvety abdomen.",
+  "colours": [
+    {"zone": "abdomen, legs, palps and centre of the carapace", "colour": "black-brown", "hex": "#2a201e"},
+    {"zone": "knee bands on every leg and palp", "colour": "deep orange", "hex": "#e85a24"},
+    {"zone": "narrow bands below the knees and the border of the carapace", "colour": "pale orange-yellow", "hex": "#f0b25a"},
+    {"zone": "small rings at the ends of the legs", "colour": "cream white", "hex": "#efe6d2"}
+  ],
+  "eyes": null,
+  "segmented": "eight legs and two palps",
+  "extra_views": [],
+  "avoid": "Natural spider posture, low to the ground, never standing up or rearing. Exactly eight legs. No smile, no humanlike face, no bared fangs.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Brachypelma_hamorii",
+    "https://stlzoo.org/animals/invertebrates/spiders-scorpions/mexican-red-knee-tarantula"
+  ]
+}

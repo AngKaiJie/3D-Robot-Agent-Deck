@@ -1,0 +1,33 @@
+{
+  "id": "rat",
+  "name": "Brown rat",
+  "scientific_name": "Rattus norvegicus",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.22,
+    "height_m": null,
+    "tail_m": 0.17,
+    "span_m": null,
+    "mass_kg": 0.32
+  },
+  "size_notes": "Head-body 15-28 cm, tail 10.5-24 cm (a little shorter than the body), mass 140-500 g; males larger than females.",
+  "pose": "Stands on all four feet, crouched low with its back arched, head level and facing straight ahead. The long tail lies straight out behind it with a slight curve near the tip.",
+  "anatomy": "Four legs: four pink toes on each front foot and five on each hind foot. One long, thick, almost hairless tail, two small rounded ears, a blunt snout with a pink nose.",
+  "features": "A heavy body, a blunt snout, small furry ears and a thick tail a little shorter than the body.",
+  "colours": [
+    {"zone": "back, sides, head, outer legs and outer ears", "colour": "grey-brown", "hex": "#7f6b58"},
+    {"zone": "belly, chin and throat", "colour": "light grey", "hex": "#d2cbc0"},
+    {"zone": "inside the ears, nose, feet and tail", "colour": "dusky pink", "hex": "#dca59c"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Natural brown colouring, no human posture, no standing on the hind legs.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Brown_rat"
+  ]
+}

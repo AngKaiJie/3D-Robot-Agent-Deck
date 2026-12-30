@@ -1,0 +1,39 @@
+{
+  "id": "puffin",
+  "name": "Atlantic puffin",
+  "scientific_name": "Fratercula arctica",
+  "generator": "bird",
+  "options": [
+    "swimmer"
+  ],
+  "folder": "Birds",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.29,
+    "height_m": 0.2,
+    "tail_m": null,
+    "span_m": 0.55,
+    "mass_kg": 0.45
+  },
+  "size_notes": "Total length 28-30 cm, standing height about 20 cm, wingspan 47-63 cm; mass 325-450 g in British birds, about 400 g in the Faroes and about 650 g in northern Iceland.",
+  "pose": "Stands upright on both feet on the ground, as puffins do on land, with its body tilted up at about 60 degrees, wings folded at its sides, head facing straight ahead.",
+  "anatomy": "Two short legs with webbed feet, three forward toes; two short narrow folded wings; one short tail; a tall, flat, triangular bill striped in colour.",
+  "features": "A small, upright black-and-white seabird: black crown, back and collar, a pale grey face, white breast and belly, a tall triangular bill with a slate-grey base, a yellow ridge and an orange-red outer half, a red ring around the eye with small grey horny patches above and below it, and bright orange feet.",
+  "colours": [
+    {"zone": "crown, back, wings, collar and tail", "colour": "black", "hex": "#1b1b20"},
+    {"zone": "breast and belly", "colour": "white", "hex": "#f8f7f2"},
+    {"zone": "face", "colour": "pale grey", "hex": "#d9dcdf"},
+    {"zone": "outer half of the bill, legs and feet", "colour": "orange-red", "hex": "#f25f2a"},
+    {"zone": "base of the bill", "colour": "slate blue-grey", "hex": "#5a6a80"},
+    {"zone": "ridge across the bill", "colour": "yellow", "hex": "#f5c92a"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": null,
+  "sources": [
+    "https://en.wikipedia.org/wiki/Atlantic_puffin",
+    "https://www.bto.org/understanding-birds/birdfacts/puffin"
+  ]
+}

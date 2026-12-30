@@ -1,0 +1,34 @@
+{
+  "id": "frog",
+  "name": "Common frog",
+  "scientific_name": "Rana temporaria",
+  "generator": "hopper",
+  "options": [],
+  "folder": "Amphibians",
+  "pilot": true,
+  "sex": "either",
+  "size": {
+    "length_m": 0.08,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 0.023
+  },
+  "size_notes": "Snout-vent 6-9 cm (other figures 7-10 cm, up to 13 cm); average mass about 22.7 g. Females are usually slightly larger than males.",
+  "pose": "Sits in a low crouch with its front legs propped straight under the chest, the long back legs folded tightly against the sides of the body, head level and facing straight ahead.",
+  "anatomy": "Four legs: short front legs with four slender toes each, and long, folded back legs with five long toes each, joined by webbing; no tail; a round eardrum behind each eye; two thin ridges running along the back.",
+  "features": "A smooth, rounded body, a short rounded snout, a dark brown mask patch behind each eye over the eardrum, a dark chevron at the back of the neck, and long back legs with dark bars.",
+  "colours": [
+    {"zone": "body, head and legs", "colour": "warm olive brown", "hex": "#a69350"},
+    {"zone": "mask patch behind each eye, a chevron at the back of the neck, blotches on the back and bars across the back legs", "colour": "dark brown", "hex": "#4e3624"},
+    {"zone": "throat, belly and a line along the upper lip", "colour": "pale cream-yellow", "hex": "#f2e7c2"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Natural crouched frog posture, never sitting upright like a person; no wide grinning mouth; brown, not bright green.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Common_frog",
+    "https://www.wildlifetrusts.org/wildlife-explorer/amphibians/common-frog"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "golden-retriever",
+  "name": "Golden retriever",
+  "scientific_name": "Canis familiaris (Golden Retriever)",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.98,
+    "height_m": 0.57,
+    "tail_m": 0.38,
+    "span_m": null,
+    "mass_kg": 30.0
+  },
+  "size_notes": "Shoulder (withers) height: dogs 56-61 cm, bitches 51-56 cm (Kennel Club; the American standard is slightly taller). Mass 25-34 kg. Nose-to-rump length about 94-107 cm. Tail about 38 cm, estimated from the standard's 'reaching to the hocks'.",
+  "pose": "Stands square on all four feet with its legs straight under its body, back level, head held up and facing straight ahead, feathered tail carried straight out behind it, about level with the back.",
+  "anatomy": "Four legs with four toes showing on each foot, one long feathered tail, two soft ears hanging down beside the cheeks, a broad muzzle with a black nose.",
+  "features": "A sturdy, balanced dog with a broad head, a straight muzzle, hanging ears, a deep chest, soft feathering on the backs of the legs, chest and tail, and a golden coat.",
+  "colours": [
+    {"zone": "body, head, ears and legs", "colour": "golden", "hex": "#dca34e"},
+    {"zone": "feathering on the chest, backs of the legs and underside of the tail", "colour": "pale cream gold", "hex": "#f0d39b"},
+    {"zone": "nose", "colour": "black", "hex": "#1e1a1a"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Mouth closed, no tongue hanging out; no red or mahogany coat; natural adult proportions and no human posture.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Golden_Retriever",
+    "https://www.royalkennelclub.com/breed-standards/gundog/retriever-golden/",
+    "https://www.dimensions.com/element/golden-retriever-dog"
+  ]
+}

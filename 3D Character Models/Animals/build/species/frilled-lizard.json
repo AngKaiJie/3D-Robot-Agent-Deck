@@ -1,0 +1,36 @@
+{
+  "id": "frilled-lizard",
+  "name": "Frill-necked lizard",
+  "scientific_name": "Chlamydosaurus kingii",
+  "generator": "sprawler",
+  "options": [],
+  "folder": "Reptiles",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.26,
+    "height_m": null,
+    "tail_m": 0.58,
+    "span_m": null,
+    "mass_kg": 0.6
+  },
+  "size_notes": "Snout-vent about 23.5 cm (females) to 29 cm (males); total length up to about 90 cm (about 85 cm on average), so the tail is about two-thirds of the total; mass about 400 g in females and 600-870 g in males; the frill is up to about 30 cm across when open.",
+  "pose": "Lies low with its belly near the ground, legs splayed out to the sides with elbows and knees bent, head facing straight ahead, the long thin tail lying straight behind, and the frill folded back flat over the neck and shoulders like a cape.",
+  "anatomy": "Four long, slender legs, each foot with five clawed toes; one very long, thin tail; a large, thin, pleated frill of skin around the neck, folded back at rest and opening into a wide round disc held out by stiff rods.",
+  "features": "A big cape-like frill around the neck, a slim body on long thin legs and a whip-like tail about twice the body length.",
+  "colours": [
+    {"zone": "body, head, legs and tail", "colour": "warm grey-brown", "hex": "#957a5c"},
+    {"zone": "frill", "colour": "bright orange-red", "hex": "#e8602c"},
+    {"zone": "patches on the frill near the throat", "colour": "cream white", "hex": "#f3eadb"},
+    {"zone": "bands on the tail and the tail tip", "colour": "dark brown", "hex": "#55432f"},
+    {"zone": "belly", "colour": "pale cream", "hex": "#efe3c6"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": ["a view with the frill spread open"],
+  "avoid": "Only the last view spreads the frill. In the front, side, top and three-quarter views the frill lies folded flat over the neck and shoulders, never open. A real lizard, not a dinosaur: no horns and no spitting.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Frill-necked_lizard",
+    "https://animaldiversity.org/accounts/Chlamydosaurus_kingii/"
+  ]
+}

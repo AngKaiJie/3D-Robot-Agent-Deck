@@ -1,0 +1,35 @@
+{
+  "id": "starfish",
+  "name": "Common starfish",
+  "scientific_name": "Asterias rubens",
+  "generator": "soft-body",
+  "options": ["flat"],
+  "folder": "Molluscs and Others",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.2,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": 0.2,
+    "mass_kg": 0.06
+  },
+  "size_notes": "Commonly 10-30 cm across, up to 52 cm. length_m and span_m are both the width from arm tip to arm tip. Usually 30-90 g.",
+  "pose": "Lies flat on the seabed, top side up, with all five arms spread out evenly in a star, the arm tips slightly curled up and one arm pointing straight ahead.",
+  "anatomy": "Five arms joined at a small central disc, a groove of many small tube feet along the underside of each arm, a mouth in the centre of the underside, short blunt spines in rows along the top. It has no real eyes on the body: the toy's two eyes sit on top of the central disc, facing the front arm.",
+  "features": "A plump five-armed star with rounded, tapering arms, a slightly raised centre and a row of small pale bumps down the middle of each arm.",
+  "colours": [
+    {"zone": "top of the body and arms", "colour": "bright orange", "hex": "#f07a2a"},
+    {"zone": "small bumps (spines) on top", "colour": "pale cream", "hex": "#f6e2c0"},
+    {"zone": "underside and tube feet", "colour": "pale peach", "hex": "#f6c8a0"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Natural starfish posture, lying flat with the arms spread, never standing up on two arms. Exactly five arms. No smile, no humanlike face, no mouth on the top.",
+  "sources": [
+    "https://www.marlin.ac.uk/species/detail/1194",
+    "https://www.mcsuk.org/ocean-learning/wildlife-a-z/common-starfish/",
+    "https://en.wikipedia.org/wiki/Common_starfish"
+  ]
+}

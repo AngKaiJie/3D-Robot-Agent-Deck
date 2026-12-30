@@ -1,0 +1,37 @@
+{
+  "id": "garden-spider",
+  "name": "European garden spider",
+  "scientific_name": "Araneus diadematus",
+  "generator": "arthropod",
+  "options": [],
+  "folder": "Insects and Arachnids",
+  "pilot": true,
+  "sex": "female",
+  "size": {
+    "length_m": 0.013,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": 0.035,
+    "mass_kg": 0.00014
+  },
+  "size_notes": "Female body length 6.5-20 mm, most 10-18 mm (males 5.5-13 mm). No published leg span: a measured female's front leg was about 16 mm, so the span is roughly 3-4 cm. One measured female weighed 144 mg (a male 47 mg).",
+  "pose": "Rests low and level on all eight legs, legs splayed wide around the body and planted, the front two pairs reaching forward and the back two pairs reaching back, front of the body facing straight ahead.",
+  "anatomy": "Eight legs (four pairs), two short leg-like palps at the front, two small fangs under the face, eight eyes: two big glossy front eyes plus six smaller eyes around them. A small front body (cephalothorax) and a much larger round abdomen with small spinnerets at its tip. No antennae, no wings.",
+  "features": "A big, round, bulbous abdomen far larger than the small front body, with a bold white cross of dots and dashes on top. Long legs banded in light and dark rings.",
+  "colours": [
+    {"zone": "abdomen and front body", "colour": "warm orange-brown", "hex": "#c27a3e"},
+    {"zone": "cross of dots and dashes on top of the abdomen", "colour": "white", "hex": "#f6f2e8"},
+    {"zone": "leg rings, the leaf-shaped band around the cross, and fangs", "colour": "dark brown", "hex": "#4a2e1e"},
+    {"zone": "alternate leg rings, palps and underside", "colour": "light tan", "hex": "#e2c08a"}
+  ],
+  "eyes": null,
+  "segmented": "eight legs and two palps",
+  "extra_views": [],
+  "avoid": "Natural spider posture, low to the ground, never standing up. Exactly eight legs. No web, no smile, no humanlike face, no bared fangs.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Araneus_diadematus",
+    "https://animaldiversity.org/accounts/Araneus_diadematus/",
+    "https://britishspiders.org.uk/sites/default/files/2021-04/Garden_spider_printable_rev18.pdf",
+    "https://groups.csail.mit.edu/mac/projects/psyche/80/80-023.html"
+  ]
+}

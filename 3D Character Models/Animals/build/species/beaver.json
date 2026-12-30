@@ -1,0 +1,34 @@
+{
+  "id": "beaver",
+  "name": "North American beaver",
+  "scientific_name": "Castor canadensis",
+  "generator": "quadruped",
+  "options": ["swimmer"],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.82,
+    "height_m": null,
+    "tail_m": 0.28,
+    "span_m": null,
+    "mass_kg": 20.0
+  },
+  "size_notes": "Head-body 74-90 cm, tail 20-35 cm (broad, flat and paddle-shaped), mass 11-32 kg, typically about 20 kg; very old animals can pass 40 kg.",
+  "pose": "Stands on all four short legs in a low hunch, back rounded and highest over the hips, head low but level and facing straight ahead. The broad flat tail lies flat on the ground straight out behind it.",
+  "anatomy": "Four short legs: small, clawed, unwebbed front feet with five toes and large webbed hind feet with five toes. One broad, flat, paddle-shaped tail, two small rounded ears, a blunt muzzle with two large orange front teeth.",
+  "features": "A heavy rounded body, a broad, flat, oval tail, two big orange front teeth showing at the front of the mouth, large webbed hind feet and small ears.",
+  "colours": [
+    {"zone": "body, head and legs", "colour": "warm brown", "hex": "#7c512f"},
+    {"zone": "tail and webbed hind feet", "colour": "dark charcoal", "hex": "#3b3636"},
+    {"zone": "front teeth", "colour": "orange", "hex": "#e27c22"},
+    {"zone": "nose", "colour": "black", "hex": "#1d1a1a"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Natural animal posture on all four feet, front teeth in proportion rather than giant buck teeth, no human posture.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/North_American_beaver"
+  ]
+}

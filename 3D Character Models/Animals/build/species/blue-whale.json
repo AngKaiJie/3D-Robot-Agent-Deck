@@ -1,0 +1,35 @@
+{
+  "id": "blue-whale",
+  "name": "Blue whale",
+  "scientific_name": "Balaenoptera musculus",
+  "generator": "marine-mammal",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 24.0,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 100000
+  },
+  "size_notes": "Average adult females are 21-27 m long depending on the population (males slightly smaller); adults average 72-135 t. Maximum about 30 m (110 ft) and 150 t (330,000 lb).",
+  "pose": "Swims level just below the surface with its long body straight, flippers relaxed slightly out from the sides, flukes level and straight behind it and head facing straight ahead along the body.",
+  "anatomy": "Two long, slim, pointed flippers, one small sickle-shaped dorsal fin set far back near the tail, two broad horizontal tail flukes, two blowholes behind a raised splash guard on top of the head, and many long throat grooves (60-88) running from the chin to the belly.",
+  "features": "A very long, slim, streamlined body, a broad, flat, U-shaped head, a tiny dorsal fin far back, long grooves under the chin and throat, and mottled blue-grey skin.",
+  "colours": [
+    {"zone": "back, sides, head, flippers and flukes", "colour": "blue-grey", "hex": "#6a8fb0"},
+    {"zone": "irregular mottled patches over the back and sides", "colour": "pale grey-blue", "hex": "#a9c0d4"},
+    {"zone": "belly and throat grooves", "colour": "pale yellowish grey", "hex": "#dcd8b8"},
+    {"zone": "undersides and tips of the flippers", "colour": "pale grey-white", "hex": "#e3e8ec"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Mouth closed, no baleen showing.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Blue_whale",
+    "https://www.fisheries.noaa.gov/species/blue-whale"
+  ]
+}

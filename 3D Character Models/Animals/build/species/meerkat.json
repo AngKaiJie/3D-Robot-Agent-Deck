@@ -1,0 +1,35 @@
+{
+  "id": "meerkat",
+  "name": "Meerkat",
+  "scientific_name": "Suricata suricatta",
+  "generator": "upright",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.3,
+    "height_m": null,
+    "tail_m": 0.21,
+    "span_m": null,
+    "mass_kg": 0.8
+  },
+  "size_notes": "Head-body 24-35 cm, tail 17-25 cm, mass 0.62-0.97 kg; little difference between the sexes.",
+  "pose": "Stands on all four legs with its back gently arched, head and neck raised high and alert, head facing straight ahead. The thin tapering tail is held out behind it and curves down so the tip rests near the ground.",
+  "anatomy": "Two front legs and two hind legs, each foot with four toes; the front claws are long and curved for digging. One thin tapering tail, two small black crescent-shaped ears set low on the head, a pointed muzzle with a dark nose.",
+  "features": "Dark patches around the eyes on a pale face, small black crescent ears, a slim body with faint dark bands across the lower back, a pointed muzzle and a thin tail with a black tip.",
+  "colours": [
+    {"zone": "back, sides, legs and tail", "colour": "sandy fawn", "hex": "#cca97a"},
+    {"zone": "face and head", "colour": "pale cream", "hex": "#eee0c4"},
+    {"zone": "bands across the lower back", "colour": "brown", "hex": "#8c6c4a"},
+    {"zone": "belly", "colour": "warm reddish brown", "hex": "#a8724c"},
+    {"zone": "eye patches, ears, nose and tail tip", "colour": "dark brown-black", "hex": "#2b2220"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Natural animal posture on all four feet, not standing upright on its hind legs, no human posture.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Meerkat"
+  ]
+}

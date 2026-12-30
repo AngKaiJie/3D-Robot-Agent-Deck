@@ -1,0 +1,37 @@
+{
+  "id": "praying-mantis",
+  "name": "European mantis",
+  "scientific_name": "Mantis religiosa",
+  "generator": "arthropod",
+  "options": ["winged"],
+  "folder": "Insects and Arachnids",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.075,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": null
+  },
+  "size_notes": "Total length 6-9 cm: females 7-9 cm, males 6-7 cm; females are larger. No published wingspan or mass.",
+  "pose": "Stands on its four walking legs with the long body level and low, the narrow thorax raised only slightly, the two spiny front legs folded together under the head, head facing straight ahead.",
+  "anatomy": "Six legs: two large, spiny grasping front legs folded under the head and four slender walking legs. Two thin antennae, four wings folded flat over the abdomen (two narrow, leathery forewings over two broad hindwings), a triangular head with two large compound eyes at its outer corners.",
+  "features": "A triangular head on a long, narrow thorax, big folded front legs, wings lying flat along a long body, and a round black spot with a white centre on the inner side of the base of each front leg.",
+  "colours": [
+    {"zone": "body, legs and wings", "colour": "leaf green", "hex": "#7cc243"},
+    {"zone": "underside and the edges of the forewings", "colour": "pale yellow-green", "hex": "#d4e88a"},
+    {"zone": "spot on the inner side of each front leg's base", "colour": "black", "hex": "#1c1a1a"},
+    {"zone": "centre of each black leg spot", "colour": "white", "hex": "#f6f3ea"},
+    {"zone": "hindwings (seen in the wings-spread view)", "colour": "clear pale green", "hex": "#e2efd8"}
+  ],
+  "eyes": null,
+  "segmented": "six legs and two antennae",
+  "extra_views": [],
+  "avoid": "Natural mantis posture on its four walking legs with the body level, never sitting or standing upright like a person. The front legs are spiny insect legs, not hands or arms. No smile, no humanlike face.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/European_mantis",
+    "https://mdc.mo.gov/discover-nature/field-guide/mantids-mantises",
+    "https://minnesotaseasons.com/Insects/European_mantis.html"
+  ]
+}

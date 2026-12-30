@@ -1,0 +1,35 @@
+{
+  "id": "gharial",
+  "name": "Gharial",
+  "scientific_name": "Gavialis gangeticus",
+  "generator": "sprawler",
+  "options": ["swimmer"],
+  "folder": "Reptiles",
+  "pilot": false,
+  "sex": "male",
+  "size": {
+    "length_m": 2.2,
+    "height_m": null,
+    "tail_m": 2.3,
+    "span_m": null,
+    "mass_kg": 160.0
+  },
+  "size_notes": "Adult males about 3-6 m and females about 2.6-4.5 m in total length; the tail is about half the total length (estimated); adult males average about 160 kg, large males 600-750 kg. Only mature males grow the ghara, a round knob on the snout tip about 5 x 6 x 3.5 cm.",
+  "pose": "Lies flat with its belly on the ground, short legs splayed out to the sides with elbows and knees bent, the long thin snout resting level and pointing straight ahead with the jaws closed, the long tail lying straight behind.",
+  "anatomy": "Four short legs splayed out to the sides; five toes on each front foot and four partly webbed toes on each back foot; one long tail flattened from side to side with a saw-tooth crest; rows of bony scutes along the back; a very long, very thin snout lined with many small, even teeth that show along both closed jaws; a round hollow knob (the ghara) on the tip of the snout over the nostrils.",
+  "features": "An extremely long, narrow, straight snout with a round knob on the tip, rows of fine needle teeth along both jaws, a slim body and a long crested tail.",
+  "colours": [
+    {"zone": "back, head, legs and tail", "colour": "olive grey-green", "hex": "#768251"},
+    {"zone": "faint bands across the back and tail", "colour": "dark olive", "hex": "#41472f"},
+    {"zone": "throat and belly", "colour": "yellowish white", "hex": "#efe6c0"},
+    {"zone": "knob on the snout tip", "colour": "dark grey-brown", "hex": "#4f4537"},
+    {"zone": "teeth", "colour": "off-white", "hex": "#f5f1e2"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": null,
+  "sources": [
+    "https://en.wikipedia.org/wiki/Gharial"
+  ]
+}

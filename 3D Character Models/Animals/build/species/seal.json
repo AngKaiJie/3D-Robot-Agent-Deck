@@ -1,0 +1,36 @@
+{
+  "id": "seal",
+  "name": "Harbour seal",
+  "scientific_name": "Phoca vitulina",
+  "generator": "marine-mammal",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 1.7,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 100
+  },
+  "size_notes": "Males 1.6-1.9 m and 80-170 kg; females 1.6-1.7 m and 60-145 kg (Wikipedia: about 1.85 m and 55-168 kg).",
+  "pose": "Hauled out lying on its belly on a flat rock, body straight, front flippers resting flat at its sides, head raised a little and facing straight ahead, hind flippers held together and pointing straight back.",
+  "anatomy": "Two short front flippers, each with five clawed digits; two hind flippers that point backwards (they cannot turn forward under the body); a tiny tail between them; no ear flaps, only small ear holes; a V-shaped pair of nostrils; whiskers on each side of the muzzle.",
+  "features": "A plump, smooth, sausage-shaped body, a round head with a short dog-like muzzle, large eyes, no ear flaps, whiskers, and a coat of small dark spots.",
+  "colours": [
+    {"zone": "back, sides, head and flippers", "colour": "silver grey", "hex": "#9aa3aa"},
+    {"zone": "small irregular spots and rings over the back and sides", "colour": "dark grey", "hex": "#3e4449"},
+    {"zone": "belly and throat", "colour": "pale silver-cream", "hex": "#dcdcd4"},
+    {"zone": "nose and claws", "colour": "black", "hex": "#1d1d1f"},
+    {"zone": "whiskers", "colour": "cream", "hex": "#ece5cf"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "No ear flaps; the hind flippers stay pointing backwards.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Harbor_seal",
+    "https://animaldiversity.org/accounts/Phoca_vitulina/"
+  ]
+}

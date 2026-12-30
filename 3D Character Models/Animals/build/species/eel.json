@@ -1,0 +1,35 @@
+{
+  "id": "eel",
+  "name": "Green moray",
+  "scientific_name": "Gymnothorax funebris",
+  "generator": "fish",
+  "options": [],
+  "folder": "Fish",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 1.6,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": null
+  },
+  "size_notes": "Typically about 1.5-1.8 m (FishBase common length 150 cm; Florida Museum about 6 ft); maximum 2.5 m and 29 kg. No typical mass is published.",
+  "pose": "Swims level with its long body straight, only a gentle curve towards the tail, mouth slightly open as it breathes and head facing straight ahead along the body.",
+  "anatomy": "One long fin that starts behind the head, runs along the whole back, round the tail tip and along the belly (the dorsal, tail and anal fins joined into one). No pectoral fins and no pelvic fins. Two short tube-shaped nostrils at the tip of the snout and one small round gill opening on each side.",
+  "features": "A long, thick, snake-like body, flattened from side to side towards the tail, a big blunt head with a strong jaw, two little tube nostrils on the snout, and a plain green colour all over.",
+  "colours": [
+    {"zone": "body, head and fin", "colour": "green", "hex": "#6c9a3c"},
+    {"zone": "inside the slightly open mouth", "colour": "pale pink", "hex": "#e8c7c2"},
+    {"zone": "edge of the long fin", "colour": "darker green", "hex": "#4a7530"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Mouth only slightly open with no big teeth showing; no stripes, spots or other markings.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Green_moray",
+    "https://www.fishbase.se/summary/Gymnothorax-funebris.html",
+    "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/gymnothorax-funebris/"
+  ]
+}

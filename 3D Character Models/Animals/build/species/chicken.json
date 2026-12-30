@@ -1,0 +1,38 @@
+{
+  "id": "chicken",
+  "name": "Domestic hen",
+  "scientific_name": "Gallus gallus domesticus (Rhode Island Red)",
+  "generator": "bird",
+  "options": [
+    "flightless"
+  ],
+  "folder": "Birds",
+  "pilot": false,
+  "sex": "female",
+  "size": {
+    "length_m": 0.5,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 3.0
+  },
+  "size_notes": "Breed standard mass 3 kg for a hen (bantam 850 g); utility strains are lighter. No measured length was found: about 50 cm is an estimate, scaled up from the much lighter red junglefowl hen (about 1 kg). Rhode Island Red hen shown.",
+  "pose": "Stands on the ground on both feet with its body level and the breast slightly raised, wings folded against its sides, short tail held up at an angle behind, head up on a short neck and facing straight ahead.",
+  "anatomy": "Two legs, each foot with four toes: three forward and one back; two short folded wings; one short upturned tail; a small single upright comb with a few points on top of the head; two small wattles under the bill.",
+  "features": "A Rhode Island Red hen: a deep, broad, brick-shaped body in rich red-brown, a small red comb and wattles, red earlobes, black tail feathers and wing tips, a short curved horn-coloured bill and yellow legs.",
+  "colours": [
+    {"zone": "body, head, neck and wings", "colour": "red-brown", "hex": "#a5401f"},
+    {"zone": "tail and wing tips", "colour": "black", "hex": "#1e1a1a"},
+    {"zone": "comb, wattles, earlobes and face", "colour": "bright red", "hex": "#e3262b"},
+    {"zone": "bill", "colour": "reddish horn", "hex": "#d9a066"},
+    {"zone": "legs and feet", "colour": "yellow", "hex": "#f2c033"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "A real hen's shape with a level body; no human posture and no wings used as hands.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Rhode_Island_Red",
+    "https://en.wikipedia.org/wiki/Red_junglefowl"
+  ]
+}

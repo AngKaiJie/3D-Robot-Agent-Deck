@@ -1,0 +1,37 @@
+{
+  "id": "rabbit",
+  "name": "European rabbit",
+  "scientific_name": "Oryctolagus cuniculus",
+  "generator": "quadruped",
+  "options": ["hop"],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.4,
+    "height_m": null,
+    "tail_m": 0.06,
+    "span_m": null,
+    "mass_kg": 2.0
+  },
+  "size_notes": "Head-body 34-50 cm (most often quoted 36-40 cm), tail 4-8 cm, ears 7-8 cm (about as long as the head), mass 1.2-3 kg, wild adults usually 1.5-2.5 kg.",
+  "pose": "Crouches on all four feet in its natural resting hunch: long hind feet flat on the ground under its haunches, short front legs straight under the chest, back rounded, head level and facing straight ahead. Both ears stand upright and slightly apart.",
+  "anatomy": "Four legs: short front legs and long, flat hind feet. One short fluffy tail, two long upright ears, a rounded muzzle with a small nose.",
+  "features": "Long upright ears without black tips, a rounded body with big haunches, long flat hind feet and a short round tail that is white underneath.",
+  "colours": [
+    {"zone": "body, head, legs, outer ears and top of the tail", "colour": "warm grey-brown", "hex": "#9c8063"},
+    {"zone": "belly, chin and underside of the tail", "colour": "off-white", "hex": "#efe9de"},
+    {"zone": "nape patch behind the ears", "colour": "ginger", "hex": "#cc7a3c"},
+    {"zone": "ear rims", "colour": "dark brown", "hex": "#4a3628"},
+    {"zone": "inside the ears and nose", "colour": "soft pink", "hex": "#e5a89e"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Natural wild colours, no buck teeth, no gloves, no human posture or standing on the hind legs.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/European_rabbit",
+    "https://animaldiversity.org/accounts/Oryctolagus_cuniculus/",
+    "https://www.wildlifeonline.me.uk/animals/species/european-rabbit"
+  ]
+}

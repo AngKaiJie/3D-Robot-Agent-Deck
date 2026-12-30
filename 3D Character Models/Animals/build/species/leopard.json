@@ -1,0 +1,36 @@
+{
+  "id": "leopard",
+  "name": "African leopard",
+  "scientific_name": "Panthera pardus pardus",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 1.37,
+    "height_m": 0.63,
+    "tail_m": 0.84,
+    "span_m": null,
+    "mass_kg": 46.0
+  },
+  "size_notes": "Head-body 92-183 cm, tail 66-102 cm, shoulder height 57-70 cm (males 60-70 cm, females 57-64 cm), mass 20-72 kg (African males average 58 kg, females 37.5 kg).",
+  "pose": "Stands on all four feet with its legs straight under its body, head level and facing straight ahead, long tail hanging down behind it in a low curve with the tip curling up.",
+  "anatomy": "Four strong, fairly short legs with four toes showing on each foot, one long tail, two small rounded ears, a broad muzzle with a pink nose.",
+  "features": "A sleek, muscular, long-bodied cat on fairly short legs, with a broad head, small rounded ears, a long tail and a golden coat covered in black rosettes that are open rings with no dot inside.",
+  "colours": [
+    {"zone": "body, head, legs and tail", "colour": "golden yellow", "hex": "#d9a852"},
+    {"zone": "muzzle, chin, throat, belly and inner legs", "colour": "cream white", "hex": "#f4ebd8"},
+    {"zone": "rosettes (open black rings) over the body and upper legs, small solid spots on the head, lower legs and belly, and spots and broken rings on the tail", "colour": "black", "hex": "#221c1a"},
+    {"zone": "nose", "colour": "pink", "hex": "#c98478"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Rosettes are open rings with plain centres, never with a dot inside; not a black coat; natural adult proportions and no human posture.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Leopard",
+    "https://en.wikipedia.org/wiki/African_leopard",
+    "https://animaldiversity.org/accounts/Panthera_pardus/"
+  ]
+}

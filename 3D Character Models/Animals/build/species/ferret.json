@@ -1,0 +1,35 @@
+{
+  "id": "ferret",
+  "name": "Ferret",
+  "scientific_name": "Mustela furo",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.37,
+    "height_m": null,
+    "tail_m": 0.1,
+    "span_m": null,
+    "mass_kg": 1.2
+  },
+  "size_notes": "Head-body 33-41 cm (females 33-35.5 cm, males 38-40.6 cm), tail 7.6-14 cm, mass 0.7-2 kg (intact males up to 2.7 kg); males much larger than females. Shown in the common sable colouring.",
+  "pose": "Stands on all four short legs with its long body low and its back arched into a gentle hump over the hips, head level and facing straight ahead, tail held straight out behind it.",
+  "anatomy": "Four short legs with five clawed toes on each foot. One fairly short, slightly bushy tail, two small rounded ears, a short pointed muzzle with a small nose.",
+  "features": "A long, slim, tube-shaped body on short legs, a small rounded head, a dark mask band across the eyes on a pale face, dark legs and a dark tail.",
+  "colours": [
+    {"zone": "back, sides and rump", "colour": "warm brown", "hex": "#8c6747"},
+    {"zone": "legs, feet, tail and the mask band across the eyes", "colour": "dark sable brown", "hex": "#3d2b21"},
+    {"zone": "muzzle, chin, cheeks, forehead patch and ear edges", "colour": "cream white", "hex": "#f3e9d7"},
+    {"zone": "nose", "colour": "pinkish brown", "hex": "#c98c80"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": null,
+  "sources": [
+    "https://en.wikipedia.org/wiki/Ferret",
+    "https://animaldiversity.org/accounts/Mustela_putorius_furo/"
+  ]
+}

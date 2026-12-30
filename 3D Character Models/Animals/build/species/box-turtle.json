@@ -1,0 +1,37 @@
+{
+  "id": "box-turtle",
+  "name": "Eastern box turtle",
+  "scientific_name": "Terrapene carolina carolina",
+  "generator": "sprawler",
+  "options": ["shell"],
+  "folder": "Reptiles",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.14,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": null
+  },
+  "size_notes": "Carapace length 11-20 cm overall, about 11.4-16.5 cm in this subspecies and rarely over 16 cm; no measured adult mass was found in the sources. The tail is short.",
+  "pose": "Stands on its four stout legs with the high domed shell held just off the ground, head out of the shell, level and facing straight ahead.",
+  "anatomy": "Four stout legs, five toes on each front foot and four on each back foot, the feet only slightly webbed; a short tail; a high, rounded, domed shell; a hinged belly shell that can close up completely; a small head with a sharp, hooked, horny beak.",
+  "features": "A tall, rounded dome of a shell with bright yellow-orange streaks and blotches on dark brown, and a small head and legs spotted with orange.",
+  "colours": [
+    {"zone": "shell", "colour": "dark brown", "hex": "#4a3626"},
+    {"zone": "streaks and blotches on each shell plate", "colour": "yellow-orange", "hex": "#f1a930"},
+    {"zone": "head, neck, legs and tail", "colour": "dark brown-black", "hex": "#3a2d24"},
+    {"zone": "spots and streaks on the head and front legs", "colour": "bright orange", "hex": "#f28a2b"},
+    {"zone": "belly shell", "colour": "tan yellow", "hex": "#caa45c"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": null,
+  "sources": [
+    "https://en.wikipedia.org/wiki/Eastern_box_turtle",
+    "https://animaldiversity.org/accounts/Terrapene_carolina/",
+    "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/eastern-box-turtle-2014.html"
+  ]
+}

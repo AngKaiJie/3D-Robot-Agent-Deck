@@ -1,0 +1,36 @@
+{
+  "id": "tortoise",
+  "name": "Galápagos giant tortoise",
+  "scientific_name": "Chelonoidis niger",
+  "generator": "sprawler",
+  "options": ["shell"],
+  "folder": "Reptiles",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 1.1,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 200.0
+  },
+  "size_notes": "Carapace length 75-150 cm in the large domed tortoises of Santa Cruz Island (smaller on some islands); adult males of the large forms about 272-317 kg and females about 136-181 kg (other sources 150-200 kg overall). Shown as the domed form, not the saddleback form. The tail is short.",
+  "pose": "Stands with its shell held just off the ground on four stumpy legs set slightly out to the sides like pillars, the head and neck stretched out of the shell, level and facing straight ahead.",
+  "anatomy": "Four thick, pillar-like legs covered in big scales, five claws on each front foot and four on each back foot; a short tail; a huge, high, domed shell with large plates, five down the middle and four on each side; a long neck and a small blunt head with a toothless beak.",
+  "features": "A giant, high, rounded dome of a shell made of big rounded plates, thick elephant-like legs, a long leathery neck and a small blunt head.",
+  "colours": [
+    {"zone": "shell", "colour": "dark slate grey-brown", "hex": "#625b52"},
+    {"zone": "grooves between the shell plates", "colour": "near black", "hex": "#35312d"},
+    {"zone": "head, neck, legs and tail", "colour": "warm grey", "hex": "#8d8577"},
+    {"zone": "throat and underside of the neck", "colour": "pale grey-tan", "hex": "#bdb29f"},
+    {"zone": "beak and claws", "colour": "dark grey", "hex": "#3d3934"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": null,
+  "sources": [
+    "https://en.wikipedia.org/wiki/Gal%C3%A1pagos_tortoise",
+    "https://animaldiversity.org/accounts/Chelonoidis_nigra/"
+  ]
+}

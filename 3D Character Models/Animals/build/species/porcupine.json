@@ -1,0 +1,34 @@
+{
+  "id": "porcupine",
+  "name": "Crested porcupine",
+  "scientific_name": "Hystrix cristata",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.75,
+    "height_m": null,
+    "tail_m": 0.12,
+    "span_m": null,
+    "mass_kg": 20.0
+  },
+  "size_notes": "Head-body 60-93 cm, tail 8-17 cm, mass 10-30 kg (usually 13-27 kg). The defensive quills on the back half of the body are about 35 cm long.",
+  "pose": "Stands on all four short legs with its back rounded, head low but level and facing straight ahead. The quills lie back along the body in a relaxed sweep and the crest on the head and nape is half raised.",
+  "anatomy": "Four short, stout legs: four clawed toes on each front foot and five on each hind foot. One short tail ending in a cluster of hollow rattle quills, two small rounded ears, a blunt rounded muzzle.",
+  "features": "A coat of long, chunky, smooth spikes banded black and white that sweep back over the back and rump (moulded spikes, not fur), a crest of long thin spikes along the head and nape, a dark face, legs and chest, and a blunt muzzle.",
+  "colours": [
+    {"zone": "quills on the back, sides, rump and tail (base colour)", "colour": "off-white", "hex": "#f2ede3"},
+    {"zone": "bands on the quills, face, legs, chest and belly", "colour": "black-brown", "hex": "#2a2220"},
+    {"zone": "long crest spikes on the head and nape", "colour": "pale grey", "hex": "#d0cbc3"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": null,
+  "sources": [
+    "https://en.wikipedia.org/wiki/Crested_porcupine",
+    "https://animaldiversity.org/accounts/Hystrix_cristata/"
+  ]
+}

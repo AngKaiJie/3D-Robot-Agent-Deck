@@ -1,0 +1,37 @@
+{
+  "id": "trout",
+  "name": "Rainbow trout",
+  "scientific_name": "Oncorhynchus mykiss",
+  "generator": "fish",
+  "options": [],
+  "folder": "Fish",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.5,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 1.5
+  },
+  "size_notes": "River-resident adults average 0.5-2.5 kg (Wikipedia); FishBase gives a common length of 60 cm and a maximum of 123 cm and 25.9 kg (sea-run steelhead and lake fish grow largest). 50 cm fits a typical 1.5 kg river fish.",
+  "pose": "Swims level with its body straight, fins relaxed, tail fin straight behind it and head facing straight ahead along the body.",
+  "anatomy": "One dorsal fin, one small fleshy adipose fin on the back behind it, two pectoral fins, two pelvic fins, one anal fin and one squarish, slightly forked tail fin.",
+  "features": "A long, streamlined body, slightly flat-sided, a rounded head, a broad pink-red band along each side from the gill cover to the tail, and many small black spots over the back, sides, dorsal fin and tail fin.",
+  "colours": [
+    {"zone": "back and upper sides", "colour": "olive green", "hex": "#6f8a4a"},
+    {"zone": "broad band along each side from the gill cover to the tail", "colour": "rose pink-red", "hex": "#e5677a"},
+    {"zone": "lower sides and belly", "colour": "silvery white", "hex": "#eef0ec"},
+    {"zone": "small round spots over the back, sides, dorsal fin, adipose fin and tail fin", "colour": "black", "hex": "#1d1e1c"},
+    {"zone": "fins", "colour": "olive grey", "hex": "#9aa07e"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": null,
+  "sources": [
+    "https://en.wikipedia.org/wiki/Rainbow_trout",
+    "https://www.fishbase.se/summary/Oncorhynchus-mykiss.html",
+    "https://animaldiversity.org/accounts/Oncorhynchus_mykiss/"
+  ]
+}

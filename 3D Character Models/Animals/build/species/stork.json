@@ -1,0 +1,33 @@
+{
+  "id": "stork",
+  "name": "White stork",
+  "scientific_name": "Ciconia ciconia",
+  "generator": "bird",
+  "options": [],
+  "folder": "Birds",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 1.07,
+    "height_m": 1.12,
+    "tail_m": null,
+    "span_m": 1.85,
+    "mass_kg": 3.4
+  },
+  "size_notes": "Total length 100-115 cm, standing height 100-125 cm, wingspan 155-215 cm, mass 2.3-4.5 kg.",
+  "pose": "Stands on both long legs on the ground with its body level, wings folded, neck held upright, head facing straight ahead with the bill pointing slightly down.",
+  "anatomy": "Two long legs, each foot with four toes: three forward with small webs at their base and one back; two broad folded wings; one short tail; a long neck; a long, straight, pointed bill.",
+  "features": "A tall white stork whose black flight feathers make the rear half of the folded wings black, with a long straight red bill, long red legs, black skin around the eye and shaggy breast feathers.",
+  "colours": [
+    {"zone": "head, neck, body and tail", "colour": "white", "hex": "#f8f7f3"},
+    {"zone": "flight feathers and skin around the eye", "colour": "black", "hex": "#1c1c1f"},
+    {"zone": "bill, legs and feet", "colour": "red", "hex": "#e43b2c"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Nothing carried in the bill: no bundle or sack.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/White_stork"
+  ]
+}

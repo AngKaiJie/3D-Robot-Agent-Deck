@@ -1,0 +1,35 @@
+{
+  "id": "asian-elephant",
+  "name": "Asian elephant",
+  "scientific_name": "Elephas maximus",
+  "generator": "quadruped",
+  "options": ["trunk"],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "male",
+  "size": {
+    "length_m": 6.0,
+    "height_m": 2.75,
+    "tail_m": 1.35,
+    "span_m": null,
+    "mass_kg": 4000.0
+  },
+  "size_notes": "Bulls about 2.75 m at the shoulder and 4,000 kg, cows about 2.4 m and 2,700 kg; head-body 5.5-6.5 m including the trunk; tail 1.2-1.5 m.",
+  "pose": "Stands on all four pillar-like legs with the legs straight under its body, head facing straight ahead, trunk hanging straight down in front, ears relaxed against the sides of the head, tail hanging down.",
+  "anatomy": "Four pillar-like legs, with five toenails on each front foot and four on each hind foot. One long trunk ending in a single finger-like tip, two medium tusks (most bulls have them; cows usually do not), two small ears, one thin tail ending in a tuft of dark hair.",
+  "features": "Small rounded ears with the top edge folded over, two rounded domes on top of the head with a dent between them, a level or arched back highest in the middle, and pink freckled patches on the ears, face and trunk.",
+  "colours": [
+    {"zone": "body, head, ears, trunk and legs", "colour": "slate grey", "hex": "#827c7a"},
+    {"zone": "freckled patches on the ear edges, the face and the base of the trunk", "colour": "pink", "hex": "#e2b4a8"},
+    {"zone": "tusks", "colour": "ivory", "hex": "#f0e6cf"},
+    {"zone": "toenails", "colour": "pale grey", "hex": "#d6d0c6"},
+    {"zone": "tail tuft", "colour": "black", "hex": "#2a2626"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Small ears and a twin-domed head, not the huge ears of the African elephant; no headdress, blanket or seat; trunk hanging down, not raised; mouth closed.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Asian_elephant"
+  ]
+}

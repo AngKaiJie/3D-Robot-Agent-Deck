@@ -1,0 +1,35 @@
+{
+  "id": "orca",
+  "name": "Orca",
+  "scientific_name": "Orcinus orca",
+  "generator": "marine-mammal",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "male",
+  "size": {
+    "length_m": 7.0,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 6000
+  },
+  "size_notes": "Adult males 6-8 m and over 6 t (NOAA: up to about 9.8 m and 10 t); females 5-7 m and 3-4 t. A male's dorsal fin is about 1.8 m tall, more than twice a female's.",
+  "pose": "Swims level just below the surface with its body straight, flippers relaxed slightly out from the sides, flukes level and straight behind it and head facing straight ahead along the body.",
+  "anatomy": "Two large, rounded, paddle-shaped flippers, one very tall, straight, triangular dorsal fin, two horizontal tail flukes and one blowhole on top of the head.",
+  "features": "A big, stocky, rounded body, a blunt rounded head with no beak, a tall upright triangular dorsal fin, large paddle flippers, and crisp black and white markings.",
+  "colours": [
+    {"zone": "back, sides, head, flippers, dorsal fin and top of the flukes", "colour": "black", "hex": "#1a1b1f"},
+    {"zone": "lower jaw, throat, belly, a patch sweeping up each flank behind the dorsal fin, and the underside of the flukes", "colour": "white", "hex": "#f6f6f3"},
+    {"zone": "oval patch above and behind each eye", "colour": "white", "hex": "#f8f8f5"},
+    {"zone": "saddle patch across the back behind the dorsal fin", "colour": "light grey", "hex": "#9ea3a8"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Mouth closed, no teeth showing; the white eye patch is a marking, not the eye.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Orca",
+    "https://www.fisheries.noaa.gov/species/killer-whale"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "bullfrog",
+  "name": "American bullfrog",
+  "scientific_name": "Lithobates catesbeianus",
+  "generator": "hopper",
+  "options": [],
+  "folder": "Amphibians",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.12,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 0.3
+  },
+  "size_notes": "Snout-vent about 9-15 cm, a few up to 20 cm; mature adults typically weigh up to about 500 g, a few about 800 g. Males have eardrums larger than their eyes and yellow throats.",
+  "pose": "Sits in a low crouch with its front legs propped under the chest, the long, powerful back legs folded tightly against the sides of the body, head level and facing straight ahead.",
+  "anatomy": "Four legs: short front legs with four unwebbed toes each, and long, powerful back legs with five toes each, webbed except for the longest toe; no tail; a very large round eardrum behind each eye; a fold of skin curving from the eye around the eardrum, but no ridges running down the back.",
+  "features": "A big, broad, heavy body, a wide flat head, large round eardrums ringed by a skin fold, and long muscular webbed back legs.",
+  "colours": [
+    {"zone": "back, head and legs", "colour": "olive green", "hex": "#78963d"},
+    {"zone": "upper lip and snout", "colour": "bright green", "hex": "#90c440"},
+    {"zone": "mottling on the back and bands across the legs", "colour": "dark olive brown", "hex": "#4e4b2b"},
+    {"zone": "lower lip, throat and belly", "colour": "off-white cream", "hex": "#f2ebd3"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Natural crouched frog posture, never sitting upright like a person; no wide grinning mouth.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/American_bullfrog",
+    "https://animaldiversity.org/accounts/Lithobates_catesbeianus/"
+  ]
+}

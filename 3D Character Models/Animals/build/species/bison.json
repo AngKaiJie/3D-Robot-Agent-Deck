@@ -1,0 +1,35 @@
+{
+  "id": "bison",
+  "name": "American bison",
+  "scientific_name": "Bison bison",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "male",
+  "size": {
+    "length_m": 3.1,
+    "height_m": 1.77,
+    "tail_m": 0.6,
+    "span_m": null,
+    "mass_kg": 760.0
+  },
+  "size_notes": "Bulls: head-body up to 3.5 m (total length 3.6-3.8 m with the tail), tail 30-95 cm, height at the shoulder 1.67-1.86 m, mass 460-988 kg with a median of about 730-790 kg. Cows are much smaller: head-body up to 2.85 m, 360-640 kg.",
+  "pose": "Stands on all four legs with the legs straight under its body, the massive head carried low, just below the shoulder hump, facing straight ahead, tail hanging down behind.",
+  "anatomy": "Four legs, each ending in a cloven hoof of two toes. Two short curved black horns, a tall shoulder hump, a beard under the chin, two small ears half hidden in the head hair, one short tail ending in a tuft.",
+  "features": "A huge shoulder hump and massive forequarters covered in long shaggy hair, a big low-held head with a mop of hair between the horns and a beard, slimmer hindquarters with short hair, and short horns curving up and in.",
+  "colours": [
+    {"zone": "hindquarters, back, belly and hind legs (short hair)", "colour": "brown", "hex": "#7a5234"},
+    {"zone": "head, beard, hump, shoulders and front legs (long shaggy hair)", "colour": "dark chocolate brown", "hex": "#3e2a1e"},
+    {"zone": "horns, nose and hooves", "colour": "black", "hex": "#1e1a19"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "The long shaggy hair on the forequarters shown as smooth sculpted vinyl shapes, not fur texture; short upward-curving horns, not long cattle horns.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/American_bison",
+    "https://animaldiversity.org/accounts/Bison_bison/",
+    "https://www.ultimateungulate.com/Artiodactyla/Bison_bison.html"
+  ]
+}

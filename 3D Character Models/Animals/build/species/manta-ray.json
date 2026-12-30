@@ -1,0 +1,37 @@
+{
+  "id": "manta-ray",
+  "name": "Giant oceanic manta ray",
+  "scientific_name": "Mobula birostris",
+  "generator": "fish",
+  "options": ["flat"],
+  "folder": "Fish",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 3.5,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": 4.5,
+    "mass_kg": null
+  },
+  "size_notes": "Typical disc width (wingtip to wingtip) about 4.5 m; maximum about 7 m and 2,400-3,000 kg. The disc is about 2.2 times as wide as it is long, and the tail is shorter than the disc width; the 3.5 m length (snout to tail tip) is estimated from those proportions. No typical mass is published.",
+  "pose": "Glides level with its wide pectoral fins (wings) spread flat and relaxed, the two head fins rolled up into forward-pointing horns, tail straight behind it and head facing straight ahead along the body.",
+  "anatomy": "Two huge triangular pectoral fins (the wings), two head fins (cephalic fins) on either side of a wide mouth at the front of the head, five pairs of gill slits on the underside, one small dorsal fin at the base of the tail, two small pelvic fins and one short whip-like tail with no stinger.",
+  "features": "A flat, diamond-shaped body about twice as wide as it is long, broad pointed wings, a wide straight mouth at the front between two rolled head fins, a small dorsal fin and a knob at the base of the tail, two white shoulder patches making a T shape on the black back, and a white belly.",
+  "colours": [
+    {"zone": "back, upper wings, head fins and tail", "colour": "black", "hex": "#1d1e24"},
+    {"zone": "shoulder patches, two triangles on the back forming a T shape with the black", "colour": "white", "hex": "#f4f5f3"},
+    {"zone": "belly and underside of the wings", "colour": "white", "hex": "#f6f6f2"},
+    {"zone": "spots on the belly (only a few) and a margin along the rear edge of the wings underneath", "colour": "charcoal grey", "hex": "#4a4d55"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "No stinger or barb on the tail.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Giant_oceanic_manta_ray",
+    "https://www.fisheries.noaa.gov/species/giant-manta-ray",
+    "https://www.georgiaaquarium.org/animal/manta-ray/",
+    "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/manta-ray"
+  ]
+}

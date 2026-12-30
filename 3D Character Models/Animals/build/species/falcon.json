@@ -1,0 +1,36 @@
+{
+  "id": "falcon",
+  "name": "Peregrine falcon",
+  "scientific_name": "Falco peregrinus",
+  "generator": "bird",
+  "options": [],
+  "folder": "Birds",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.45,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": 0.97,
+    "mass_kg": 0.8
+  },
+  "size_notes": "Total length 34-58 cm, wingspan 74-120 cm; males 330-1,000 g, females 700-1,500 g and up to 30% larger.",
+  "pose": "Stands upright on both feet on the ground with its body tilted up at about 60 degrees, long pointed wings folded with their tips near the tail tip, head facing straight ahead.",
+  "anatomy": "Two yellow legs, each foot with three toes forward and one back and black talons; two long pointed folded wings; one medium-length tail; a short hooked bill with a notch and a yellow cere; a yellow ring around each eye.",
+  "features": "A compact, broad-chested falcon with a black hood and a thick black moustache stripe below the eye, a white throat and cheeks, slate blue-grey back and wings, a pale breast, thin dark bars across the belly and flanks, and yellow feet.",
+  "colours": [
+    {"zone": "back, wings and tail", "colour": "slate blue-grey", "hex": "#4d5f78"},
+    {"zone": "hood and moustache stripe", "colour": "black", "hex": "#1d1f24"},
+    {"zone": "throat, cheeks, breast and belly", "colour": "white", "hex": "#f5f2ea"},
+    {"zone": "thin bars across the belly and flanks", "colour": "dark slate", "hex": "#3a3f4a"},
+    {"zone": "cere, eye rings, legs and feet", "colour": "yellow", "hex": "#f3c22f"},
+    {"zone": "bill and talons", "colour": "blue-black", "hex": "#2a2d35"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": null,
+  "sources": [
+    "https://en.wikipedia.org/wiki/Peregrine_falcon"
+  ]
+}

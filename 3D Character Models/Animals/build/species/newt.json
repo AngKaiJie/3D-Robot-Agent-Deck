@@ -1,0 +1,36 @@
+{
+  "id": "newt",
+  "name": "Great crested newt",
+  "scientific_name": "Triturus cristatus",
+  "generator": "sprawler",
+  "options": ["swimmer"],
+  "folder": "Amphibians",
+  "pilot": false,
+  "sex": "male",
+  "size": {
+    "length_m": 0.07,
+    "height_m": null,
+    "tail_m": 0.065,
+    "span_m": null,
+    "mass_kg": 0.008
+  },
+  "size_notes": "Males typically about 13.5 cm and females up to about 16-17 cm total length, rarely 20 cm; the tail is roughly half the total (estimated), so a male is about 7 cm snout-vent; mass about 6-10 g. Breeding males grow a crest up to 1.5 cm tall.",
+  "pose": "Lies low with its belly on the ground, legs splayed out to the sides with elbows and knees bent, head level and facing straight ahead, the finned tail lying straight behind and the jagged crest standing up along the back.",
+  "anatomy": "Four slender legs; four toes on each front foot and five on each back foot; one long tail flattened from side to side, with a smooth fin on top and below; a tall, jagged crest along the back from the head to the hips, with a clear gap at the base of the tail before the smoother tail fin begins.",
+  "features": "A tall jagged crest down the back, a gap before the smoother tail crest, a silvery stripe along each side of the tail, a dark bumpy body and a bright orange belly with black blotches.",
+  "colours": [
+    {"zone": "back, head, sides, crest, legs and tail", "colour": "very dark brown-black", "hex": "#2c2620"},
+    {"zone": "belly", "colour": "bright orange", "hex": "#f28b1f"},
+    {"zone": "round blotches on the belly", "colour": "black", "hex": "#141210"},
+    {"zone": "stripe along each side of the tail", "colour": "silvery blue-white", "hex": "#dfe8f1"},
+    {"zone": "fine speckles on the flanks and cheeks", "colour": "white", "hex": "#f4f4ef"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": null,
+  "sources": [
+    "https://en.wikipedia.org/wiki/Northern_crested_newt",
+    "https://www.wildlifetrusts.org/wildlife-explorer/amphibians/great-crested-newt"
+  ]
+}

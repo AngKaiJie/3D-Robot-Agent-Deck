@@ -1,0 +1,35 @@
+{
+  "id": "king-cobra",
+  "name": "King cobra",
+  "scientific_name": "Ophiophagus hannah",
+  "generator": "limbless",
+  "options": ["hood"],
+  "folder": "Reptiles",
+  "pilot": true,
+  "sex": "either",
+  "size": {
+    "length_m": 3.6,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 6.0
+  },
+  "size_notes": "Adults usually 3.2-4 m total length (other sources 3-3.7 m), rarely up to about 5.5 m; males are larger. In one study males reached up to 3.75 m and 10 kg and females up to 2.75 m and 5 kg, so a typical adult is about 6 kg (estimated).",
+  "pose": "Lies flat on the ground in a gentle S-curve, not coiled: the whole length of the body rests on the ground, including the neck, and the head rests low at the front of the S, no higher than the body is thick, facing straight ahead, with the hood folded flat so the neck is no wider than the head.",
+  "anatomy": "No legs. One very long, slender body that tapers to a thin tail; a hood of loose skin on the neck, folded flat at rest and spread into a long, narrow oval when the front of the body is raised; large smooth plates on top of the head, with a pair of big plates at the back of the head.",
+  "features": "A very long, slim body, a broad rounded head with big shiny head plates, a narrow hood behind the head, and pale bands that form chevrons pointing towards the head.",
+  "colours": [
+    {"zone": "body, head and back of the hood", "colour": "olive green", "hex": "#74833f"},
+    {"zone": "narrow bands across the body that form chevrons pointing to the head", "colour": "pale cream-yellow", "hex": "#efe7b0"},
+    {"zone": "thin edges along the bands and outlines of the head plates", "colour": "black", "hex": "#22231c"},
+    {"zone": "throat, front of the hood and belly", "colour": "light creamy yellow", "hex": "#f1e2a2"}
+  ],
+  "eyes": null,
+  "segmented": "body and tail",
+  "extra_views": ["a view with the front of the body raised and the hood spread"],
+  "avoid": "Only the last view rears up with the hood spread. In the front, side, top and three-quarter views the cobra lies flat with its head down on the ground, never rearing up and never with the hood open. No hypnotic or spiral eyes and no grin.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/King_cobra",
+    "https://animaldiversity.org/accounts/Ophiophagus_hannah/"
+  ]
+}

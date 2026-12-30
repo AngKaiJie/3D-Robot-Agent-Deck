@@ -1,0 +1,36 @@
+{
+  "id": "tree-frog",
+  "name": "Red-eyed tree frog",
+  "scientific_name": "Agalychnis callidryas",
+  "generator": "hopper",
+  "options": [],
+  "folder": "Amphibians",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.06,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 0.01
+  },
+  "size_notes": "Snout-vent up to about 5 cm in males and 7.5 cm in females (other source 4-7 cm overall); mass 6-15 g. Females are larger.",
+  "pose": "Sits in a low crouch with its front legs propped under the chest, the long thin back legs folded tightly against the sides of the body, head level and facing straight ahead.",
+  "anatomy": "Four slim legs: front feet with four toes and back feet with five toes, each toe ending in a round sticky pad, the feet partly webbed; no tail; smooth skin.",
+  "features": "Huge bulging red eyes, a slim bright green body, blue sides with cream-yellow bars, and long thin legs with orange feet and round toe pads.",
+  "colours": [
+    {"zone": "back, head and tops of the legs", "colour": "bright leaf green", "hex": "#40bf3b"},
+    {"zone": "sides of the body and insides of the upper legs", "colour": "royal blue", "hex": "#2f64c8"},
+    {"zone": "upright bars on the blue sides", "colour": "cream yellow", "hex": "#f5dd5b"},
+    {"zone": "feet and toes", "colour": "bright orange", "hex": "#f3872b"},
+    {"zone": "throat and belly", "colour": "cream white", "hex": "#f6f1dd"}
+  ],
+  "eyes": "big glossy red eyes with vertical black pupils",
+  "segmented": null,
+  "extra_views": [],
+  "avoid": null,
+  "sources": [
+    "https://en.wikipedia.org/wiki/Agalychnis_callidryas",
+    "https://animaldiversity.org/accounts/Agalychnis_callidryas/"
+  ]
+}

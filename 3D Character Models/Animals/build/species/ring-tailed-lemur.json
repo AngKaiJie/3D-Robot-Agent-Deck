@@ -1,0 +1,34 @@
+{
+  "id": "ring-tailed-lemur",
+  "name": "Ring-tailed lemur",
+  "scientific_name": "Lemur catta",
+  "generator": "upright",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.43,
+    "height_m": null,
+    "tail_m": 0.6,
+    "span_m": null,
+    "mass_kg": 2.2
+  },
+  "size_notes": "Head-body 39-46 cm, tail 56-63 cm (longer than the body), mass averages 2.2 kg.",
+  "pose": "Stands on all fours with its back level and its hind legs a little longer than its arms, so the hips sit slightly higher than the shoulders, head facing straight ahead. The long ringed tail is raised high behind it in a gentle question-mark curve.",
+  "anatomy": "Two arms with hands of four fingers and a thumb, two legs with feet that have a grasping big toe. One long, thick tail with 13 white and 14 black rings, always ending in a black tip. Two pointed ears, a narrow fox-like muzzle with a black nose.",
+  "features": "A white face with black triangular patches around the eyes and a dark muzzle, a grey back, a white belly, pointed ears and a very long tail ringed black and white.",
+  "colours": [
+    {"zone": "back, sides, outer limbs and tail base colour", "colour": "soft rosy grey", "hex": "#a39d99"},
+    {"zone": "face, ears, throat, chest, belly and the white tail rings", "colour": "white", "hex": "#f5f3f0"},
+    {"zone": "eye patches, muzzle, nose and the black tail rings", "colour": "black", "hex": "#1e1c1e"},
+    {"zone": "crown and back of the neck", "colour": "dark grey", "hex": "#5e5a5b"}
+  ],
+  "eyes": "big glossy amber eyes, each with a round black pupil and one small white highlight",
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Natural animal posture on all fours, no crown.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Ring-tailed_lemur"
+  ]
+}

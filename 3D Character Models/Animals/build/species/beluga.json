@@ -1,0 +1,32 @@
+{
+  "id": "beluga",
+  "name": "Beluga whale",
+  "scientific_name": "Delphinapterus leucas",
+  "generator": "marine-mammal",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 4.0,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 1150
+  },
+  "size_notes": "Adult males 3.5-5.5 m and 1,100-1,600 kg (occasionally 1,900 kg); females 3-4.1 m and 700-1,200 kg.",
+  "pose": "Swims level just below the surface with its body straight, flippers relaxed slightly out from the sides, flukes level and straight behind it and head facing straight ahead along the body.",
+  "anatomy": "Two small, rounded, oar-shaped flippers curled up at the tips, no dorsal fin but a low ridge along the back, two tail flukes, one blowhole and a short beak.",
+  "features": "A stout white body, a big, bulbous, rounded forehead (melon), a short beak, a visible neck crease (its neck can turn), no dorsal fin and small rounded flippers.",
+  "colours": [
+    {"zone": "body, head, flippers and flukes", "colour": "white", "hex": "#f6f6f2"},
+    {"zone": "ridge along the back and the edges of the flippers and flukes", "colour": "pale grey", "hex": "#c4cacd"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Mouth closed with a natural, straight mouth line.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Beluga_whale"
+  ]
+}

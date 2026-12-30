@@ -1,0 +1,36 @@
+{
+  "id": "albatross",
+  "name": "Wandering albatross",
+  "scientific_name": "Diomedea exulans",
+  "generator": "bird",
+  "options": [
+    "swimmer"
+  ],
+  "folder": "Birds",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 1.2,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": 3.1,
+    "mass_kg": 9.0
+  },
+  "size_notes": "Total length 107-135 cm, wingspan about 3.1 m on average (up to about 3.5 m), mass mostly 6.35-11.9 kg; females a little smaller than males.",
+  "pose": "Stands on the ground on both feet with its body level, very long wings folded along its back with their tips past the tail, head facing straight ahead.",
+  "anatomy": "Two short legs with webbed feet, three forward toes and no hind toe; two very long, narrow folded wings; one short tail; a large hooked bill with a tube nostril on each side.",
+  "features": "A huge white seabird with a heavy pink hooked bill, tube nostrils on the bill, folded wings that are black above with white at their base, and pink webbed feet.",
+  "colours": [
+    {"zone": "head, body, tail and the base of the wings", "colour": "white", "hex": "#f8f7f2"},
+    {"zone": "upper side of the folded wings", "colour": "black", "hex": "#26272c"},
+    {"zone": "bill", "colour": "pink", "hex": "#f2a7a0"},
+    {"zone": "legs and feet", "colour": "pale pink", "hex": "#f2c4c0"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": null,
+  "sources": [
+    "https://en.wikipedia.org/wiki/Wandering_albatross"
+  ]
+}

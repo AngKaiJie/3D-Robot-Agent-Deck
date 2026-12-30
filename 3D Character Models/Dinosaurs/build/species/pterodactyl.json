@@ -1,0 +1,35 @@
+{
+  "id": "pterodactyl",
+  "name": "Pteranodon",
+  "scientific_name": "Pteranodon longiceps",
+  "generator": "bird",
+  "options": ["membrane-wings"],
+  "folder": "Cretaceous",
+  "pilot": false,
+  "sex": "male",
+  "size": {
+    "length_m": 2.2,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": 6.0,
+    "mass_kg": 35.0
+  },
+  "size_notes": "Adult males: wingspan 5.6-7.6 m (P. longiceps over 6 m); females about 3.8 m. A large male specimen is estimated at 2.6 m long and 50 kg, so a typical male is taken as about 2.2 m from beak tip to tail and about 35 kg (estimates; pterosaur mass estimates vary widely). Tail up to 25 cm.",
+  "pose": "Rests on all fours on the ground: wings folded so each long wing finger tucks up and back along the arm, the arms acting as front legs resting on the three small clawed fingers, hind legs straight under the hips, body sloping up to the shoulders, neck raised, head level facing straight ahead, crest pointing straight back.",
+  "anatomy": "Two arms that are also the wings, each with one hugely long wing finger and three small clawed fingers; each wing is a skin membrane stretched from the wing finger to the hind leg. Two hind legs with four clawed toes each. A long pointed toothless beak, one long crest sweeping straight back from the skull, a very short tail.",
+  "features": "A long pointed toothless beak balanced by a long backswept crest, a big head on a long neck, a small body, folded wings forming long front limbs and short hind legs. The colouring is a reconstruction.",
+  "colours": [
+    {"zone": "body, neck and head", "colour": "white", "hex": "#f2efe8"},
+    {"zone": "wing membranes and arms", "colour": "dark grey-brown", "hex": "#5a4a44"},
+    {"zone": "crest", "colour": "rust red", "hex": "#c8452c"},
+    {"zone": "beak", "colour": "pale yellow", "hex": "#e8d49a"},
+    {"zone": "feet and claws", "colour": "dark grey", "hex": "#3a3534"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "A pterosaur, not a bird or a bat: no bird feathers, no teeth, each wing held by one long finger; on the ground it walks on all fours with the wings folded, never standing upright; a very short tail, not a long tail with a vane; the crest points back, not up.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Pteranodon"
+  ]
+}

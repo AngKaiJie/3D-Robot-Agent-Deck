@@ -1,0 +1,35 @@
+{
+  "id": "seahorse",
+  "name": "Lined seahorse",
+  "scientific_name": "Hippocampus erectus",
+  "generator": "fish",
+  "options": [],
+  "folder": "Fish",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.15,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": null
+  },
+  "size_notes": "Adults 12-17 cm, typically about 15 cm, measured from the top of the head to the uncurled tail tip; maximum 19 cm. Males are slightly larger, with longer tails and a brood pouch.",
+  "pose": "Hangs upright in the water, which is how it naturally swims: body vertical with a slight forward curve, head bent forward at a right angle so the snout points straight ahead, small fins relaxed and tail curled forward under the body into a loose spiral.",
+  "anatomy": "One dorsal fin on the back, two small pectoral fins just behind the head, one tiny anal fin under the belly, no pelvic fins and no tail fin. A long tube-shaped snout, a crown-like coronet on top of the head and a long gripping tail made of bony rings.",
+  "features": "A horse-like head bent forward on an arched neck, a tube-shaped snout, a small star-shaped coronet, a rounded belly, a body of bony rings shown as smooth shallow grooves, and a long tail curled into a spiral.",
+  "colours": [
+    {"zone": "body, head and tail", "colour": "golden orange", "hex": "#f2a03a"},
+    {"zone": "belly and front of the body", "colour": "pale yellow", "hex": "#f8d98a"},
+    {"zone": "thin lines outlining the neck", "colour": "white", "hex": "#f9f7f0"},
+    {"zone": "tiny dots along the tail", "colour": "white", "hex": "#fbfaf5"},
+    {"zone": "dorsal and pectoral fins", "colour": "translucent pale orange", "hex": "#f8c890"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "The tail curls forward in a spiral; it does not stand on its tail. No arms, no extra fins.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Lined_seahorse"
+  ]
+}

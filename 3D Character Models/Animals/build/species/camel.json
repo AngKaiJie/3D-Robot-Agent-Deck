@@ -1,0 +1,36 @@
+{
+  "id": "camel",
+  "name": "Dromedary",
+  "scientific_name": "Camelus dromedarius",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 2.8,
+    "height_m": 1.9,
+    "tail_m": 0.5,
+    "span_m": null,
+    "mass_kg": 500.0
+  },
+  "size_notes": "Head-body 2.2-3.4 m, tail 45-55 cm, height at the shoulder 1.7-1.9 m in females and 1.8-2.4 m in males (usually 1.8-2.0 m); males 400-690 kg, females 300-540 kg; the hump is at least 20 cm high.",
+  "pose": "Stands on all four long legs with the legs straight under its body, the long neck curving forward and up, head held level and facing straight ahead, tail hanging down.",
+  "anatomy": "Four long legs, each ending in two toes with small nails on a broad flat padded foot (no hooves). One hump in the middle of the back. Two small rounded ears, a split upper lip, thick hard pads on the chest and knees, one thin tail ending in a tuft.",
+  "features": "A single tall hump, a long curved neck, a long face with slit-like nostrils, knobbly knees, long slim legs and broad flat feet.",
+  "colours": [
+    {"zone": "body, neck, head and legs", "colour": "sandy beige", "hex": "#d9ab6e"},
+    {"zone": "top of the hump, shoulders and throat fringe", "colour": "tan", "hex": "#b8854c"},
+    {"zone": "belly, muzzle and inside the legs", "colour": "pale cream", "hex": "#efd9b0"},
+    {"zone": "foot pads, toenails, and knee and chest pads", "colour": "dark grey-brown", "hex": "#5a4c42"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "One hump only, not two; no saddle, blanket or harness; natural adult proportions, mouth closed.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Dromedary",
+    "https://animaldiversity.org/accounts/Camelus_dromedarius/",
+    "https://ultimateungulate.com/Artiodactyla/Camelus_dromedarius.html"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "capybara",
+  "name": "Capybara",
+  "scientific_name": "Hydrochoerus hydrochaeris",
+  "generator": "quadruped",
+  "options": ["swimmer"],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 1.2,
+    "height_m": 0.56,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 50.0
+  },
+  "size_notes": "Head-body 106-134 cm, shoulder height 50-62 cm, mass 35-66 kg. The tail is vestigial, a tiny stub that does not show.",
+  "pose": "Stands on all four legs with its barrel-shaped body level and its legs straight under it, large blunt head level and facing straight ahead.",
+  "anatomy": "Four legs: four toes on each front foot and three on each hind foot, slightly webbed. No visible tail. Two small rounded ears, a large, deep, blunt muzzle, eyes and ears set high on the head.",
+  "features": "A big barrel-shaped body with no visible tail, a large, deep, square-ended head, small ears high on the head and fairly short legs.",
+  "colours": [
+    {"zone": "back, sides, head and ears", "colour": "reddish brown", "hex": "#9d6439"},
+    {"zone": "belly, throat and inner legs", "colour": "yellowish brown", "hex": "#cb9d64"},
+    {"zone": "nose, muzzle tip and toenails", "colour": "dark brown", "hex": "#3e2b20"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": null,
+  "sources": [
+    "https://en.wikipedia.org/wiki/Capybara"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "t-rex",
+  "name": "Tyrannosaurus",
+  "scientific_name": "Tyrannosaurus rex",
+  "generator": "bird",
+  "options": ["theropod"],
+  "folder": "Cretaceous",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 12.0,
+    "height_m": 3.8,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 8800.0
+  },
+  "size_notes": "Adults about 12-12.4 m long (perhaps up to 13 m), 3.7-4 m tall at the hips; about 8.4-9.2 tonnes for the largest well-known specimen ('Sue'), with estimates for other adults ranging more widely.",
+  "pose": "Stands on its two legs with the body level and horizontal, the tail held straight out behind as a counterbalance, clear of the ground, the big head held forward on an S-curved neck facing straight ahead, small arms tucked in.",
+  "anatomy": "Two massive legs, each foot with three large forward-pointing toes and a small dewclaw held off the ground. Two tiny arms, each with two clawed fingers, palms facing inwards. A huge deep skull with lips covering the teeth, one long heavy tail. No wings.",
+  "features": "A huge deep head, wide at the back with forward-facing eyes, a thick neck, a deep body, massive legs, tiny two-fingered arms and a long tapering tail. The colouring is a reconstruction.",
+  "colours": [
+    {"zone": "body, head, legs and tail", "colour": "olive brown", "hex": "#7a6440"},
+    {"zone": "throat, belly and under the tail", "colour": "sand", "hex": "#d9c49a"},
+    {"zone": "broad bands across the back and tail", "colour": "dark brown", "hex": "#4a3a28"},
+    {"zone": "claws", "colour": "dark grey", "hex": "#3a3532"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Current science: body horizontal and tail held straight out, not upright like a kangaroo and not dragging; mouth closed with lips covering the teeth; palms facing inwards, no pronated wrists; mostly scaly skin, shown smooth, with no feather coat; no horns or ridges above the eyes.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Tyrannosaurus"
+  ]
+}

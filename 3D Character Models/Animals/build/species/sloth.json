@@ -1,0 +1,35 @@
+{
+  "id": "sloth",
+  "name": "Brown-throated three-toed sloth",
+  "scientific_name": "Bradypus variegatus",
+  "generator": "upright",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.61,
+    "height_m": null,
+    "tail_m": 0.06,
+    "span_m": null,
+    "mass_kg": 4.3
+  },
+  "size_notes": "Head-body 42-80 cm, tail 2.5-9 cm, mass 2.25-6.3 kg; no real size difference between the sexes. Front claws 7-8 cm, hind claws 5-5.5 cm.",
+  "pose": "Lies low in the crawling stance it uses when it comes down from the trees: belly close to the ground, long arms reaching forward and out to the sides with the three hooked claws of each hand resting on the ground, shorter hind legs bent out to the sides, head raised a little and facing straight ahead. This ground pose reads without a branch and keeps every limb in view.",
+  "anatomy": "Two long arms and two shorter legs, each hand and foot with three long curved claws (three on every limb). One tiny stub tail. No visible ears (they are hidden in the hair), a round flat face with a short snout.",
+  "features": "A round pale face with a dark stripe running back from each eye like a mask, a dark brown throat, very long arms ending in three long hooked claws, a rounded grey-brown body and a tiny tail.",
+  "colours": [
+    {"zone": "body, limbs and back of the head", "colour": "grey-brown", "hex": "#9e8f7a"},
+    {"zone": "face", "colour": "pale cream", "hex": "#ebe1ce"},
+    {"zone": "throat, sides of the face and forehead", "colour": "warm brown", "hex": "#6e4c33"},
+    {"zone": "stripe behind each eye", "colour": "dark brown", "hex": "#3a2a20"},
+    {"zone": "claws and nose", "colour": "near-black", "hex": "#2a2422"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Natural three-toed sloth face and posture, three claws on every limb (not two), no buck teeth, no human posture.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Brown-throated_sloth"
+  ]
+}

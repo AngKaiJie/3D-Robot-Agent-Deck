@@ -1,0 +1,35 @@
+{
+  "id": "cheetah",
+  "name": "Cheetah",
+  "scientific_name": "Acinonyx jubatus",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 1.3,
+    "height_m": 0.8,
+    "tail_m": 0.7,
+    "span_m": null,
+    "mass_kg": 43.0
+  },
+  "size_notes": "Head-body 110-150 cm, tail 60-80 cm, shoulder height 67-94 cm, mass 21-65 kg; males slightly larger than females.",
+  "pose": "Stands on its four long, slender legs placed straight under its body, head level and facing straight ahead, long tail hanging down behind it in a low curve with the tip turned up.",
+  "anatomy": "Four long thin legs with four toes showing on each foot, one long tail, two small, short rounded ears, a small rounded head with a short muzzle and a black nose.",
+  "features": "A slim, deep-chested, narrow-waisted cat on very long legs, with a small rounded head, black tear lines from the eyes to the mouth, solid black spots and a long tail with black rings and a white tip.",
+  "colours": [
+    {"zone": "body, head, legs and tail", "colour": "tawny gold", "hex": "#dcb067"},
+    {"zone": "chin, throat, belly, inner legs and tail tip", "colour": "white", "hex": "#f6f0e3"},
+    {"zone": "solid round spots over the body, legs and the front two-thirds of the tail", "colour": "black", "hex": "#1e1a1a"},
+    {"zone": "tear lines from the inner corner of each eye down to the mouth, four to six rings near the end of the tail, backs of the ears and nose", "colour": "black", "hex": "#1e1a1a"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Spots are solid single dots, never rosettes; natural adult proportions, mouth closed and no human posture.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Cheetah",
+    "https://animaldiversity.org/accounts/Acinonyx_jubatus/"
+  ]
+}

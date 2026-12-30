@@ -1,0 +1,37 @@
+{
+  "id": "toucan",
+  "name": "Toco toucan",
+  "scientific_name": "Ramphastos toco",
+  "generator": "bird",
+  "options": [],
+  "folder": "Birds",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.58,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 0.68
+  },
+  "size_notes": "Total length 55-61 cm, about a third of it bill (bill 14-23 cm, longer in males), mass 500-860 g. No wingspan found; the wing chord is 22-26 cm.",
+  "pose": "Stands on the ground on both feet with its body tilted up at about 45 degrees, wings folded, tail angled down behind it, head facing straight ahead with the huge bill held level.",
+  "anatomy": "Two short legs, each foot with four toes: two forward and two back; two short rounded folded wings; one square tail; a huge, light, slightly curved bill about a third of its total length.",
+  "features": "A black toucan with a white throat and bib, an enormous orange bill with a black base and a big black oval on the tip, bare orange skin around a blue ring circling the eye, white feathers above the tail and red feathers under it.",
+  "colours": [
+    {"zone": "body, wings, tail, crown, bill base and the spot on the bill tip", "colour": "glossy black", "hex": "#18181c"},
+    {"zone": "throat, bib and patch above the tail", "colour": "white", "hex": "#f6f4ee"},
+    {"zone": "bill and bare skin around the eye", "colour": "orange", "hex": "#f68b1f"},
+    {"zone": "ring around the eye, legs and feet", "colour": "blue", "hex": "#3f7fd0"},
+    {"zone": "feathers under the tail", "colour": "red", "hex": "#e02a2a"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Real toco toucan colours: a plain orange bill with a black tip spot, not a rainbow-striped bill.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Toco_toucan",
+    "https://ielc.libguides.com/sdzg/factsheets/toco-toucan",
+    "https://animaldiversity.org/accounts/Ramphastos_toco/"
+  ]
+}

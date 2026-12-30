@@ -1,0 +1,35 @@
+{
+  "id": "hummingbird",
+  "name": "Ruby-throated hummingbird",
+  "scientific_name": "Archilochus colubris",
+  "generator": "bird",
+  "options": [],
+  "folder": "Birds",
+  "pilot": false,
+  "sex": "male",
+  "size": {
+    "length_m": 0.08,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": 0.095,
+    "mass_kg": 0.0034
+  },
+  "size_notes": "Total length 7-9 cm, wingspan 8-11 cm, mass 2-6 g (males average 3.4 g); bill up to 2 cm. Male shown.",
+  "pose": "Stands on the ground on both tiny feet with its body tilted up at about 30 degrees, wings folded along its back with their tips past the tail, head facing straight ahead with the long bill held level.",
+  "anatomy": "Two very short legs with tiny feet, three toes forward and one back; two long narrow folded wings; one short forked tail; a long, straight, needle-thin bill.",
+  "features": "An adult male: a tiny bird with a long needle-thin black bill, a metallic green back and crown, a ruby-red throat patch with a thin black upper edge, a grey-white breast, green flanks, near-black wings and a small forked dark tail.",
+  "colours": [
+    {"zone": "back, crown and flanks", "colour": "metallic green", "hex": "#2fa35a"},
+    {"zone": "throat patch", "colour": "ruby red", "hex": "#e01f45"},
+    {"zone": "breast and belly", "colour": "grey-white", "hex": "#ece9e4"},
+    {"zone": "wings and forked tail", "colour": "charcoal", "hex": "#2a2a33"},
+    {"zone": "bill, legs and feet", "colour": "black", "hex": "#151515"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": null,
+  "sources": [
+    "https://en.wikipedia.org/wiki/Ruby-throated_hummingbird"
+  ]
+}

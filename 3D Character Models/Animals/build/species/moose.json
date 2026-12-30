@@ -1,0 +1,34 @@
+{
+  "id": "moose",
+  "name": "Moose",
+  "scientific_name": "Alces alces",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "male",
+  "size": {
+    "length_m": 2.75,
+    "height_m": 1.75,
+    "tail_m": 0.07,
+    "span_m": null,
+    "mass_kg": 540.0
+  },
+  "size_notes": "Head-body 2.4-3.1 m, tail 6-8 cm, height at the shoulder 1.4-2.1 m; bulls 380-700 kg; the antlers of a mature bull are usually 1.2-1.5 m across.",
+  "pose": "Stands on all four long legs with the legs straight under its body, head held level at shoulder height facing straight ahead, antlers spread out to the sides, tail down.",
+  "anatomy": "Four long legs, each ending in a cloven hoof of two toes. Two broad flat palmate antlers spreading sideways, each a wide palm with a row of about eight short points along its outer edge. A hanging flap of skin and hair under the throat (the bell), two large ears, one very short tail.",
+  "features": "Huge flat antlers, a long drooping overhanging muzzle, a hanging bell under the throat, a high humped shoulder, a short neck and very long pale legs.",
+  "colours": [
+    {"zone": "body, head and neck", "colour": "dark brown", "hex": "#5a3e2c"},
+    {"zone": "lower legs", "colour": "pale grey-brown", "hex": "#b0a090"},
+    {"zone": "antlers", "colour": "pale tan", "hex": "#d9c7a2"},
+    {"zone": "muzzle tip and hooves", "colour": "near-black brown", "hex": "#2c221d"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Flat palmate antlers with short points along the edge, not thin branching sticks; mouth closed, no smile, no buck teeth; natural adult moose proportions.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Moose"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "grasshopper",
+  "name": "Common green grasshopper",
+  "scientific_name": "Omocestus viridulus",
+  "generator": "arthropod",
+  "options": ["winged"],
+  "folder": "Insects and Arachnids",
+  "pilot": false,
+  "sex": "female",
+  "size": {
+    "length_m": 0.018,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": null
+  },
+  "size_notes": "A female, which is always green on top (males can be olive-brown). Body length 14-23 mm, typically 17-20 mm; females are larger than males. No published wingspan or mass.",
+  "pose": "Rests low and level on all six legs, the long hind legs folded with the knees raised high beside the abdomen, front and middle legs planted, head facing straight ahead, antennae angled forward.",
+  "anatomy": "Six legs: four short walking legs and two long, folded jumping hind legs with thick thighs. Two short, thread-like antennae, four wings: two narrow, leathery forewings covering two folded hindwings. Two large compound eyes on a tall, blunt head.",
+  "features": "A long, slim body with a tall, blunt face, a saddle-shaped plate over the thorax, narrow wings folded along the back and big, muscular hind thighs folded into a tall zigzag.",
+  "colours": [
+    {"zone": "top of the head, thorax and wings", "colour": "bright grass green", "hex": "#6fbf3a"},
+    {"zone": "sides of the body and outer faces of the hind thighs", "colour": "light olive brown", "hex": "#a88a52"},
+    {"zone": "underside, lower face and legs", "colour": "pale yellow-green", "hex": "#cfe08a"},
+    {"zone": "hindwings (seen in the wings-spread view)", "colour": "clear smoky grey", "hex": "#dfe3e0"}
+  ],
+  "eyes": null,
+  "segmented": "six legs and two antennae",
+  "extra_views": [],
+  "avoid": "Natural grasshopper posture, low on its six legs, never standing upright. No smile, no humanlike face, no hands.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Omocestus_viridulus",
+    "https://orthoptera.org.uk/node/3393",
+    "https://buglife.org.uk/bugs/bug-directory/common-green-grasshopper"
+  ]
+}

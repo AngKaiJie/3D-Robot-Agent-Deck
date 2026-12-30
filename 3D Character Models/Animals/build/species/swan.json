@@ -1,0 +1,36 @@
+{
+  "id": "swan",
+  "name": "Mute swan",
+  "scientific_name": "Cygnus olor",
+  "generator": "bird",
+  "options": [
+    "swimmer"
+  ],
+  "folder": "Birds",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 1.5,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": 2.2,
+    "mass_kg": 10.0
+  },
+  "size_notes": "Total length typically 140-160 cm, wingspan 200-240 cm; males 9.2-14.3 kg (average about 11 kg), females 7.6-10.6 kg (average about 9 kg).",
+  "pose": "Stands on the ground on both feet with its heavy body level, wings folded, long neck in a gentle S-curve with the head facing straight ahead and the bill tilted slightly down.",
+  "anatomy": "Two short legs with large webbed feet, three forward toes joined by webs and a small hind toe; two folded wings; one short pointed tail; a very long neck; an orange bill with a black knob at its base.",
+  "features": "A large all-white swan with a very long curved neck, an orange bill, a black knob above the bill, black skin between the bill and the eye, and black webbed feet.",
+  "colours": [
+    {"zone": "body, wings, neck and head", "colour": "white", "hex": "#f9f8f4"},
+    {"zone": "bill", "colour": "orange", "hex": "#f27a1e"},
+    {"zone": "knob, bill base, bill tip and face skin", "colour": "black", "hex": "#1a1a1c"},
+    {"zone": "legs and feet", "colour": "dark grey", "hex": "#2e2f33"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": null,
+  "sources": [
+    "https://en.wikipedia.org/wiki/Mute_swan"
+  ]
+}

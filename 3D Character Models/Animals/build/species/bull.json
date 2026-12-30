@@ -1,0 +1,36 @@
+{
+  "id": "bull",
+  "name": "Hereford bull",
+  "scientific_name": "Bos taurus (Hereford)",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "male",
+  "size": {
+    "length_m": 2.5,
+    "height_m": 1.5,
+    "tail_m": 0.9,
+    "span_m": null,
+    "mass_kg": 1050.0
+  },
+  "size_notes": "Mature bull: height at the withers about 140-152 cm, mass about 1,000-1,075 kg (cows about 545-680 kg); body length about 236-255 cm; tail with its switch about 0.9 m (estimate).",
+  "pose": "Stands square on all four legs with the legs straight under its body, head level and facing straight ahead, tail hanging straight down behind.",
+  "anatomy": "Four legs, each ending in a cloven hoof of two toes. Two short horns that grow out sideways from the top of the head and curve forward and down, two ears below the horns, one long tail ending in a tuft (the switch), a loose fold of skin (dewlap) under the throat.",
+  "features": "A massive deep body on short sturdy legs, a thick muscular neck with a raised crest, a broad white face with curly hair on the forehead, short forward-curving horns and a deep red coat.",
+  "colours": [
+    {"zone": "body, neck, upper legs and ears", "colour": "deep red", "hex": "#a8442a"},
+    {"zone": "face, crest of the neck, throat, dewlap, chest, belly, lower legs and tail switch", "colour": "white", "hex": "#f5f1e8"},
+    {"zone": "horns", "colour": "cream", "hex": "#eadcb8"},
+    {"zone": "muzzle", "colour": "pink", "hex": "#e9a898"},
+    {"zone": "hooves", "colour": "dark brown-grey", "hex": "#4a3f38"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Not black and white; no nose ring, bell or collar; horns short and curving forward, not long and widely spreading.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Hereford_cattle",
+    "https://www.dimensions.com/element/hereford-cattle"
+  ]
+}

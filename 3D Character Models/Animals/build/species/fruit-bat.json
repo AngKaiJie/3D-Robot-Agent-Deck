@@ -1,0 +1,37 @@
+{
+  "id": "fruit-bat",
+  "name": "Indian flying fox",
+  "scientific_name": "Pteropus medius",
+  "generator": "bird",
+  "options": [
+    "membrane-wings"
+  ],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.23,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": 1.35,
+    "mass_kg": 1.1
+  },
+  "size_notes": "Head-body about 20-30 cm (23 cm on average), forearm 152-183 mm, wingspan 1.2-1.5 m, mass 0.6-1.6 kg; males larger than females. No tail.",
+  "pose": "Crouches on all fours on the ground, resting on its folded wrists and thumbs in front and its hind feet behind, body low and level, wings folded tightly along the forearms and against its sides, head raised and facing straight ahead.",
+  "anatomy": "Two wings, each a long forearm with a clawed thumb and four long fingers inside a black membrane (the second finger also has a small claw); two short hind legs, each foot with five clawed toes; no tail; two simple pointed ears; a long fox-like muzzle.",
+  "features": "A big fruit bat with a fox-like face, a long muzzle, large eyes, simple pointed ears, a golden-tan mantle over the neck and shoulders, a dark brown body, and black leathery wings folded along its arms.",
+  "colours": [
+    {"zone": "body and belly", "colour": "dark brown", "hex": "#4a3426"},
+    {"zone": "mantle over the neck and shoulders", "colour": "golden tan", "hex": "#d7a24a"},
+    {"zone": "head and face", "colour": "brown", "hex": "#6b4a32"},
+    {"zone": "wing membranes, ears, nose and claws", "colour": "black", "hex": "#222026"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "A gentle fruit-bat face with no teeth showing; not a spooky bat.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Indian_flying_fox",
+    "https://animaldiversity.org/accounts/Pteropus_giganteus/"
+  ]
+}

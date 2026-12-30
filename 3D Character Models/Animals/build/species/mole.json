@@ -1,0 +1,34 @@
+{
+  "id": "mole",
+  "name": "European mole",
+  "scientific_name": "Talpa europaea",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.135,
+    "height_m": null,
+    "tail_m": 0.03,
+    "span_m": null,
+    "mass_kg": 0.1
+  },
+  "size_notes": "Head-body 11-16 cm, tail 2.5-4 cm, mass 70-130 g; males slightly larger than females.",
+  "pose": "Lies low on all four short legs with its cylinder-shaped body close to the ground, pointed snout level and facing straight ahead. The huge spade-like front paws are turned outwards with the palms facing sideways and back, and the short tail is held up a little behind it.",
+  "anatomy": "Four very short legs: broad, spade-shaped front paws turned outwards, each with five big claws, and small narrow hind feet with five toes. One short stubby tail, no external ears, a long pointed snout.",
+  "features": "A smooth, cylinder-shaped black body with almost no neck, enormous pink spade-shaped front paws turned outwards, a long pointed pink snout and no visible ears.",
+  "colours": [
+    {"zone": "body, head and tail", "colour": "soft black", "hex": "#26242c"},
+    {"zone": "snout, front paws and hind feet", "colour": "pink", "hex": "#eaa6a2"},
+    {"zone": "claws", "colour": "ivory", "hex": "#f0e5d0"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Natural animal posture lying low, no glasses, no human posture.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/European_mole",
+    "https://animaldiversity.org/accounts/Talpa_europaea/"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "emu",
+  "name": "Emu",
+  "scientific_name": "Dromaius novaehollandiae",
+  "generator": "bird",
+  "options": [
+    "flightless"
+  ],
+  "folder": "Birds",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 1.5,
+    "height_m": 1.7,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 34.0
+  },
+  "size_notes": "Standing height 1.5-1.9 m, length from bill to tail 139-164 cm, mass 18-60 kg (males average 31.5 kg, females 37 kg); the tiny wings are about 20 cm long.",
+  "pose": "Stands on both long legs with its body level and the shaggy plumage hanging down over its sides, neck held upright, head facing straight ahead.",
+  "anatomy": "Two long, thick, bare legs, each foot with three forward toes and no hind toe; two tiny wings hidden in the plumage; no visible tail, as the body plumage droops over the rear; a long neck; a short, soft, flat bill.",
+  "features": "A tall, shaggy grey-brown bird with a rounded body like a mop of drooping feathers, a long neck with bare blue skin showing on the face and throat, a dark head, and long grey legs with three-toed feet.",
+  "colours": [
+    {"zone": "body plumage", "colour": "grey-brown", "hex": "#8a7560"},
+    {"zone": "head and upper neck", "colour": "dark grey-brown", "hex": "#4a4038"},
+    {"zone": "bare skin on the face and throat", "colour": "pale blue", "hex": "#6fa3d6"},
+    {"zone": "legs and feet", "colour": "grey", "hex": "#8a8a8e"},
+    {"zone": "bill", "colour": "dark grey", "hex": "#3a3836"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": null,
+  "sources": [
+    "https://en.wikipedia.org/wiki/Emu"
+  ]
+}

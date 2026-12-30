@@ -1,0 +1,38 @@
+{
+  "id": "turkey",
+  "name": "Wild turkey",
+  "scientific_name": "Meleagris gallopavo",
+  "generator": "bird",
+  "options": [],
+  "folder": "Birds",
+  "pilot": false,
+  "sex": "male",
+  "size": {
+    "length_m": 1.12,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": 1.35,
+    "mass_kg": 7.6
+  },
+  "size_notes": "Males 100-125 cm long and 5-11 kg (average 7.6 kg); females 76-95 cm and 2.5-5.4 kg; wingspan 1.25-1.44 m. Eastern males can stand up to about 1.2 m tall. Male of the Eastern subspecies shown.",
+  "pose": "Stands on the ground on both feet with its body level, tail closed and held straight out behind and slightly down, wings folded, neck upright, head facing straight ahead.",
+  "anatomy": "Two long legs, each with a spur on the back and four toes: three forward and one back; two folded wings; one broad tail that fans out in display; a bare head with a fleshy snood hanging over the bill and a wattle under the chin; a tuft of hair-like beard feathers hanging from the breast.",
+  "features": "An adult male: a big dark bronze body, white-barred wing feathers, a bare red and blue head, a red wattle and a snood draped over the short bill, a black beard hanging from the breast, and a broad tail tipped with chestnut.",
+  "colours": [
+    {"zone": "body, neck feathers, closed tail and beard", "colour": "dark bronze", "hex": "#5a4330"},
+    {"zone": "bars on the wing feathers", "colour": "white", "hex": "#f2efe7"},
+    {"zone": "band at the tail tip", "colour": "chestnut", "hex": "#a65c2b"},
+    {"zone": "wattle, snood and bare neck", "colour": "red", "hex": "#d9262e"},
+    {"zone": "face and top of the head", "colour": "pale blue", "hex": "#6aa6e0"},
+    {"zone": "bill, legs and feet", "colour": "pinkish grey", "hex": "#c99a8e"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [
+    "a view with the tail fanned in display"
+  ],
+  "avoid": "Only the display view fans the tail. In every other view, the wings-spread view included, the tail is closed and held out behind, never raised or fanned. Natural proportions: a real bare head with a snood and wattle, not a round body with a rainbow-coloured tail.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Wild_turkey"
+  ]
+}

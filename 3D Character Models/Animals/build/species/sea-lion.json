@@ -1,0 +1,36 @@
+{
+  "id": "sea-lion",
+  "name": "California sea lion",
+  "scientific_name": "Zalophus californianus",
+  "generator": "marine-mammal",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "female",
+  "size": {
+    "length_m": 1.8,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 90
+  },
+  "size_notes": "Adult females average 1.8 m and 91 kg (up to 2 m and 110 kg); adult males average 2.2-2.7 m and 275-350 kg. A female is shown: tan, slender and with no crest on the forehead.",
+  "pose": "Hauled out on land, propped up on its straight front flippers with its chest raised, neck upright, head level and facing straight ahead, hind flippers turned forward under its body.",
+  "anatomy": "Two long front flippers, two hind flippers that turn forward under the body for walking, small external ear flaps, long whiskers on each side of the snout and a tiny tail.",
+  "features": "A slim, sleek body, a dog-like head with a long narrow snout, small rolled ear flaps, long bare flippers, and an upright stance on its front flippers.",
+  "colours": [
+    {"zone": "body, head and neck", "colour": "golden tan", "hex": "#c79a5b"},
+    {"zone": "front and hind flippers", "colour": "black-brown", "hex": "#2c2421"},
+    {"zone": "nose", "colour": "black", "hex": "#1c1a1a"},
+    {"zone": "whiskers", "colour": "cream", "hex": "#efe7d2"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Front flippers flat on the ground, not clapping or waving; no crest on the forehead.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/California_sea_lion",
+    "https://www.fisheries.noaa.gov/species/california-sea-lion",
+    "https://animaldiversity.org/accounts/Zalophus_californianus/"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "moth",
+  "name": "Luna moth",
+  "scientific_name": "Actias luna",
+  "generator": "arthropod",
+  "options": ["winged"],
+  "folder": "Insects and Arachnids",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.03,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": 0.1,
+    "mass_kg": null
+  },
+  "size_notes": "Wingspan usually 8-11.5 cm (80-115 mm), typically about 10-11 cm, rarely up to 17.8 cm. Body about 2.4-3.3 cm long. No published mass.",
+  "pose": "Rests with its body level and low on six short legs, wings held open and flat out to the sides (its resting position), the long hindwing tails trailing straight back, head facing straight ahead.",
+  "anatomy": "Six legs, two broad, feathery antennae, four wings (two forewings and two hindwings), each hindwing ending in one long, curving tail, one eyespot on each of the four wings. A short, plump, furry body.",
+  "features": "Very large, pale lime-green wings, a dark maroon leading edge along each forewing joined by a maroon band across the front of the thorax, an oval eyespot on each forewing and a round eyespot on each hindwing, and two long, slender, slightly twisted tails trailing from the hindwings. A plump white body and big feathery antennae.",
+  "colours": [
+    {"zone": "wings and hindwing tails", "colour": "pale lime green", "hex": "#b5e27f"},
+    {"zone": "body", "colour": "white", "hex": "#f7f5ee"},
+    {"zone": "leading edge of the forewings, band across the front of the thorax, rings around the eyespots, and legs", "colour": "maroon", "hex": "#7e2a3a"},
+    {"zone": "centres of the eyespots", "colour": "pale yellow", "hex": "#f3d27a"},
+    {"zone": "antennae", "colour": "golden tan", "hex": "#c9a050"}
+  ],
+  "eyes": null,
+  "segmented": "six legs and two antennae",
+  "extra_views": [],
+  "avoid": "Natural moth posture with the body level and the wings open, never standing upright. No smile, no humanlike face, no hands.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Luna_moth",
+    "https://animaldiversity.org/accounts/Actias_luna/",
+    "https://dimensions.com/element/luna-moth-actias-luna"
+  ]
+}

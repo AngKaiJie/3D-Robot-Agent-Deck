@@ -1,0 +1,33 @@
+{
+  "id": "arctic-fox",
+  "name": "Arctic fox",
+  "scientific_name": "Vulpes lagopus",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.54,
+    "height_m": 0.28,
+    "tail_m": 0.31,
+    "span_m": null,
+    "mass_kg": 3.2
+  },
+  "size_notes": "Head-body 41-68 cm (males average 55 cm, females 52 cm), tail about 30-35 cm, shoulder height 25-30 cm, mass 1.4-9.4 kg (males average 3.5 kg, females 2.9 kg).",
+  "pose": "Stands on all four feet with its short legs straight under its body, head level and facing straight ahead, thick bushy tail held out behind it and drooping slightly.",
+  "anatomy": "Four short legs with furry feet and four toes showing on each foot, one thick bushy tail, two small rounded ears, a short muzzle with a small black nose.",
+  "features": "A small, compact, round-bodied fox with a short muzzle, short legs, small rounded ears set close in its thick coat, furry feet and a very full bushy tail, all in pure white.",
+  "colours": [
+    {"zone": "whole body, head, ears, legs and tail (white winter coat)", "colour": "snow white", "hex": "#f3f4f6"},
+    {"zone": "nose", "colour": "black", "hex": "#1e1a1a"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "The white winter coat only, no grey, brown or blue-grey summer coat; small rounded ears, not the large pointed ears of a red fox.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Arctic_fox",
+    "https://www.ifaw.org/animals/arctic-foxes"
+  ]
+}

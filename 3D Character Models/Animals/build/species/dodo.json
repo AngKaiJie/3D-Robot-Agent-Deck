@@ -1,0 +1,36 @@
+{
+  "id": "dodo",
+  "name": "Dodo",
+  "scientific_name": "Raphus cucullatus",
+  "generator": "bird",
+  "options": ["flightless"],
+  "folder": "Birds",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.75,
+    "height_m": 0.69,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 14.0
+  },
+  "size_notes": "Standing height about 62.6-75 cm from subfossil remains; wild weight estimated at 10.6-17.5 kg; total length from bill tip to tail about 0.75 m (estimate).",
+  "pose": "Stands on its two stout legs with the body at a natural slant like a pigeon's, neck curved, head level and facing straight ahead, small wings folded at its sides, tail tuft raised.",
+  "anatomy": "Two stout legs, each foot with four toes (three forward, one back) and black claws. Two small wings, a large hooked bill, a bare face, a tuft of curly tail feathers high on the rump.",
+  "features": "A large heavy bill with a hooked tip, a bare grey face, a rounded body with small wings, stout yellow legs and a curly tail tuft. The colouring is a reconstruction from 17th-century accounts and paintings.",
+  "colours": [
+    {"zone": "body, neck and wings", "colour": "brownish grey", "hex": "#8a8278"},
+    {"zone": "primary wing feathers and tail tuft", "colour": "pale grey-white", "hex": "#e8e2d4"},
+    {"zone": "bare face", "colour": "light grey", "hex": "#b0aea8"},
+    {"zone": "bill", "colour": "yellow-green", "hex": "#c8c46a"},
+    {"zone": "hooked bill tip and claws", "colour": "black", "hex": "#262322"},
+    {"zone": "legs and feet", "colour": "yellow", "hex": "#e2b840"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "A lean, active bird as current studies show, not the overfed round shape of old paintings; a natural bird stance, not standing upright like a person.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Dodo"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "rhinoceros",
+  "name": "Southern white rhinoceros",
+  "scientific_name": "Ceratotherium simum simum",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 3.7,
+    "height_m": 1.73,
+    "tail_m": 0.65,
+    "span_m": null,
+    "mass_kg": 1950.0
+  },
+  "size_notes": "Head-body 3.35-4 m, tail 57-77 cm, height at the shoulder 1.6-1.86 m; females about 1,600-1,700 kg, males 2,000-2,300 kg; the front horn averages 60 cm.",
+  "pose": "Stands on all four legs with the legs straight under its body, the big head carried low near the ground and facing straight ahead, tail hanging down.",
+  "anatomy": "Four short thick legs, each foot with three toes ending in rounded nails. Two horns on the nose, one behind the other: a long front horn and a much shorter rear horn. Two tall tube-shaped ears, a muscular hump on the back of the neck, one short tail with a tuft at the end.",
+  "features": "A long heavy head held low, a wide flat square upper lip, a long front horn, a hump on the neck, a broad barrel body with skin folds at the tops of the legs and pointed tube-shaped ears.",
+  "colours": [
+    {"zone": "body, head and legs", "colour": "warm slate grey", "hex": "#9a928a"},
+    {"zone": "horns", "colour": "grey-brown", "hex": "#6a5f55"},
+    {"zone": "toenails", "colour": "pale grey", "hex": "#cfc6b8"},
+    {"zone": "tail tuft and ear fringes", "colour": "dark grey", "hex": "#3e3a38"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "A wide square upper lip, not a pointed hooked lip; two horns with the front one much longer; smooth skin, no armour plates or rivets; grey, not white.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Southern_white_rhinoceros",
+    "https://animaldiversity.org/accounts/Ceratotherium_simum/"
+  ]
+}

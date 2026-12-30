@@ -1,0 +1,35 @@
+{
+  "id": "snow-leopard",
+  "name": "Snow leopard",
+  "scientific_name": "Panthera uncia",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 1.05,
+    "height_m": 0.6,
+    "tail_m": 0.95,
+    "span_m": null,
+    "mass_kg": 45.0
+  },
+  "size_notes": "Head-body 75-150 cm (usually 90-115 cm), tail 80-105 cm, shoulder height 55-65 cm, mass mostly 35-55 kg (males 45-55 kg, females 35-40 kg).",
+  "pose": "Stands on all four feet with its legs straight under its body, head level and facing straight ahead, very long thick tail held out low behind it with the tip curving up, clear of the ground.",
+  "anatomy": "Four short, thick legs with broad furry paws and four toes showing on each foot, one very long thick tail, two small rounded ears, a short muzzle with a pink nose.",
+  "features": "A stocky cat on short legs with big broad paws, a small rounded head, a short muzzle, small rounded ears, a smoky grey-white coat with dark rosettes and a very long, thick tail almost as long as its body.",
+  "colours": [
+    {"zone": "body, head, legs and tail", "colour": "pale smoky grey", "hex": "#d3d0c8"},
+    {"zone": "muzzle, chin, throat, belly and inner legs", "colour": "off-white", "hex": "#f4f2ed"},
+    {"zone": "large open rosettes over the body and tail, and solid spots on the head, neck and legs", "colour": "charcoal grey", "hex": "#45423f"},
+    {"zone": "nose", "colour": "dusty pink", "hex": "#d49a92"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Grey and white, not yellow or golden; the tail stays very long and thick; natural adult proportions and no human posture.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Snow_leopard",
+    "https://snowleopard.org/snow-leopard-facts/physical-features/"
+  ]
+}

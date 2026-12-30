@@ -1,0 +1,36 @@
+{
+  "id": "scorpion",
+  "name": "Emperor scorpion",
+  "scientific_name": "Pandinus imperator",
+  "generator": "arthropod",
+  "options": ["pincers", "stinger"],
+  "folder": "Insects and Arachnids",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.18,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 0.03
+  },
+  "size_notes": "Length 15-20 cm, measured from the front of the head to the tip of the stinger (females about 20 cm, males about 15 cm). Mass 25-35 g, about 30 g on average (up to about 60 g). No published span.",
+  "pose": "Rests low and flat with its body level, eight walking legs splayed out and planted, both big pincers held forward on the ground in front of the head, tail curled up and forward over the back with the stinger pointing forward.",
+  "anatomy": "Eight walking legs (four pairs), two large pincers (pedipalps) with broad, bumpy claws, small jaws (chelicerae) at the front, a tail of five segments ending in a bulb with one curved stinger. Two eyes on top of the head plate plus tiny eyes at its front corners. A pair of comb-like organs (pectines) underneath. No antennae, no wings.",
+  "features": "A big, glossy black scorpion with huge, broad, rounded, bumpy pincers, a heavy, flat body of plates, and a thick tail curling over the back to a reddish stinger.",
+  "colours": [
+    {"zone": "body, pincers and tail", "colour": "glossy blue-black", "hex": "#1c1c26"},
+    {"zone": "legs and underside", "colour": "very dark reddish brown", "hex": "#3e2a22"},
+    {"zone": "stinger bulb and tip", "colour": "reddish brown", "hex": "#8a3a28"}
+  ],
+  "eyes": null,
+  "segmented": "eight legs, the arms of both pincers and the tail",
+  "extra_views": [],
+  "avoid": "Natural scorpion posture, low and flat to the ground, never standing up. No smile, no humanlike face.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Emperor_scorpion",
+    "https://animaldiversity.org/accounts/Pandinus_imperator/",
+    "https://zoo.kyiv.ua/en/imperial-scorpion/",
+    "https://www.guinnessworldrecords.com/world-records/71015-heaviest-scorpion"
+  ]
+}

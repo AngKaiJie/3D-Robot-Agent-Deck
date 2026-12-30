@@ -1,0 +1,35 @@
+{
+  "id": "skunk",
+  "name": "Striped skunk",
+  "scientific_name": "Mephitis mephitis",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.4,
+    "height_m": null,
+    "tail_m": 0.25,
+    "span_m": null,
+    "mass_kg": 3.0
+  },
+  "size_notes": "Total length 46-82 cm, of which the tail is 17-40 cm (head-body about 33-46 cm, tail about 18-25 cm in Illinois); mass usually 1.8-4.5 kg, up to about 6 kg; males about 10% larger.",
+  "pose": "Stands on all four short legs with its back arched high over the hips, head low but level and facing straight ahead. The bushy tail is held out behind and curves gently up, relaxed, not raised in warning.",
+  "anatomy": "Four short legs with five toes on each foot and long claws on the front feet. One large bushy tail, two small rounded ears, a pointed muzzle with a black nose.",
+  "features": "A thin white stripe up the middle of the face, a white cap on the head and nape that splits into two broad white stripes along the back, a long, very bushy black tail edged with white, and a small head on a stout, arched body.",
+  "colours": [
+    {"zone": "body, legs, face, belly and tail", "colour": "glossy black", "hex": "#1d1b1e"},
+    {"zone": "face stripe, head cap, the two back stripes and the tail edges", "colour": "white", "hex": "#f5f3ef"},
+    {"zone": "nose and claws", "colour": "dark grey", "hex": "#3d393d"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Natural animal posture on all four feet, no eyelashes, no visible smell cloud.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Striped_skunk",
+    "https://animaldiversity.org/accounts/Mephitis_mephitis/",
+    "https://dnr.illinois.gov/education/wildaboutpages/wildaboutwildmammals/wildaboutmammalscarnivores/wawmstripedskunk.html"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "great-white-shark",
+  "name": "Great white shark",
+  "scientific_name": "Carcharodon carcharias",
+  "generator": "fish",
+  "options": [],
+  "folder": "Fish",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 4.3,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 1100
+  },
+  "size_notes": "Females mature at 4.6-4.9 m and weigh 1,000-1,900 kg; males mature at 3.4-4.0 m and weigh 680-1,000 kg. Adults reach about 6 m.",
+  "pose": "Swims level with its body straight, mouth closed, pectoral fins held out to the sides, tail fin straight behind it and head facing straight ahead along the body.",
+  "anatomy": "Five gill slits on each side, two large pectoral fins, one large triangular first dorsal fin, one tiny second dorsal fin, two pelvic fins, one tiny anal fin and one crescent-shaped tail fin with upper and lower lobes of almost the same size, with one keel on each side of the tail base.",
+  "features": "A heavy, torpedo-shaped body, a pointed cone-shaped snout, a big triangular dorsal fin, long gill slits, and a sharp, uneven line along each flank where the grey back meets the white belly.",
+  "colours": [
+    {"zone": "back, upper sides, top of the head and tops of the fins", "colour": "slate grey", "hex": "#6f7b86"},
+    {"zone": "belly, lower sides and lower jaw", "colour": "white", "hex": "#f5f6f4"},
+    {"zone": "tips of the pectoral fins on their undersides", "colour": "black", "hex": "#1d1f22"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Mouth closed, no teeth showing, no grin or frown.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Great_white_shark",
+    "https://animaldiversity.org/accounts/Carcharodon_carcharias/"
+  ]
+}

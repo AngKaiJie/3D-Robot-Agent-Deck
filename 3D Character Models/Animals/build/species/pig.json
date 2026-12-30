@@ -1,0 +1,36 @@
+{
+  "id": "pig",
+  "name": "Large White pig",
+  "scientific_name": "Sus domesticus (Large White)",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 1.6,
+    "height_m": 0.9,
+    "tail_m": 0.3,
+    "span_m": null,
+    "mass_kg": 300.0
+  },
+  "size_notes": "Mature sows about 260-300 kg, boars about 300-380 kg; domestic pigs measure 0.9-1.8 m head-body, about 1.6 m for a mature Large White (estimate); shoulder height about 0.9 m and tail about 30 cm (estimates).",
+  "pose": "Stands square on all four short legs with the legs straight under its body, head level and facing straight ahead, tail curled.",
+  "anatomy": "Four short legs, each ending in a cloven hoof of two toes with two small dewclaws behind. Two upright pointed ears, a flat round snout disc with two nostrils, one short curly tail.",
+  "features": "A long barrel-shaped body on short legs, a long head with a slightly dished face ending in a flat round snout, upright ears and a tightly curled tail.",
+  "colours": [
+    {"zone": "body, head, legs and tail", "colour": "pink", "hex": "#f4b0b4"},
+    {"zone": "snout disc and inside the ears", "colour": "deep pink", "hex": "#e37f8c"},
+    {"zone": "nostrils", "colour": "dark rose", "hex": "#a04a58"},
+    {"zone": "hooves", "colour": "pale grey-brown", "hex": "#a8928a"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Real pig shape: a long body on four short legs, never upright; the snout ends a long head that reads clearly in profile, not a flat disc on a round face; no clothing.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Large_White_pig",
+    "https://rarebreedstrust.com.au/public/pages/sp-large-white",
+    "https://dimensions.com/element/domestic-pig"
+  ]
+}

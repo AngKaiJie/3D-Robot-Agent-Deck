@@ -1,0 +1,38 @@
+{
+  "id": "african-elephant",
+  "name": "African bush elephant",
+  "scientific_name": "Loxodonta africana",
+  "generator": "quadruped",
+  "options": ["trunk"],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 6.75,
+    "height_m": 2.9,
+    "tail_m": 1.25,
+    "span_m": null,
+    "mass_kg": 4500.0
+  },
+  "size_notes": "Height at the shoulder about 2.6 m in females and 3.2 m in males; mass about 3,000 kg in females and 6,000 kg in males; head-body 6.0-7.5 m including the trunk; tail 1.0-1.5 m.",
+  "pose": "Stands on all four pillar-like legs with the legs straight under its body, head facing straight ahead, trunk hanging straight down in front, ears relaxed back against the shoulders, tail hanging down.",
+  "anatomy": "Four pillar-like legs, usually with four toenails on each front foot and three on each hind foot. One long trunk ending in two finger-like tips, two curved tusks, two huge ears, one thin tail ending in a tuft of dark hair.",
+  "features": "Huge ears shaped roughly like a map of Africa, a sloping forehead with a single rounded top, a dip in the middle of the back, long legs, curved ivory tusks and a long trunk.",
+  "colours": [
+    {"zone": "body, head, ears, trunk and legs", "colour": "elephant grey", "hex": "#9a9592"},
+    {"zone": "tusks", "colour": "ivory", "hex": "#f0e6cf"},
+    {"zone": "inside the ears", "colour": "pinkish grey", "hex": "#c9aaa6"},
+    {"zone": "toenails", "colour": "pale grey", "hex": "#d8d2c8"},
+    {"zone": "tail tuft", "colour": "black", "hex": "#2a2626"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "An adult, not a baby: ears large but in proportion; no hat, clothes or blanket; trunk hanging down, not raised; mouth closed.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/African_bush_elephant",
+    "https://animaldiversity.org/accounts/Loxodonta_africana/",
+    "https://ielc.libguides.com/sdzg/factsheets/african_elephant/characteristics",
+    "https://www.sanparks.org/parks/kruger/elephants/about/biology.php"
+  ]
+}

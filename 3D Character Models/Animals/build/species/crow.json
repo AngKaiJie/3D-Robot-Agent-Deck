@@ -1,0 +1,33 @@
+{
+  "id": "crow",
+  "name": "Carrion crow",
+  "scientific_name": "Corvus corone",
+  "generator": "bird",
+  "options": [],
+  "folder": "Birds",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.5,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": 0.92,
+    "mass_kg": 0.5
+  },
+  "size_notes": "Total length 48-52 cm, wingspan 84-100 cm, mass 400-600 g.",
+  "pose": "Stands on the ground on both feet with its body level and slightly raised at the front, wings folded, tail straight out behind, head facing straight ahead.",
+  "anatomy": "Two strong legs, each foot with three toes forward and one back; two folded wings; one square-ended tail; a thick, slightly curved bill with bristles over the nostrils.",
+  "features": "All glossy black with a green-purple sheen, a stout bill about as long as the head, a flat crown and a square tail.",
+  "colours": [
+    {"zone": "body and head", "colour": "glossy black", "hex": "#1f2130"},
+    {"zone": "wings and tail", "colour": "blue-black", "hex": "#2b3350"},
+    {"zone": "bill, legs and feet", "colour": "black", "hex": "#121212"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": null,
+  "sources": [
+    "https://en.wikipedia.org/wiki/Carrion_crow"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "swordfish",
+  "name": "Swordfish",
+  "scientific_name": "Xiphias gladius",
+  "generator": "fish",
+  "options": [],
+  "folder": "Fish",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 3.0,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": null
+  },
+  "size_notes": "Commonly about 3 m total length including the sword; maximum 4.55 m and 650 kg. Fish caught in fisheries are usually 1.2-1.9 m and 23-90 kg, often not yet full grown, so no typical adult mass is given.",
+  "pose": "Swims level with its body straight, fins relaxed, sword pointing straight ahead, tail fin straight behind it and head facing straight ahead along the body.",
+  "anatomy": "A long flat sword-like bill (about a third of the total length), a tall, stiff, crescent-shaped first dorsal fin, a tiny second dorsal fin far back near the tail, two long sickle-shaped pectoral fins set low, no pelvic fins, two anal fins (a larger first and a tiny second), one wide crescent-shaped tail fin and one strong keel on each side of the tail base.",
+  "features": "A long, round, stout body with no scales, a flat, broad sword reaching forward from the upper jaw, a large eye, a tall rigid crescent dorsal fin and a wide crescent tail.",
+  "colours": [
+    {"zone": "back, upper sides, top of the head and fins", "colour": "blackish brown", "hex": "#43352f"},
+    {"zone": "lower sides and belly", "colour": "light grey-brown", "hex": "#b9a99a"},
+    {"zone": "sword", "colour": "dark grey-brown", "hex": "#5a4e48"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "A flat, blade-like sword, not a round spike; no stripes or spots on the body.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Swordfish",
+    "https://www.fishbase.se/summary/Xiphias-gladius.html",
+    "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/xiphias-gladius/",
+    "https://www.fisheries.noaa.gov/species/north-atlantic-swordfish"
+  ]
+}

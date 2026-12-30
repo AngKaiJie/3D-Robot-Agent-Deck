@@ -1,0 +1,38 @@
+{
+  "id": "honeybee",
+  "name": "Western honey bee",
+  "scientific_name": "Apis mellifera",
+  "generator": "arthropod",
+  "options": ["winged", "stinger"],
+  "folder": "Insects and Arachnids",
+  "pilot": true,
+  "sex": "female",
+  "size": {
+    "length_m": 0.0125,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": 0.02,
+    "mass_kg": 0.0001
+  },
+  "size_notes": "A worker. Body length 10-15 mm (queens 18-20 mm, drones 15-17 mm). Forewing about 8.5-9.5 mm, so the wingspan is about 18-22 mm. Mass about 100 mg.",
+  "pose": "Stands low and level on all six legs, legs splayed out to the sides and planted, head facing straight ahead, antennae angled forward and down, wings folded flat over the back of the abdomen.",
+  "anatomy": "Six legs (three pairs, all on the thorax), two elbowed antennae, four wings (two larger forewings and two small hindwings), two large compound eyes on the sides of the head, one small stinger at the tip of the abdomen.",
+  "features": "Three clear body parts: a rounded head, a fuzzy round thorax and an oval abdomen tapering to a point, with alternating amber and dark brown bands. Clear wings with a few dark veins, short elbowed antennae and slightly flattened, broad hind legs.",
+  "colours": [
+    {"zone": "abdomen", "colour": "honey amber", "hex": "#e3a33a"},
+    {"zone": "abdomen stripes, head, legs and antennae", "colour": "dark brown", "hex": "#3b2a1f"},
+    {"zone": "fuzzy thorax and face", "colour": "golden tan", "hex": "#c99a5b"},
+    {"zone": "wings, with thin dark brown veins", "colour": "clear pale grey", "hex": "#e4ecf0"},
+    {"zone": "stinger", "colour": "black", "hex": "#1e1a1a"}
+  ],
+  "eyes": null,
+  "segmented": "six legs and two antennae",
+  "extra_views": [],
+  "avoid": "Natural insect posture on all six legs, never standing on its back legs. Amber and dark brown bands, not lemon yellow and black. No smile, no humanlike face, no hands.",
+  "sources": [
+    "https://animaldiversity.org/accounts/Apis_mellifera/",
+    "https://www.pbs.org/wnet/nature/animal-guide-honeybee/499",
+    "https://honeybee.drawwing.org/book/wing-length?page=1",
+    "https://en.wikipedia.org/wiki/Western_honey_bee"
+  ]
+}

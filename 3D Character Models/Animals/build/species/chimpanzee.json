@@ -1,0 +1,34 @@
+{
+  "id": "chimpanzee",
+  "name": "Common chimpanzee",
+  "scientific_name": "Pan troglodytes",
+  "generator": "upright",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": true,
+  "sex": "either",
+  "size": {
+    "length_m": 0.78,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 42.0
+  },
+  "size_notes": "Head-body 63.5-92.5 cm; standing upright 1-1.7 m (not its resting pose, so height is left empty); mass in the wild 26-70 kg (males average about 40 kg, females about 30 kg). No tail. The arms are longer than the legs.",
+  "pose": "Stands on all fours in a knuckle-walking stance: its weight rests on the knuckles of the curled fingers at the end of its long straight arms and on the soles of its flat feet. The shoulders are higher than the hips, so the back slopes down to the rump, and the head faces straight ahead.",
+  "anatomy": "Two long arms with hands of four fingers and a thumb, two shorter legs with feet that have a thumb-like big toe. No tail. Two large round ears that stick out from the sides of the head, a bare face with a short muzzle and a heavy brow ridge.",
+  "features": "Big round ears standing out from the sides of the head, a bare face with a heavy brow ridge and a pushed-out mouth, black hair over the body, long arms that reach the ground while the legs stay bent, and no tail.",
+  "colours": [
+    {"zone": "body hair, arms, legs and top of the head", "colour": "black", "hex": "#1f1c1e"},
+    {"zone": "face, ears, hands and feet", "colour": "light tan", "hex": "#cfa385"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Natural knuckle-walking stance, not standing or walking upright like a person.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Chimpanzee",
+    "https://animaldiversity.org/accounts/Pan_troglodytes/",
+    "https://primate.wisc.edu/primate-info-net/pin-factsheets/pin-factsheet-chimpanzee/"
+  ]
+}

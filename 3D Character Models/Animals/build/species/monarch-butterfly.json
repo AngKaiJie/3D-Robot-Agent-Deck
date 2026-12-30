@@ -1,0 +1,39 @@
+{
+  "id": "monarch-butterfly",
+  "name": "Monarch butterfly",
+  "scientific_name": "Danaus plexippus",
+  "generator": "arthropod",
+  "options": ["winged"],
+  "folder": "Insects and Arachnids",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.03,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": 0.097,
+    "mass_kg": 0.0005
+  },
+  "size_notes": "Body length about 25-35 mm. Wingspan 89-105 mm (70-100 mm in another source). Mass about 0.5 g on average (0.27-0.74 g).",
+  "pose": "Perches with its body level and low on four legs, wings closed together and held straight up above the back so the undersides show (its resting position), head facing straight ahead, antennae angled forward.",
+  "anatomy": "Six legs, but the front pair is tiny and folded against the chest, so it stands on four. Two long, thin antennae with clubbed tips, four wings (two forewings and two hindwings), a coiled drinking tube (proboscis) under the head, a slim body.",
+  "features": "Large orange wings divided by thick black veins, wide black wing borders with two rows of small white dots, and black forewing tips with a few orange and white spots. The undersides repeat the pattern, with the hindwings a paler buff orange. A slim black body with white dots on the head and thorax.",
+  "colours": [
+    {"zone": "upper sides of the wings and undersides of the forewings", "colour": "bright orange", "hex": "#f28a1e"},
+    {"zone": "wing veins, wing borders and forewing tips", "colour": "black", "hex": "#1c1a1a"},
+    {"zone": "head, thorax, abdomen and legs", "colour": "black", "hex": "#1c1a1a"},
+    {"zone": "dots in the wing borders and on the head and thorax", "colour": "white", "hex": "#f8f6f0"},
+    {"zone": "undersides of the hindwings", "colour": "pale buff orange", "hex": "#f4b766"}
+  ],
+  "eyes": null,
+  "segmented": "legs and two antennae",
+  "extra_views": [],
+  "avoid": "Natural butterfly posture, perched on its legs with the body level, never standing upright. The head, body and legs are black with small white dots, never orange: only the wings are orange. No smile, no humanlike face, no hands.",
+  "sources": [
+    "https://biologicaldiversity.org/species/invertebrates/monarch_butterfly/natural_history.html",
+    "https://journeynorth.org/tm/monarch/fact_page.html",
+    "https://www.nationalgeographic.com/animals/invertebrates/facts/monarch-butterfly",
+    "https://www.dimensions.com/element/monarch-butterfly-danaus-plexippus",
+    "https://en.wikipedia.org/wiki/Monarch_butterfly"
+  ]
+}

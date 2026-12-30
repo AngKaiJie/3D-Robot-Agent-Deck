@@ -1,0 +1,36 @@
+{
+  "id": "sea-urchin",
+  "name": "Purple sea urchin",
+  "scientific_name": "Strongylocentrotus purpuratus",
+  "generator": "soft-body",
+  "options": [],
+  "folder": "Molluscs and Others",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.06,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": 0.08,
+    "mass_kg": null
+  },
+  "size_notes": "Shell (test) about 5 cm across, sometimes up to 10 cm. Spines short, usually less than half the test width, about 1 cm on average. length_m is the test diameter; span_m includes the spines (a 6 cm test plus about 1 cm of spine on each side). No measured adult mass found.",
+  "pose": "Sits on the rock with its round body level, mouth side down, spines pointing out evenly in all directions, a few tube feet reaching down to the ground.",
+  "anatomy": "One round, slightly flattened shell (test) with five-part symmetry, covered all over with short, thick spines, five double rows of slender tube feet running from top to bottom between the spines, a mouth with five white teeth in the centre of the underside. It has no real eyes: the toy's two eyes sit on the front among the spines.",
+  "features": "A round, slightly flattened ball densely covered in short, sturdy, evenly spaced spines, all a bright violet purple.",
+  "colours": [
+    {"zone": "spines", "colour": "bright violet purple", "hex": "#8e3cc0"},
+    {"zone": "shell between the spines", "colour": "deep plum", "hex": "#4e2060"},
+    {"zone": "tube feet", "colour": "pale lilac", "hex": "#d9b2e6"},
+    {"zone": "teeth on the underside", "colour": "white", "hex": "#f4f1ea"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Natural sea urchin posture, resting on its mouth side, never standing on its spines. Short, thick spines, not long needles. No smile, no humanlike face.",
+  "sources": [
+    "https://seanet.stanford.edu/Echinoidea",
+    "https://animaldiversity.org/accounts/Strongylocentrotus_purpuratus/",
+    "https://scamit.org/tools/toolbox/Phylum%20Echinodermata/Class%20Echinoidea/Family%20Strongylocentrotidae/*Strongylocentrotus%20purpuratus%202.pdf"
+  ]
+}

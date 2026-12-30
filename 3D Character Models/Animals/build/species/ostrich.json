@@ -1,0 +1,37 @@
+{
+  "id": "ostrich",
+  "name": "Common ostrich",
+  "scientific_name": "Struthio camelus",
+  "generator": "bird",
+  "options": [
+    "flightless"
+  ],
+  "folder": "Birds",
+  "pilot": false,
+  "sex": "male",
+  "size": {
+    "length_m": 2.4,
+    "height_m": 2.4,
+    "tail_m": null,
+    "span_m": 2.0,
+    "mass_kg": 115.0
+  },
+  "size_notes": "Males stand 2.1-2.75 m tall and weigh 100-130 kg; females 1.75-1.9 m and 90-120 kg. Wingspan about 2 m. No separate bill-to-tail length was found, so length_m repeats the male's standing height. Male shown.",
+  "pose": "Stands on both long bare legs with its body level, wings folded loosely against its sides with the white plumes showing, long neck held upright, head facing straight ahead.",
+  "anatomy": "Two very long, thick, bare legs, each foot with only two toes: a big inner toe with a hoof-like nail and a smaller outer toe; two small folded wings with white plumes; one short tail; a very long, almost bare neck; a head with big eyes and a short, flat, broad bill.",
+  "features": "An adult male: a big round black body, white plumes on the wings and tail, a long bare pinkish-grey neck and thighs, large eyes, a flat broad bill, and very long legs with two-toed feet.",
+  "colours": [
+    {"zone": "body", "colour": "black", "hex": "#1d1b1c"},
+    {"zone": "wing plumes and tail", "colour": "white", "hex": "#f7f5ef"},
+    {"zone": "neck, head and thighs", "colour": "pinkish grey", "hex": "#c9a9a6"},
+    {"zone": "lower legs and feet", "colour": "pink", "hex": "#e59a8d"},
+    {"zone": "bill", "colour": "pale horn", "hex": "#e8c3a8"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Head up, never buried in the ground.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Common_ostrich"
+  ]
+}

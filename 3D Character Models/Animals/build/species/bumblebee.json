@@ -1,0 +1,36 @@
+{
+  "id": "bumblebee",
+  "name": "Buff-tailed bumblebee",
+  "scientific_name": "Bombus terrestris",
+  "generator": "arthropod",
+  "options": ["winged", "stinger"],
+  "folder": "Insects and Arachnids",
+  "pilot": false,
+  "sex": "female",
+  "size": {
+    "length_m": 0.021,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": 0.04,
+    "mass_kg": 0.0007
+  },
+  "size_notes": "A queen, which shows the buff tail best (workers' tails are whitish). Queen body length 20-22 mm (workers 11-17 mm, males 14-16 mm). Queen forewing about 18 mm, so the wingspan is roughly 38-42 mm. Queens weigh about 0.6-0.8 g before hibernation (mean 0.8 g); workers 0.05-0.40 g.",
+  "pose": "Stands low and level on all six legs, legs splayed out to the sides and planted, head facing straight ahead, antennae angled forward and down, wings folded flat over the back of the abdomen.",
+  "anatomy": "Six legs (three pairs, all on the thorax), two elbowed antennae, four wings (two forewings and two small hindwings), two compound eyes, a broad rounded abdomen and one stinger at its tip, mostly hidden at rest.",
+  "features": "A big, round, very fuzzy body, much plumper than a honey bee, with a short head, a golden collar band across the front of the thorax, one golden band across the front of the abdomen and a buff tail tip.",
+  "colours": [
+    {"zone": "head, rest of the thorax, most of the abdomen, legs and antennae", "colour": "black", "hex": "#1f1b1b"},
+    {"zone": "collar band on the front of the thorax and one band near the front of the abdomen", "colour": "dull golden yellow", "hex": "#e3b23c"},
+    {"zone": "tail tip of the abdomen", "colour": "buff orange", "hex": "#e9b77a"},
+    {"zone": "wings", "colour": "smoky light grey-brown", "hex": "#d9d4cc"}
+  ],
+  "eyes": null,
+  "segmented": "six legs and two antennae",
+  "extra_views": [],
+  "avoid": "Natural insect posture on all six legs, never standing on its back legs. Keep the real head, thorax and abdomen shapes, not a striped ball with tiny wings. No smile, no humanlike face, no hands.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Bombus_terrestris",
+    "https://bumblebee.org/terr.htm",
+    "https://link.springer.com/article/10.1007/s13592-017-0529-z"
+  ]
+}

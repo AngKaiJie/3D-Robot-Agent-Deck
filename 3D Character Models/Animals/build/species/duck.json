@@ -1,0 +1,38 @@
+{
+  "id": "duck",
+  "name": "Mallard",
+  "scientific_name": "Anas platyrhynchos",
+  "generator": "bird",
+  "options": [
+    "swimmer"
+  ],
+  "folder": "Birds",
+  "pilot": false,
+  "sex": "male",
+  "size": {
+    "length_m": 0.58,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": 0.9,
+    "mass_kg": 1.2
+  },
+  "size_notes": "Total length 50-65 cm, wingspan 81-98 cm, mass 0.7-1.6 kg; drakes are heavier than females. Drake shown.",
+  "pose": "Stands on the ground on both feet with its body level and slightly raised at the front, wings folded, tail straight out behind, head facing straight ahead.",
+  "anatomy": "Two short legs with webbed feet, three forward toes joined by webs and a small hind toe; two folded wings; one short tail with black feathers curled up at its middle; a broad flat bill.",
+  "features": "An adult drake in breeding plumage: a glossy green head, a thin white collar, a chestnut-brown breast, a pale grey body, a small blue patch on each wing, a black rear with curled black tail feathers, a yellow bill and orange feet.",
+  "colours": [
+    {"zone": "body and flanks", "colour": "pale grey", "hex": "#c7c9c8"},
+    {"zone": "head and neck", "colour": "glossy green", "hex": "#1f8a4a"},
+    {"zone": "collar and tail edge", "colour": "white", "hex": "#f6f5f0"},
+    {"zone": "breast", "colour": "chestnut brown", "hex": "#7b3f2a"},
+    {"zone": "rear and curled tail feathers", "colour": "black", "hex": "#1c1c20"},
+    {"zone": "bill, legs and feet", "colour": "yellow-orange", "hex": "#f2b02a"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "A real mallard drake, not an all-white farmyard duck; no human posture and no wings used as hands.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Mallard"
+  ]
+}

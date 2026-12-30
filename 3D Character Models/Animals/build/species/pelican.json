@@ -1,0 +1,39 @@
+{
+  "id": "pelican",
+  "name": "Great white pelican",
+  "scientific_name": "Pelecanus onocrotalus",
+  "generator": "bird",
+  "options": [
+    "swimmer"
+  ],
+  "folder": "Birds",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 1.6,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": 2.95,
+    "mass_kg": 10.0
+  },
+  "size_notes": "Total length 137-180 cm (males about 175 cm, females about 148 cm), wingspan 2.26-3.6 m (2.74-3.35 m in Animal Diversity Web), mass 5.4-15 kg (males 9-15 kg, females 5.4-9 kg); bill 29-47 cm.",
+  "pose": "Stands on the ground on both feet with its heavy body level, wings folded, neck pulled back in an S-curve so the long bill rests along the front of the neck, head facing straight ahead.",
+  "anatomy": "Two short legs with all four toes joined by webs; two broad folded wings; one short tail; a long neck; a very long flat bill with a hooked tip and a large stretchy throat pouch under it; a short shaggy crest on the back of the head.",
+  "features": "A huge white pelican with a pink flush in breeding plumage, a yellow patch on the breast, black flight feathers at the rear of the folded wings, bare pink skin around the eye, a long blue-grey bill with a red hooked tip, a big yellow throat pouch and orange-pink feet.",
+  "colours": [
+    {"zone": "body, head and neck", "colour": "white with a pale pink flush", "hex": "#fbeef0"},
+    {"zone": "flight feathers", "colour": "black", "hex": "#1e1d22"},
+    {"zone": "throat pouch and breast patch", "colour": "yellow", "hex": "#f7c93a"},
+    {"zone": "bill", "colour": "blue-grey", "hex": "#8aa2b8"},
+    {"zone": "bare skin around the eye and bill tip", "colour": "pink", "hex": "#f5a0a0"},
+    {"zone": "legs and feet", "colour": "orange-pink", "hex": "#f2a06a"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "The pouch is empty and slim: nothing carried in it, no sack or bag.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Great_white_pelican",
+    "https://animaldiversity.org/accounts/Pelecanus_onocrotalus/"
+  ]
+}

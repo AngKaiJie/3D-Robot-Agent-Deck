@@ -1,0 +1,34 @@
+{
+  "id": "mouse",
+  "name": "House mouse",
+  "scientific_name": "Mus musculus",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.088,
+    "height_m": null,
+    "tail_m": 0.075,
+    "span_m": null,
+    "mass_kg": 0.02
+  },
+  "size_notes": "Head-body 7.5-10 cm (nose to the base of the tail), tail 5-10 cm (about as long as the body), mass 11-30 g.",
+  "pose": "Stands on all four feet, crouched low with its back gently arched, head level and facing straight ahead. The long thin tail lies straight out behind it with a slight curve near the tip.",
+  "anatomy": "Four legs: four small pink toes on each front foot and five on each hind foot. One long thin tail, two large round ears, a pointed snout with a small pink nose.",
+  "features": "Large, round, thin ears, a pointed snout, a small rounded body and a thin, almost hairless tail about as long as the body.",
+  "colours": [
+    {"zone": "back, sides, head, legs and outer ears", "colour": "grey-brown", "hex": "#8e7c68"},
+    {"zone": "belly, chin and throat", "colour": "pale buff grey", "hex": "#ddd3c4"},
+    {"zone": "inside the ears, nose and feet", "colour": "soft pink", "hex": "#eba9a1"},
+    {"zone": "tail", "colour": "pinkish grey", "hex": "#c8a59d"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Natural colours, ears grey-brown and pink rather than solid black, no gloves, no human posture.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/House_mouse"
+  ]
+}

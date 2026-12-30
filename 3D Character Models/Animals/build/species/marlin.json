@@ -1,0 +1,37 @@
+{
+  "id": "marlin",
+  "name": "Atlantic blue marlin",
+  "scientific_name": "Makaira nigricans",
+  "generator": "fish",
+  "options": [],
+  "folder": "Fish",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 2.9,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": null
+  },
+  "size_notes": "FishBase gives a common length of 290 cm total length including the bill, maximum 5 m. Males rarely exceed 160 kg; females are much larger, to about 540-820 kg. No typical adult mass is published, so mass is left blank.",
+  "pose": "Swims level with its body straight, fins relaxed and partly folded, bill pointing straight ahead, tail fin straight behind it and head facing straight ahead along the body.",
+  "anatomy": "A long, round, spear-like bill, a first dorsal fin that is tall at the front and slopes steeply down to run low along the back, a small second dorsal fin, two long narrow pectoral fins, two slender pelvic fins, two anal fins, one tall crescent-shaped tail fin and two keels on each side of the tail base.",
+  "features": "A long, deep-chested body that tapers to a slim tail base, a stout round spear, a pointed dorsal fin that is tallest at the front, and about 15 thin vertical rows of pale cobalt-blue stripes on each side.",
+  "colours": [
+    {"zone": "back and upper sides", "colour": "deep cobalt blue-black", "hex": "#1d2f6b"},
+    {"zone": "lower sides and belly", "colour": "silver-white", "hex": "#e8edf2"},
+    {"zone": "vertical stripes, about 15 thin ones on each side", "colour": "pale cobalt blue", "hex": "#6fa8e6"},
+    {"zone": "first dorsal fin and the other fins", "colour": "dark navy", "hex": "#16225a"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "A round spear-like bill, not a flat sword.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Atlantic_blue_marlin",
+    "https://www.fishbase.se/summary/Makaira-nigricans.html",
+    "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/blue-marlin/",
+    "https://billfish.org/education/blue-marlin/"
+  ]
+}

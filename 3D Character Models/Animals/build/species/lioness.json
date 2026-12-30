@@ -1,0 +1,35 @@
+{
+  "id": "lioness",
+  "name": "African lioness",
+  "scientific_name": "Panthera leo",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "female",
+  "size": {
+    "length_m": 1.72,
+    "height_m": 1.1,
+    "tail_m": 0.8,
+    "span_m": null,
+    "mass_kg": 126.0
+  },
+  "size_notes": "Females: head-body 160-184 cm, tail 72-90 cm, shoulder height about 1.1 m, mass 110-144 kg (average about 126 kg). Males are larger.",
+  "pose": "Stands on all four feet with its strong legs straight under its body, head level and facing straight ahead, long tail hanging down behind it in a gentle curve with the tuft just clear of the ground.",
+  "anatomy": "Four strong legs with four toes showing on each foot, one long thin tail ending in a dark tuft, two small rounded ears, a broad muzzle with a pink-brown nose, no mane.",
+  "features": "A large, lean, muscular female cat with no mane, a broad rounded head, small rounded ears, a plain tawny coat, a pale muzzle and belly, and a long tail with a black tuft.",
+  "colours": [
+    {"zone": "body, head, legs and tail", "colour": "tawny gold", "hex": "#d0a15b"},
+    {"zone": "muzzle, chin, throat, belly and inner legs", "colour": "cream", "hex": "#efe2c6"},
+    {"zone": "tail tuft, backs of the ears and the corners of the mouth", "colour": "near black", "hex": "#2b211c"},
+    {"zone": "nose", "colour": "pink-brown", "hex": "#c07a6c"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "No mane at all; natural adult proportions, mouth closed, no grin and no human posture.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Lion",
+    "https://animaldiversity.org/accounts/Panthera_leo/"
+  ]
+}

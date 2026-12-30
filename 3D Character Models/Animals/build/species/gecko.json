@@ -1,0 +1,35 @@
+{
+  "id": "gecko",
+  "name": "Leopard gecko",
+  "scientific_name": "Eublepharis macularius",
+  "generator": "sprawler",
+  "options": [],
+  "folder": "Reptiles",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.13,
+    "height_m": null,
+    "tail_m": 0.09,
+    "span_m": null,
+    "mass_kg": 0.065
+  },
+  "size_notes": "Total length 18-20 cm in females and 20-28 cm in males (about 22 cm typical); the fat tail is a bit under half of that, so snout-vent about 11-15 cm and tail about 8-10 cm (estimated from the totals, as the sources give no separate figures); mass 50-70 g in females and 60-80 g in males.",
+  "pose": "Lies low with its belly almost touching the ground, legs splayed out to the sides with elbows and knees bent, head raised a little and facing straight ahead, the thick tail lying straight behind.",
+  "anatomy": "Four legs, each foot with five slender clawed toes and no sticky toe pads; one thick, fat, carrot-shaped tail; eyelids that can close; a small ear opening on each side of the head.",
+  "features": "A broad, rounded head, a plump body on short legs and a thick tail almost as wide as the body at its base, all covered in small dark spots on a yellow back.",
+  "colours": [
+    {"zone": "back, head, legs and tail", "colour": "warm sunny yellow", "hex": "#f2c232"},
+    {"zone": "small round spots all over the back, head, legs and tail", "colour": "dark brown-black", "hex": "#2b2420"},
+    {"zone": "throat and belly", "colour": "creamy white", "hex": "#f6f1e4"},
+    {"zone": "three or four soft bands around the tail", "colour": "pale lilac white", "hex": "#e9e2ee"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Natural lizard posture on all four legs, never standing on its back legs; no humanlike face; a spotted yellow gecko, not a plain bright green one.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Common_leopard_gecko",
+    "https://animaldiversity.org/accounts/Eublepharis_macularius/"
+  ]
+}

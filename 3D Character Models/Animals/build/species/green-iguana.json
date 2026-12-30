@@ -1,0 +1,37 @@
+{
+  "id": "green-iguana",
+  "name": "Green iguana",
+  "scientific_name": "Iguana iguana",
+  "generator": "sprawler",
+  "options": [],
+  "folder": "Reptiles",
+  "pilot": true,
+  "sex": "either",
+  "size": {
+    "length_m": 0.36,
+    "height_m": null,
+    "tail_m": 1.05,
+    "span_m": null,
+    "mass_kg": 4.0
+  },
+  "size_notes": "Snout-vent 30-42 cm, total length 1.2-1.7 m, so the tail is about 0.9-1.3 m (roughly three-quarters of the total); mass 1.2-3 kg in females and about 4-6 kg in males. Males are larger, with taller crests, bigger dewlaps and heavier jowls.",
+  "pose": "Lies low with its belly almost touching the ground, all four legs splayed out to the sides with elbows and knees bent and feet flat, head raised a little and facing straight ahead, the long tail stretched out straight behind.",
+  "anatomy": "Four legs, each foot with five long, thin, clawed toes; one very long tapering tail; a row of soft comb-like spines along the neck and back to the base of the tail; a large flap of skin (dewlap) hanging under the throat; one big round scale on each cheek below the ear.",
+  "features": "A comb-like crest of spines down the neck and back, a big dewlap under the chin, a large round shiny cheek scale, a blunt head and a whip-like tail about three times the body length, ringed with dark bands.",
+  "colours": [
+    {"zone": "body, head, legs and dewlap", "colour": "bright leaf green", "hex": "#5fbf45"},
+    {"zone": "throat and belly", "colour": "pale yellow-green", "hex": "#c3e08f"},
+    {"zone": "wide bands around the tail and faint bands across the body", "colour": "dark olive brown", "hex": "#3b4428"},
+    {"zone": "crest spines", "colour": "light green", "hex": "#9fd66a"},
+    {"zone": "round cheek scale", "colour": "pale grey-green", "hex": "#cfe2c0"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": null,
+  "sources": [
+    "https://en.wikipedia.org/wiki/Green_iguana",
+    "https://animaldiversity.org/accounts/Iguana_iguana/",
+    "https://honoluluzoo.org/animals/green-iguana"
+  ]
+}

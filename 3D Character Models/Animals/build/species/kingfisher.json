@@ -1,0 +1,36 @@
+{
+  "id": "kingfisher",
+  "name": "Common kingfisher",
+  "scientific_name": "Alcedo atthis",
+  "generator": "bird",
+  "options": [],
+  "folder": "Birds",
+  "pilot": false,
+  "sex": "male",
+  "size": {
+    "length_m": 0.16,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": 0.25,
+    "mass_kg": 0.04
+  },
+  "size_notes": "Total length about 16 cm, wingspan about 25 cm, mass 34-46 g. Male shown (the female's lower bill is orange-red).",
+  "pose": "Stands upright on its short legs on the ground with its body tilted up at about 45 degrees, wings folded, stubby tail pointing down behind, head facing straight ahead with the long bill held level.",
+  "anatomy": "Two very short legs, each foot with three toes forward (two of them joined for part of their length) and one back; two short folded wings; one stubby tail; a long, straight, dagger-shaped bill about as long as the head.",
+  "features": "A small, big-headed bird with a long dagger bill, a bright blue-green crown and wings, a vivid electric-blue stripe down the back, orange cheeks and underparts, a white throat and a white patch on the side of the neck, and tiny red feet.",
+  "colours": [
+    {"zone": "crown, wings and stripe below the cheek", "colour": "blue-green", "hex": "#1f8fa8"},
+    {"zone": "stripe down the back, rump and tail", "colour": "electric blue", "hex": "#2fb8ff"},
+    {"zone": "cheek patch, breast and belly", "colour": "orange", "hex": "#f2792b"},
+    {"zone": "throat and neck patch", "colour": "white", "hex": "#f7f5ef"},
+    {"zone": "bill", "colour": "black", "hex": "#1a1a1a"},
+    {"zone": "legs and feet", "colour": "bright red", "hex": "#f0413a"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": null,
+  "sources": [
+    "https://en.wikipedia.org/wiki/Common_kingfisher"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "red-fox",
+  "name": "Red fox",
+  "scientific_name": "Vulpes vulpes",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": true,
+  "sex": "either",
+  "size": {
+    "length_m": 0.68,
+    "height_m": 0.42,
+    "tail_m": 0.42,
+    "span_m": null,
+    "mass_kg": 6.0
+  },
+  "size_notes": "Head-body 46-90 cm, tail 30-55 cm, shoulder height 35-50 cm, mass 2.2-14 kg; males larger than females.",
+  "pose": "Stands on all four feet with its legs straight under its body, head level and facing straight ahead, tail relaxed straight out behind it.",
+  "anatomy": "Four legs, one bushy tail, two large pointed ears, a narrow muzzle with a small black nose.",
+  "features": "Large pointed ears, a narrow pointed muzzle, a slim body on slender legs and a thick bushy tail almost as long as the body.",
+  "colours": [
+    {"zone": "body, head, ears and tail", "colour": "rust orange", "hex": "#c8562a"},
+    {"zone": "muzzle, cheeks, throat, chest and tail tip", "colour": "white", "hex": "#f4f1ea"},
+    {"zone": "lower legs (socks) and nose", "colour": "black", "hex": "#1e1a1a"},
+    {"zone": "ear tips and backs of the ears", "colour": "dark brown", "hex": "#3a2620"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": null,
+  "sources": [
+    "https://en.wikipedia.org/wiki/Red_fox",
+    "https://animaldiversity.org/accounts/Vulpes_vulpes/"
+  ]
+}

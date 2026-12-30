@@ -1,0 +1,35 @@
+{
+  "id": "raccoon",
+  "name": "Common raccoon",
+  "scientific_name": "Procyon lotor",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.55,
+    "height_m": 0.27,
+    "tail_m": 0.25,
+    "span_m": null,
+    "mass_kg": 8.0
+  },
+  "size_notes": "Head-body 40-70 cm, tail 20-40 cm (usually about 25 cm), shoulder height 23-30 cm, mass 2-26 kg (usually 5-12 kg); males 15-20% heavier than females.",
+  "pose": "Stands on all four feet with its soles flat on the ground, the hind legs longer so its back arches up to a rump higher than the shoulders, head held low and facing straight ahead, ringed tail held out behind it and drooping slightly.",
+  "anatomy": "Four legs with five long, finger-like toes on each foot, one bushy tail with about six dark rings, two small rounded ears, a pointed muzzle with a black nose.",
+  "features": "A stocky, round-backed animal with a black mask across the eyes, a white border around the mask, a pointed muzzle, small rounded white-edged ears, nimble hand-like front paws and a bushy tail with dark rings.",
+  "colours": [
+    {"zone": "body, head and legs", "colour": "grizzled grey", "hex": "#8f8b86"},
+    {"zone": "mask across the eyes, dark rings on the tail, tail tip and nose", "colour": "black", "hex": "#262220"},
+    {"zone": "muzzle, a band above the mask and the ear edges", "colour": "white", "hex": "#f2efe8"},
+    {"zone": "rings on the tail", "colour": "buff grey", "hex": "#c4baa9"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Natural adult proportions on all fours, no standing on hind legs, no holding objects, no sly grin and no human posture.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Raccoon",
+    "https://animaldiversity.org/accounts/Procyon_lotor/"
+  ]
+}

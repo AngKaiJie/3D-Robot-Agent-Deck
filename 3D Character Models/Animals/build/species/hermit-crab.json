@@ -1,0 +1,37 @@
+{
+  "id": "hermit-crab",
+  "name": "Caribbean hermit crab",
+  "scientific_name": "Coenobita clypeatus",
+  "generator": "arthropod",
+  "options": ["pincers", "shell"],
+  "folder": "Crustaceans",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.08,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": null
+  },
+  "size_notes": "A land hermit crab. Overall length in its shell about 5-15 cm and shell width 3-8 cm in one guide; length_m is the overall length with the shell. Most wild crabs are small: claw length averaged 17 mm (4-55 mm) in a field study. Published weights disagree widely (5-80 g in one source, 100-450 g in another), so mass is left out.",
+  "pose": "Rests low with its borrowed shell lying on the ground behind it and the opening facing forward, head, eyes and front legs out of the shell, the big claw folded in front of the face and the four walking legs planted out to the sides.",
+  "anatomy": "Ten legs: two claws (the left claw much bigger), four long walking legs that stick out of the shell, and four small rear legs that stay inside it and grip the shell. Two eyes on long stalks, two long antennae plus two short antennules. A soft, curled abdomen hidden inside a borrowed sea-snail shell.",
+  "features": "A big, rounded, purple left claw that can close the shell's opening like a door, a smaller right claw, long reddish walking legs, eyes on long stalks, and a heavy, rounded, cone-shaped borrowed shell (a West Indian top snail shell) with black and white zigzag markings.",
+  "colours": [
+    {"zone": "walking legs, head, eye stalks and antennae", "colour": "red-brown", "hex": "#c0563a"},
+    {"zone": "claws", "colour": "violet purple", "hex": "#7a3a9a"},
+    {"zone": "shell", "colour": "charcoal black", "hex": "#2a282a"},
+    {"zone": "zigzag stripes on the shell and its pearly opening", "colour": "white", "hex": "#f2efe8"}
+  ],
+  "eyes": null,
+  "segmented": "four walking legs, the arms of both claws and two antennae",
+  "extra_views": [],
+  "avoid": "Natural hermit crab posture, low on the ground with the shell resting behind it, never standing up. A natural sea-snail shell, not a painted or decorated one. No smile, no humanlike face.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Caribbean_hermit_crab",
+    "https://thecephalopodpage.org/MarineInvertebrateZoology/Coenobitaclypeatus.html",
+    "https://dimensions.com/element/caribbean-hermit-crab-coenobita-clypeatus",
+    "https://dominica.tamu.edu/wp-content/uploads/sites/54/2017/09/Alander_Group_2013.pdf"
+  ]
+}

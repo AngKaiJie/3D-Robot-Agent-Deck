@@ -1,0 +1,36 @@
+{
+  "id": "koi",
+  "name": "Kohaku koi",
+  "scientific_name": "Cyprinus rubrofuscus (Kohaku koi)",
+  "generator": "fish",
+  "options": [],
+  "folder": "Fish",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.6,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": null
+  },
+  "size_notes": "Adults commonly 56-66 cm (22-26 in), up to about 90 cm. Reported adult masses disagree widely between sources, so mass is left blank.",
+  "pose": "Swims level with its body straight, fins relaxed and slightly spread, tail fin straight behind it and head facing straight ahead along the body.",
+  "anatomy": "One long dorsal fin, two pectoral fins, two pelvic fins, one anal fin and one forked tail fin. Two pairs of short barbels: one pair on the upper lip and one pair at the corners of the mouth.",
+  "features": "A long, torpedo-shaped carp body with a rounded back, a blunt head with a small down-turned mouth and four short barbels, a long dorsal fin over the rear half of the back, and a white body with large red patches along the top.",
+  "colours": [
+    {"zone": "body, belly, sides of the head and all fins", "colour": "white", "hex": "#f8f7f2"},
+    {"zone": "patches, three or four large ones along the top of the back, the first on top of the head (not over the eyes or snout)", "colour": "red", "hex": "#e0301e"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Only red and white: no black markings, no orange or gold metallic sheen and no long fancy fins.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Koi",
+    "https://www.nationalzoo.si.edu/animals/japanese-koi",
+    "https://animals.sandiegozoo.org/animals/koi",
+    "https://www.petmd.com/fish/koi-fish-care-sheet",
+    "https://niwa.co.nz/our-science/freshwater/tools/fishatlas/species/koi_carp"
+  ]
+}

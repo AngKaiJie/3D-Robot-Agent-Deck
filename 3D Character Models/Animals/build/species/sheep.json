@@ -1,0 +1,34 @@
+{
+  "id": "sheep",
+  "name": "Suffolk sheep",
+  "scientific_name": "Ovis aries (Suffolk)",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 1.4,
+    "height_m": 0.77,
+    "tail_m": 0.2,
+    "span_m": null,
+    "mass_kg": 105.0
+  },
+  "size_notes": "Rams about 125 kg and 80 cm at the shoulder, ewes about 88 kg and 74 cm; domestic sheep are 120-180 cm long, about 1.4 m for a Suffolk (estimate); the tail is often docked and is shown short.",
+  "pose": "Stands square on all four legs with the legs straight under its body, head level and facing straight ahead, ears held out sideways.",
+  "anatomy": "Four legs, each ending in a cloven hoof of two toes. Two long ears held out sideways, one short tail. No horns: the breed is naturally hornless.",
+  "features": "A compact rounded body in a thick fleece, a long black face with a gently arched (Roman) nose and no wool, long black ears held out sideways, and slim black legs with no wool below the knees.",
+  "colours": [
+    {"zone": "fleece over the body, neck and tops of the legs", "colour": "cream white", "hex": "#f3efe4"},
+    {"zone": "face, ears and lower legs", "colour": "black", "hex": "#1f1d1e"},
+    {"zone": "hooves", "colour": "charcoal", "hex": "#3a3838"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Real sheep proportions: a long Roman-nosed face, not a round flat face; no horns; standing on all four legs, never upright; the fleece as smooth rounded lobes, not curly texture.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Suffolk_sheep",
+    "https://www.dimensions.com/element/sheep"
+  ]
+}

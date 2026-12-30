@@ -1,0 +1,35 @@
+{
+  "id": "komodo-dragon",
+  "name": "Komodo dragon",
+  "scientific_name": "Varanus komodoensis",
+  "generator": "sprawler",
+  "options": [],
+  "folder": "Reptiles",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 1.2,
+    "height_m": null,
+    "tail_m": 1.2,
+    "span_m": null,
+    "mass_kg": 70.0
+  },
+  "size_notes": "Average adults about 2.3 m (females) to 2.6 m (males) in total length, up to about 3 m; the tail is about as long as the body, so snout-vent about 1.1-1.3 m; wild adults usually weigh about 70 kg (average females 68-73 kg, males 79-91 kg).",
+  "pose": "Lies low with its heavy belly close to the ground, thick legs splayed out to the sides with elbows bent and feet flat, head held low and facing straight ahead with the mouth closed, the long heavy tail lying straight behind.",
+  "anatomy": "Four thick, bowed legs, each foot with five toes ending in long curved claws; one long, heavy, muscular tail; a long forked yellow tongue inside the closed mouth; a small ear opening on each side of the head.",
+  "features": "A huge, heavy, low-slung body, a long flat head with a rounded snout, a thick neck with loose folds of skin, muscular legs with big claws and a long thick tail.",
+  "colours": [
+    {"zone": "body, head, legs and tail", "colour": "warm grey-brown", "hex": "#8f7c66"},
+    {"zone": "throat and belly", "colour": "pale sandy grey", "hex": "#cbbd9f"},
+    {"zone": "soft speckled patches on the back and legs", "colour": "darker brown", "hex": "#6a5947"},
+    {"zone": "claws", "colour": "dark grey", "hex": "#3a3532"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": null,
+  "sources": [
+    "https://en.wikipedia.org/wiki/Komodo_dragon",
+    "https://animaldiversity.org/accounts/Varanus_komodoensis/"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "macaque",
+  "name": "Japanese macaque",
+  "scientific_name": "Macaca fuscata",
+  "generator": "upright",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.55,
+    "height_m": null,
+    "tail_m": 0.09,
+    "span_m": null,
+    "mass_kg": 10.0
+  },
+  "size_notes": "Head-body 46-65 cm (males average 57 cm, females 52 cm), tail a short stump of about 8-9 cm, mass: males average 11.3 kg, females 8.4 kg.",
+  "pose": "Stands on all fours with its arms and legs straight and about the same length, palms and soles flat on the ground, back level and head facing straight ahead, the stumpy tail pointing back.",
+  "anatomy": "Two arms with hands of four fingers and a thumb, two legs with feet that have a thumb-like big toe. One short stumpy tail. Two small ears mostly hidden in the hair, a bare face with a short muzzle.",
+  "features": "A bare pinkish-red face framed by a thick ruff of grey-brown hair, a pinkish-red rump, a short stumpy tail and a stocky, thick-coated body.",
+  "colours": [
+    {"zone": "body, limbs, top of the head and tail", "colour": "warm grey-brown", "hex": "#a68e75"},
+    {"zone": "ruff around the face, chest and belly", "colour": "pale grey-buff", "hex": "#cdc0ad"},
+    {"zone": "face, ears and rump", "colour": "pinkish red", "hex": "#dc5a5e"},
+    {"zone": "hands and feet", "colour": "dusky grey", "hex": "#6f635b"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Natural monkey posture on all fours, no human posture.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Japanese_macaque",
+    "https://animaldiversity.org/accounts/Macaca_fuscata/",
+    "https://primate.wisc.edu/primate-info-net/pin-factsheets/pin-factsheet-japanese-macaque/"
+  ]
+}

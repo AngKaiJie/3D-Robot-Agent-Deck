@@ -1,0 +1,36 @@
+{
+  "id": "snapping-turtle",
+  "name": "Common snapping turtle",
+  "scientific_name": "Chelydra serpentina",
+  "generator": "sprawler",
+  "options": ["shell", "swimmer"],
+  "folder": "Reptiles",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.35,
+    "height_m": null,
+    "tail_m": 0.3,
+    "span_m": null,
+    "mass_kg": 10.0
+  },
+  "size_notes": "Carapace length usually 25-47 cm, large adults near 50 cm; mass usually 4.5-16 kg (wild record 34 kg); the tail is nearly as long as the shell. Males are larger; nearly all animals over 10 kg are males.",
+  "pose": "Stands low with its shell just above the ground, four thick legs splayed out to the sides, its big head stretched out of the shell on a thick neck, level and facing straight ahead, the long tail lying straight behind.",
+  "anatomy": "Four thick legs with webbed feet and long claws, five claws on each front foot and four on each back foot; one long, thick tail with a row of saw-tooth ridges along the top; a rough, low shell with three rows of low ridges and a saw-toothed back edge; a very small belly shell that leaves the legs exposed; a large head with a sharp hooked beak.",
+  "features": "A big head with a sharp hooked beak, a rugged ridged shell with a jagged back edge, a long tail with a saw-tooth crest like a small dinosaur's, and bumpy skin on the neck and legs.",
+  "colours": [
+    {"zone": "shell", "colour": "dark olive brown", "hex": "#5d5037"},
+    {"zone": "head, top of the neck, outer legs and top of the tail", "colour": "dark olive grey", "hex": "#5a5646"},
+    {"zone": "underside of the neck, inner legs and underside of the tail", "colour": "dull yellow", "hex": "#d6c176"},
+    {"zone": "belly shell", "colour": "pale yellow-tan", "hex": "#dac78c"},
+    {"zone": "beak and claws", "colour": "dark grey", "hex": "#34312c"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": null,
+  "sources": [
+    "https://en.wikipedia.org/wiki/Common_snapping_turtle",
+    "https://animaldiversity.org/accounts/Chelydra_serpentina/"
+  ]
+}

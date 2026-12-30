@@ -1,0 +1,36 @@
+{
+  "id": "jellyfish",
+  "name": "Moon jellyfish",
+  "scientific_name": "Aurelia aurita",
+  "generator": "soft-body",
+  "options": [],
+  "folder": "Molluscs and Others",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.3,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": 0.3,
+    "mass_kg": null
+  },
+  "size_notes": "Bell diameter usually about 25 cm, up to 40 cm (25-40 cm in most sources; 5-40 cm counting young ones). length_m and span_m are both the bell diameter, since the bell is a shallow saucer. No useful mass.",
+  "pose": "Drifts with its bell up and level, a shallow, gently domed saucer, the fringe of short tentacles hanging down around the rim and four frilly oral arms hanging straight down below the centre.",
+  "anatomy": "One round, shallow, see-through bell, four horseshoe-shaped gonads seen through the top of the bell, a fringe of hundreds of very short, fine tentacles around the rim, and four short, frilly oral arms hanging from the centre underneath. It has no real eyes: the toy's two eyes sit on the front of the bell.",
+  "features": "A wide, smooth, glassy saucer-shaped bell with four bold purple horseshoe rings in the middle forming a four-leaf clover, a soft fringe of short tentacles and four short, ribbon-like oral arms.",
+  "colours": [
+    {"zone": "bell, slightly translucent", "colour": "pale milky blue-white", "hex": "#e6eff6"},
+    {"zone": "horseshoe-shaped gonads", "colour": "violet purple", "hex": "#9a5ac8"},
+    {"zone": "oral arms and rim tentacles", "colour": "pale lilac", "hex": "#d9c6ec"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Natural jellyfish posture, bell up and tentacles hanging, never standing on its tentacles. No smile, no humanlike face, no mouth on the bell.",
+  "sources": [
+    "https://www.marlin.ac.uk/species/detail/2089",
+    "https://en.wikipedia.org/wiki/Aurelia_aurita",
+    "https://www.vims.edu/bayinfo/jellyfish/guide/moon_jelly.php",
+    "https://ns-zooplankton.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=131594"
+  ]
+}

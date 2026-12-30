@@ -1,0 +1,37 @@
+{
+  "id": "rattlesnake",
+  "name": "Western diamondback rattlesnake",
+  "scientific_name": "Crotalus atrox",
+  "generator": "limbless",
+  "options": [],
+  "folder": "Reptiles",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 1.2,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 1.8
+  },
+  "size_notes": "Adults commonly about 1.2 m total length, over 1.5 m uncommon, largest reliable 2.13 m; medium-sized adults weigh about 1.2-2.7 kg, very large ones up to about 6.7 kg. Males grow larger than females.",
+  "pose": "Lies along the ground in a gentle S-curve, not coiled, with the head and neck raised slightly off the ground and the head facing straight ahead, the rattle resting at the end of the tail.",
+  "anatomy": "No legs. One long, fairly thick body with a short tail that ends in a rattle of about six to eight stacked, interlocking segments; a broad, flat, triangular head on a narrow neck; a heat-sensing pit between each eye and nostril.",
+  "features": "A row of dark diamond shapes edged in white down the back, a bold black-and-white ringed tail just before the rattle, and a broad triangular head with two pale diagonal stripes on each side of the face.",
+  "colours": [
+    {"zone": "body and head", "colour": "sandy khaki grey", "hex": "#c0ae86"},
+    {"zone": "diamonds down the back and a stripe from each eye to the jaw", "colour": "dark brown", "hex": "#6a4f36"},
+    {"zone": "borders around the diamonds, two stripes on each side of the face and the rings between the black tail rings", "colour": "off-white", "hex": "#f4efe1"},
+    {"zone": "four to six rings around the tail", "colour": "jet black", "hex": "#1c1a18"},
+    {"zone": "rattle", "colour": "pale tan beige", "hex": "#dac8a1"},
+    {"zone": "belly", "colour": "pale cream", "hex": "#efe6c9"}
+  ],
+  "eyes": null,
+  "segmented": "body and tail",
+  "extra_views": [],
+  "avoid": "No grin and no spiral or hypnotic eyes; natural snake posture lying along the ground.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Western_diamondback_rattlesnake",
+    "https://animaldiversity.org/accounts/Crotalus_atrox/"
+  ]
+}

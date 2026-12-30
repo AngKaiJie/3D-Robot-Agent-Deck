@@ -1,0 +1,36 @@
+{
+  "id": "horseshoe-crab",
+  "name": "Atlantic horseshoe crab",
+  "scientific_name": "Limulus polyphemus",
+  "generator": "arthropod",
+  "options": ["flat"],
+  "folder": "Insects and Arachnids",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.4,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": 0.22,
+    "mass_kg": 1.7
+  },
+  "size_notes": "Total length with the tail spine about 46-48 cm in females and 36-38 cm in males (up to 60 cm). Shell width averages about 25.5 cm in females and 20 cm in males in Delaware Bay; span_m is the shell width, since the legs stay under the shell. Average mass 2.32 kg for females, 1.05 kg for males (up to 4.8 kg).",
+  "pose": "Rests flat on the sand with its body level, the domed horseshoe-shaped shell covering all its legs, the long tail spine lying straight out behind, front of the shell facing straight ahead.",
+  "anatomy": "Ten walking legs (five pairs) hidden under the shell, plus two small pincer-like feeding parts (chelicerae) in front of the mouth. No antennae. A horseshoe-shaped front shell, a smaller hinged rear shell with six short spines along each side, and one long, straight, pointed tail spine (telson). Two large eyes on the sides of the front shell and two tiny eyes near its front.",
+  "features": "A smooth, domed, horseshoe-shaped shell like a helmet, with a low ridge down the middle, a hinged rear shell with short side spines and a long, thin, straight tail spine. Seen from above it is almost all shell.",
+  "colours": [
+    {"zone": "top of the shells", "colour": "olive brown", "hex": "#8a7840"},
+    {"zone": "underside and legs", "colour": "pale tan", "hex": "#d9c08a"},
+    {"zone": "ridges on the shell, side spines and tail spine", "colour": "dark brown", "hex": "#4a3a22"}
+  ],
+  "eyes": null,
+  "segmented": "ten walking legs",
+  "extra_views": [],
+  "avoid": "Natural horseshoe crab posture, flat on the ground, never standing up. It is not a true crab: no raised claws, no antennae, no eye stalks. No smile, no humanlike face.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Atlantic_horseshoe_crab",
+    "https://www.fws.gov/species/atlantic-horseshoe-crab-limulus-polyphemus",
+    "https://www.nwf.org/Educational-Resources/Wildlife-Guide/Invertebrates/Horseshoe-Crab",
+    "https://fisherybulletin.nmfs.noaa.gov/sites/default/files/graham.pdf"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "owl",
+  "name": "Western barn owl",
+  "scientific_name": "Tyto alba",
+  "generator": "bird",
+  "options": [],
+  "folder": "Birds",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.34,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": 0.88,
+    "mass_kg": 0.34
+  },
+  "size_notes": "Total length 33-35 cm, wingspan 80-95 cm, mass 280-420 g in British birds (mean 337 g; females about 10% heavier than males). American barn owls, now often treated as a separate species, are larger.",
+  "pose": "Stands upright on both feet on the ground, as owls really do, with its body almost vertical, wings folded along its sides, short tail pointing down, face looking straight ahead.",
+  "anatomy": "Two long legs covered in short white feathers, each foot with four toes: three forward and one back (the outer toe can also turn back); two folded wings; one short tail; no ear tufts; a short hooked bill set in the face.",
+  "features": "A heart-shaped white face disc with a thin buff rim, small dark eyes set in it, a pale hooked bill, golden-buff and soft grey back and wings, white underparts and long, knock-kneed legs.",
+  "colours": [
+    {"zone": "back, wings, top of the head and tail", "colour": "golden buff", "hex": "#dca55c"},
+    {"zone": "patches on the back and wings", "colour": "soft grey", "hex": "#b2adab"},
+    {"zone": "face disc, breast, belly and legs", "colour": "white", "hex": "#f8f5ee"},
+    {"zone": "rim of the face disc", "colour": "dark buff", "hex": "#c18447"},
+    {"zone": "bill", "colour": "pale horn", "hex": "#e9d6c0"},
+    {"zone": "toes", "colour": "pinkish grey", "hex": "#b9a3a0"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "No ear tufts and no big round yellow eyes: small dark eyes in a heart-shaped white face.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Western_barn_owl",
+    "https://www.bto.org/understanding-birds/birdfacts/barn-owl",
+    "https://animaldiversity.org/accounts/Tyto_alba/"
+  ]
+}

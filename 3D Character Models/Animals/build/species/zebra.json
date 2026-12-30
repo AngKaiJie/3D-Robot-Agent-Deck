@@ -1,0 +1,34 @@
+{
+  "id": "zebra",
+  "name": "Plains zebra",
+  "scientific_name": "Equus quagga",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 2.3,
+    "height_m": 1.33,
+    "tail_m": 0.52,
+    "span_m": null,
+    "mass_kg": 250.0
+  },
+  "size_notes": "Head-body 217-246 cm, tail 47-56.5 cm, height at the shoulder 127-140 cm; males 220-322 kg, females 175-250 kg.",
+  "pose": "Stands on all four legs with the legs straight under its body, head level and facing straight ahead, tail hanging loosely down behind.",
+  "anatomy": "Four legs, each ending in one solid hoof. One tail ending in a black tuft, a short stiff upright mane, two rounded upright ears.",
+  "features": "A stocky horse-like body on sturdy legs, bold black and white stripes that run upright on the body, bend into wide diagonal bands on the hindquarters and become horizontal rings on the legs, a black muzzle and a striped upright mane.",
+  "colours": [
+    {"zone": "body base, belly and the pale bands between the stripes", "colour": "white", "hex": "#f7f5ef"},
+    {"zone": "stripes, mane stripes, a stripe down the spine and the tail tuft", "colour": "black", "hex": "#1c1b1d"},
+    {"zone": "muzzle and nose", "colour": "charcoal brown", "hex": "#2e2624"},
+    {"zone": "hooves", "colour": "dark grey", "hex": "#45403e"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Stripes as a few bold simple bands that wrap around the body, not a fine busy pattern; no brown shadow stripes; a natural horse-like head, mouth closed, no teeth showing.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Plains_zebra"
+  ]
+}

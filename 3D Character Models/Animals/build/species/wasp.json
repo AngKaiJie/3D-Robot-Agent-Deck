@@ -1,0 +1,36 @@
+{
+  "id": "wasp",
+  "name": "Common wasp",
+  "scientific_name": "Vespula vulgaris",
+  "generator": "arthropod",
+  "options": ["winged", "stinger"],
+  "folder": "Insects and Arachnids",
+  "pilot": false,
+  "sex": "female",
+  "size": {
+    "length_m": 0.0145,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": 0.021,
+    "mass_kg": 0.000084
+  },
+  "size_notes": "A worker. Body length 12-17 mm, head to tip of abdomen (11-14 mm in one UK source); queens about 20 mm. Worker forewing 8-10.5 mm, so the wingspan is about 19-24 mm. Worker mass 84 mg on average.",
+  "pose": "Stands low and level on all six legs, legs splayed out to the sides and planted, head facing straight ahead, antennae angled forward and down, wings folded lengthways and laid flat along the sides of the abdomen.",
+  "anatomy": "Six legs (three pairs, all on the thorax), two elbowed antennae, four wings (two forewings and two smaller hindwings) folded lengthways at rest, a pair of strong jaws, two large kidney-shaped compound eyes, a very narrow waist and one stinger at the tip of the abdomen.",
+  "features": "A smooth, almost hairless body with a pinched waist between the thorax and the pointed abdomen, bold yellow and black bands on the abdomen, a yellow face with a small black anchor-shaped mark, and narrow, smoky wings folded lengthways.",
+  "colours": [
+    {"zone": "abdomen bands, face, small marks on the thorax and legs", "colour": "bright yellow", "hex": "#f6c619"},
+    {"zone": "thorax, top of the head, the bands between the yellow ones, anchor mark on the face and antennae", "colour": "black", "hex": "#1c1a1a"},
+    {"zone": "wings", "colour": "smoky clear grey", "hex": "#dde3e6"},
+    {"zone": "jaws and stinger", "colour": "dark brown", "hex": "#3a2a1e"}
+  ],
+  "eyes": null,
+  "segmented": "six legs and two antennae",
+  "extra_views": [],
+  "avoid": "Natural insect posture on all six legs, never standing on its back legs. No smile, no angry face, no humanlike face, no hands.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Common_wasp",
+    "https://www.buglife.org.uk/bugs-and-habitats/common-wasp",
+    "https://cjai.biologicalsurvey.ca/bmc_05/98v_vulgaris.html"
+  ]
+}

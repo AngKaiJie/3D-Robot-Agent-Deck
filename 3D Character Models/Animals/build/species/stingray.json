@@ -1,0 +1,36 @@
+{
+  "id": "stingray",
+  "name": "Southern stingray",
+  "scientific_name": "Hypanus americanus",
+  "generator": "fish",
+  "options": ["flat"],
+  "folder": "Fish",
+  "pilot": false,
+  "sex": "female",
+  "size": {
+    "length_m": 1.8,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": 1.0,
+    "mass_kg": null
+  },
+  "size_notes": "Females reach about 1.5 m disc width (2 m in the wild) and mature at 75-80 cm; males reach only about 67 cm, so a female is shown. A typical adult female has a disc about 1 m wide and 0.85 m long (the disc is about 1.2 times wider than long); with the tail, which can be up to twice the body length, the 1.8 m total length is an estimate. Maximum weight 97 kg; no typical mass is published.",
+  "pose": "Glides level just above the sea floor with its disc flat and relaxed, the tail straight out behind it and head facing straight ahead along the body.",
+  "anatomy": "A flat diamond-shaped disc made by two pectoral fins, eyes and two spiracles on top of the head, five pairs of gill slits on the underside, two small pelvic fins at the back of the disc, one long thin whip-like tail with one serrated venomous spine near its base and a low fold along it. No dorsal fin and no tail fin.",
+  "features": "A flat, angular diamond-shaped disc with sharp outer corners, raised eyes on top, a long slender whip tail with a single spine, and a plain olive-brown back.",
+  "colours": [
+    {"zone": "back of the disc and top of the tail", "colour": "olive brown", "hex": "#7a6d4f"},
+    {"zone": "underside of the disc", "colour": "creamy white", "hex": "#f2ede0"},
+    {"zone": "narrow edge around the underside of the disc", "colour": "grey-brown", "hex": "#8b7d66"},
+    {"zone": "tail spine", "colour": "dark brown", "hex": "#3d332a"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": null,
+  "sources": [
+    "https://en.wikipedia.org/wiki/Southern_stingray",
+    "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/southern-stingray/",
+    "https://www.georgiaaquarium.org/animal/southern-stingray/"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "koala",
+  "name": "Koala",
+  "scientific_name": "Phascolarctos cinereus",
+  "generator": "upright",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.72,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 8.5
+  },
+  "size_notes": "Head-body 60-85 cm (southern males average 78 cm, females 72 cm), mass 4-15 kg (southern males average 11.8 kg, northern females 5.1 kg); males about 50% larger; northern koalas are smaller and lighter grey. The tail is vestigial.",
+  "pose": "Sits on its rump on the ground with its back upright but slightly hunched, hind legs bent forward with the feet flat in front of it. The forelimbs hang straight down with the paws resting on the ground beside the feet, clear of the body, and the head faces straight ahead.",
+  "anatomy": "Two arms and two legs. Each front paw has five clawed fingers, two set apart to oppose the other three; each hind paw has a clawless thumb-like toe and two joined toes. No visible tail. Two large round ears, a big broad nose.",
+  "features": "Large round ears edged with white, a big spoon-shaped black nose, a round head, a stocky tailless body and strong clawed paws.",
+  "colours": [
+    {"zone": "body, head, limbs and back of the ears", "colour": "soft grey", "hex": "#9d9d9f"},
+    {"zone": "chin, chest, belly, inner arms and ear fringes", "colour": "white", "hex": "#f5f3ef"},
+    {"zone": "nose", "colour": "black", "hex": "#1f1c1d"},
+    {"zone": "paw pads and claws", "colour": "dark grey", "hex": "#403c3d"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Natural sitting posture, not hugging anything, no human gestures.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Koala",
+    "https://animaldiversity.org/accounts/Phascolarctos_cinereus/"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "sea-turtle",
+  "name": "Green sea turtle",
+  "scientific_name": "Chelonia mydas",
+  "generator": "sprawler",
+  "options": ["shell", "swimmer"],
+  "folder": "Reptiles",
+  "pilot": true,
+  "sex": "either",
+  "size": {
+    "length_m": 0.95,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 130.0
+  },
+  "size_notes": "Carapace length 78-112 cm in mature adults (other sources 100-120 cm), total length up to about 1.5 m; mass 68-190 kg (other sources 150-200 kg). The tail is short.",
+  "pose": "Rests flat on its belly shell with its four flippers spread out to the sides, the long front flippers angled slightly back and the short back flippers trailing behind, head out of the shell, level and facing straight ahead.",
+  "anatomy": "Four paddle-shaped flippers, the front pair much longer than the back pair, each front flipper with one small claw; a short tail; a low, smooth, teardrop-shaped shell with five large plates down the middle and four on each side; a small rounded head with a short, blunt beak and one pair of large scales between the eyes.",
+  "features": "A smooth, flat, teardrop-shaped shell with big plates, long wing-like front flippers, a small round head with a short beak, and large scales on the head and flippers outlined in pale lines.",
+  "colours": [
+    {"zone": "shell", "colour": "warm olive brown", "hex": "#8a6d3b"},
+    {"zone": "streaks fanning out across each shell plate", "colour": "golden tan", "hex": "#caa24c"},
+    {"zone": "head, neck and flippers", "colour": "dark olive brown", "hex": "#5a4a2e"},
+    {"zone": "outlines around the large scales on the head and flippers, and the flipper edges", "colour": "pale cream", "hex": "#efe2b8"},
+    {"zone": "belly shell and underside of the flippers", "colour": "pale yellow", "hex": "#f1e3a3"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Natural sea turtle posture lying flat with the flippers spread, never standing upright; no humanlike face.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Green_sea_turtle",
+    "https://animaldiversity.org/accounts/Chelonia_mydas/"
+  ]
+}

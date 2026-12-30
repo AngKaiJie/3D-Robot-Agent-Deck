@@ -1,0 +1,34 @@
+{
+  "id": "monitor-lizard",
+  "name": "Nile monitor",
+  "scientific_name": "Varanus niloticus",
+  "generator": "sprawler",
+  "options": [],
+  "folder": "Reptiles",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.55,
+    "height_m": null,
+    "tail_m": 0.9,
+    "span_m": null,
+    "mass_kg": 4.0
+  },
+  "size_notes": "Total length usually 1.2-2.2 m (median adults at Lake Chad about 1.55 m for males and 1.34 m for females); snout-vent about 50 cm in an average adult, so the tail is about 1.5 times the snout-vent length (estimated from these figures); median adults about 3 kg (females) and 5 kg (males), large ones 6-15 kg.",
+  "pose": "Lies low with its belly close to the ground, strong legs splayed out to the sides with elbows and knees bent, the long neck stretched forward and the head facing straight ahead, the long tail lying straight behind.",
+  "anatomy": "Four strong legs, each foot with five sharply clawed toes; one long tail flattened from side to side with a low ridge along the top, used for swimming; nostrils set high on the snout, near the eyes; a long forked tongue inside the closed mouth.",
+  "features": "A long slim neck, a narrow pointed head, a long body on strong clawed legs, and a long paddle-like tail banded with yellow.",
+  "colours": [
+    {"zone": "body, head, legs and tail", "colour": "dark olive grey", "hex": "#4e5440"},
+    {"zone": "rows of round spots across the back, spots on the head and legs, and bands around the tail", "colour": "bright yellow-green", "hex": "#d8d03c"},
+    {"zone": "throat and belly", "colour": "creamy yellow", "hex": "#eedb8e"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": null,
+  "sources": [
+    "https://en.wikipedia.org/wiki/Nile_monitor",
+    "https://animaldiversity.org/accounts/Varanus_niloticus/"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "hamster",
+  "name": "Golden hamster",
+  "scientific_name": "Mesocricetus auratus",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.15,
+    "height_m": null,
+    "tail_m": 0.015,
+    "span_m": null,
+    "mass_kg": 0.125
+  },
+  "size_notes": "Head-body about 13-18 cm, tail about 1.5 cm, mass 100-150 g (bred pets up to about 200 g); females usually larger than males.",
+  "pose": "Stands on all four short legs in a low crouch, its round body close to the ground, head level and facing straight ahead, cheek pouches relaxed.",
+  "anatomy": "Four short legs: four toes on each front foot and five on each hind foot. One tiny stub tail, two rounded upright ears, a short blunt muzzle.",
+  "features": "A round, plump body with almost no neck, full cheeks, rounded upright ears and a tiny tail almost hidden in the coat.",
+  "colours": [
+    {"zone": "back, sides, top of the head and outer legs", "colour": "golden orange", "hex": "#dc9443"},
+    {"zone": "belly, chest, chin and lower cheeks", "colour": "cream white", "hex": "#f6eddd"},
+    {"zone": "curved stripe from each cheek back to the shoulder", "colour": "dark brown", "hex": "#5a3a22"},
+    {"zone": "ears", "colour": "dusky grey", "hex": "#6e5d58"},
+    {"zone": "nose and feet", "colour": "soft pink", "hex": "#ecb1a9"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": null,
+  "sources": [
+    "https://en.wikipedia.org/wiki/Golden_hamster",
+    "https://animaldiversity.org/accounts/Mesocricetus_auratus/"
+  ]
+}

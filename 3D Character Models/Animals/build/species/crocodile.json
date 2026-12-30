@@ -1,0 +1,36 @@
+{
+  "id": "crocodile",
+  "name": "Nile crocodile",
+  "scientific_name": "Crocodylus niloticus",
+  "generator": "sprawler",
+  "options": ["swimmer"],
+  "folder": "Reptiles",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 1.75,
+    "height_m": null,
+    "tail_m": 1.75,
+    "span_m": null,
+    "mass_kg": 200.0
+  },
+  "size_notes": "Total length usually 2.2-3.8 m in females (mean about 3.05 m) and 3.3-5.0 m in males (mean about 4 m); the tail is about half the total length (estimated); mass about 40-250 kg in females (mean 116 kg) and 150-750 kg in males (mean 280 kg).",
+  "pose": "Lies flat with its belly on the ground, short legs splayed out to the sides with elbows and knees bent and feet flat, head low and facing straight ahead with the jaws closed, the long tail lying straight or in a gentle curve behind.",
+  "anatomy": "Four short legs splayed out to the sides; five clawed toes on each front foot and four webbed, clawed toes on each back foot; one long, thick, muscular tail flattened from side to side, with two rows of raised scutes on top that merge into one; rows of bony scutes along the back; eyes and nostrils raised on top of the head; teeth showing along both closed jaws, including the big fourth lower tooth.",
+  "features": "A long, fairly narrow V-shaped snout with teeth showing when the mouth is shut, raised eyes and nostrils on top of the head, rows of bumpy ridges down the back and a long tail with a saw-tooth crest.",
+  "colours": [
+    {"zone": "back, head, legs and tail", "colour": "dark bronze olive", "hex": "#7a6c3c"},
+    {"zone": "flanks", "colour": "yellowish green", "hex": "#a9a94c"},
+    {"zone": "slanting stripes on the flanks and bands around the tail", "colour": "blackish brown", "hex": "#34301f"},
+    {"zone": "throat and belly", "colour": "pale off-yellow", "hex": "#e9dba2"},
+    {"zone": "teeth", "colour": "off-white", "hex": "#f4efdd"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Natural crocodile posture on all four legs, never standing upright; jaws closed with no grin.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Nile_crocodile",
+    "https://en.wikipedia.org/wiki/American_alligator"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "angelfish",
+  "name": "Freshwater angelfish",
+  "scientific_name": "Pterophyllum scalare",
+  "generator": "fish",
+  "options": [],
+  "folder": "Fish",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.12,
+    "height_m": 0.08,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": null
+  },
+  "size_notes": "Total length about 10-15 cm; with the fins it stands about 15-20 cm tall. The disc-shaped body alone is about as deep as its standard length (body height 1.07-1.29 times in standard length), so about 8 cm here without the fins.",
+  "pose": "Swims level with its body straight and upright, fins relaxed, the long pelvic threads hanging down and slightly back, tail fin straight behind it and head facing straight ahead along the body.",
+  "anatomy": "One tall triangular dorsal fin, one matching tall anal fin, two small clear pectoral fins, two very long thread-like pelvic fins and one tail fin with long streamers at its top and bottom tips.",
+  "features": "A flat, round, disc-shaped body, taller than it is long, a small pointed snout, swept-back dorsal and anal fins that make a tall triangle, two long thread-like pelvic fins trailing from the chest, and four bold black vertical bars on silver.",
+  "colours": [
+    {"zone": "body and head", "colour": "silver", "hex": "#dde2e6"},
+    {"zone": "vertical bars, four of them: through the eye, across the front of the body, a long bar from the dorsal fin tip through the body to the anal fin tip, and a thin bar at the tail base", "colour": "black", "hex": "#1e1d1f"},
+    {"zone": "dorsal, anal and tail fins outside the bars, and the pelvic threads", "colour": "translucent grey", "hex": "#b9c0c6"},
+    {"zone": "top of the head and back", "colour": "pale gold", "hex": "#e7d9a8"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Exactly four black bars and no other markings; natural fin length, not a long-finned veil strain.",
+  "sources": [
+    "https://www.fishbase.se/summary/Pterophyllum-scalare.html",
+    "https://en.wikipedia.org/wiki/Pterophyllum_scalare",
+    "https://www.tfhmagazine.com/articles/freshwater/pterophyllum-scalare",
+    "https://www.petco.com/pet-education/caresheets/freshwater-angelfish"
+  ]
+}

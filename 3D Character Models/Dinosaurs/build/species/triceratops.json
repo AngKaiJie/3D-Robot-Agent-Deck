@@ -1,0 +1,36 @@
+{
+  "id": "triceratops",
+  "name": "Triceratops",
+  "scientific_name": "Triceratops horridus",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Cretaceous",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 6.0,
+    "height_m": 2.8,
+    "tail_m": 2.5,
+    "span_m": null,
+    "mass_kg": 9000.0
+  },
+  "size_notes": "Total length 8-9 m and mass about 5-13.5 tonnes in published estimates; standing height about 3 m at the hips, the shoulders a little lower. Head-body (about 6 m, with a skull up to about 2 m long) and tail (about 2.5 m) are split from the total length (estimates).",
+  "pose": "Stands on all four legs with the back level, the big head held low and facing straight ahead with the frill raised behind it, front legs semi-upright with the elbows slightly out, tail held straight out behind, clear of the ground.",
+  "anatomy": "Four sturdy legs: short front feet with five fingers, the inner three bearing blunt hoof-like nails, and hind feet with four hoofed toes. Three horns: two long brow horns over the eyes, each about 1 m, curving forward, and one short horn on the nose. A short solid bony frill with a row of small triangular bumps along its edge, a narrow parrot-like beak, one thick tail.",
+  "features": "An enormous head about a third of the body's length, two long forward-curving brow horns, a short nose horn, a solid rounded frill edged with small triangular points, a deep barrel body on stout legs and a fairly short thick tail. The colouring is a reconstruction.",
+  "colours": [
+    {"zone": "body, head, legs and tail", "colour": "olive brown", "hex": "#857245"},
+    {"zone": "throat, belly and under the tail", "colour": "cream", "hex": "#e2d3a8"},
+    {"zone": "frill", "colour": "rust red", "hex": "#a84a2e"},
+    {"zone": "horns and beak", "colour": "pale horn", "hex": "#ece0c2"},
+    {"zone": "hoof-like nails", "colour": "dark grey-brown", "hex": "#4a3e34"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Current science: front legs semi-upright with the fingers pointing outwards, not sprawling like a lizard's, and no hands turned palm-down (no pronated wrists); a solid frill with no holes; no spikes, quills or plates along the back; tail held clear of the ground, not dragging.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Triceratops",
+    "https://www.dimensions.com/element/triceratops"
+  ]
+}

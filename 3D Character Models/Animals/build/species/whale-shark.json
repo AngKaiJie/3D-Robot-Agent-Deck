@@ -1,0 +1,36 @@
+{
+  "id": "whale-shark",
+  "name": "Whale shark",
+  "scientific_name": "Rhincodon typus",
+  "generator": "fish",
+  "options": [],
+  "folder": "Fish",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 10.0,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": null
+  },
+  "size_notes": "Both sexes mature at about 8-9 m; adult females average about 12-14.5 m; the largest reliably measured was 18.8 m. Georgia Aquarium gives a common length of 5.5-10 m, which includes young sharks. No typical mass is published; one 11-12 m shark weighed about 15 t.",
+  "pose": "Swims level with its body straight, mouth closed, pectoral fins held out to the sides, tail fin straight behind it and head facing straight ahead along the body.",
+  "anatomy": "Five large gill slits on each side, two long pectoral fins, one large first dorsal fin set far back and one small second dorsal fin, two pelvic fins, one anal fin and one large crescent-shaped tail fin with the upper lobe a little larger. Three ridges along each side of the back.",
+  "features": "A huge, broad, flattened head with a very wide, straight mouth right at the front of the snout, small eyes, three ridges along each side, and a checkerboard of white spots and thin pale stripes on a dark blue-grey back.",
+  "colours": [
+    {"zone": "back, sides, top of the head and fins", "colour": "dark blue-grey", "hex": "#3f5a73"},
+    {"zone": "round spots on the head, back, sides and fins", "colour": "white", "hex": "#f2f4f2"},
+    {"zone": "thin vertical and lengthwise stripes between the spots, making a checkerboard", "colour": "pale grey", "hex": "#c8d3db"},
+    {"zone": "belly and underside of the head", "colour": "white", "hex": "#f4f5f3"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Mouth closed, no teeth showing, no grin.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Whale_shark",
+    "https://www.georgiaaquarium.org/animal/whale-shark/",
+    "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/rhincodon-typus/"
+  ]
+}

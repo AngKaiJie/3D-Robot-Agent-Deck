@@ -1,0 +1,36 @@
+{
+  "id": "housefly",
+  "name": "Housefly",
+  "scientific_name": "Musca domestica",
+  "generator": "arthropod",
+  "options": ["winged"],
+  "folder": "Insects and Arachnids",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.0065,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": 0.014,
+    "mass_kg": 0.000012
+  },
+  "size_notes": "Body length 6-7 mm (4-8 mm in some sources). Wingspan 13-15 mm. Average mass about 12 mg.",
+  "pose": "Stands low and level on all six legs, legs splayed and planted, head facing straight ahead, both wings folded back over the abdomen in a slight V.",
+  "anatomy": "Six legs, two very short antennae, two wings only (flies have one pair; the hindwings are reduced to two tiny knobbed balancers), two very large compound eyes covering most of the head, a short, spongy mouthpart under the head.",
+  "features": "Huge eyes on a round head, a grey thorax with four dark stripes running lengthways, a rounded, mottled abdomen with pale yellowish sides, bristly legs and two clear wings folded back in a V.",
+  "colours": [
+    {"zone": "thorax, head and top of the abdomen", "colour": "medium grey", "hex": "#8a8c90"},
+    {"zone": "stripes on the thorax, abdomen markings and legs", "colour": "dark charcoal", "hex": "#2a2a2e"},
+    {"zone": "sides of the abdomen", "colour": "pale yellowish buff", "hex": "#d9c48a"},
+    {"zone": "wings", "colour": "clear pale grey", "hex": "#e4ecf0"}
+  ],
+  "eyes": null,
+  "segmented": "six legs",
+  "extra_views": [],
+  "avoid": "Natural fly posture, low on its six legs, never standing upright. Exactly two wings. No smile, no humanlike face, no hands.",
+  "sources": [
+    "https://www.biokids.umich.edu/critters/Musca_domestica",
+    "https://entnemdept.ufl.edu/projex/gallery/dl/Beneficial_Arthropods_Parasitoids/TEXT/DIP_House_fly_Musca_domestica.html",
+    "https://en.wikipedia.org/wiki/Housefly"
+  ]
+}

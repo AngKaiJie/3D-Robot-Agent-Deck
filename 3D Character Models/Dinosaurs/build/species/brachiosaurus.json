@@ -1,0 +1,36 @@
+{
+  "id": "brachiosaurus",
+  "name": "Brachiosaurus",
+  "scientific_name": "Brachiosaurus altithorax",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Jurassic",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 13.0,
+    "height_m": 6.0,
+    "tail_m": 7.0,
+    "span_m": null,
+    "mass_kg": 37000.0
+  },
+  "size_notes": "Estimated 18-22 m in total length and 28-47 tonnes (estimates for the subadult type specimen); about 6 m tall at the shoulder and 9-13 m to the head, depending on neck posture. Head-body including the neck (about 13 m) and tail (about 7 m) are split from the total length (estimates).",
+  "pose": "Stands on all four pillar-like legs, the long front legs lifting the shoulders well above the hips so the back slopes down to the tail, the long neck raised steeply forward in a gentle S-curve, small head level and facing straight ahead, tail held straight out behind, clear of the ground.",
+  "anatomy": "Four column-like legs, the front legs longer than the hind legs: each front foot is a round stump with one thumb claw, each hind foot has three claws. One very long neck, a small head with a raised arch over the nose, one tail.",
+  "features": "Front legs longer than the hind legs, a steep giraffe-like neck, a small head with a raised bony arch over the nostrils, a deep chest, a back sloping down to the hips and a fairly short thick tail for a sauropod. The reconstruction follows Brachiosaurus altithorax, with a longer body and tail than the African Giraffatitan. The colouring is a reconstruction.",
+  "colours": [
+    {"zone": "body, neck, head, legs and tail", "colour": "grey-green", "hex": "#8c9a6a"},
+    {"zone": "throat, chest and belly", "colour": "pale cream", "hex": "#e4dcc0"},
+    {"zone": "stripe along the top of the neck, back and tail", "colour": "dark olive", "hex": "#5f6b48"},
+    {"zone": "claws and toenails", "colour": "dark grey", "hex": "#3e3a34"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Tail held clear of the ground, not dragging; nostrils at the front of the snout, no snorkel on top of the head; a land animal, not standing in water; no spikes, plates or frills on the back.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Brachiosaurus",
+    "https://www.dimensions.com/element/brachiosaurus",
+    "https://animals.howstuffworks.com/dinosaurs/brachiosaurus.htm"
+  ]
+}

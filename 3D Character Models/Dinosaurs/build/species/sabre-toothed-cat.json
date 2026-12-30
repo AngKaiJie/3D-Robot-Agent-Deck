@@ -1,0 +1,36 @@
+{
+  "id": "sabre-toothed-cat",
+  "name": "Sabre-toothed cat",
+  "scientific_name": "Smilodon fatalis",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Ice Age",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 1.75,
+    "height_m": 1.0,
+    "tail_m": 0.35,
+    "span_m": null,
+    "mass_kg": 220.0
+  },
+  "size_notes": "Height at the shoulder about 1.0 m, body length about 1.75 m (snout to rump), tail about 35 cm, mass 160-280 kg; upper canines nearly 18 cm long.",
+  "pose": "Stands on all four legs with the legs straight under its body, head level and facing straight ahead, mouth closed with the two sabre teeth showing, short tail hanging down.",
+  "anatomy": "Four powerful legs, with five toes on each front paw and four on each hind paw, claws drawn in. Two long flat blade-like upper canine teeth reaching below the chin, two small rounded ears, one short tail.",
+  "features": "Two long blade-like canines hanging below a closed mouth, a big head on a thick neck, massive muscular forelegs and shoulders, a back sloping down from high shoulders, short legs for a cat of its size and a short bobbed tail. The colouring is a reconstruction.",
+  "colours": [
+    {"zone": "body, head, legs and tail", "colour": "tawny", "hex": "#c89a5c"},
+    {"zone": "muzzle, chin, throat, chest and belly", "colour": "cream", "hex": "#f0e2c4"},
+    {"zone": "backs of the ears and tail tip", "colour": "dark brown", "hex": "#4a3528"},
+    {"zone": "nose", "colour": "dusky pink", "hex": "#b8786a"},
+    {"zone": "sabre teeth", "colour": "ivory", "hex": "#f4efe2"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Not a tiger: no stripes; a short bobbed tail, not long like a lion's; the sabre teeth hang down as flat blades outside the closed lower jaw, not tusks pointing forward.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Smilodon",
+    "https://ielc.libguides.com/sdzg/factsheets/extinctsaber-toothedcat/characteristics"
+  ]
+}

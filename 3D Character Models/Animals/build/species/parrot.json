@@ -1,0 +1,36 @@
+{
+  "id": "parrot",
+  "name": "African grey parrot",
+  "scientific_name": "Psittacus erithacus",
+  "generator": "bird",
+  "options": [],
+  "folder": "Birds",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.33,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": 0.49,
+    "mass_kg": 0.47
+  },
+  "size_notes": "Total length about 33 cm, wingspan 46-52 cm, mass 418-526 g.",
+  "pose": "Stands on the ground on both feet with its body tilted up at about 45 degrees, wings folded, short tail angled down behind it, head facing straight ahead.",
+  "anatomy": "Two short legs, each foot with four toes: two forward and two back; two folded wings; one short square tail; a large hooked bill.",
+  "features": "A stocky grey parrot with a big head, a hooked black bill, a bare white patch around each eye, darker flight feathers and a short bright red tail.",
+  "colours": [
+    {"zone": "body, head and wings", "colour": "mid grey", "hex": "#8e959c"},
+    {"zone": "flight feathers", "colour": "dark grey", "hex": "#5c636b"},
+    {"zone": "bare patch around each eye", "colour": "white", "hex": "#f2f2ee"},
+    {"zone": "tail", "colour": "scarlet", "hex": "#d8262c"},
+    {"zone": "bill", "colour": "black", "hex": "#1b1b1d"},
+    {"zone": "legs and feet", "colour": "charcoal grey", "hex": "#4a4e55"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": null,
+  "sources": [
+    "https://en.wikipedia.org/wiki/Grey_parrot"
+  ]
+}

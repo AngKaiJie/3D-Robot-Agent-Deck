@@ -1,0 +1,34 @@
+{
+  "id": "jumping-spider",
+  "name": "Regal jumping spider",
+  "scientific_name": "Phidippus regius",
+  "generator": "arthropod",
+  "options": [],
+  "folder": "Insects and Arachnids",
+  "pilot": false,
+  "sex": "male",
+  "size": {
+    "length_m": 0.012,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": null
+  },
+  "size_notes": "A male, the black-and-white form. Males are 6-18 mm long, 12 mm on average; females 7-22 mm, 15 mm on average. No published leg span or mass.",
+  "pose": "Crouches low and level on all eight short legs, legs bent and planted close around the body, the stout front legs slightly forward, big front eyes facing straight ahead.",
+  "anatomy": "Eight legs (four pairs), the front pair the thickest. Two short palps at the front. Two large, shiny fangs (chelicerae) under the face. Eight eyes: two very big glossy front eyes, two smaller eyes beside them and four small eyes further back on top of the head. No antennae, no wings.",
+  "features": "A compact, sturdy body with a big, square, flat-fronted head, two huge forward-facing eyes, iridescent green-blue fangs, and a black abdomen with white markings: a band across the front, a triangle in the middle and two oval spots at the back. The thick front legs have a black and white fringe.",
+  "colours": [
+    {"zone": "body and legs", "colour": "black", "hex": "#1c1a1c"},
+    {"zone": "abdomen band, triangle and spots, front-leg fringe and palps", "colour": "white", "hex": "#f6f4ee"},
+    {"zone": "fangs", "colour": "iridescent green-blue", "hex": "#2fb5a0"}
+  ],
+  "eyes": null,
+  "segmented": "eight legs and two palps",
+  "extra_views": [],
+  "avoid": "Natural spider posture, low to the ground, never standing up. Exactly eight legs. No smile, no humanlike face, no bared fangs.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Phidippus_regius",
+    "https://ask.ifas.ufl.edu/publication/IN309"
+  ]
+}

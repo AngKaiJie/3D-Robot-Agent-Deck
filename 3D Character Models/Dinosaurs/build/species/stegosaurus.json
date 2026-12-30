@@ -1,0 +1,36 @@
+{
+  "id": "stegosaurus",
+  "name": "Stegosaurus",
+  "scientific_name": "Stegosaurus stenops",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Jurassic",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 3.8,
+    "height_m": 1.4,
+    "tail_m": 2.7,
+    "span_m": null,
+    "mass_kg": 3500.0
+  },
+  "size_notes": "S. stenops reached about 6.5 m long and 3.5 tonnes; the mounted specimen 'Sophie' is 5.8 m long and 2.9 m tall to the top of the plates. Head-body (about 3.8 m) and tail (about 2.7 m) are split from the total length, and the shoulder height of about 1.4 m is an estimate: the front legs are much shorter than the hind legs.",
+  "pose": "Stands on all four legs with the hips high and the shoulders low, the small head held low near the ground facing straight ahead, tail held straight out behind, clear of the ground, with the spikes pointing sideways and back.",
+  "anatomy": "Four legs: short front legs with five toes on each front foot, longer hind legs with three toes on each hind foot. Seventeen broad flat plates standing upright in two alternating (staggered) rows from the neck to the tail, largest over the hips. Four long tail spikes, two pairs at the tip of the tail. A small narrow head with a beak, one long tail.",
+  "features": "Two staggered rows of big flat diamond-shaped plates along the back, a back that arches highest over the hips, a tiny head held low, four spikes at the tail tip and short sturdy front legs. The colouring is a reconstruction.",
+  "colours": [
+    {"zone": "body, head, legs and tail", "colour": "olive green", "hex": "#7a8048"},
+    {"zone": "throat, belly and under the tail", "colour": "pale cream", "hex": "#ddd4a6"},
+    {"zone": "plates", "colour": "rust orange", "hex": "#c0602f"},
+    {"zone": "tail spikes", "colour": "pale horn", "hex": "#e8dcc0"},
+    {"zone": "beak and toenails", "colour": "dark grey-brown", "hex": "#3e3830"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Plates in two staggered rows, not side-by-side pairs; spikes point sideways and backwards, not straight up; no spikes on the back or shoulders; tail held clear of the ground, not dragging.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Stegosaurus",
+    "https://www.dimensions.com/element/stegosaurus"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "rooster",
+  "name": "Domestic rooster",
+  "scientific_name": "Gallus gallus domesticus (Rhode Island Red)",
+  "generator": "bird",
+  "options": [
+    "flightless"
+  ],
+  "folder": "Birds",
+  "pilot": false,
+  "sex": "male",
+  "size": {
+    "length_m": 0.7,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 3.9
+  },
+  "size_notes": "Breed standard mass 3.9 kg for a cock (bantam 965 g). No measured length was found: about 70 cm is an estimate from the red junglefowl cock, which reaches 70 cm with its tail. Rhode Island Red rooster shown.",
+  "pose": "Stands tall on both feet with its body tilted up at the front, chest out, wings folded, arched tail held high behind, head up and facing straight ahead.",
+  "anatomy": "Two strong legs, each with a spur on the back and four toes: three forward and one back; two folded wings; one tall arched tail with long curved sickle feathers; a large single upright comb with five or six points; two long wattles under the bill.",
+  "features": "A Rhode Island Red rooster: a deep mahogany-red body, glossy orange-red neck hackles and saddle feathers flowing over the back, a big red comb and long wattles, red earlobes, a tall arched black tail with long sickle feathers that shine green, and yellow legs.",
+  "colours": [
+    {"zone": "body, breast and wings", "colour": "mahogany red", "hex": "#9c2e1a"},
+    {"zone": "neck hackles and saddle", "colour": "glossy orange-red", "hex": "#c4501f"},
+    {"zone": "tail and sickle feathers", "colour": "green-black", "hex": "#1c2b26"},
+    {"zone": "comb, wattles, earlobes and face", "colour": "bright red", "hex": "#e3232a"},
+    {"zone": "bill", "colour": "reddish horn", "hex": "#d9a066"},
+    {"zone": "legs, feet and spurs", "colour": "yellow", "hex": "#f2c033"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Natural rooster proportions; beak closed, no crowing pose, no human posture and no wings used as hands.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Rhode_Island_Red",
+    "https://en.wikipedia.org/wiki/Red_junglefowl"
+  ]
+}

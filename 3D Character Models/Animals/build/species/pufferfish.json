@@ -1,0 +1,39 @@
+{
+  "id": "pufferfish",
+  "name": "White-spotted puffer",
+  "scientific_name": "Arothron hispidus",
+  "generator": "fish",
+  "options": [],
+  "folder": "Fish",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.4,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": null
+  },
+  "size_notes": "Adults commonly about 38-46 cm; maximum 50 cm and 2 kg.",
+  "pose": "Swims level and uninflated with its body relaxed, the small fins gently spread, tail fin straight behind it and head facing straight ahead along the body.",
+  "anatomy": "One small dorsal fin and one small anal fin set far back near the tail, two pectoral fins, no pelvic fins and one rounded tail fin. A small beak-like mouth of four fused teeth, two above and two below.",
+  "features": "A plump, rounded, club-shaped body that tapers to the tail, a blunt head with a small beak, eyes ringed with white lines, a dark ring around the base of each pectoral fin, white spots all over the back, sides and tail fin, and a white belly with dark stripes along its sides.",
+  "colours": [
+    {"zone": "back, sides, head and tail fin", "colour": "olive greenish-brown", "hex": "#8a875a"},
+    {"zone": "small round spots over the back, sides and tail fin, and thin rings around the eyes", "colour": "white", "hex": "#f7f6f0"},
+    {"zone": "belly", "colour": "white", "hex": "#f4f3ee"},
+    {"zone": "lengthwise stripes along the sides of the belly", "colour": "dark grey-brown", "hex": "#4a4a40"},
+    {"zone": "ring around the base of each pectoral fin", "colour": "black", "hex": "#1f1e1c"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [
+    "a view of it inflated into a spiky ball"
+  ],
+  "avoid": "Only the last view is puffed up, with short prickles standing up all over. In the side, front, top and three-quarter views it is uninflated and smooth, never puffed up.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/White-spotted_puffer",
+    "https://www.fishbase.se/summary/Arothron-hispidus.html",
+    "https://theaquariumwiki.com/wiki/White-Spotted_Puffer"
+  ]
+}

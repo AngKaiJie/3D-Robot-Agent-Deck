@@ -1,0 +1,37 @@
+{
+  "id": "cockatoo",
+  "name": "Sulphur-crested cockatoo",
+  "scientific_name": "Cacatua galerita",
+  "generator": "bird",
+  "options": [],
+  "folder": "Birds",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.5,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": 1.03,
+    "mass_kg": 0.8
+  },
+  "size_notes": "Total length 44-55 cm, wingspan about 103 cm on average, mass 700-950 g (average 800 g).",
+  "pose": "Stands on the ground on both feet with its body tilted up at about 45 degrees, wings folded, tail angled down behind it, crest lying back along the head with its yellow tips curving up, head facing straight ahead.",
+  "anatomy": "Two short legs, each foot with four toes: two forward and two back; two folded wings; one short rounded tail; a long crest of narrow pointed feathers; a large hooked bill.",
+  "features": "A white parrot with a long sulphur-yellow crest of narrow pointed feathers, a big dark grey hooked bill, a bare whitish ring around each eye and a pale yellow wash under the wings and tail.",
+  "colours": [
+    {"zone": "body, head, wings and tail", "colour": "white", "hex": "#f7f6f1"},
+    {"zone": "crest", "colour": "sulphur yellow", "hex": "#f6d52a"},
+    {"zone": "underside of the wings and tail", "colour": "pale yellow", "hex": "#f8eaa0"},
+    {"zone": "bill", "colour": "charcoal grey", "hex": "#2c2c30"},
+    {"zone": "bare ring around each eye", "colour": "pale blue-white", "hex": "#e6edf2"},
+    {"zone": "legs and feet", "colour": "grey", "hex": "#6b6f75"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": null,
+  "sources": [
+    "https://en.wikipedia.org/wiki/Sulphur-crested_cockatoo",
+    "https://animaldiversity.org/accounts/Cacatua_galerita/"
+  ]
+}

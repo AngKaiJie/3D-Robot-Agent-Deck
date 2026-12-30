@@ -1,0 +1,35 @@
+{
+  "id": "sea-otter",
+  "name": "Sea otter",
+  "scientific_name": "Enhydra lutris",
+  "generator": "marine-mammal",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 1.25,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 27
+  },
+  "size_notes": "Total length including the tail: males 1.2-1.5 m and 22-45 kg, females 1.0-1.4 m and 14-33 kg. The tail is 25-35 cm.",
+  "pose": "Floats on its back at the water surface, its natural resting position: body straight and level with the belly up, head lifted a little in line with the body and facing straight ahead, both forepaws folded on its chest, both webbed hind feet raised just above the water at the far end, and the short flat tail lying straight out between them. This floating pose keeps all four limbs and the tail in view.",
+  "anatomy": "Four limbs: two short front legs with small paws, and two long, broad, flipper-like webbed hind feet. One short, thick, slightly flattened tail. Two small round ears and whiskers on each side of the muzzle.",
+  "features": "A long, thick, rounded body, a round head with a blunt muzzle and a black nose, small ears, a pale face and chest, broad webbed hind feet and a short flat tail.",
+  "colours": [
+    {"zone": "body, legs, hind feet and tail", "colour": "dark brown", "hex": "#66432e"},
+    {"zone": "head, throat and chest", "colour": "pale cream-grey", "hex": "#d9cdb8"},
+    {"zone": "nose and paw pads", "colour": "black", "hex": "#1c1a19"},
+    {"zone": "whiskers", "colour": "cream", "hex": "#f0e8d6"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Nothing held in its paws; it lies on its back, not standing or sitting up.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Sea_otter",
+    "https://animaldiversity.org/accounts/Enhydra_lutris/"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "nautilus",
+  "name": "Chambered nautilus",
+  "scientific_name": "Nautilus pompilius",
+  "generator": "soft-body",
+  "options": ["shell"],
+  "folder": "Molluscs and Others",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.2,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": 0.2,
+    "mass_kg": 1.0
+  },
+  "size_notes": "Shell diameter usually about 18-22 cm, up to 25 cm. length_m and span_m are both the shell diameter. Mass about 1 kg (one source only).",
+  "pose": "Floats level in the water with its coiled shell upright, the coil standing vertical like a wheel and the opening facing forward, the head and a ring of short tentacles poking out of the opening under the hood, facing straight ahead.",
+  "anatomy": "One smooth shell coiled flat in one plane, with the living chamber open at the front. About 90 short, thin tentacles with no suckers, in rings around the mouth. A leathery hood on top that closes the opening, two simple eyes on short stalks on the sides of the head, one funnel (siphon) under the head.",
+  "features": "A big, smooth, round shell coiled flat like a wheel, white with bold orange-brown tiger stripes radiating over the back half, a dark patch at the centre of the coil, a dark hood at the opening and a bunch of short pale tentacles.",
+  "colours": [
+    {"zone": "shell", "colour": "creamy white", "hex": "#f6f0e2"},
+    {"zone": "tiger stripes on the shell", "colour": "orange brown", "hex": "#c8662e"},
+    {"zone": "hood and the patch at the centre of the coil", "colour": "dark chocolate brown", "hex": "#4a2a1e"},
+    {"zone": "tentacles and head", "colour": "pale peach", "hex": "#f2d0b0"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Natural nautilus posture, floating with the shell coil upright and the tentacles facing forward, never standing on its tentacles. No snail body or snail foot. No smile, no humanlike face.",
+  "sources": [
+    "https://www.aquariumofpacific.org/onlinelearningcenter/species/chambered_nautilus",
+    "https://australian.museum/learn/animals/molluscs/nautilus-pompilius/",
+    "https://animaldiversity.org/accounts/Nautilus_pompilius/",
+    "https://www.cousteau.org/species/chambered-nautilus/"
+  ]
+}

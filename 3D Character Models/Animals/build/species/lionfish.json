@@ -1,0 +1,36 @@
+{
+  "id": "lionfish",
+  "name": "Red lionfish",
+  "scientific_name": "Pterois volitans",
+  "generator": "fish",
+  "options": [],
+  "folder": "Fish",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.34,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": null
+  },
+  "size_notes": "Adults commonly 30-38 cm (12-15 in), up to about 47 cm. No typical mass is published; about 1.2 kg is a likely maximum.",
+  "pose": "Hovers level with its body straight, the long dorsal spines raised in a mane, the large fan-like pectoral fins spread out to the sides and slightly back, tail fin straight behind it and head facing straight ahead along the body.",
+  "anatomy": "One dorsal fin with 13 long separate spines in front and a soft rear part, two very large fan-like pectoral fins with long separate rays, two pelvic fins, one anal fin with 3 spines and one rounded tail fin. A small fleshy tentacle above each eye.",
+  "features": "A long, flat-sided body with a big head, a mane of long thin dorsal spines, huge feathery fan-shaped pectoral fins, and bold red and white vertical stripes over the body and head.",
+  "colours": [
+    {"zone": "broad vertical stripes on the body and head", "colour": "red-maroon", "hex": "#b52a2a"},
+    {"zone": "narrow vertical stripes between the red ones, and the belly", "colour": "cream white", "hex": "#f7efe6"},
+    {"zone": "dorsal spines and pectoral fin rays, banded red and white", "colour": "red", "hex": "#c8403a"},
+    {"zone": "membranes of the pectoral, soft dorsal, anal and tail fins", "colour": "pale pink", "hex": "#f4dcd6"},
+    {"zone": "rows of small spots on the soft dorsal, anal and tail fins", "colour": "dark maroon", "hex": "#6e1f24"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "The dorsal spines are smooth, thin, separate spikes, not a solid fin; no menacing face.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Red_lionfish",
+    "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/pterois-volitans/"
+  ]
+}

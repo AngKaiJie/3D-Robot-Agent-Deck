@@ -1,0 +1,36 @@
+{
+  "id": "brown-bear",
+  "name": "Brown bear",
+  "scientific_name": "Ursus arctos",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 1.9,
+    "height_m": 1.2,
+    "tail_m": 0.14,
+    "span_m": null,
+    "mass_kg": 185.0
+  },
+  "size_notes": "Head-body 1.0-2.8 m, tail 6.5-21 cm, shoulder height 0.9-1.5 m, mass 80-600 kg (average adult males about 217 kg, females about 152 kg).",
+  "pose": "Stands on all four feet with its thick legs straight under its body and its soles flat on the ground, the shoulder hump the highest point, head held a little below the hump and facing straight ahead.",
+  "anatomy": "Four thick legs with five toes and long claws on each foot, one very short tail, two small rounded ears, a long broad muzzle with a black nose, a muscular hump over the shoulders.",
+  "features": "A huge, heavy bear with a muscular hump over the shoulders, a big broad head with a dished face, small rounded ears, thick flat-footed legs with long pale front claws and a tiny tail.",
+  "colours": [
+    {"zone": "body, head and tail", "colour": "rich brown", "hex": "#7e5233"},
+    {"zone": "legs and feet", "colour": "dark brown", "hex": "#4b3020"},
+    {"zone": "muzzle", "colour": "light tan brown", "hex": "#a77b52"},
+    {"zone": "long front claws", "colour": "pale horn", "hex": "#dccdb2"},
+    {"zone": "nose", "colour": "black", "hex": "#1e1a1a"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "On all fours, no standing on hind legs; natural adult proportions, no plush teddy-bear look; mouth closed, no grin and no human posture.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Brown_bear",
+    "https://animaldiversity.org/accounts/Ursus_arctos/"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "hedgehog",
+  "name": "European hedgehog",
+  "scientific_name": "Erinaceus europaeus",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.23,
+    "height_m": null,
+    "tail_m": 0.02,
+    "span_m": null,
+    "mass_kg": 1.0
+  },
+  "size_notes": "Head-body 15-30 cm depending on age (adults about 20-26 cm), tail 1-3 cm, mass about 0.5-2 kg, usually 0.8-1.2 kg and heaviest in autumn. Adults carry 5,000-7,000 spines about 2.5 cm long.",
+  "pose": "Stands on all four short legs with its body low and its back rounded into a dome, pointed snout level and facing straight ahead. The spines lie smoothly back along the body and the legs show clearly below the skirt of spines.",
+  "anatomy": "Four short legs with five clawed toes on each foot. One tiny tail hidden under the spines, two small rounded ears, a pointed snout with a small black nose.",
+  "features": "A dome-shaped back covered in chunky, smooth, cone-shaped spikes set in neat rows (moulded spikes, not fur), a furry face, chest and belly, a pointed snout and short legs.",
+  "colours": [
+    {"zone": "spikes on the back and sides", "colour": "warm brown", "hex": "#7c5437"},
+    {"zone": "spike tips", "colour": "cream", "hex": "#f0e2c4"},
+    {"zone": "face, ears, chest, belly and legs", "colour": "light tan-brown", "hex": "#bc987c"},
+    {"zone": "nose", "colour": "black", "hex": "#1e1a1a"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Natural brown colouring, not blue, no human posture, no long swept-back head spikes.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/European_hedgehog",
+    "https://animaldiversity.org/accounts/Erinaceus_europaeus/",
+    "https://mammal.org.uk/british-mammals/european-hedgehog"
+  ]
+}

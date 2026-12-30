@@ -1,0 +1,34 @@
+{
+  "id": "blue-jay",
+  "name": "Blue jay",
+  "scientific_name": "Cyanocitta cristata",
+  "generator": "bird",
+  "options": [],
+  "folder": "Birds",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.26,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": 0.39,
+    "mass_kg": 0.085
+  },
+  "size_notes": "Total length 22-30 cm, wingspan 34-43 cm, mass 70-100 g.",
+  "pose": "Stands on the ground on both feet with its body tilted slightly up, crest raised, wings folded, tail straight out behind, head facing straight ahead.",
+  "anatomy": "Two legs, each foot with three toes forward and one back; two folded wings; one long rounded tail; a pointed crest; a strong straight bill.",
+  "features": "A blue crest, back, wings and tail; black bars and white spots across the wings and tail; a white face and throat ringed by a black necklace; pale grey-white underparts.",
+  "colours": [
+    {"zone": "crest, back, wings and tail", "colour": "bright blue", "hex": "#3d7ed6"},
+    {"zone": "face, throat, wing spots and tail tips", "colour": "white", "hex": "#f4f3ef"},
+    {"zone": "breast and belly", "colour": "pale grey", "hex": "#d6d9de"},
+    {"zone": "necklace, bars on the wings and tail, bill, legs and feet", "colour": "black", "hex": "#1c1c22"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "A calm face: no frown or angry brow.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Blue_jay"
+  ]
+}

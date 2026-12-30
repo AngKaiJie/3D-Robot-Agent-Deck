@@ -1,0 +1,36 @@
+{
+  "id": "catfish",
+  "name": "Channel catfish",
+  "scientific_name": "Ictalurus punctatus",
+  "generator": "fish",
+  "options": [],
+  "folder": "Fish",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.5,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 1.4
+  },
+  "size_notes": "Typical adults are at least 30 cm long and weigh 0.9-1.8 kg (Wikipedia); FishBase gives a common length of 57 cm standard length and a maximum of 132 cm and 26.3 kg.",
+  "pose": "Swims level with its body straight, fins relaxed, barbels trailing back loosely, tail fin straight behind it and head facing straight ahead along the body.",
+  "anatomy": "One dorsal fin with a sharp front spine, one small fleshy adipose fin, two pectoral fins each with a sharp front spine, two pelvic fins, one long anal fin and one deeply forked tail fin. Eight barbels: two long ones at the corners of the mouth, four under the chin and two short ones by the nostrils. No scales.",
+  "features": "A long, smooth, scaleless body, a broad flat head with a wide mouth and small eyes, eight whisker-like barbels, small dark spots scattered along the sides, and a deeply forked tail.",
+  "colours": [
+    {"zone": "back, upper sides, top of the head and fins", "colour": "blue-grey", "hex": "#5f7387"},
+    {"zone": "lower sides", "colour": "light silver-grey", "hex": "#b9c4cc"},
+    {"zone": "belly and under the chin", "colour": "white", "hex": "#f3f2ee"},
+    {"zone": "small round spots scattered along the sides", "colour": "black", "hex": "#1f2226"},
+    {"zone": "barbels", "colour": "dark grey", "hex": "#3b4148"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": null,
+  "sources": [
+    "https://en.wikipedia.org/wiki/Channel_catfish",
+    "https://www.fishbase.se/summary/Ictalurus-punctatus.html"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "clownfish",
+  "name": "Ocellaris clownfish",
+  "scientific_name": "Amphiprion ocellaris",
+  "generator": "fish",
+  "options": [],
+  "folder": "Fish",
+  "pilot": true,
+  "sex": "either",
+  "size": {
+    "length_m": 0.08,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": null
+  },
+  "size_notes": "Total length about 7-11 cm, maximum 11 cm; the female of a pair is the larger fish.",
+  "pose": "Swims level in open water with its body straight, fins relaxed and slightly spread, tail fin straight behind it and head facing straight ahead along the body.",
+  "anatomy": "One dorsal fin with a spiny front part and a soft rear part (a dip between them), two pectoral fins of the same size, two pelvic fins, one anal fin and one rounded tail (caudal) fin. A small mouth at the front of the snout.",
+  "features": "A short, oval, rounded body with a blunt head, three white bands (one just behind the eye, one across the middle of the body with a forward bulge, one at the base of the tail), a thin black line around each band and along the edge of every fin, and soft rounded fins.",
+  "colours": [
+    {"zone": "body, head and fins", "colour": "bright orange", "hex": "#f26a1b"},
+    {"zone": "bands, three of them: just behind the eye, across the middle of the body and at the tail base", "colour": "white", "hex": "#f7f5f0"},
+    {"zone": "edging: a thin line around each white band and along the outer edge of every fin", "colour": "black", "hex": "#1c1a1a"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Natural proportions: fins in proportion to the body, both pectoral fins the same size, exactly three white bands with thin black edges, no other stripes or spots, mouth closed, no smile.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Ocellaris_clownfish",
+    "https://www.fishbase.se/summary/Amphiprion-ocellaris.html"
+  ]
+}

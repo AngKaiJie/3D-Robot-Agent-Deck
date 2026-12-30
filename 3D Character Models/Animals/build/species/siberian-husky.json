@@ -1,0 +1,36 @@
+{
+  "id": "siberian-husky",
+  "name": "Siberian husky",
+  "scientific_name": "Canis familiaris (Siberian Husky)",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.82,
+    "height_m": 0.55,
+    "tail_m": 0.33,
+    "span_m": null,
+    "mass_kg": 22.0
+  },
+  "size_notes": "Shoulder (withers) height: dogs 53-60 cm, bitches 51-56 cm. Mass: dogs 20-27 kg, bitches 16-23 kg. The body, from shoulder to croup, is slightly longer than the shoulder height; nose-to-rump length about 76-88 cm. Tail about 33 cm, estimated.",
+  "pose": "Stands square on all four feet with its legs straight under its body, back level, head held up and facing straight ahead, ears erect, thick brush-like tail trailing low behind it, as at rest.",
+  "anatomy": "Four legs with four toes showing on each foot, one thick furry tail, two upright triangular ears set close together, a medium muzzle with a black nose.",
+  "features": "A medium, compact sled dog with a thick coat, erect triangular ears set high and close, a fox-like brush tail, a grey cap and back over white underparts, and a white face mask.",
+  "colours": [
+    {"zone": "back, sides, top of the head, backs of the ears and top of the tail", "colour": "mid grey", "hex": "#7f848c"},
+    {"zone": "face mask (muzzle, cheeks and around the eyes), throat, chest, belly, legs and underside of the tail", "colour": "white", "hex": "#f5f5f2"},
+    {"zone": "narrow stripe down the forehead to between the eyes, and a line along the spine", "colour": "charcoal grey", "hex": "#4a4e55"},
+    {"zone": "nose", "colour": "black", "hex": "#1e1a1a"}
+  ],
+  "eyes": "big glossy pale ice-blue eyes, each with a round black pupil and one small white highlight",
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Not a wolf: smaller, with a clear white face mask; mouth closed, no tongue hanging out; tail trailing, not curled over the back.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Siberian_Husky",
+    "https://www.royalkennelclub.com/breed-standards/working/siberian-husky",
+    "https://dimensions.com/element/siberian-husky"
+  ]
+}

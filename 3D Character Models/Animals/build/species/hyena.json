@@ -1,0 +1,34 @@
+{
+  "id": "hyena",
+  "name": "Spotted hyena",
+  "scientific_name": "Crocuta crocuta",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 1.3,
+    "height_m": 0.8,
+    "tail_m": 0.32,
+    "span_m": null,
+    "mass_kg": 55.0
+  },
+  "size_notes": "Head-body 95-166 cm, tail 30-36 cm, shoulder height 70-92 cm, mass 40-70 kg; females are larger and heavier than males.",
+  "pose": "Stands on all four feet, its front legs longer than its hind legs so its back slopes down from high shoulders to a low rump, head held level and facing straight ahead, short tail hanging down behind it.",
+  "anatomy": "Four legs with four toes on each foot, one short tail with a bushy tip, two rounded ears, a broad blunt muzzle with a black nose.",
+  "features": "A heavy, powerful neck and shoulders, a back that slopes down to a smaller rump, a big broad head with a short blunt muzzle, rounded ears, round dark spots and a short tail ending in a black pompom-like tuft.",
+  "colours": [
+    {"zone": "body, head and legs", "colour": "sandy yellow-grey", "hex": "#c8b088"},
+    {"zone": "round spots over the back, flanks, hindquarters and legs", "colour": "dark brown", "hex": "#4a3427"},
+    {"zone": "muzzle, nose, feet and tail tuft", "colour": "near black", "hex": "#2a221e"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Mouth closed, no grin or laughing face, no hunched villain posture, natural adult proportions and no human posture.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Spotted_hyena",
+    "https://animaldiversity.org/accounts/Crocuta_crocuta/"
+  ]
+}

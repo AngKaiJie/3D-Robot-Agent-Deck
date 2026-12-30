@@ -1,0 +1,34 @@
+{
+  "id": "tiger",
+  "name": "Bengal tiger",
+  "scientific_name": "Panthera tigris tigris",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 1.85,
+    "height_m": 1.0,
+    "tail_m": 0.95,
+    "span_m": null,
+    "mass_kg": 180.0
+  },
+  "size_notes": "Head-body 164-211 cm (males 183-211 cm, females 164-193 cm), tail 85-110 cm, shoulder height 90-110 cm, mass 110-260 kg (males 200-260 kg, females 110-180 kg).",
+  "pose": "Stands on all four feet with its powerful legs straight under its body, head level and facing straight ahead, long tail hanging down behind it in a gentle curve with the tip turned up.",
+  "anatomy": "Four heavy legs with four toes showing on each foot, one long ringed tail, two small rounded ears with a white spot on the back of each, a broad muzzle with a pink nose.",
+  "features": "The largest striped cat: a long, powerful body, a big round head with white cheeks, small rounded ears, bold black stripes on a bright orange coat and a long tail with black rings and a black tip.",
+  "colours": [
+    {"zone": "body, head, legs and tail", "colour": "bright orange", "hex": "#e27a2e"},
+    {"zone": "muzzle, cheeks, chin, throat, belly, inner legs and a spot on the back of each ear", "colour": "white", "hex": "#f6f1e6"},
+    {"zone": "narrow vertical stripes over the body, legs and face, rings on the tail, the tail tip and the backs of the ears", "colour": "black", "hex": "#1e1a1a"},
+    {"zone": "nose", "colour": "pink", "hex": "#d98e7e"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Natural adult proportions, mouth closed, no grin, no standing on hind legs, no springy coiled tail and no human posture.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Bengal_tiger"
+  ]
+}

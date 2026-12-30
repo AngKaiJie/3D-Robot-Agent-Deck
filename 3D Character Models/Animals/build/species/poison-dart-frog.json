@@ -1,0 +1,34 @@
+{
+  "id": "poison-dart-frog",
+  "name": "Blue poison dart frog",
+  "scientific_name": "Dendrobates tinctorius (azureus)",
+  "generator": "hopper",
+  "options": [],
+  "folder": "Amphibians",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.045,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 0.003
+  },
+  "size_notes": "Blue form 3-4.5 cm long (females about 4.5 cm, males about 4 cm); the species as a whole is mostly about 5 cm snout-vent, 3.5-7 cm; mass about 3 g. Males are smaller and slimmer than females.",
+  "pose": "Sits in a crouch with its front legs propped under the chest, the back legs folded tightly against the sides of the body, back gently hunched, head level and facing straight ahead.",
+  "anatomy": "Four slim legs: front feet with four toes and back feet with five toes, each toe tipped with a wide, flat, round pad; no tail; smooth skin; a gently arched back.",
+  "features": "Bright blue all over, with black spots on the back and head, darker blue legs, a hunched back and wide flat toe pads.",
+  "colours": [
+    {"zone": "back and head", "colour": "bright sky blue", "hex": "#3aa0ee"},
+    {"zone": "legs, toe pads and belly", "colour": "deep cobalt blue", "hex": "#2050c6"},
+    {"zone": "irregular spots on the back and head", "colour": "black", "hex": "#121722"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": null,
+  "sources": [
+    "https://en.wikipedia.org/wiki/Dyeing_poison_dart_frog",
+    "https://animaldiversity.org/accounts/Dendrobates_tinctorius/"
+  ]
+}

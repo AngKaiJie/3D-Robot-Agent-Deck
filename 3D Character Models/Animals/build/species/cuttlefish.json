@@ -1,0 +1,35 @@
+{
+  "id": "cuttlefish",
+  "name": "Common cuttlefish",
+  "scientific_name": "Sepia officinalis",
+  "generator": "soft-body",
+  "options": [],
+  "folder": "Molluscs and Others",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.3,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": null
+  },
+  "size_notes": "Mantle up to about 30 cm in subtropical waters and 45-49 cm in temperate waters; the largest recorded was 60 cm. Mass up to 2 kg (subtropical) to 4 kg (temperate). length_m is a typical adult with a mantle of about 22 cm plus the head and arms. No typical mass found.",
+  "pose": "Hovers level just above the seabed with its broad body horizontal, the thin fins rippling along both sides, the eight arms held together pointing forward and slightly down, the two tentacles tucked out of sight.",
+  "anatomy": "Eight short arms with suckers, plus two long tentacles with club-shaped tips that stay tucked into pockets under the eyes until it strikes. A broad, flattened oval mantle with one thin, wavy fin running the whole length of each side, a head with two large eyes, one funnel (siphon) under the head.",
+  "features": "A broad, shield-shaped body edged by a thin, frilly fin skirt, a short head with big eyes, a short bunch of arms at the front, and wavy pale zebra stripes across the brown back.",
+  "colours": [
+    {"zone": "mantle, head and arms", "colour": "warm brown", "hex": "#9a6440"},
+    {"zone": "wavy zebra stripes across the back and bands on the arms", "colour": "cream", "hex": "#f2e2c4"},
+    {"zone": "fins and underside", "colour": "pale pearl white", "hex": "#f6f2ea"}
+  ],
+  "eyes": null,
+  "segmented": "eight arms and two tentacles",
+  "extra_views": [],
+  "avoid": "Natural cuttlefish posture, level just above the ground, never standing on its arms or upright. No smile, no humanlike face, no mouth on the face.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Common_cuttlefish",
+    "https://animaldiversity.org/accounts/Sepia_officinalis/",
+    "https://www.marlin.ac.uk/species/detail/1098"
+  ]
+}

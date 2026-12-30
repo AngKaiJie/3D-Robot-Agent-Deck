@@ -1,0 +1,33 @@
+{
+  "id": "otter",
+  "name": "Eurasian otter",
+  "scientific_name": "Lutra lutra",
+  "generator": "quadruped",
+  "options": ["swimmer"],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.76,
+    "height_m": null,
+    "tail_m": 0.4,
+    "span_m": null,
+    "mass_kg": 9.5
+  },
+  "size_notes": "Head-body 57-95 cm, tail 35-45 cm, mass usually 7-12 kg (large old males up to 17 kg); males larger than females.",
+  "pose": "Stands on all four short legs with its long body low and its back gently arched, flat head level and facing straight ahead. The thick tapering tail lies straight out behind it, its tip near the ground.",
+  "anatomy": "Four short legs with five webbed, clawed toes on each foot. One long, thick tail that tapers to a point, two small rounded ears set low on the head, a broad flat muzzle with a dark nose.",
+  "features": "A long, slim, streamlined body, a broad flat head with small ears, a pale throat, short webbed feet and a thick tail tapering from a wide base.",
+  "colours": [
+    {"zone": "back, sides, legs, top of the head and tail", "colour": "chocolate brown", "hex": "#6e4b33"},
+    {"zone": "cheeks, chin, throat, chest and belly", "colour": "cream", "hex": "#ebdfc7"},
+    {"zone": "nose and claws", "colour": "dark brown-black", "hex": "#2b211d"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": null,
+  "sources": [
+    "https://en.wikipedia.org/wiki/Eurasian_otter"
+  ]
+}

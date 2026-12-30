@@ -1,0 +1,36 @@
+{
+  "id": "snail",
+  "name": "Garden snail",
+  "scientific_name": "Cornu aspersum",
+  "generator": "soft-body",
+  "options": ["shell"],
+  "folder": "Molluscs and Others",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.06,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": 0.032,
+    "mass_kg": 0.01
+  },
+  "size_notes": "Shell 25-40 mm across and 25-35 mm high, with four or five whorls (28-32 mm across in one source); span_m is the shell width. Extended body about 5-9 cm long; length_m is the foot. Mass about 7-15 g.",
+  "pose": "Glides low along the ground on its long, flat foot, the shell on its back tilted slightly backwards, head stretched forward with all four tentacles out, facing straight ahead.",
+  "anatomy": "One coiled shell with four or five whorls, a long, soft, muscular foot, four tentacles on the head: two long upper tentacles with the eyes at their tips and two short lower feelers.",
+  "features": "A round, globe-shaped, glossy shell with spiral brown bands, carried on a long, smooth, grey-brown body that tapers to a pointed tail.",
+  "colours": [
+    {"zone": "shell", "colour": "golden tan", "hex": "#c89a52"},
+    {"zone": "spiral bands on the shell", "colour": "dark chocolate brown", "hex": "#5a3a22"},
+    {"zone": "body and tentacles", "colour": "warm grey-brown", "hex": "#9a8a76"},
+    {"zone": "edge of the foot", "colour": "pale grey", "hex": "#c8beb2"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Natural snail posture, gliding low on its foot, never standing upright. The eyes sit on the tips of the two long tentacles, not on the face. No smile, no humanlike face, no mouth on the face.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Cornu_aspersum",
+    "https://ask.ifas.ufl.edu/publication/IN396",
+    "https://dimensions.com/element/garden-snail-cornu-aspersum"
+  ]
+}

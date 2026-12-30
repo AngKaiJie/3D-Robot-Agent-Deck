@@ -1,0 +1,38 @@
+{
+  "id": "firefly",
+  "name": "Common eastern firefly",
+  "scientific_name": "Photinus pyralis",
+  "generator": "arthropod",
+  "options": ["winged"],
+  "folder": "Insects and Arachnids",
+  "pilot": false,
+  "sex": "male",
+  "size": {
+    "length_m": 0.012,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": null
+  },
+  "size_notes": "A male, whose lantern is the biggest (it covers the last three abdominal segments; in females only one). Body length 10-14 mm (9-15 mm in one source). No published wingspan or mass.",
+  "pose": "Stands low and level on all six legs, legs splayed and planted, head tucked under its head shield and facing straight ahead, wing cases closed over the back.",
+  "anatomy": "Six legs, two thread-like antennae, four wings: two soft, dark wing cases (elytra) over two folded flying wings. A large, flat, rounded head shield (pronotum) that covers the head from above. A light organ (lantern) on the underside of the last three segments of the abdomen.",
+  "features": "A long, slightly flattened beetle with a rounded head shield coloured pale yellow with a pink ring around a black centre spot, dark brown wing cases with thin yellow edges, and a softly glowing yellow-green lantern at the tail.",
+  "colours": [
+    {"zone": "wing cases, legs and antennae", "colour": "dark brown", "hex": "#3d2e26"},
+    {"zone": "head shield and thin edges of the wing cases", "colour": "pale yellow", "hex": "#f2dc7a"},
+    {"zone": "ring on the head shield around the centre spot", "colour": "pink", "hex": "#ee8a8a"},
+    {"zone": "centre spot on the head shield", "colour": "black", "hex": "#1c1a1a"},
+    {"zone": "lantern on the tail, glowing softly", "colour": "bright yellow-green", "hex": "#d8f25a"},
+    {"zone": "flying wings (seen in the wings-spread view)", "colour": "smoky grey", "hex": "#d8dadc"}
+  ],
+  "eyes": null,
+  "segmented": "six legs and two antennae",
+  "extra_views": [],
+  "avoid": "Natural beetle posture, low on its six legs, never standing upright. Only the lantern glows; no sparkles, no light trails. No smile, no humanlike face, no hands.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Photinus_pyralis",
+    "https://animaldiversity.org/accounts/Photinus_pyralis/",
+    "https://www.lsuagcenter.com/profiles/bneely/articles/page1587050468972"
+  ]
+}

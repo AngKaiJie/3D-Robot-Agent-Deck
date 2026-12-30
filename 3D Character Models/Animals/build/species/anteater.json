@@ -1,0 +1,36 @@
+{
+  "id": "anteater",
+  "name": "Giant anteater",
+  "scientific_name": "Myrmecophaga tridactyla",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 1.15,
+    "height_m": 0.6,
+    "tail_m": 0.75,
+    "span_m": null,
+    "mass_kg": 33.0
+  },
+  "size_notes": "Head-body 100-140 cm, tail 60-90 cm, total length 182-217 cm, shoulder height about 55-65 cm, mass 18-50 kg (males 33-50 kg, females 27-47 kg in one source).",
+  "pose": "Stands on all four legs with its back level and its long narrow head held low but level, pointing straight ahead. The front feet rest on their knuckles with the big claws folded inwards, the hind feet stand flat, and the bushy tail hangs straight out behind, low.",
+  "anatomy": "Four legs: three large claws on each front foot (the middle one biggest), folded under as it walks on its knuckles, and five short claws on each hind foot. One long bushy tail, two small rounded ears, a very long tube-shaped snout with a tiny mouth at the tip.",
+  "features": "A very long, narrow, tube-shaped snout, a black diagonal band edged in white running from the throat over each shoulder, white front legs with black wrist bands, a low ridge along the back and a huge flag-like bushy tail.",
+  "colours": [
+    {"zone": "body, head and hind legs", "colour": "grey-brown", "hex": "#807062"},
+    {"zone": "diagonal shoulder band, wrist bands and nose", "colour": "black", "hex": "#1e1b1b"},
+    {"zone": "edges of the shoulder band and the front legs", "colour": "creamy white", "hex": "#eee8dc"},
+    {"zone": "tail", "colour": "dark brown", "hex": "#503f33"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": null,
+  "sources": [
+    "https://en.wikipedia.org/wiki/Giant_anteater",
+    "https://animaldiversity.org/accounts/Myrmecophaga_tridactyla/",
+    "https://dimensions.com/element/giant-anteater-myrmecophaga-tridactyla"
+  ]
+}

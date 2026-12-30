@@ -1,0 +1,37 @@
+{
+  "id": "coyote",
+  "name": "Coyote",
+  "scientific_name": "Canis latrans",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.87,
+    "height_m": 0.58,
+    "tail_m": 0.36,
+    "span_m": null,
+    "mass_kg": 13.0
+  },
+  "size_notes": "Head-body 75-100 cm, tail 30-41 cm, shoulder height 53-66 cm, mass 7-21 kg; males larger than females, northern coyotes larger than southern ones.",
+  "pose": "Stands on all four feet with its slim legs straight under its body, head level and facing straight ahead, bushy tail hanging low behind it, clear of the hind legs.",
+  "anatomy": "Four slender legs with four toes showing on each foot, one bushy tail, two large upright pointed ears, a long narrow muzzle with a black nose.",
+  "features": "A lean, medium-sized wild dog, smaller and slimmer than a wolf, with large pointed ears, a narrow pointed muzzle, long thin legs and a bushy black-tipped tail carried low.",
+  "colours": [
+    {"zone": "body, head and tail", "colour": "tawny grey", "hex": "#ad9471"},
+    {"zone": "sides of the muzzle, backs of the ears, fronts of the legs and feet", "colour": "cinnamon", "hex": "#c47a44"},
+    {"zone": "throat, chest, belly and inner legs", "colour": "cream white", "hex": "#efe7d8"},
+    {"zone": "stripe along the spine, tail tip and nose", "colour": "black-brown", "hex": "#2e2622"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Natural adult proportions, no long stretched limbs, mouth closed, no grin and no human posture.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Coyote",
+    "https://animaldiversity.org/accounts/Canis_latrans/",
+    "https://kids.nationalgeographic.com/animals/mammals/coyote/",
+    "https://www.hww.ca/assets/pdfs/factsheets/coyote-en.pdf"
+  ]
+}

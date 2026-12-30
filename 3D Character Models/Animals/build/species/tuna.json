@@ -1,0 +1,36 @@
+{
+  "id": "tuna",
+  "name": "Atlantic bluefin tuna",
+  "scientific_name": "Thunnus thynnus",
+  "generator": "fish",
+  "options": [],
+  "folder": "Fish",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 2.25,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 235
+  },
+  "size_notes": "Mature adults average 2-2.5 m and about 225-250 kg; the largest reach about 4 m (13 ft) and 900 kg (2,000 lb).",
+  "pose": "Swims level with its body straight, the first dorsal fin folded flat, the other fins relaxed, tail fin straight behind it and head facing straight ahead along the body.",
+  "anatomy": "Two dorsal fins close together (a spiny first one that folds into a groove and a taller pointed second one), a row of small finlets on the top and bottom of the tail stock in front of the tail, two short pectoral fins, two small pelvic fins, one anal fin, one tall crescent-shaped tail fin and a keel on each side of the narrow tail base.",
+  "features": "A huge, torpedo-shaped body that is nearly round in cross-section, a pointed cone-shaped head, short pectoral fins, a very narrow tail base with side keels and a tall crescent tail.",
+  "colours": [
+    {"zone": "back and top of the head", "colour": "dark navy blue", "hex": "#1f3a6b"},
+    {"zone": "lower sides and belly", "colour": "silver-white", "hex": "#e4e8ec"},
+    {"zone": "finlets, each with a thin black edge", "colour": "bright yellow", "hex": "#f4c51f"},
+    {"zone": "second dorsal fin", "colour": "reddish brown", "hex": "#8a4a32"},
+    {"zone": "first dorsal, pectoral, pelvic and tail fins", "colour": "dark blue-grey", "hex": "#2d3c55"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": null,
+  "sources": [
+    "https://en.wikipedia.org/wiki/Atlantic_bluefin_tuna",
+    "https://www.fisheries.noaa.gov/species/western-atlantic-bluefin-tuna"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "lion",
+  "name": "African lion",
+  "scientific_name": "Panthera leo",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "male",
+  "size": {
+    "length_m": 1.95,
+    "height_m": 1.2,
+    "tail_m": 0.88,
+    "span_m": null,
+    "mass_kg": 190.0
+  },
+  "size_notes": "Males: head-body 184-208 cm, tail 82-94 cm, shoulder height about 1.2 m, mass 150-225 kg (average about 189 kg). Females are smaller.",
+  "pose": "Stands on all four feet with its strong legs straight under its body, head level and facing straight ahead, long tail hanging down behind it in a gentle curve with the tuft just clear of the ground.",
+  "anatomy": "Four heavy legs with four toes showing on each foot, one long thin tail ending in a dark tuft, two small rounded ears, a broad muzzle with a pink-brown nose, a full mane.",
+  "features": "A big, muscular male cat with a broad head, a large full mane framing the face and covering the neck and chest, small rounded ears half hidden in the mane, a plain tawny coat and a long tail with a black tuft.",
+  "colours": [
+    {"zone": "body, face, legs and tail", "colour": "tawny gold", "hex": "#d0a15b"},
+    {"zone": "full mane around the head, neck and chest", "colour": "dark rusty brown", "hex": "#7a4a28"},
+    {"zone": "muzzle, chin, belly and inner legs", "colour": "cream", "hex": "#efe2c6"},
+    {"zone": "tail tuft and backs of the ears", "colour": "near black", "hex": "#2b211c"},
+    {"zone": "nose", "colour": "pink-brown", "hex": "#b8716a"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Natural adult proportions, mouth closed, no grin, no human posture and no styled, swept-back mane.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Lion",
+    "https://animaldiversity.org/accounts/Panthera_leo/"
+  ]
+}

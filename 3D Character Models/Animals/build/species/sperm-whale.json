@@ -1,0 +1,34 @@
+{
+  "id": "sperm-whale",
+  "name": "Sperm whale",
+  "scientific_name": "Physeter macrocephalus",
+  "generator": "marine-mammal",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "male",
+  "size": {
+    "length_m": 16.0,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 45000
+  },
+  "size_notes": "Adult males about 15-16 m and 45 t; females about 11 m and 15 t. The head is a quarter to a third of the body length. A male is shown, as the classic huge-headed sperm whale.",
+  "pose": "Swims level at the surface with its body straight, flippers relaxed against the sides, flukes level and straight behind it and head facing straight ahead along the body.",
+  "anatomy": "Two small paddle-shaped flippers, no true dorsal fin but a low rounded hump two-thirds of the way back followed by a row of smaller bumps, two broad triangular tail flukes, one S-shaped blowhole at the front left of the head, and a narrow lower jaw under the head with 20-26 teeth on each side.",
+  "features": "A huge, square, box-shaped head making up about a third of the body, a narrow underslung lower jaw, a single blowhole set to the left at the front of the head, a low hump and a row of bumps on the rear of the back, and a few soft wrinkles on the body.",
+  "colours": [
+    {"zone": "body, head, flippers and flukes", "colour": "dark slate grey", "hex": "#4c5258"},
+    {"zone": "lips, the edges of the lower jaw and the corner of the mouth", "colour": "white", "hex": "#f2f2ee"},
+    {"zone": "scattered patches on the belly", "colour": "pale grey", "hex": "#a7adb2"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Mouth closed, no teeth showing.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Sperm_whale",
+    "https://www.fisheries.noaa.gov/species/sperm-whale"
+  ]
+}

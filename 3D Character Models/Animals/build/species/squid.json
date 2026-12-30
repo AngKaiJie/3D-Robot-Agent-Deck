@@ -1,0 +1,35 @@
+{
+  "id": "squid",
+  "name": "European squid",
+  "scientific_name": "Loligo vulgaris",
+  "generator": "soft-body",
+  "options": [],
+  "folder": "Molluscs and Others",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.28,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": null
+  },
+  "size_notes": "Mantle usually 15-25 cm (up to 30-40 cm; 64 cm recorded in males). Whole body up to 54 cm. length_m is a 20 cm mantle plus the head and arms; the two tentacles reach further. Published weight up to 1.5 kg; no typical mass found.",
+  "pose": "Hovers level in mid-water with its long body horizontal, the fins spread flat at the rear end, eight arms held together pointing straight forward and the two long tentacles tucked in among them.",
+  "anatomy": "Eight arms with suckers, plus two longer tentacles with flat, club-shaped, suckered tips. A long, torpedo-shaped mantle with two triangular fins along its rear half that together form an arrowhead, a short head with two large eyes on the sides, one funnel (siphon) under the head.",
+  "features": "A long, slim torpedo body with a diamond-shaped pair of fins at the tail end, big eyes, and a bundle of short arms with two longer tentacles.",
+  "colours": [
+    {"zone": "mantle, fins, head and arms", "colour": "pale rosy pink", "hex": "#f4cfc8"},
+    {"zone": "mottled spots on top of the mantle, head and arms", "colour": "purple brown", "hex": "#8a4a5a"},
+    {"zone": "suckers and underside", "colour": "cream", "hex": "#f6ead8"}
+  ],
+  "eyes": null,
+  "segmented": "eight arms and two tentacles",
+  "extra_views": [],
+  "avoid": "Natural squid posture, level in the water, never standing on its arms or upright. No smile, no humanlike face, no mouth on the face.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/European_squid",
+    "https://www.marlin.ac.uk/species/detail/1111",
+    "https://www.sealifebase.ca/summary/SpeciesSummary.php?id=57480"
+  ]
+}

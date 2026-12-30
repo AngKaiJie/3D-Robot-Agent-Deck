@@ -1,0 +1,35 @@
+{
+  "id": "cicada",
+  "name": "Pharaoh cicada",
+  "scientific_name": "Magicicada septendecim",
+  "generator": "arthropod",
+  "options": ["winged"],
+  "folder": "Insects and Arachnids",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.03,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": null
+  },
+  "size_notes": "The 17-year periodical cicada. Periodical cicadas are 2.4-3.3 cm long, and this species is the largest of them: about 3.8 cm (1.5 in) to the wing tips. Females are slightly larger than males. No published wingspan or mass found.",
+  "pose": "Clings low and level on all six legs, legs splayed and planted, head facing straight ahead, wings folded over the back like a pitched roof and reaching past the tip of the abdomen.",
+  "anatomy": "Six legs, two very short bristle-like antennae, four clear wings (two long forewings and two shorter hindwings), two big compound eyes set wide on the sides of a broad head, three tiny simple eyes between them, a sucking beak folded under the body.",
+  "features": "A stout black body with a broad, blunt head, wide-set red eyes, clear wings with bright orange veins and a small black W mark near each forewing tip, orange legs, an orange patch behind each eye and orange bands under the abdomen.",
+  "colours": [
+    {"zone": "body and the small W mark near each forewing tip", "colour": "glossy black", "hex": "#1c1a1a"},
+    {"zone": "wing veins, legs, patch behind each eye and bands under the abdomen", "colour": "bright orange", "hex": "#f07a1e"},
+    {"zone": "wings", "colour": "clear pale grey", "hex": "#e8eef0"}
+  ],
+  "eyes": "big glossy red eyes, each with one small white highlight",
+  "segmented": "six legs",
+  "extra_views": [],
+  "avoid": "Natural cicada posture, clinging low on its six legs with the body level, never standing upright. No smile, no humanlike face, no hands.",
+  "sources": [
+    "https://animaldiversity.org/accounts/Magicicada_septendecim/",
+    "https://en.wikipedia.org/wiki/Magicicada",
+    "https://cicadas.uconn.edu/m_septendecim/"
+  ]
+}

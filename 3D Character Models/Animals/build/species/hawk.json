@@ -1,0 +1,36 @@
+{
+  "id": "hawk",
+  "name": "Red-tailed hawk",
+  "scientific_name": "Buteo jamaicensis",
+  "generator": "bird",
+  "options": [],
+  "folder": "Birds",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.55,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": 1.23,
+    "mass_kg": 0.95
+  },
+  "size_notes": "Total length 45-65 cm, wingspan 105-141 cm, mass 690-2,000 g; females larger (average 1,041 g against 837 g for males).",
+  "pose": "Stands upright on both feet on the ground with its body tilted up at about 60 degrees, wings folded, tail pointing down behind it, head facing straight ahead.",
+  "anatomy": "Two legs, each foot with three toes forward and one back and black talons; two broad folded wings; one broad rounded tail; a short hooked bill with a yellow cere.",
+  "features": "A light-coloured adult: brown head, back and wings, a pale cream breast, a band of dark brown streaks across the belly, and a short broad tail that is brick red on top.",
+  "colours": [
+    {"zone": "head, back and wings", "colour": "brown", "hex": "#7a4f30"},
+    {"zone": "throat, breast and belly", "colour": "cream", "hex": "#f2e6cf"},
+    {"zone": "streaks across the belly", "colour": "dark brown", "hex": "#4a2f20"},
+    {"zone": "tail", "colour": "brick red", "hex": "#c9532b"},
+    {"zone": "cere, legs and feet", "colour": "yellow", "hex": "#f1c232"},
+    {"zone": "bill and talons", "colour": "dark grey", "hex": "#2c2a2a"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": null,
+  "sources": [
+    "https://en.wikipedia.org/wiki/Red-tailed_hawk"
+  ]
+}

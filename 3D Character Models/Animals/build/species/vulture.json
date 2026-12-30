@@ -1,0 +1,35 @@
+{
+  "id": "vulture",
+  "name": "Griffon vulture",
+  "scientific_name": "Gyps fulvus",
+  "generator": "bird",
+  "options": [],
+  "folder": "Birds",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 1.05,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": 2.55,
+    "mass_kg": 8.3
+  },
+  "size_notes": "Total length 93-122 cm, wingspan 2.3-2.8 m, mass 6.2-10.5 kg.",
+  "pose": "Stands on the ground on both feet with its body tilted up at about 45 degrees, wings folded, neck curved up out of the white ruff, head facing straight ahead.",
+  "anatomy": "Two strong legs, each foot with three toes forward and one back and blunt claws; two broad folded wings; one short square tail; a long neck covered in short white down; a large hooked bill.",
+  "features": "A big buff-brown vulture with a white head on a long, thin, downy neck, a fluffy white ruff at the base of the neck, dark flight feathers and tail, and a heavy hooked pale yellow bill.",
+  "colours": [
+    {"zone": "body and wing coverts", "colour": "buff brown", "hex": "#c49a6c"},
+    {"zone": "flight feathers and tail", "colour": "dark brown", "hex": "#3e2b22"},
+    {"zone": "head, neck and ruff", "colour": "white", "hex": "#f2efe8"},
+    {"zone": "bill", "colour": "pale yellow", "hex": "#e8d69a"},
+    {"zone": "legs and feet", "colour": "grey", "hex": "#8b8d90"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "A white downy head, not a bare pink head; a calm face with no menacing hunch.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Griffon_vulture"
+  ]
+}

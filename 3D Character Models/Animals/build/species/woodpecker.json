@@ -1,0 +1,36 @@
+{
+  "id": "woodpecker",
+  "name": "Great spotted woodpecker",
+  "scientific_name": "Dendrocopos major",
+  "generator": "bird",
+  "options": [],
+  "folder": "Birds",
+  "pilot": false,
+  "sex": "male",
+  "size": {
+    "length_m": 0.22,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": 0.37,
+    "mass_kg": 0.085
+  },
+  "size_notes": "Total length 20-24 cm, wingspan 34-39 cm, mass 70-98 g. Male shown (only the male has the red nape patch).",
+  "pose": "Stands on the ground on both feet with its body tilted up at about 45 degrees, the stiff tail tip touching the ground behind as a prop, wings folded, head facing straight ahead.",
+  "anatomy": "Two short legs, each foot with four toes: two forward and two back; two folded wings; one stiff pointed tail used as a prop; a strong, straight, chisel-tipped bill.",
+  "features": "An adult male: black and white, with a black crown and back, white cheeks framed by a black stripe, a large white oval patch on each shoulder, white bars across the black wings, a small red patch on the back of the head, buff-white underparts and a bright red patch under the tail.",
+  "colours": [
+    {"zone": "crown, back, wings, tail and face stripes", "colour": "black", "hex": "#1c1c22"},
+    {"zone": "cheeks, shoulder patches and wing bars", "colour": "white", "hex": "#f7f6f2"},
+    {"zone": "breast and belly", "colour": "buff white", "hex": "#ece2cf"},
+    {"zone": "patch on the back of the head and under the tail", "colour": "red", "hex": "#e2202e"},
+    {"zone": "bill", "colour": "slate", "hex": "#3a3d45"},
+    {"zone": "legs and feet", "colour": "greenish grey", "hex": "#6d7a6e"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "The real black-and-white pattern with only a small red patch on the back of the head: no tall crest, no all-red head, no open laughing beak.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Great_spotted_woodpecker"
+  ]
+}

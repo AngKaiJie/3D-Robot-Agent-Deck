@@ -1,0 +1,37 @@
+{
+  "id": "piranha",
+  "name": "Red-bellied piranha",
+  "scientific_name": "Pygocentrus nattereri",
+  "generator": "fish",
+  "options": [],
+  "folder": "Fish",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.25,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 0.5
+  },
+  "size_notes": "Adults commonly about 15-30 cm and rarely over 35 cm; maximum 50 cm standard length and 3.9 kg. The mass is estimated from FishBase's length-weight relationship for a 25 cm fish.",
+  "pose": "Swims level with its body straight, fins relaxed, mouth closed, tail fin straight behind it and head facing straight ahead along the body.",
+  "anatomy": "One dorsal fin, one small fleshy adipose fin, two pectoral fins, two pelvic fins, one anal fin and one forked tail fin. A short, heavy jutting lower jaw.",
+  "features": "A deep, round, flat-sided body, a blunt rounded head with a heavy jutting lower jaw, a silver-grey body flecked with glitter, and a red throat, belly and lower fins.",
+  "colours": [
+    {"zone": "back, sides and head", "colour": "silver-grey", "hex": "#a7b0b8"},
+    {"zone": "throat, belly, pectoral, pelvic and anal fins", "colour": "red", "hex": "#e0412a"},
+    {"zone": "base of the anal fin and the edge of the tail fin", "colour": "black", "hex": "#1f1d1d"},
+    {"zone": "small glitter flecks over the sides", "colour": "light silver", "hex": "#e6ebef"},
+    {"zone": "dorsal, adipose and tail fins", "colour": "dark grey", "hex": "#4a4f55"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Mouth closed with only a thin row of small teeth at the lips; no big fangs, no gaping jaws.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Red-bellied_piranha",
+    "https://www.fishbase.se/summary/Pygocentrus-nattereri.html",
+    "https://lazoo.org/explore-your-zoo/our-animals/fish/red-bellied-piranha/"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "manatee",
+  "name": "West Indian manatee",
+  "scientific_name": "Trichechus manatus",
+  "generator": "marine-mammal",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 3.1,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 400
+  },
+  "size_notes": "Adults about 2.7-3.5 m and 200-600 kg (average length about 3 m); females tend to be bigger. The largest recorded was 4.6 m and 1,655 kg.",
+  "pose": "Rests horizontally in the water with its body level and straight, flippers hanging relaxed at its sides, the tail paddle flat and straight behind it and head facing straight ahead along the body.",
+  "anatomy": "Two front flippers with three or four nails each, no hind limbs, one large, flat, rounded paddle-shaped tail, no dorsal fin, small eyes, two nostrils on top of the snout and a broad upper lip covered in whiskers.",
+  "features": "A large, round, torpedo-shaped body, a small head with a blunt square snout covered in bristly whiskers, small paddle flippers and a big rounded spoon-shaped tail.",
+  "colours": [
+    {"zone": "body, head, flippers and tail", "colour": "grey", "hex": "#8f9294"},
+    {"zone": "belly and underside of the snout", "colour": "light grey", "hex": "#b8bcbe"},
+    {"zone": "nails on the flippers", "colour": "off-white", "hex": "#e8e2d4"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": null,
+  "sources": [
+    "https://en.wikipedia.org/wiki/West_Indian_manatee",
+    "https://animaldiversity.org/accounts/Trichechus_manatus/"
+  ]
+}

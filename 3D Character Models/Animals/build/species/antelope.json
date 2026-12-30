@@ -1,0 +1,36 @@
+{
+  "id": "antelope",
+  "name": "Impala",
+  "scientific_name": "Aepyceros melampus",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Mammals",
+  "pilot": false,
+  "sex": "male",
+  "size": {
+    "length_m": 1.4,
+    "height_m": 0.84,
+    "tail_m": 0.33,
+    "span_m": null,
+    "mass_kg": 65.0
+  },
+  "size_notes": "Head-body 120-160 cm (around 130 cm on average), tail 30-45 cm, height at the shoulder 75-92 cm in rams (70-85 cm in ewes); rams 53-76 kg; horns 45-92 cm long.",
+  "pose": "Stands on all four slender legs with the legs straight under its body, neck raised and head held high facing straight ahead, horns sweeping up and back, tail down.",
+  "anatomy": "Four slender legs, each ending in a small cloven hoof of two toes, with a black tuft of hair just above each hind hoof. Two slender lyre-shaped horns with strong ridges, curving up, out and then up again. Two large ears with black tips, one bushy tail.",
+  "features": "Lyre-shaped ridged horns, a two-tone coat with a red-brown saddle above lighter tan flanks, a crisp white belly, three black stripes on the rump (one down each buttock and one down the tail), white rings around the eyes and black ear tips.",
+  "colours": [
+    {"zone": "back (saddle), top of the neck and face", "colour": "red-brown", "hex": "#b0602f"},
+    {"zone": "flanks and legs", "colour": "light tan", "hex": "#dba56a"},
+    {"zone": "belly, throat, chin, eye rings, inside the ears and underside of the tail", "colour": "white", "hex": "#f7f3ec"},
+    {"zone": "ear tips, rump stripes, tail stripe and tufts above the hind hooves", "colour": "black", "hex": "#1e1a18"},
+    {"zone": "horns and hooves", "colour": "dark grey-brown", "hex": "#3f352d"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Slender lyre-shaped horns, not straight or spiralled; a slim graceful build, not a stocky goat shape.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Impala",
+    "https://www.ultimateungulate.com/Artiodactyla/Aepyceros_melampus.html"
+  ]
+}
