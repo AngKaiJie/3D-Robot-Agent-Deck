@@ -216,7 +216,7 @@ once a session has it in its brief, and "built, approved" once its gate passed a
 
 | # | Species | id | Options | Output file | Status |
 |---|---|---|---|---|---|
-| 179 | Common chimpanzee (*Pan troglodytes*) | `chimpanzee` | – | `Mammals/chimpanzee.glb` | pilot |
+| 179 | Common chimpanzee (*Pan troglodytes*) | `chimpanzee` | – | `Mammals/chimpanzee.glb` | in progress (upright pilot) |
 | 180 | Bornean orangutan (*Pongo pygmaeus*) | `orangutan` | – | `Mammals/orangutan.glb` |  |
 | 181 | Brown-throated three-toed sloth (*Bradypus variegatus*) | `sloth` | – | `Mammals/sloth.glb` |  |
 | 182 | Japanese macaque (*Macaca fuscata*) | `macaque` | – | `Mammals/macaque.glb` |  |
@@ -231,7 +231,7 @@ once a session has it in its brief, and "built, approved" once its gate passed a
 
 | # | Species | id | Options | Output file | Status |
 |---|---|---|---|---|---|
-| 189 | Common octopus (*Octopus vulgaris*) | `octopus` | – | `Molluscs and Others/octopus.glb` | pilot |
+| 189 | Common octopus (*Octopus vulgaris*) | `octopus` | – | `Molluscs and Others/octopus.glb` | in progress (soft-body pilot) |
 | 190 | Beadlet anemone (*Actinia equina*) | `sea-anemone` | – | `Molluscs and Others/sea-anemone.glb` |  |
 | 191 | Chambered nautilus (*Nautilus pompilius*) | `nautilus` | shell | `Molluscs and Others/nautilus.glb` |  |
 | 192 | Common cuttlefish (*Sepia officinalis*) | `cuttlefish` | – | `Molluscs and Others/cuttlefish.glb` |  |
@@ -246,7 +246,7 @@ once a session has it in its brief, and "built, approved" once its gate passed a
 
 | # | Species | id | Options | Output file | Status |
 |---|---|---|---|---|---|
-| 199 | King cobra (*Ophiophagus hannah*) | `king-cobra` | hood | `Reptiles/king-cobra.glb` | pilot |
+| 199 | King cobra (*Ophiophagus hannah*) | `king-cobra` | hood | `Reptiles/king-cobra.glb` | in progress (limbless pilot) |
 | 200 | Monarch butterfly caterpillar (*Danaus plexippus*) | `caterpillar` | – | `Insects and Arachnids/caterpillar.glb` |  |
 | 201 | Common earthworm (*Lumbricus terrestris*) | `earthworm` | – | `Molluscs and Others/earthworm.glb` |  |
 | 202 | Burmese python (*Python bivittatus*) | `python` | – | `Reptiles/python.glb` |  |
