@@ -1,7 +1,7 @@
 {
   "id": "chinese-dragon",
   "name": "Chinese dragon",
-  "origin": "Chinese lore, following Wang Fu's nine resemblances and Chen Rong's Nine Dragons scroll",
+  "origin": "Chinese lore, following Wang Fu's nine resemblances",
   "individual": false,
   "generator": "sprawler",
   "options": [],
@@ -18,19 +18,18 @@
   "size_notes": "No source gives a size; about 9 m from snout to tail tip (chosen).",
   "pose": "Stands low on its four short legs with its long body in a gentle S-wave along the ground, head raised a little and facing straight ahead, long whiskers trailing, the tail continuing the wave behind it.",
   "anatomy": "A long, snake-like body on four short legs, each foot with four eagle-like claws. A camel-like head with a long snout, deer's antlers, cow's ears, a pair of long whiskers at the corners of the mouth and a rounded lump on top of the head. A mane runs down the back of the neck and a row of low fins down the spine, and the belly is ribbed like a clam's shell. The tail is long and tapering, with a tuft at the end.",
-  "features": "The Chinese long, after Wang Fu's nine resemblances: a camel's head, a deer's antlers, a cow's ears, a snake's neck, a clam's belly, a carp's scales, an eagle's claws and a tiger's paws. Slate grey after the ink of Chen Rong's Nine Dragons; four claws, since five were kept for the emperor.",
+  "features": "The Chinese long, after Wang Fu's nine resemblances: a camel's head, a deer's antlers, a cow's ears, a snake's neck, a clam's belly, a carp's scales, an eagle's claws and a tiger's paws. Red and gold, the colours it is shown in at festivals and in temple art (chosen); four claws, since five were kept for the emperor.",
   "parts": [],
   "colours": [
-    {"zone": "body, head and legs", "colour": "slate blue-grey", "hex": "#5b6878"},
-    {"zone": "belly", "colour": "cream", "hex": "#ece2c8"},
-    {"zone": "mane, whiskers and tail tuft", "colour": "charcoal", "hex": "#2f3338"},
-    {"zone": "antlers and claws", "colour": "pale bone", "hex": "#ddd2b4"},
-    {"zone": "spine fins", "colour": "dark slate", "hex": "#3f4955"}
+    {"zone": "body, head and legs", "colour": "crimson red", "hex": "#b8292a"},
+    {"zone": "belly", "colour": "golden yellow", "hex": "#e8b83e"},
+    {"zone": "mane, whiskers, tail tuft and spine fins", "colour": "gold", "hex": "#e3a92f"},
+    {"zone": "antlers and claws", "colour": "pale bone", "hex": "#ddd2b4"}
   ],
   "eyes": null,
   "segmented": null,
   "extra_views": [],
-  "avoid": "No pearl, flames, clouds, crown or symbols; no wings; four claws on each foot. Not green, red, gold or white, and not a European dragon. Mouth closed.",
+  "avoid": "No pearl, flames, clouds, crown or symbols; no wings; four claws on each foot. Not a European dragon. Mouth closed.",
   "sources": [
     "https://en.wikipedia.org/wiki/Chinese_dragon",
     "https://archive.org/details/cu31924021444728"

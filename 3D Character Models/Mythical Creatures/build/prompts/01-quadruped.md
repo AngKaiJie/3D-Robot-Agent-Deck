@@ -57,22 +57,22 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 2. Griffin
 
-From Greek lore, as Ctesias describes it and archaic Greek bronzes show it · `griffin` · Greek and Roman · Not made yet.
+From Greek lore and medieval heraldry, as Greek art and medieval bestiaries show it · `griffin` · Greek and Roman · Not made yet.
 
 Save as `build/.reference/griffin/model-sheet.jpg`.
 
 ```
-Using the attached image as the style reference, create a character model sheet of a griffin (a legendary creature from Greek lore, as Ctesias describes it and archaic Greek bronzes show it) as a vinyl designer-toy figure, in exactly the same style as the animals in the attached image: a smooth, glossy soft-vinyl surface, chibi proportions (an oversized head, a compact body and short limbs), crisp solid colour zones and big glossy black eyes, each with one small white highlight.
+Using the attached image as the style reference, create a character model sheet of a griffin (a legendary creature from Greek lore and medieval heraldry, as Greek art and medieval bestiaries show it) as a vinyl designer-toy figure, in exactly the same style as the animals in the attached image: a smooth, glossy soft-vinyl surface, chibi proportions (an oversized head, a compact body and short limbs), crisp solid colour zones and big glossy black eyes, each with one small white highlight.
 
 Show the same griffin five times in a row, evenly spaced and all the same size: front view, side view facing left, back view, three-quarter view and a top view with the wings fully spread. The front, side and back views are flat orthographic views with no perspective, so they line up like a 3D modelling reference.
 
 Pose: Stands on all four legs with its legs straight under its body, the eagle head held up on a feathered neck and facing straight ahead, wings folded along its back, the lion's tail hanging in a relaxed curve behind it. This is the creature's natural stance as the old sources and artwork show it, not a cartoon character's humanlike pose, and it is the same in every view, except the wings-spread view, which shows the pose it describes.
 
-Colours: dark blue eagle head and feathered neck; red breast; white wings; black back of the body; tawny gold legs, belly, sides and tail; golden yellow beak. Markings are simple painted shapes with crisp edges.
+Colours: white eagle head, neck and chest; golden brown wings; tawny gold lion body, hind legs and tail; dark brown tail tuft; golden yellow beak and eagle legs. Markings are simple painted shapes with crisp edges.
 
-Anatomy, keep it correct: A lion's body with four lion's legs ending in big round paws, front and back, and a long lion's tail with a tuft at the end. An eagle's head with a strong hooked beak on a neck covered in feathers; two tall, upright pointed ears on top of the head and a small rounded knob on the forehead, as on archaic Greek bronzes. Two large feathered wings grow from the shoulders. Colours follow Ctesias as Aelian reports him: black feathers along the back, a red breast, white wings and dark-blue feathers on the neck. All four legs are a lion's, as in the oldest sources.
+Anatomy, keep it correct: The front half of an eagle and the back half of a lion. An eagle's head with a strong hooked beak, a feathered neck and chest, two pointed upright ears behind the eyes, and two front legs like an eagle's, scaly, with big talons. A lion's body, two lion's hind legs with big round paws and a long lion's tail with a tuft at the end. Two large feathered wings grow from the shoulders. The griffin as medieval bestiaries and heraldry draw it, and as it is usually shown today: the front half an eagle and the back half a lion. A white-headed eagle's colours in front and a lion's tawny coat behind (chosen).
 
-Also: Not the heraldic griffin with eagle's forelegs: all four legs are a lion's, with paws. No crown, collar, shield or emblem, and not styled like a badge or logo.
+Also: No crown, collar, shield or emblem, and not styled like a badge or logo. The back half is a whole lion's body, not a bird with a lion's tail.
 
 Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur lines. No smile, no humanlike expression, no eyebrows, no clothing or accessories. Plain white background, soft even studio lighting, faint contact shadows. No text, no labels, no grid, no props.
 ```
@@ -177,22 +177,22 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 7. Cerberus
 
-From Greek myth, as Apollodorus describes him · `cerberus` · Greek and Roman · Not made yet.
+From Greek myth, as Apollodorus describes him and Greek vase paintings show him · `cerberus` · Greek and Roman · Not made yet.
 
 Save as `build/.reference/cerberus/model-sheet.jpg`.
 
 ```
-Using the attached image as the style reference, create a character model sheet of Cerberus (a legendary creature from Greek myth, as Apollodorus describes him) as a vinyl designer-toy figure, in exactly the same style as the animals in the attached image: a smooth, glossy soft-vinyl surface, chibi proportions (an oversized head, a compact body and short limbs), crisp solid colour zones and big glossy black eyes, each with one small white highlight.
+Using the attached image as the style reference, create a character model sheet of Cerberus (a legendary creature from Greek myth, as Apollodorus describes him and Greek vase paintings show him) as a vinyl designer-toy figure, in exactly the same style as the animals in the attached image: a smooth, glossy soft-vinyl surface, chibi proportions (an oversized head, a compact body and short limbs), crisp solid colour zones and big glossy black eyes, each with one small white highlight.
 
 Show the same Cerberus four times in a row, evenly spaced and all the same size: front view, side view facing left, back view and three-quarter view. The front, side and back views are flat orthographic views with no perspective, so they line up like a 3D modelling reference.
 
 Pose: Stands on all four legs with its legs straight under its body, the three dog heads side by side, the middle head facing straight ahead and the outer two turned slightly outward, the snake tail lying in a relaxed curve behind it. This is the creature's natural stance as the old sources and artwork show it, not a cartoon character's humanlike pose, and it is the same in every view.
 
-Colours: slate grey dog body, heads and legs; dark charcoal muzzles, ears and paws; dark green snake tail and the snake heads on the back; pale olive underside of the snakes. Markings are simple painted shapes with crisp edges.
+Colours: black dog body, heads and legs; dark grey muzzles and insides of the ears; dark green snake tail; pale olive underside of the snake tail. Markings are simple painted shapes with crisp edges.
 
-Anatomy, keep it correct: One large dog's body with four legs and paws, and three dog's heads, each on its own neck, side by side at the front; each head has two upright pointed ears and a long muzzle. A row of five small snake heads rises along the middle of the back, from the neck to the hips. The tail is a snake, ending in a snake's head. Three dog's heads, a serpent for a tail and the heads of snakes along the back, as Apollodorus describes him. Colours chosen.
+Anatomy, keep it correct: One large dog's body with four legs and paws, and three dog's heads, each on its own neck, side by side at the front; each head has two upright pointed ears and a long muzzle. The tail is a snake, ending in a snake's head. Three dog's heads and a serpent for a tail, as Apollodorus describes him and Greek vases show him. Black, as he is usually shown (chosen).
 
-Also: No wings, no fire, flames, smoke or glow, and no glowing eyes; no collar, chain or spikes. Exactly three dog heads; the snake heads on the back are small.
+Also: No wings, no fire, flames, smoke or glow, and no glowing eyes; no collar, chain or spikes. Exactly three dog heads, and no snakes on the back.
 
 Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur lines. No smile, no humanlike expression, no eyebrows, no clothing or accessories. Plain white background, soft even studio lighting, faint contact shadows. No text, no labels, no grid, no props.
 ```
@@ -210,13 +210,13 @@ Using the attached image as the style reference, create a character model sheet 
 
 Show the same yale four times in a row, evenly spaced and all the same size: front view, side view facing left, back view and three-quarter view. The front, side and back views are flat orthographic views with no perspective, so they line up like a 3D modelling reference.
 
-Pose: Stands on all four legs with its legs straight under its body, head level and facing straight ahead, its left horn swung forward to point ahead and its right horn swung back to lie along its neck, tail hanging down. This is the creature's natural stance as the old sources and artwork show it, not a cartoon character's humanlike pose, and it is the same in every view.
+Pose: Stands on all four legs with its legs straight under its body, head level and facing straight ahead, its left horn swung forward so that it points straight ahead over the face, and its right horn swung back so that it lies along the neck and back: the two horns point in opposite directions, in every view. Tail hanging down. This is the creature's natural stance as the old sources and artwork show it, not a cartoon character's humanlike pose, and it is the same in every view.
 
-Colours: tawny body, head and legs; cream spots; antique gold horns; ivory tusks; dark brown hooves and tail tuft. Markings are simple painted shapes with crisp edges.
+Colours: white body, head and legs; gold round spots; gold horns, tusks, hooves and tail tuft. Markings are simple painted shapes with crisp edges.
 
-Anatomy, keep it correct: A heavy, goat-like body on four legs with cloven hooves. A boar's jaws, with two short tusks curving up from the lower jaw. Two very long, gently curved, ridged horns, each of which swivels on its own, one forward and one back. A thin tail like an elephant's, ending in a tuft. Pliny's eale: as big as a hippopotamus, with an elephant's tail, a boar's jaws and long horns it can move one at a time. The tawny colour is one of the two Pliny gives (black or tawny); the spots follow the heraldic yale.
+Anatomy, keep it correct: A heavy, barrel-shaped body on four sturdy legs with cloven hooves. A boar's jaws, with two short tusks curving up from the lower jaw. Two very long, gently curved, ridged horns, each of which swivels on its own, one forward and one back. A thin tail like an elephant's, ending in a tuft. Pliny's eale, with an elephant's tail, a boar's jaws and long horns it can move one at a time, in the colours of the Beaufort family's heraldic yale, the best-known picture of it: white with gold spots, gold horns and gold tusks.
 
-Also: Not a goat, antelope or ibex: it is a heavy, sturdy beast with boar's tusks. The two horns point different ways, one forward and one back. No shield, collar or heraldic crest.
+Also: Not a goat, antelope or ibex: it is a heavy, sturdy beast with boar's tusks. The two horns never match or curve the same way: one points forward and the other back, like a pair of scissors opened wide. No shield, collar or heraldic crest.
 
 Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur lines. No smile, no humanlike expression, no eyebrows, no clothing or accessories. Plain white background, soft even studio lighting, faint contact shadows. No text, no labels, no grid, no props.
 ```
@@ -236,11 +236,11 @@ Show the same horned hare four times in a row, evenly spaced and all the same si
 
 Pose: Crouches on all four feet in a hare's resting hunch: long hind feet flat on the ground under its haunches, front legs straight under the chest, back rounded, head level and facing straight ahead, ears upright with the small antlers rising between them. This is the creature's natural stance as the old sources and artwork show it, not a cartoon character's humanlike pose, and it is the same in every view.
 
-Colours: warm brown body, head and ears; cream white belly, chin and underside of the tail; black ear tips; pale bone antlers; dark brown top of the tail. Markings are simple painted shapes with crisp edges.
+Colours: grizzled greyish brown body, head and ears; cream white belly and underside of the tail; black ear tips; pale bone antlers; dark brown top of the tail. Markings are simple painted shapes with crisp edges.
 
 Anatomy, keep it correct: A hare: long upright ears, long hind legs and feet, short front legs, a short fluffy tail and a split upper lip. Between the ears grows a pair of small branching antlers like a roe deer's, each with two or three short tines. The horned hare (Lepus cornutus) of Renaissance natural history: an ordinary hare with small deer's antlers, as Gessner's woodcut shows it. Brown hare colours.
 
-Also: No wings, fangs, duck feet or other extra parts; not a rabbit with a cartoon face. The antlers are small with short tines, not large stag antlers.
+Also: Not orange or rust: a real brown hare's grizzled greyish brown. No cream collar, ruff or bib: the chest and throat are the same brown as the body, and only the belly is cream. No wings, fangs, duck feet or other extra parts; not a rabbit with a cartoon face. The antlers are small with short tines, not large stag antlers.
 
 Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur lines. No smile, no humanlike expression, no eyebrows, no clothing or accessories. Plain white background, soft even studio lighting, faint contact shadows. No text, no labels, no grid, no props.
 ```
@@ -321,22 +321,22 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 13. Qilin
 
-From Chinese lore, as the Shuowen and the Song shu describe it · `qilin` · Asia · Not made yet.
+From Chinese lore, as Ming- and Qing-dynasty carvings and paintings show it · `qilin` · Asia · Not made yet.
 
 Save as `build/.reference/qilin/model-sheet.jpg`.
 
 ```
-Using the attached image as the style reference, create a character model sheet of a qilin (a legendary creature from Chinese lore, as the Shuowen and the Song shu describe it) as a vinyl designer-toy figure, in exactly the same style as the animals in the attached image: a smooth, glossy soft-vinyl surface, chibi proportions (an oversized head, a compact body and short limbs), crisp solid colour zones and big glossy black eyes, each with one small white highlight.
+Using the attached image as the style reference, create a character model sheet of a qilin (a legendary creature from Chinese lore, as Ming- and Qing-dynasty carvings and paintings show it) as a vinyl designer-toy figure, in exactly the same style as the animals in the attached image: a smooth, glossy soft-vinyl surface, chibi proportions (an oversized head, a compact body and short limbs), crisp solid colour zones and big glossy black eyes, each with one small white highlight.
 
 Show the same qilin four times in a row, evenly spaced and all the same size: front view, side view facing left, back view and three-quarter view. The front, side and back views are flat orthographic views with no perspective, so they line up like a 3D modelling reference.
 
-Pose: Stands on all four legs with its legs straight under its body, head held up and facing straight ahead, the single horn pointing up, the ox's tail hanging behind it. This is the creature's natural stance as the old sources and artwork show it, not a cartoon character's humanlike pose, and it is the same in every view.
+Pose: Stands on all four legs with its legs straight under its body, head held up and facing straight ahead, its two horns sweeping back from the forehead, the tail raised in a curve behind it. This is the creature's natural stance as the old sources and artwork show it, not a cartoon character's humanlike pose, and it is the same in every view.
 
-Colours: golden yellow body, head, neck and legs; cream belly, throat and muzzle; russet brown mane and tail tuft; dark brown horn and hooves. Markings are simple painted shapes with crisp edges.
+Colours: golden yellow body, head and legs; jade green scale plates on the back, sides and legs; red mane, whiskers, elbow and heel tufts, and tail tuft; cream belly and muzzle; dark brown horn and hooves. Markings are simple painted shapes with crisp edges.
 
-Anatomy, keep it correct: A deer's slender body on four legs ending in single horse's hooves, a long neck like a wolf's with a short mane, one short horn in the middle of the forehead with a soft, rounded tip, and an ox's tail: thin, ending in a tuft. The qilin of the Shuowen: a deer's body, an ox's tail and one horn. The Song shu adds horse's hooves, a wolf's neck and a yellow colour. The scales and flames of later art are left out.
+Anatomy, keep it correct: A deer's body on four slender legs ending in cloven hooves, with a dragon's head: a short snout, two long whiskers, a curly mane down the neck, two pointed ears and two short, branched horns like a dragon's that sweep back from the forehead. The back, the sides and the outsides of the legs are covered with large rounded scales, painted on as crisp plates, and curly tufts of hair grow at the elbows and heels. An ox's tail ending in a big curly tuft. The qilin as Ming- and Qing-dynasty carvings and paintings show it, the picture most people know: a scaly deer's body, a dragon's head with two branched horns, hooves and a curly mane and tail. Gold with jade-green scales and a red mane, colours those artworks use.
 
-Also: No scales, flames, clouds or swirls; not a horse with a dragon's head; one horn only and no antlers. Not a giraffe.
+Also: No flames, fire, clouds, smoke, glow or swirls in the air; no ball, coin or pearl. Exactly two short horns and no wings. Not a lion or a horse: a deer's body with cloven hooves.
 
 Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur lines. No smile, no humanlike expression, no eyebrows, no clothing or accessories. Plain white background, soft even studio lighting, faint contact shadows. No text, no labels, no grid, no props.
 ```
@@ -369,22 +369,22 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 15. Nine-tailed fox
 
-From Chinese lore, as the Shan Hai Jing describes it and Han-dynasty reliefs show it · `nine-tailed-fox` · Asia · Not made yet.
+From Chinese lore, as the Shan Hai Jing and the Wu Yue Chunqiu describe it · `nine-tailed-fox` · Asia · Not made yet.
 
 Save as `build/.reference/nine-tailed-fox/model-sheet.jpg`.
 
 ```
-Using the attached image as the style reference, create a character model sheet of a nine-tailed fox (a legendary creature from Chinese lore, as the Shan Hai Jing describes it and Han-dynasty reliefs show it) as a vinyl designer-toy figure, in exactly the same style as the animals in the attached image: a smooth, glossy soft-vinyl surface, chibi proportions (an oversized head, a compact body and short limbs), crisp solid colour zones and big glossy black eyes, each with one small white highlight.
+Using the attached image as the style reference, create a character model sheet of a nine-tailed fox (a legendary creature from Chinese lore, as the Shan Hai Jing and the Wu Yue Chunqiu describe it) as a vinyl designer-toy figure, in exactly the same style as the animals in the attached image: a smooth, glossy soft-vinyl surface, chibi proportions (an oversized head, a compact body and short limbs), crisp solid colour zones and big glossy black eyes, each with one small white highlight.
 
 Show the same nine-tailed fox four times in a row, evenly spaced and all the same size: front view, side view facing left, back view and three-quarter view. The front, side and back views are flat orthographic views with no perspective, so they line up like a 3D modelling reference.
 
 Pose: Stands on all four feet with its legs straight under its body, head level and facing straight ahead, ears up, its nine bushy tails rising from the base of its back and fanned out behind it in a half-circle. This is the creature's natural stance as the old sources and artwork show it, not a cartoon character's humanlike pose, and it is the same in every view.
 
-Colours: russet brown body, head, ears and tails; cream muzzle, cheeks, throat and chest; dark brown tail tips and backs of the ears; very dark brown lower legs and nose. Markings are simple painted shapes with crisp edges.
+Colours: snow white body, head, ears and tails; pale pink insides of the ears; pale silver grey tips of the tails; black nose. Markings are simple painted shapes with crisp edges.
 
-Anatomy, keep it correct: An ordinary fox: four slender legs, large pointed ears and a narrow muzzle with a small black nose. Nine thick, bushy tails, all the same length and all growing from the base of the back, spread like a fan. The nine-tailed fox of the Shan Hai Jing, which lives on Qingqiu mountain and cries like a baby, shown as Han reliefs show it: an ordinary fox with nine tails. Earthy russet colours (chosen).
+Anatomy, keep it correct: An ordinary fox: four slender legs, large pointed ears and a narrow muzzle with a small black nose. Nine thick, bushy tails, all the same length and all growing from the base of the back, spread like a fan. The nine-tailed fox of the Shan Hai Jing, an ordinary fox with nine tails, in the white of the nine-tailed fox that Yu the Great met in the Wu Yue Chunqiu, the colour the tales most often give it.
 
-Also: Exactly nine tails, all bushy fox tails, fanned out behind. No flames, fire, glow or magic effects; no key, jewel, bib, rope or shrine gate. Not white, cream or golden yellow; not a person and not a giant fox.
+Also: Exactly nine tails, all straight, bushy fox tails, fanned out behind. No flames, fire, glow or magic effects; no key, jewel, bib, rope, bell or shrine gate. No curls on the tails, no tuft of hair on the head, and no blue, orange or gold anywhere; not a person and not a giant fox.
 
 Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur lines. No smile, no humanlike expression, no eyebrows, no clothing or accessories. Plain white background, soft even studio lighting, faint contact shadows. No text, no labels, no grid, no props.
 ```
@@ -500,11 +500,11 @@ Show the same hodag four times in a row, evenly spaced and all the same size: fr
 
 Pose: Stands low on its four short, thick legs with its heavy body close to the ground, head facing straight ahead with the horns pointing forward, the spear-tipped tail held straight out behind it. This is the creature's natural stance as the old sources and artwork show it, not a cartoon character's humanlike pose, and it is the same in every view.
 
-Colours: reddish brown body, head, legs and tail; dark brown spines along the back; cream horns, claws and tail spear; tan belly and throat. Markings are simple painted shapes with crisp edges.
+Colours: dark green body, head, legs and tail; pale green belly and throat; white horns, spines, claws and tail spear. Markings are simple painted shapes with crisp edges.
 
-Anatomy, keep it correct: A heavy, stocky body on four short, thick legs with huge curved claws. A wide head like a frog's with a broad closed mouth, two curved horns like a bull's on top, and a row of thick, curved spines down the back from the head to the tail. The tail is long and ends in a spearhead-shaped tip. The hodag of Wisconsin lumberjack folklore: a frog's head, short thick legs with huge claws, a bull's horns, spines down the back and a tail ending in a spear, as Shepard told of it and Cox drew it. Colours chosen.
+Anatomy, keep it correct: A heavy, stocky body on four short, thick legs with huge curved claws. A wide head like a frog's with a broad closed mouth, two curved horns like a bull's on top, and a row of thick, curved spines down the back from the head to the tail. The tail is long and ends in a spearhead-shaped tip. The hodag of Wisconsin lumberjack folklore: a frog's head, short thick legs with huge claws, a bull's horns, spines down the back and a tail ending in a spear, as Shepard told of it and Cox drew it. Dark green with white horns and spines, the colours it is best known in.
 
-Also: Not black or dark green with white horns. No grin, fangs or teeth showing; not a dinosaur or a dragon; no wings.
+Also: No grin, fangs or teeth showing; not a dinosaur or a dragon; no wings.
 
 Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur lines. No smile, no humanlike expression, no eyebrows, no clothing or accessories. Plain white background, soft even studio lighting, faint contact shadows. No text, no labels, no grid, no props.
 ```

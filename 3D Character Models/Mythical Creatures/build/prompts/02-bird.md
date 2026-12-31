@@ -28,11 +28,11 @@ Show the same phoenix five times in a row, evenly spaced and all the same size: 
 
 Pose: Stands upright on both feet with its wings folded along its sides, head up and facing straight ahead with the crest raised, and the long tail hanging straight down behind it to the ground. This is the creature's natural stance as the old sources and artwork show it, not a cartoon character's humanlike pose, and it is the same in every view, except the wings-spread view, which shows the pose it describes.
 
-Colours: royal purple body and wings; gold neck ruff and crest; sky blue tail; rose pink tips of the tail feathers; pale gold beak and feet. Markings are simple painted shapes with crisp edges.
+Colours: crimson red body and head; orange wings; gold neck ruff, crest and wing tips; red-orange tail; golden yellow tips of the tail feathers; pale gold beak and feet. Markings are simple painted shapes with crisp edges.
 
-Anatomy, keep it correct: An eagle-like bird with a strong hooked beak, two legs with taloned feet, two broad wings and a long tail. A crest of long feathers on top of the head and a ruff of feathers around the neck. Shaped like an eagle, as Herodotus says, with Pliny's colours: a feathered crest, gold around the neck, a purple body and a blue tail with rose-coloured feathers. The fire belongs to later tellings, so there is none.
+Anatomy, keep it correct: An eagle-like bird with a strong hooked beak, two legs with taloned feet, two broad wings and a long, flowing tail of five long, wavy feathers that reach the ground. A crest of three long feathers on top of the head and a ruff of feathers around the neck. Shaped like an eagle, with plumage partly red and partly gold, as Herodotus describes it: the colours it is shown in today. The fire belongs to later tellings, so there is none.
 
-Also: No fire, flames, sparks, glow or rays. Not a red-and-orange fire bird, a peacock or a pheasant: the body and beak are an eagle's.
+Also: No fire, flames, sparks, glow or rays: the colours are painted on, not burning. Not a peacock, pheasant or rooster: the body and beak are an eagle's.
 
 Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur lines. No smile, no humanlike expression, no eyebrows, no clothing or accessories. Plain white background, soft even studio lighting, faint contact shadows. No text, no labels, no grid, no props.
 ```

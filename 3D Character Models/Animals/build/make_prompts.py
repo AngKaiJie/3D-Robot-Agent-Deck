@@ -229,7 +229,13 @@ def views(plan: dict) -> list[str]:
     if "flat" in plan["options"] and "top view" not in out:
         out[out.index("back view")] = "top view"
     if flies(plan):
-        out.append(WINGS_VIEW)
+        # A creature given wings as a new part (a winged sprawler such as Zmey Gorynych) swaps its plain top view
+        # for the wings-spread one, so the sheet has one top view. Animals keep both, as their sheets were made.
+        winged_part = any(p.startswith("wings:") for p in plan.get("parts", []))
+        if winged_part and "top view" in out:
+            out[out.index("top view")] = WINGS_VIEW
+        else:
+            out.append(WINGS_VIEW)
     return out + plan["extra_views"]
 
 

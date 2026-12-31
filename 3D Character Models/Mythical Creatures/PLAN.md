@@ -34,13 +34,13 @@ shared kit, the automatic checks, the gates and one commit per approved batch. T
 
   | New part | Creatures |
   |---|---|
-  | Extra heads | chimera (a goat head on its back), cerberus (3, and small snake heads along the back), hydra (9), Zmey Gorynych (3), amphisbaena (one at the tail end) |
+  | Extra heads | chimera (a goat head on its back), cerberus (3), hydra (9), Zmey Gorynych (3), amphisbaena (one at the tail end) |
   | Extra tails | nine-tailed fox (9), nekomata (2) |
   | Other numbers of legs | Sleipnir (8), tarasque (6), lindworm (front legs only), Bi Fang (1) |
   | Feathered wings on a four-legged body | Pegasus, griffin, hippogriff |
-  | Bat wings on an upright body | Jersey Devil (the wyvern and cockatrice use the bird generator's membrane wings) |
-  | A head from another kind of animal | griffin and hippogriff (eagle), wyvern and bixi (dragon), Jersey Devil (horse), Questing Beast and Mušḫuššu (snake), ammit (crocodile), nue (monkey), anzu (lion, on a bird), senmurv (dog, on a bird), hippocampus (horse, on a fish), ketos (beast, on a fish) |
-  | Mixed legs and feet | hippogriff (eagle forelegs), Mušḫuššu (eagle hind feet), ammit (hippopotamus hindquarters), senmurv (lion forelegs), Questing Beast (deer feet), Jersey Devil and cadejo (hooves) |
+  | Bat wings on a four-legged or upright body | Zmey Gorynych, Jersey Devil (the wyvern and cockatrice use the bird generator's membrane wings) |
+  | A head from another kind of animal | griffin and hippogriff (eagle), wyvern, bixi and qilin (dragon), Jersey Devil (horse), Questing Beast and Mušḫuššu (snake), ammit (crocodile), nue (monkey), anzu (lion, on a bird), senmurv (dog, on a bird), hippocampus (horse, on a fish), ketos (beast, on a fish) |
+  | Mixed legs and feet | griffin and hippogriff (eagle forelegs), Mušḫuššu (eagle hind feet), ammit (hippopotamus hindquarters), senmurv (lion forelegs), Questing Beast (deer feet), Jersey Devil and cadejo (hooves) |
   | Tail ends | snake head (chimera, cerberus, nue), sting (hoop snake), hand (ahuizotl), spear (hodag), peacock fan (senmurv) |
 
 - **Plans** use the Animals plan format with three changes, described in [the creature plan format](build/species/README.md):
@@ -51,8 +51,10 @@ shared kit, the automatic checks, the gates and one commit per approved batch. T
   natural stance".
 - **Sizes** come from the sources where they give one. Otherwise the plan picks a size that sits well beside the
   animals, and says so.
-- **Colours** come from the sources and old artwork where they give them, such as the white unicorn or the red and
-  gold phoenix. Otherwise the plan picks them and says so.
+- **Colours and looks** are the ones most people know, from old artwork, religious art, picture books and films, such
+  as the white unicorn, the red and gold phoenix and the black Cerberus, as long as they belong to the creature and not
+  to one film's or game's design. Where there is no familiar picture, they follow the sources, and otherwise the plan
+  picks them and says so.
 
 ## The creatures
 
@@ -62,10 +64,10 @@ above.
 | Region (folder) | Creature | Oldest sources followed | Plan | Generator | New parts |
 |---|---|---|---|---|---|
 | Greek and Roman | Pegasus, the winged horse | Hesiod, *Theogony* (c. 700 BC); Corinthian coins | `pegasus` | `quadruped` | feathered wings |
-| Greek and Roman | Griffin | Ctesias in Aelian, *On Animals* 4.27; archaic Greek bronzes | `griffin` | `quadruped` | eagle head, feathered wings |
+| Greek and Roman | Griffin | Greek art; medieval bestiaries and heraldry | `griffin` | `quadruped` | eagle head, feathered wings, taloned forelegs |
 | Greek and Roman | Hippocampus, the sea-horse | Greek vase painting (6th century BC); Pausanias 2.1.9 | `hippocampus` | `fish` | horse head and forelegs |
 | Greek and Roman | Chimera | Homer, *Iliad* 6; Hesiod; the Chimera of Arezzo (c. 400 BC) | `chimera` | `quadruped` | goat head on the back, snake-head tail |
-| Greek and Roman | Cerberus | Apollodorus, *Library* 2.5.12 | `cerberus` | `quadruped` | three heads, snake tail, snake heads along the back |
+| Greek and Roman | Cerberus | Apollodorus, *Library* 2.5.12; Greek vase painting | `cerberus` | `quadruped` | three heads, snake tail |
 | Greek and Roman | Lernaean Hydra | Apollodorus 2.5.2; the Caeretan hydria (c. 525 BC) | `hydra` | `limbless` | nine heads |
 | Greek and Roman | Phoenix | Herodotus 2.73; Pliny, *Natural History* 10.2 | `phoenix` | `bird` | none |
 | Greek and Roman | Ketos, the sea monster | Corinthian vase painting (6th century BC) | `ketos` | `fish` | beast head with a long snout |
@@ -80,16 +82,16 @@ above.
 | Europe | Hippogriff | Ariosto, *Orlando Furioso* (1516); Doré (1879) | `hippogriff` | `quadruped` | eagle head, feathered wings, taloned forelegs |
 | Europe | Tarasque | *Life of St Martha* (c. 1200); *Golden Legend* (c. 1260) | `tarasque` | `sprawler`, shell | six legs, lion head |
 | Europe | Horned hare | Gessner, *Historia animalium* (1550s) | `horned-hare` | `quadruped`, hop | none |
-| Europe | Zmey Gorynych | Russian folk tales and lubok prints | `zmey-gorynych` | `sprawler` | three heads |
+| Europe | Zmey Gorynych | Russian folk tales, lubok prints and paintings | `zmey-gorynych` | `sprawler` | three heads, bat wings |
 | Europe | Questing Beast | Malory, *Le Morte d'Arthur* (1485) | `questing-beast` | `quadruped` | snake head, deer feet |
 | Middle East and Egypt | Mušḫuššu | The Ishtar Gate, Babylon (c. 575 BC) | `mushussu` | `quadruped` | snake head, eagle hind feet |
 | Middle East and Egypt | Senmurv | Sasanian silks and silver (6th-7th century) | `senmurv` | `bird` | dog head, lion forelegs, peacock tail |
 | Middle East and Egypt | Ammit | The Papyrus of Hunefer (c. 1275 BC) | `ammit` | `quadruped` | crocodile head, hippopotamus hindquarters |
 | Middle East and Egypt | Anzu | The Imdugud relief, Tell al-Ubaid (c. 2500 BC) | `anzu` | `bird` | lion head |
-| Asia | Chinese dragon (*long*) | Wang Fu's nine resemblances (quoted in the 12th century); Chen Rong, *Nine Dragons* (1244) | `chinese-dragon` | `sprawler` | none |
-| Asia | Qilin | *Shuowen* (c. 100 AD); *Song shu* (5th century) | `qilin` | `quadruped` | none |
+| Asia | Chinese dragon (*long*) | Wang Fu's nine resemblances (quoted in the 12th century); festival and temple art | `chinese-dragon` | `sprawler` | none |
+| Asia | Qilin | *Shuowen* (c. 100 AD); Ming and Qing carvings and paintings | `qilin` | `quadruped` | dragon head |
 | Asia | Bixi, the stele-bearing turtle | Stele tortoises (from c. 205 AD); Qing carvings | `bixi` | `sprawler`, shell | dragon head |
-| Asia | Nine-tailed fox | *Shan Hai Jing* (c. 475-141 BC); Han reliefs | `nine-tailed-fox` | `quadruped` | nine tails |
+| Asia | Nine-tailed fox | *Shan Hai Jing* (c. 475-141 BC); *Wu Yue Chunqiu* (1st century) | `nine-tailed-fox` | `quadruped` | nine tails |
 | Asia | Xiezhi | Wang Chong, *Lunheng* (c. 80 AD) | `xiezhi` | `quadruped` | none |
 | Asia | Bi Fang | *Shan Hai Jing*, Xishan jing | `bi-fang` | `bird` | one leg |
 | Asia | Baku | Bai Juyi (9th century); Edo-period netsuke | `baku` | `quadruped`, trunk | none |
@@ -109,7 +111,7 @@ Americas.
 
 - **Part human:** centaurs, mermaids, sphinxes, harpies, manticores, minotaurs, the kappa and the tengu.
 - **Sacred or belonging to living traditions:** Garuda, the naga and makara, the Thunderbird, the wendigo, the Rainbow
-  Serpent, taniwha, the bunyip, komainu and shisa. The nine-tailed fox follows the old Chinese text, not the fox
+  Serpent, taniwha, the bunyip, komainu and shisa. The nine-tailed fox follows the old Chinese texts, not the fox
   messengers of Shinto shrines, and the Chinese dragon has no temple or imperial symbols.
 - **Too new:** the tsuchinoko (its look comes from the 1970s), the jackalope (1930s), the chupacabra and Mothman.
 - **Too little old evidence:** the dahu, the look of the bakunawa, and the name Wolpertinger (the horned hare it grew

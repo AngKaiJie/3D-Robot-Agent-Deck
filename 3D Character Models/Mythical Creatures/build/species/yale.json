@@ -16,21 +16,19 @@
     "mass_kg": null
   },
   "size_notes": "Pliny says it is the size of a hippopotamus, so about 3 m long and 1.4 m at the shoulder (estimate from a hippopotamus's size).",
-  "pose": "Stands on all four legs with its legs straight under its body, head level and facing straight ahead, its left horn swung forward to point ahead and its right horn swung back to lie along its neck, tail hanging down.",
-  "anatomy": "A heavy, goat-like body on four legs with cloven hooves. A boar's jaws, with two short tusks curving up from the lower jaw. Two very long, gently curved, ridged horns, each of which swivels on its own, one forward and one back. A thin tail like an elephant's, ending in a tuft.",
-  "features": "Pliny's eale: as big as a hippopotamus, with an elephant's tail, a boar's jaws and long horns it can move one at a time. The tawny colour is one of the two Pliny gives (black or tawny); the spots follow the heraldic yale.",
+  "pose": "Stands on all four legs with its legs straight under its body, head level and facing straight ahead, its left horn swung forward so that it points straight ahead over the face, and its right horn swung back so that it lies along the neck and back: the two horns point in opposite directions, in every view. Tail hanging down.",
+  "anatomy": "A heavy, barrel-shaped body on four sturdy legs with cloven hooves. A boar's jaws, with two short tusks curving up from the lower jaw. Two very long, gently curved, ridged horns, each of which swivels on its own, one forward and one back. A thin tail like an elephant's, ending in a tuft.",
+  "features": "Pliny's eale, with an elephant's tail, a boar's jaws and long horns it can move one at a time, in the colours of the Beaufort family's heraldic yale, the best-known picture of it: white with gold spots, gold horns and gold tusks.",
   "parts": ["horns:swivel"],
   "colours": [
-    {"zone": "body, head and legs", "colour": "tawny", "hex": "#b98a4e"},
-    {"zone": "spots", "colour": "cream", "hex": "#efe3c4"},
-    {"zone": "horns", "colour": "antique gold", "hex": "#c79a3a"},
-    {"zone": "tusks", "colour": "ivory", "hex": "#f1e9d4"},
-    {"zone": "hooves and tail tuft", "colour": "dark brown", "hex": "#4a3424"}
+    {"zone": "body, head and legs", "colour": "white", "hex": "#f2efe8"},
+    {"zone": "round spots", "colour": "gold", "hex": "#d9ad3c"},
+    {"zone": "horns, tusks, hooves and tail tuft", "colour": "gold", "hex": "#cf9f36"}
   ],
   "eyes": null,
   "segmented": null,
   "extra_views": [],
-  "avoid": "Not a goat, antelope or ibex: it is a heavy, sturdy beast with boar's tusks. The two horns point different ways, one forward and one back. No shield, collar or heraldic crest.",
+  "avoid": "Not a goat, antelope or ibex: it is a heavy, sturdy beast with boar's tusks. The two horns never match or curve the same way: one points forward and the other back, like a pair of scissors opened wide. No shield, collar or heraldic crest.",
   "sources": [
     "https://en.wikipedia.org/wiki/Yale_(mythical_creature)",
     "https://www.theoi.com/Thaumasios/Eale.html"

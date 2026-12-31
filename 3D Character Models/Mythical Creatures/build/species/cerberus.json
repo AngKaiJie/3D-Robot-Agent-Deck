@@ -1,7 +1,7 @@
 {
   "id": "cerberus",
   "name": "Cerberus",
-  "origin": "Greek myth, as Apollodorus describes him",
+  "origin": "Greek myth, as Apollodorus describes him and Greek vase paintings show him",
   "individual": true,
   "generator": "quadruped",
   "options": [],
@@ -17,19 +17,19 @@
   },
   "size_notes": "No ancient source gives a size; he is a very large dog here, about 95 cm at the shoulder (chosen).",
   "pose": "Stands on all four legs with its legs straight under its body, the three dog heads side by side, the middle head facing straight ahead and the outer two turned slightly outward, the snake tail lying in a relaxed curve behind it.",
-  "anatomy": "One large dog's body with four legs and paws, and three dog's heads, each on its own neck, side by side at the front; each head has two upright pointed ears and a long muzzle. A row of five small snake heads rises along the middle of the back, from the neck to the hips. The tail is a snake, ending in a snake's head.",
-  "features": "Three dog's heads, a serpent for a tail and the heads of snakes along the back, as Apollodorus describes him. Colours chosen.",
-  "parts": ["heads:3", "tail:snake", "back:snake-heads"],
+  "anatomy": "One large dog's body with four legs and paws, and three dog's heads, each on its own neck, side by side at the front; each head has two upright pointed ears and a long muzzle. The tail is a snake, ending in a snake's head.",
+  "features": "Three dog's heads and a serpent for a tail, as Apollodorus describes him and Greek vases show him. Black, as he is usually shown (chosen).",
+  "parts": ["heads:3", "tail:snake"],
   "colours": [
-    {"zone": "dog body, heads and legs", "colour": "slate grey", "hex": "#5d5c63"},
-    {"zone": "muzzles, ears and paws", "colour": "dark charcoal", "hex": "#2f2d31"},
-    {"zone": "snake tail and the snake heads on the back", "colour": "dark green", "hex": "#3b5b3a"},
-    {"zone": "underside of the snakes", "colour": "pale olive", "hex": "#b8bf8a"}
+    {"zone": "dog body, heads and legs", "colour": "black", "hex": "#232126"},
+    {"zone": "muzzles and insides of the ears", "colour": "dark grey", "hex": "#4a474d"},
+    {"zone": "snake tail", "colour": "dark green", "hex": "#3b5b3a"},
+    {"zone": "underside of the snake tail", "colour": "pale olive", "hex": "#b8bf8a"}
   ],
   "eyes": null,
   "segmented": null,
   "extra_views": [],
-  "avoid": "No wings, no fire, flames, smoke or glow, and no glowing eyes; no collar, chain or spikes. Exactly three dog heads; the snake heads on the back are small.",
+  "avoid": "No wings, no fire, flames, smoke or glow, and no glowing eyes; no collar, chain or spikes. Exactly three dog heads, and no snakes on the back.",
   "sources": [
     "https://en.wikipedia.org/wiki/Cerberus",
     "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0022:text=Library:book=2:chapter=5:section=12"

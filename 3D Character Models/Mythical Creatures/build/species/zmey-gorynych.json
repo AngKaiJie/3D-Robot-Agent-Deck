@@ -1,7 +1,7 @@
 {
   "id": "zmey-gorynych",
   "name": "Zmey Gorynych",
-  "origin": "Russian folk tales, as old lubok prints draw him",
+  "origin": "Russian folk tales, as lubok prints and Russian paintings show him",
   "individual": true,
   "generator": "sprawler",
   "options": [],
@@ -16,20 +16,21 @@
     "mass_kg": null
   },
   "size_notes": "The tales give no size; about 7 m from snout to tail tip (chosen).",
-  "pose": "Stands on all four legs, sprawled low with the body close to the ground, the three heads on three long necks, the middle head facing straight ahead and the outer two turned slightly outward, the long tail lying along the ground behind it.",
-  "anatomy": "A dragon with four short, strong legs with clawed paws, a long body and a long tail ending in an arrowhead-shaped tip. Three long necks grow from the shoulders, each with a dragon's head with a pointed snout; the three heads are the same size.",
-  "features": "The three-headed dragon of Russian folk tales, with clawed paws and an arrow-tipped tail as old lubok prints draw him. The tales say he breathes fire; the model has none. Colours chosen.",
-  "parts": ["heads:3"],
+  "pose": "Stands on all four legs, sprawled low with the body close to the ground, wings folded along its sides, the three heads on three long necks, the middle head facing straight ahead and the outer two turned slightly outward, the long tail lying along the ground behind it.",
+  "anatomy": "A dragon with four short, strong legs with clawed paws, a long body, two bat-like wings of skin on the shoulders, and a long tail ending in an arrowhead-shaped tip. Three long necks grow from the shoulders, each with a dragon's head with a pointed snout; the three heads are the same size.",
+  "features": "The three-headed winged dragon of Russian folk tales, with clawed paws and an arrow-tipped tail as lubok prints and paintings such as Vasnetsov's show him. The tales say he breathes fire; the model has none. Green, as Russian films and picture books show him (chosen).",
+  "parts": ["heads:3", "wings:membrane"],
   "colours": [
-    {"zone": "body, necks, heads and legs", "colour": "deep red-brown", "hex": "#7a3426"},
-    {"zone": "belly and undersides of the necks", "colour": "ochre", "hex": "#d1a24a"},
+    {"zone": "body, necks, heads and legs", "colour": "emerald green", "hex": "#2f7a45"},
+    {"zone": "belly and undersides of the necks", "colour": "pale yellow", "hex": "#e3d48a"},
+    {"zone": "wing membranes", "colour": "light green", "hex": "#7fb47a"},
     {"zone": "claws and arrowhead tail tip", "colour": "dark iron grey", "hex": "#3b3b40"},
-    {"zone": "spots along the back", "colour": "dark maroon", "hex": "#4f1f1a"}
+    {"zone": "spots along the back", "colour": "dark green", "hex": "#1f5233"}
   ],
   "eyes": null,
   "segmented": null,
   "extra_views": [],
-  "avoid": "No wings, no fire, flames, smoke or glow. Exactly three heads and one tail. Not gold and not green; not a comic cartoon dragon; mouths closed.",
+  "avoid": "No fire, flames, smoke or glow. Exactly three heads, two wings and one tail. Not a comic cartoon dragon; mouths closed.",
   "sources": [
     "https://en.wikipedia.org/wiki/Zmey_Gorynych",
     "https://en.wikipedia.org/wiki/Lubok"

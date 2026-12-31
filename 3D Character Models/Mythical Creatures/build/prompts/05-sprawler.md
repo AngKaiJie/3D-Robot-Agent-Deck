@@ -64,22 +64,22 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 3. Zmey Gorynych
 
-From Russian folk tales, as old lubok prints draw him · `zmey-gorynych` · Europe · Not made yet.
+From Russian folk tales, as lubok prints and Russian paintings show him · `zmey-gorynych` · Europe · Not made yet.
 
 Save as `build/.reference/zmey-gorynych/model-sheet.jpg`.
 
 ```
-Using the attached image as the style reference, create a character model sheet of Zmey Gorynych (a legendary creature from Russian folk tales, as old lubok prints draw him) as a vinyl designer-toy figure, in exactly the same style as the animals in the attached image: a smooth, glossy soft-vinyl surface, chibi proportions (an oversized head, a compact body and short limbs), crisp solid colour zones and big glossy black eyes, each with one small white highlight.
+Using the attached image as the style reference, create a character model sheet of Zmey Gorynych (a legendary creature from Russian folk tales, as lubok prints and Russian paintings show him) as a vinyl designer-toy figure, in exactly the same style as the animals in the attached image: a smooth, glossy soft-vinyl surface, chibi proportions (an oversized head, a compact body and short limbs), crisp solid colour zones and big glossy black eyes, each with one small white highlight.
 
-Show the same Zmey Gorynych four times in a row, evenly spaced and all the same size: front view, side view facing left, top view and three-quarter view. The front, side and top views are flat orthographic views with no perspective, so they line up like a 3D modelling reference.
+Show the same Zmey Gorynych four times in a row, evenly spaced and all the same size: front view, side view facing left, a top view with the wings fully spread and three-quarter view. The front and side views are flat orthographic views with no perspective, so they line up like a 3D modelling reference.
 
-Pose: Stands on all four legs, sprawled low with the body close to the ground, the three heads on three long necks, the middle head facing straight ahead and the outer two turned slightly outward, the long tail lying along the ground behind it. This is the creature's natural stance as the old sources and artwork show it, not a cartoon character's humanlike pose, and it is the same in every view.
+Pose: Stands on all four legs, sprawled low with the body close to the ground, wings folded along its sides, the three heads on three long necks, the middle head facing straight ahead and the outer two turned slightly outward, the long tail lying along the ground behind it. This is the creature's natural stance as the old sources and artwork show it, not a cartoon character's humanlike pose, and it is the same in every view, except the wings-spread view, which shows the pose it describes.
 
-Colours: deep red-brown body, necks, heads and legs; ochre belly and undersides of the necks; dark iron grey claws and arrowhead tail tip; dark maroon spots along the back. Markings are simple painted shapes with crisp edges.
+Colours: emerald green body, necks, heads and legs; pale yellow belly and undersides of the necks; light green wing membranes; dark iron grey claws and arrowhead tail tip; dark green spots along the back. Markings are simple painted shapes with crisp edges.
 
-Anatomy, keep it correct: A dragon with four short, strong legs with clawed paws, a long body and a long tail ending in an arrowhead-shaped tip. Three long necks grow from the shoulders, each with a dragon's head with a pointed snout; the three heads are the same size. The three-headed dragon of Russian folk tales, with clawed paws and an arrow-tipped tail as old lubok prints draw him. The tales say he breathes fire; the model has none. Colours chosen.
+Anatomy, keep it correct: A dragon with four short, strong legs with clawed paws, a long body, two bat-like wings of skin on the shoulders, and a long tail ending in an arrowhead-shaped tip. Three long necks grow from the shoulders, each with a dragon's head with a pointed snout; the three heads are the same size. The three-headed winged dragon of Russian folk tales, with clawed paws and an arrow-tipped tail as lubok prints and paintings such as Vasnetsov's show him. The tales say he breathes fire; the model has none. Green, as Russian films and picture books show him (chosen).
 
-Also: No wings, no fire, flames, smoke or glow. Exactly three heads and one tail. Not gold and not green; not a comic cartoon dragon; mouths closed.
+Also: No fire, flames, smoke or glow. Exactly three heads, two wings and one tail. Not a comic cartoon dragon; mouths closed.
 
 Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur lines. No smile, no humanlike expression, no eyebrows, no clothing or accessories. Plain white background, soft even studio lighting, faint contact shadows. No text, no labels, no grid, no props.
 ```
@@ -88,22 +88,22 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 4. Chinese dragon
 
-From Chinese lore, following Wang Fu's nine resemblances and Chen Rong's Nine Dragons scroll · `chinese-dragon` · Asia · Not made yet.
+From Chinese lore, following Wang Fu's nine resemblances · `chinese-dragon` · Asia · Not made yet.
 
 Save as `build/.reference/chinese-dragon/model-sheet.jpg`.
 
 ```
-Using the attached image as the style reference, create a character model sheet of a Chinese dragon (a legendary creature from Chinese lore, following Wang Fu's nine resemblances and Chen Rong's Nine Dragons scroll) as a vinyl designer-toy figure, in exactly the same style as the animals in the attached image: a smooth, glossy soft-vinyl surface, chibi proportions (an oversized head, a compact body and short limbs), crisp solid colour zones and big glossy black eyes, each with one small white highlight.
+Using the attached image as the style reference, create a character model sheet of a Chinese dragon (a legendary creature from Chinese lore, following Wang Fu's nine resemblances) as a vinyl designer-toy figure, in exactly the same style as the animals in the attached image: a smooth, glossy soft-vinyl surface, chibi proportions (an oversized head, a compact body and short limbs), crisp solid colour zones and big glossy black eyes, each with one small white highlight.
 
 Show the same Chinese dragon four times in a row, evenly spaced and all the same size: front view, side view facing left, top view and three-quarter view. The front, side and top views are flat orthographic views with no perspective, so they line up like a 3D modelling reference.
 
 Pose: Stands low on its four short legs with its long body in a gentle S-wave along the ground, head raised a little and facing straight ahead, long whiskers trailing, the tail continuing the wave behind it. This is the creature's natural stance as the old sources and artwork show it, not a cartoon character's humanlike pose, and it is the same in every view.
 
-Colours: slate blue-grey body, head and legs; cream belly; charcoal mane, whiskers and tail tuft; pale bone antlers and claws; dark slate spine fins. Markings are simple painted shapes with crisp edges.
+Colours: crimson red body, head and legs; golden yellow belly; gold mane, whiskers, tail tuft and spine fins; pale bone antlers and claws. Markings are simple painted shapes with crisp edges.
 
-Anatomy, keep it correct: A long, snake-like body on four short legs, each foot with four eagle-like claws. A camel-like head with a long snout, deer's antlers, cow's ears, a pair of long whiskers at the corners of the mouth and a rounded lump on top of the head. A mane runs down the back of the neck and a row of low fins down the spine, and the belly is ribbed like a clam's shell. The tail is long and tapering, with a tuft at the end. The Chinese long, after Wang Fu's nine resemblances: a camel's head, a deer's antlers, a cow's ears, a snake's neck, a clam's belly, a carp's scales, an eagle's claws and a tiger's paws. Slate grey after the ink of Chen Rong's Nine Dragons; four claws, since five were kept for the emperor.
+Anatomy, keep it correct: A long, snake-like body on four short legs, each foot with four eagle-like claws. A camel-like head with a long snout, deer's antlers, cow's ears, a pair of long whiskers at the corners of the mouth and a rounded lump on top of the head. A mane runs down the back of the neck and a row of low fins down the spine, and the belly is ribbed like a clam's shell. The tail is long and tapering, with a tuft at the end. The Chinese long, after Wang Fu's nine resemblances: a camel's head, a deer's antlers, a cow's ears, a snake's neck, a clam's belly, a carp's scales, an eagle's claws and a tiger's paws. Red and gold, the colours it is shown in at festivals and in temple art (chosen); four claws, since five were kept for the emperor.
 
-Also: No pearl, flames, clouds, crown or symbols; no wings; four claws on each foot. Not green, red, gold or white, and not a European dragon. Mouth closed.
+Also: No pearl, flames, clouds, crown or symbols; no wings; four claws on each foot. Not a European dragon. Mouth closed.
 
 Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur lines. No smile, no humanlike expression, no eyebrows, no clothing or accessories. Plain white background, soft even studio lighting, faint contact shadows. No text, no labels, no grid, no props.
 ```

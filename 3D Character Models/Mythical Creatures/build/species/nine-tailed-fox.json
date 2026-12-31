@@ -1,7 +1,7 @@
 {
   "id": "nine-tailed-fox",
   "name": "Nine-tailed fox",
-  "origin": "Chinese lore, as the Shan Hai Jing describes it and Han-dynasty reliefs show it",
+  "origin": "Chinese lore, as the Shan Hai Jing and the Wu Yue Chunqiu describe it",
   "individual": false,
   "generator": "quadruped",
   "options": [],
@@ -18,18 +18,18 @@
   "size_notes": "An ordinary fox's size, as the Han reliefs show it (estimate from the red fox).",
   "pose": "Stands on all four feet with its legs straight under its body, head level and facing straight ahead, ears up, its nine bushy tails rising from the base of its back and fanned out behind it in a half-circle.",
   "anatomy": "An ordinary fox: four slender legs, large pointed ears and a narrow muzzle with a small black nose. Nine thick, bushy tails, all the same length and all growing from the base of the back, spread like a fan.",
-  "features": "The nine-tailed fox of the Shan Hai Jing, which lives on Qingqiu mountain and cries like a baby, shown as Han reliefs show it: an ordinary fox with nine tails. Earthy russet colours (chosen).",
+  "features": "The nine-tailed fox of the Shan Hai Jing, an ordinary fox with nine tails, in the white of the nine-tailed fox that Yu the Great met in the Wu Yue Chunqiu, the colour the tales most often give it.",
   "parts": ["tails:9"],
   "colours": [
-    {"zone": "body, head, ears and tails", "colour": "russet brown", "hex": "#a35a32"},
-    {"zone": "muzzle, cheeks, throat and chest", "colour": "cream", "hex": "#efe3c8"},
-    {"zone": "tail tips and backs of the ears", "colour": "dark brown", "hex": "#3f2a1e"},
-    {"zone": "lower legs and nose", "colour": "very dark brown", "hex": "#2a1f1a"}
+    {"zone": "body, head, ears and tails", "colour": "snow white", "hex": "#f4f1ea"},
+    {"zone": "insides of the ears", "colour": "pale pink", "hex": "#efc9c6"},
+    {"zone": "tips of the tails", "colour": "pale silver grey", "hex": "#d2d0cc"},
+    {"zone": "nose", "colour": "black", "hex": "#262224"}
   ],
   "eyes": null,
   "segmented": null,
   "extra_views": [],
-  "avoid": "Exactly nine tails, all bushy fox tails, fanned out behind. No flames, fire, glow or magic effects; no key, jewel, bib, rope or shrine gate. Not white, cream or golden yellow; not a person and not a giant fox.",
+  "avoid": "Exactly nine tails, all straight, bushy fox tails, fanned out behind. No flames, fire, glow or magic effects; no key, jewel, bib, rope, bell or shrine gate. No curls on the tails, no tuft of hair on the head, and no blue, orange or gold anywhere; not a person and not a giant fox.",
   "sources": [
     "https://en.wikipedia.org/wiki/Nine-tailed_fox"
   ]

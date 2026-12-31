@@ -4,6 +4,28 @@ What the check of the old sources found on 2026-12-31, to use when writing each 
 the look to follow, the sources, and the modern versions to keep away from. Plans' `avoid` lines steer away from those
 without naming them. Items marked *unchecked* were cited from memory by the checker and need confirming in the plan.
 
+## Update: the looks most people know (2026-12-31)
+
+The user asked for each creature's colours and design to match how films, religious art and picture books usually show
+it, as long as nothing copies one film's or game's design. Nine plans changed, overriding the notes below where they
+differ:
+
+- **Griffin:** the medieval and modern griffin, with eagle forelegs, a white eagle head and golden-brown wings on a
+  tawny lion. Ctesias's blue, red and black colours are dropped.
+- **Cerberus:** black, with three heads and a snake tail; the snake heads along the back are dropped.
+- **Phoenix:** red and gold, as Herodotus says and as it is usually shown; Pliny's purple and blue are dropped. Still no
+  fire.
+- **Yale:** the Beaufort heraldic yale's white with gold spots, gold horns and tusks.
+- **Nine-tailed fox:** white, after the nine-tailed white fox Yu the Great meets in the *Wu Yue Chunqiu*. Straight
+  tails, no curls, tuft or blue keep it away from the famous game fox.
+- **Hodag:** dark green with white horns and spines, as it is best known. The closed mouth and toy shape keep it away
+  from Rhinelander's grinning statue.
+- **Qilin:** the Ming and Qing look: a dragon's head with two short branched horns (the single horn of the old texts
+  is dropped), a scaly deer's body painted with jade-green plates, a red curly mane, still no flames.
+- **Zmey Gorynych:** green, with bat wings, as Russian prints, paintings and films show him. Kept as a toy, not the 2006
+  film's comic dragon.
+- **Chinese dragon:** red and gold, as at festivals and in temple art; still four claws and no pearl.
+
 ## Greek and Roman
 
 - **Pegasus.** Hesiod, *Theogony* 280-286 (c. 700 BC). No ancient text calls him white: that is a later convention, so

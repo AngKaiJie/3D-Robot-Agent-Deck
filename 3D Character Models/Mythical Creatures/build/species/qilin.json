@@ -1,7 +1,7 @@
 {
   "id": "qilin",
   "name": "Qilin",
-  "origin": "Chinese lore, as the Shuowen and the Song shu describe it",
+  "origin": "Chinese lore, as Ming- and Qing-dynasty carvings and paintings show it",
   "individual": false,
   "generator": "quadruped",
   "options": [],
@@ -16,20 +16,21 @@
     "mass_kg": null
   },
   "size_notes": "No source gives a size; it has a deer's body, so it is the size of a large deer here (chosen).",
-  "pose": "Stands on all four legs with its legs straight under its body, head held up and facing straight ahead, the single horn pointing up, the ox's tail hanging behind it.",
-  "anatomy": "A deer's slender body on four legs ending in single horse's hooves, a long neck like a wolf's with a short mane, one short horn in the middle of the forehead with a soft, rounded tip, and an ox's tail: thin, ending in a tuft.",
-  "features": "The qilin of the Shuowen: a deer's body, an ox's tail and one horn. The Song shu adds horse's hooves, a wolf's neck and a yellow colour. The scales and flames of later art are left out.",
-  "parts": [],
+  "pose": "Stands on all four legs with its legs straight under its body, head held up and facing straight ahead, its two horns sweeping back from the forehead, the tail raised in a curve behind it.",
+  "anatomy": "A deer's body on four slender legs ending in cloven hooves, with a dragon's head: a short snout, two long whiskers, a curly mane down the neck, two pointed ears and two short, branched horns like a dragon's that sweep back from the forehead. The back, the sides and the outsides of the legs are covered with large rounded scales, painted on as crisp plates, and curly tufts of hair grow at the elbows and heels. An ox's tail ending in a big curly tuft.",
+  "features": "The qilin as Ming- and Qing-dynasty carvings and paintings show it, the picture most people know: a scaly deer's body, a dragon's head with two branched horns, hooves and a curly mane and tail. Gold with jade-green scales and a red mane, colours those artworks use.",
+  "parts": ["head:dragon"],
   "colours": [
-    {"zone": "body, head, neck and legs", "colour": "golden yellow", "hex": "#d8ae4c"},
-    {"zone": "belly, throat and muzzle", "colour": "cream", "hex": "#efe3c2"},
-    {"zone": "mane and tail tuft", "colour": "russet brown", "hex": "#8a4f2a"},
+    {"zone": "body, head and legs", "colour": "golden yellow", "hex": "#dcb04a"},
+    {"zone": "scale plates on the back, sides and legs", "colour": "jade green", "hex": "#3f8a6a"},
+    {"zone": "mane, whiskers, elbow and heel tufts, and tail tuft", "colour": "red", "hex": "#b83a2e"},
+    {"zone": "belly and muzzle", "colour": "cream", "hex": "#efe3c2"},
     {"zone": "horn and hooves", "colour": "dark brown", "hex": "#4a3424"}
   ],
   "eyes": null,
   "segmented": null,
   "extra_views": [],
-  "avoid": "No scales, flames, clouds or swirls; not a horse with a dragon's head; one horn only and no antlers. Not a giraffe.",
+  "avoid": "No flames, fire, clouds, smoke, glow or swirls in the air; no ball, coin or pearl. Exactly two short horns and no wings. Not a lion or a horse: a deer's body with cloven hooves.",
   "sources": [
     "https://en.wikipedia.org/wiki/Qilin"
   ]
