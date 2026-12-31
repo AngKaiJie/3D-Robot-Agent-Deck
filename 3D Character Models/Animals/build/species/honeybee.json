@@ -11,7 +11,7 @@
     "length_m": 0.0125,
     "height_m": null,
     "tail_m": null,
-    "span_m": 0.02,
+    "span_m": 0.018,
     "mass_kg": 0.0001
   },
   "size_notes": "A worker. Body length 10-15 mm (queens 18-20 mm, drones 15-17 mm). Forewing about 8.5-9.5 mm, so the wingspan is about 18-22 mm. Mass about 100 mg.",
@@ -22,7 +22,7 @@
     {"zone": "abdomen", "colour": "honey amber", "hex": "#e3a33a"},
     {"zone": "abdomen stripes, head, legs and antennae", "colour": "dark brown", "hex": "#3b2a1f"},
     {"zone": "fuzzy thorax and face", "colour": "golden tan", "hex": "#c99a5b"},
-    {"zone": "wings, with thin dark brown veins", "colour": "clear pale grey", "hex": "#e4ecf0"},
+    {"zone": "wings, with thin dark brown veins", "colour": "clear light grey", "hex": "#c9ced3"},
     {"zone": "stinger", "colour": "black", "hex": "#1e1a1a"}
   ],
   "eyes": null,

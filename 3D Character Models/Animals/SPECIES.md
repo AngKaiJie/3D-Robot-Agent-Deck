@@ -119,9 +119,9 @@ once a session has it in its brief, and "built, approved" once its gate passed a
 
 | # | Species | id | Options | Output file | Status |
 |---|---|---|---|---|---|
-| 102 | Western honey bee (*Apis mellifera*) | `honeybee` | winged, stinger | `Insects and Arachnids/honeybee.glb` | in progress (arthropod pilots) |
-| 103 | European garden spider (*Araneus diadematus*) | `garden-spider` | – | `Insects and Arachnids/garden-spider.glb` | in progress (arthropod pilots) |
-| 104 | Sally Lightfoot crab (*Grapsus grapsus*) | `crab` | pincers, flat | `Crustaceans/crab.glb` | in progress (arthropod pilots) |
+| 102 | Western honey bee (*Apis mellifera*) | `honeybee` | winged, stinger | `Insects and Arachnids/honeybee.glb` | built, approved |
+| 103 | European garden spider (*Araneus diadematus*) | `garden-spider` | – | `Insects and Arachnids/garden-spider.glb` | built, approved |
+| 104 | Sally Lightfoot crab (*Grapsus grapsus*) | `crab` | pincers, flat | `Crustaceans/crab.glb` | built, approved |
 | 105 | Caribbean hermit crab (*Coenobita clypeatus*) | `hermit-crab` | pincers, shell | `Crustaceans/hermit-crab.glb` |  |
 | 106 | European lobster (*Homarus gammarus*) | `lobster` | pincers | `Crustaceans/lobster.glb` |  |
 | 107 | Pacific cleaner shrimp (*Lysmata amboinensis*) | `shrimp` | swimmer | `Crustaceans/shrimp.glb` |  |

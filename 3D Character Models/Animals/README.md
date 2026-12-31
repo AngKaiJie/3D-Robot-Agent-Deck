@@ -5,8 +5,9 @@ self-contained `.glb` (glTF 2.0 binary) that drops into three.js, React Three Fi
 Blender or any other glTF viewer. The build plan is in [PLAN.md](PLAN.md).
 
 **Status (2026-12-31):** the red fox, the first pilot of the `quadruped` generator, is built and passed Gate 1. The
-pigeon, the pilot of the `bird` generator, and the clownfish, the first pilot of the `fish` generator, are built and
-passed their gates. The other 10 pilots are not built yet.
+pigeon, the pilot of the `bird` generator, the clownfish, the first pilot of the `fish` generator, and the
+`arthropod` generator's three pilots (honeybee, garden spider, crab) are built and passed their gates. The other
+7 pilots are not built yet.
 
 ## The animals
 
@@ -15,6 +16,9 @@ passed their gates. The other 10 pilots are not built yet.
 | Red fox (*Vulpes vulpes*) | `Mammals/red-fox.glb` | `quadruped` | 10,720 | 412 KB | head-body 0.69 m, shoulder 0.44 m, tail 0.43 m | Idle, Walk, Run, Eat, Look, Sit | Walk 0.38 m/s, Run 1.50 m/s |
 | Rock dove (*Columba livia*) | `Birds/pigeon.glb` | `bird` | 10,128 | 315 KB | length 0.33 m, wingspan 0.65 m | Idle, Walk, Peck, Fly, Glide | Walk 0.25 m/s |
 | Ocellaris clownfish (*Amphiprion ocellaris*) | `Fish/clownfish.glb` | `fish` | 11,414 | 296 KB | total length 0.08 m | Swim, Idle, Dart | Swim 0.095 m/s |
+| Western honey bee (*Apis mellifera*) | `Insects and Arachnids/honeybee.glb` | `arthropod` | 10,854 | 365 KB | body 12.5 mm, wingspan 18 mm | Idle, Walk, Fly, Sting | Walk 0.0075 m/s |
+| European garden spider (*Araneus diadematus*) | `Insects and Arachnids/garden-spider.glb` | `arthropod` | 11,588 | 348 KB | body 13 mm, leg span 35 mm | Idle, Walk, Bite | Walk 0.010 m/s |
+| Sally Lightfoot crab (*Grapsus grapsus*) | `Crustaceans/crab.glb` | `arthropod` | 11,876 | 391 KB | carapace 60 mm | Idle, Walk, Pinch | Walk 0.063 m/s, sideways |
 
 ## Scale, axes and pivot
 
@@ -31,7 +35,7 @@ passed their gates. The other 10 pilots are not built yet.
 
 One armature with a `root` bone and one skinned mesh (`<id>.body`), at most 4 bones per vertex. Soft bodies use smooth
 weights worked out from the shapes they're built from. Flexi segments (insects, spiders, crabs, snakes, octopus arms)
-will be bound fully to one bone each.
+are bound fully to one bone each, so they never stretch.
 
 ### `quadruped` (red fox)
 
@@ -68,6 +72,21 @@ will be bound fully to one bone each.
   upper part of the fin.
 - Other fish will use the same names: more spine bones for longer bodies (up to `spine.12` for an eel), and only
   the fins a species has.
+
+### `arthropod` (honeybee, garden spider, crab)
+
+Every piece (each body segment, bead, eye and wing) rides fully on one bone.
+
+- The hub, the only bone that moves (translates) as well as turns: `thorax` (insects), `cephalothorax` (spiders),
+  `carapace` (crabs). On an animal this small the hub stays still in a clip where it would move less than 0.25 mm.
+- Body: `head` and `abdomen` where the animal has them (the crab's abdomen is folded under its carapace). The bee's
+  abdomen is two pieces, `abdomen` and `abdomen.2`, hinged at its second stripe so the back half can curl under.
+- Legs: `leg.<n>.coxa`, `leg.<n>.femur`, `leg.<n>.tibia`, `leg.<n>.tarsus`, `.L` and `.R`, with `n` = 1 at the
+  front (the crab's walking legs are 1-4; its claws are separate). Each `tarsus` starts at the planted point.
+- Parts, `.L` and `.R` unless noted: `antenna.1` to `antenna.4` and `mandible` (bee); `fang` and `palp.1` to
+  `palp.3` (spider); `eyestalk`, `antenna.1`, `antenna.2`, the claws `arm.1`, `arm.2`, `claw` (the hand with its
+  fixed finger) and `finger` (the moving finger) (crab); `forewing`, `hindwing` and `stinger` (one bone) on the bee.
+- 44 bones on the bee, 43 on the spider, 48 on the crab.
 
 ## Animations
 
@@ -117,6 +136,25 @@ tail beat: fish cruise at a Strouhal number of about 0.3 (tail-beat frequency ti
 travel, divided by speed). `Idle` and `Dart` start and end in the rest pose; `Swim` closes on itself like a gait.
 `Dart` plays in place: move the fish forward in a quick burst while it plays. No fin passes through the body in
 any frame: each fin's swing is kept inside limits measured against the body.
+
+### `arthropod`
+
+| Clip | Length | Loops | Who | Motion |
+|---|---|---|---|---|
+| `Idle` | 4.0 s | yes | all | Breathing, antenna flicks, palp taps, eye stalks looking round, a claw opening, one front leg lifting and setting down |
+| `Walk` | bee 0.33 s, spider 0.53 s, crab 0.40 s | yes | all | Alternating tripod (insects) or tetrapod gait (spiders, crabs): bee and spider walk forward, the crab sideways to its left; planted feet move at the ground speed in the table above |
+| `Fly` | 0.8 s | yes | winged (bee) | Hovers a little above its standing height, legs swung back under the body (front pair under the head, hind pair trailing under the abdomen), wings out and beating 15 times a second (up one frame, down the next, so they read as a blur) |
+| `Sting` | 2.0 s | no | stinger (bee) | Braces its hind feet, leans forward, curls the back half of the abdomen down and forward under the body and jabs the stinger twice, wings buzzing |
+| `Pinch` | 2.0 s | no | pincers (crab) | Reaches both claws forward, low in front of the shell with the fingers pointing ahead, opens the moving fingers wide and snaps them shut twice, folds the claws back in |
+| `Bite` | 2.0 s | no | neither (spider) | Rears up with the front legs raised, spreads the fangs and strikes |
+
+`Idle`, `Sting`, `Pinch` and `Bite` start and end in the rest pose. `Walk` and `Fly` are loops that start and end on
+the same frame instead. The crab walks sideways: move it along its own +X (its left) at the ground speed.
+
+Insect wings are clear panes: their material is translucent and two-sided (glTF alpha blending, core glTF, no
+extension), with an opaque dark rim and veins. At rest they lie flat over the abdomen in a narrow V, each over its
+own half, so the stripes show between them and the tip and stinger show behind. Each wing turns about a hinge on the
+side of the thorax.
 
 ## No toon outline
 
@@ -179,9 +217,12 @@ Options: `--outline on|off` (default off: see above), `--no-render`, `--quick` (
 Each build writes `<folder>/<id>.glb`, checks it (Step 5 of the plan: clip names and lengths, start and end poses,
 triangles, file size, embedded files, extensions, origin, facing, size against the plan within 5 %, and planted feet
 moving at the ground speed; for birds so far also the floor check: every frame of every clip skinned from the file, no
-point more than 3 mm under the floor and planted feet within 3 mm of it) into `build/.renders/<id>/checks.txt`, saves `build/.blend/<id>.blend`, and renders the
-review sheet `build/.renders/<id>/review.jpg` and the gallery picture `<folder>/screenshots/<id>.jpg`. The fox builds
-in about 6 seconds and renders in about 2 minutes on a CPU.
+point more than 3 mm under the floor and planted feet within 3 mm of it) into `build/.renders/<id>/checks.txt`, saves
+`build/.blend/<id>.blend`, and renders the review sheet `build/.renders/<id>/review.jpg` and the gallery picture `<folder>/screenshots/<id>.jpg`. The fox builds
+in about 6 seconds and renders in about 2 minutes on a CPU. The `arthropod` generator also skins the mesh in every
+frame of every clip (`common/posecheck.py`) and checks that no vertex goes below the floor (3 mm, or 1% of the
+animal's size if that is smaller), that planted feet sit on the floor during `Walk`, and that no piece sinks into a
+body segment it clears at rest.
 
 - `build/common/`: the shared kit. `shapes.py` (smooth signed-distance shapes meshed with OpenVDB and decimated),
   `patterns.py` (crisp-edged colour zones cut into the mesh), `materials.py`, `outline.py`, `rig.py` (armatures and
@@ -191,7 +232,11 @@ in about 6 seconds and renders in about 2 minutes on a CPU.
   before `patterns.py` cuts it), `sheets.py` (finds the views on a model sheet whose animal has white markings),
   `pieces.py` (rigid pieces drawn in one pose and moved into another, flat blades cut from one outline for wings and
   fins, skinned positions of a posed `.glb`), `floorcheck.py` (nothing goes through the floor in any frame, planted
-  feet stay on it).
+  feet stay on it), `beads.py` (flexi segments: closed lathes for legs, antennae and wings, chained along joints,
+  with small raised decals for spots), `posecheck.py` (the `arthropod` floor and planted-feet checks on the skinned
+  mesh in every frame).
+- A generator can add its own checks on the exported file with `extra_checks(path, model, report)`, which
+  `build.py` calls after the standard checks.
 - `build/plans/<generator>.py`: one generator per body plan, with a shape preset per species read off its model sheet.
 - `build/species/<id>.json`: the species plans (sizes, pose, anatomy, colours).
 
