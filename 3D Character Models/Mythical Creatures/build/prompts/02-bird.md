@@ -17,22 +17,22 @@ For each creature: in Google Flow, choose **Image**, **Nano Banana 2.1**, **16:9
 
 ## 1. Phoenix
 
-From Greek and Roman lore, as Herodotus and Pliny the Elder describe it · `phoenix` · Greek and Roman · Not made yet.
+From Greek and Roman lore, as Herodotus and Pliny the Elder describe it, and the later tales of its rebirth from fire · `phoenix` · Greek and Roman · Not made yet.
 
 Save as `build/.reference/phoenix/model-sheet.jpg`.
 
 ```
-Using the attached image as the style reference, create a character model sheet of a phoenix (a legendary creature from Greek and Roman lore, as Herodotus and Pliny the Elder describe it) as a vinyl designer-toy figure, in exactly the same style as the animals in the attached image: a smooth, glossy soft-vinyl surface, chibi proportions (an oversized head, a compact body and short limbs), crisp solid colour zones and big glossy black eyes, each with one small white highlight.
+Using the attached image as the style reference, create a character model sheet of a phoenix (a legendary creature from Greek and Roman lore, as Herodotus and Pliny the Elder describe it, and the later tales of its rebirth from fire) as a vinyl designer-toy figure, in exactly the same style as the animals in the attached image: a smooth, glossy soft-vinyl surface, chibi proportions (an oversized head, a compact body and short limbs), crisp solid colour zones and big glossy black eyes, each with one small white highlight.
 
 Show the same phoenix five times in a row, evenly spaced and all the same size: front view, side view facing left, back view, three-quarter view and a top view with the wings fully spread. The front, side and back views are flat orthographic views with no perspective, so they line up like a 3D modelling reference.
 
-Pose: Stands upright on both feet with its wings folded along its sides, head up and facing straight ahead with the crest raised, and the long tail hanging straight down behind it to the ground. This is the creature's natural stance as the old sources and artwork show it, not a cartoon character's humanlike pose, and it is the same in every view, except the wings-spread view, which shows the pose it describes.
+Pose: Stands upright on both feet with its wings raised high and spread wide as if about to rise, head up and facing straight ahead with the crest raised, and its long tail plumes sweeping down behind it and trailing along the ground in long curves. This is the creature's natural stance as the old sources and artwork show it, not a cartoon character's humanlike pose, and it is the same in every view, except the wings-spread view, which shows the pose it describes.
 
-Colours: crimson red body and head; orange wings; gold neck ruff, crest and wing tips; red-orange tail; golden yellow tips of the tail feathers; pale gold beak and feet. Markings are simple painted shapes with crisp edges.
+Colours: crimson red body and head; orange wings; gold flame-shaped wing tips, crest and neck ruff; red-orange long tail plumes; golden yellow flame-shaped tips of the tail plumes; pale gold beak and feet. Markings are simple painted shapes with crisp edges.
 
-Anatomy, keep it correct: An eagle-like bird with a strong hooked beak, two legs with taloned feet, two broad wings and a long, flowing tail of five long, wavy feathers that reach the ground. A crest of three long feathers on top of the head and a ruff of feathers around the neck. Shaped like an eagle, with plumage partly red and partly gold, as Herodotus describes it: the colours it is shown in today. The fire belongs to later tellings, so there is none.
+Anatomy, keep it correct: An eagle-like bird with a slim body, a long, graceful neck, a short, sharp hooked beak like an eagle's, two legs with taloned feet and two broad wings whose long feathers end in pointed, wavy tips shaped like tongues of flame. A tall crest of five long plumes, shaped like flames and swept back, rises from the head, and a ruff of pointed feathers rings the neck. The tail is three very long, flowing plumes, each longer than the whole body and curling at the end, over a fan of shorter flame-shaped feathers. Shaped like an eagle, with plumage partly red and partly gold, as Herodotus describes it: the colours it is shown in today. Its feathers are shaped like flames, as the bird reborn from fire is usually drawn, but nothing is burning.
 
-Also: No fire, flames, sparks, glow or rays: the colours are painted on, not burning. Not a peacock, pheasant or rooster: the body and beak are an eagle's.
+Also: No real fire, sparks, glow, smoke or rays: the flame shapes are solid, painted feathers. Not a parrot: a short, sharp eagle's beak, not a parrot's thick curved one, and a slim body with a long neck. Not a peacock, pheasant or rooster.
 
 Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur lines. No smile, no humanlike expression, no eyebrows, no clothing or accessories. Plain white background, soft even studio lighting, faint contact shadows. No text, no labels, no grid, no props.
 ```
@@ -122,13 +122,13 @@ Using the attached image as the style reference, create a character model sheet 
 
 Show the same Anzu five times in a row, evenly spaced and all the same size: front view, side view facing left, back view, three-quarter view and a top view with the wings fully spread. The front, side and back views are flat orthographic views with no perspective, so they line up like a 3D modelling reference.
 
-Pose: Stands upright on both feet facing straight ahead, wings folded at its sides, the lion's head seen full face, tail hanging straight down behind it. This is the creature's natural stance as the old sources and artwork show it, not a cartoon character's humanlike pose, and it is the same in every view, except the wings-spread view, which shows the pose it describes.
+Pose: Stands upright on both feet facing straight ahead, the lion's head seen full face, with its two broad wings spread wide out to the sides as on the relief and its fan-shaped tail spread low behind it. This is the creature's natural stance as the old sources and artwork show it, not a cartoon character's humanlike pose, and it is the same in every view, except the wings-spread view, which shows the pose it describes.
 
 Colours: copper brown eagle body and wings; tawny gold lion head; dark copper mane; verdigris green long wing feathers and tail; golden yellow legs and talons. Markings are simple painted shapes with crisp edges.
 
-Anatomy, keep it correct: An eagle's body with two broad wings, two strong legs with taloned feet and a short fan-shaped tail, topped by a lion's head with a short mane, round ears and a short muzzle in place of an eagle's head and beak. Anzu as the copper relief from Tell al-Ubaid shows it: a lion-headed eagle, its head turned to face the viewer. Colours chosen from the relief's copper and its green patina.
+Anatomy, keep it correct: An eagle's body with a broad, feathered chest, two large, broad wings, two strong, scaly bird's legs with taloned feet and a fan-shaped eagle's tail, topped by a lion's head with a short, close mane, round ears and a short muzzle in place of an eagle's head and beak. The lion's head is no wider than the eagle's shoulders: everything below the neck is an eagle. Anzu as the copper relief from Tell al-Ubaid shows it: a lion-headed eagle with its wings spread, its head turned to face the viewer. Colours chosen from the relief's copper and its green patina.
 
-Also: Not a griffin: a lion's head on an eagle's body, with two legs only and no beak. Not the later Assyrian lion-griffin. No stags and no crown; mouth closed.
+Also: Not a lion with small wings: the wings are big and spread, and the body, legs and tail are an eagle's. Not a griffin: a lion's head on an eagle's body, with two legs only and no beak. Not the later Assyrian lion-griffin. No stags and no crown; mouth closed.
 
 Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur lines. No smile, no humanlike expression, no eyebrows, no clothing or accessories. Plain white background, soft even studio lighting, faint contact shadows. No text, no labels, no grid, no props.
 ```

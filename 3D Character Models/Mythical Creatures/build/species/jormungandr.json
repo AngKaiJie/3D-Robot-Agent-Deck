@@ -10,25 +10,27 @@
   "sex": "either",
   "size": {
     "length_m": 12.0,
-    "height_m": 0.8,
+    "height_m": 1.6,
     "tail_m": null,
     "span_m": null,
     "mass_kg": null
   },
-  "size_notes": "In the Edda it is long enough to lie round all the lands; for the model it is a giant serpent about 12 m long (chosen).",
-  "pose": "Lies on the ground in a wide ring, its body curving round in a near-circle, with the tip of its own tail held in its mouth at the front and the head facing forward.",
-  "anatomy": "A huge serpent with no legs: a long, thick body that tapers to a thin tail, and a broad head with a heavy brow. Its jaws close gently on the tip of its own tail.",
-  "features": "The world serpent of the Norse myths, so long that it lies round all the lands and bites its own tail, as Snorri tells it; it is carved on the Altuna and Gosforth stones. Colours chosen from the sea.",
-  "parts": [],
+  "size_notes": "In the Edda it is long enough to lie round all the lands; for the model it is a giant serpent about 12 m long (chosen), whose humps and back crest stand about 1.6 m high.",
+  "pose": "Lies on the ground coiled in a wide ring, its body rising in two low arches along the ring like a sea serpent's humps above the waves, with its head raised at the front, biting the tip of its own tail.",
+  "anatomy": "A colossal sea serpent with no legs: a very thick body that tapers to a thin tail, a big, broad head with a heavy, jutting ridge over each eye and a wide jaw, and a pair of spiny, webbed fins swept back from the sides of its head. A tall fin crest of spines joined by webbing runs along the whole length of its back. Its jaws close on the tip of its own tail.",
+  "features": "The world serpent of the Norse myths, so long that it lies round all the lands and bites its own tail, as Snorri tells it; it is carved on the Altuna and Gosforth stones. Drawn as a great sea serpent, as it usually is today. Colours chosen from the sea.",
+  "parts": ["back:fin-crest"],
   "colours": [
     {"zone": "body and head", "colour": "deep sea green", "hex": "#2a5d55"},
     {"zone": "belly", "colour": "pale grey-green", "hex": "#b9cbbf"},
-    {"zone": "bands across the back", "colour": "dark slate blue", "hex": "#2c3e55"}
+    {"zone": "back crest and head fins", "colour": "sea teal", "hex": "#3f9a8f"},
+    {"zone": "spines in the fins", "colour": "bone white", "hex": "#e6ddc8"},
+    {"zone": "ridges over the eyes", "colour": "dark slate blue", "hex": "#2c3e55"}
   ],
   "eyes": null,
   "segmented": "body and tail",
   "extra_views": [],
-  "avoid": "No legs, no wings, no horns and no crown; not a dragon. The tail tip is in its mouth, with no fangs or venom showing. No runes, knotwork or patterns copied from carvings.",
+  "avoid": "No legs, no wings, no horns and no crown: its fins and spines are a sea creature's, not a dragon's. The tail tip is in its mouth, with no fangs or venom showing. No runes, knotwork or patterns copied from carvings.",
   "sources": [
     "https://en.wikipedia.org/wiki/J%C3%B6rmungandr",
     "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)"

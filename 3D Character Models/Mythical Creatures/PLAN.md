@@ -41,6 +41,7 @@ shared kit, the automatic checks, the gates and one commit per approved batch. T
   | Bat wings on a four-legged or upright body | Zmey Gorynych, Jersey Devil (the wyvern and cockatrice use the bird generator's membrane wings) |
   | A head from another kind of animal | griffin and hippogriff (eagle), wyvern, bixi and qilin (dragon), Jersey Devil (horse), Questing Beast and Mušḫuššu (snake), ammit (crocodile), nue (monkey), anzu (lion, on a bird), senmurv (dog, on a bird), hippocampus (horse, on a fish), ketos (beast, on a fish) |
   | Mixed legs and feet | griffin and hippogriff (eagle forelegs), Mušḫuššu (eagle hind feet), ammit (hippopotamus hindquarters), senmurv (lion forelegs), Questing Beast (deer feet), Jersey Devil and cadejo (hooves) |
+  | A fin crest along the back | Jörmungandr |
   | Tail ends | snake head (chimera, cerberus, nue), sting (hoop snake), hand (ahuizotl), spear (hodag), peacock fan (senmurv) |
 
 - **Plans** use the Animals plan format with three changes, described in [the creature plan format](build/species/README.md):
@@ -69,12 +70,12 @@ above.
 | Greek and Roman | Chimera | Homer, *Iliad* 6; Hesiod; the Chimera of Arezzo (c. 400 BC) | `chimera` | `quadruped` | goat head on the back, snake-head tail |
 | Greek and Roman | Cerberus | Apollodorus, *Library* 2.5.12; Greek vase painting | `cerberus` | `quadruped` | three heads, snake tail |
 | Greek and Roman | Lernaean Hydra | Apollodorus 2.5.2; the Caeretan hydria (c. 525 BC) | `hydra` | `limbless` | nine heads |
-| Greek and Roman | Phoenix | Herodotus 2.73; Pliny, *Natural History* 10.2 | `phoenix` | `bird` | none |
+| Greek and Roman | Phoenix | Herodotus 2.73; Pliny, *Natural History* 10.2; later tales of its rebirth from fire | `phoenix` | `bird` | none |
 | Greek and Roman | Ketos, the sea monster | Corinthian vase painting (6th century BC) | `ketos` | `fish` | beast head with a long snout |
 | Greek and Roman | Amphisbaena | Nicander, *Theriaca*; Lucan, *Pharsalia* 9 | `amphisbaena` | `limbless` | second head at the tail end |
 | Greek and Roman | Yale | Pliny, *Natural History* 8.30; Beaufort heraldry (15th century) | `yale` | `quadruped` | horns that swivel apart |
 | Europe | Sleipnir, the eight-legged horse | *Prose Edda* (c. 1220); the Tjängvide picture stone (8th century) | `sleipnir` | `quadruped` | eight legs |
-| Europe | Jörmungandr, the world serpent | *Prose Edda*; the Altuna and Gosforth stones (11th century) | `jormungandr` | `limbless` | none |
+| Europe | Jörmungandr, the world serpent | *Prose Edda*; the Altuna and Gosforth stones (11th century) | `jormungandr` | `limbless` | fin crest along the back, fins at the head |
 | Europe | Lindworm | Central European folklore and heraldry | `lindworm` | `sprawler` | front legs only |
 | Europe | Wyvern | English heraldry (from 1312); Guillim (1610) | `wyvern` | `bird`, membrane wings | dragon head, serpent tail |
 | Europe | Unicorn | The Unicorn Tapestries (1495-1505) | `unicorn` | `quadruped` | none |
@@ -100,7 +101,7 @@ above.
 | Americas | Ahuizotl | The Florentine Codex, book 11 (1577) | `ahuizotl` | `quadruped` | hand at the tail tip |
 | Americas | Hodag | Eugene Shepard (1893); Cox (1910) | `hodag` | `quadruped` | spear-tipped tail |
 | Americas | Squonk | Cox, *Fearsome Creatures of the Lumberwoods* (1910) | `squonk` | `quadruped` | none |
-| Americas | Hoop snake | American folklore (from 1784) | `hoop-snake` | `limbless` | sting at the tail tip |
+| Americas | Hoop snake | American folklore (from 1784); the mud snake's colours | `hoop-snake` | `limbless` | sting at the tail tip |
 | Americas | Jersey Devil | The Philadelphia *Evening Bulletin* drawing (1909) | `jersey-devil` | `upright` | horse head, bat wings, hooves |
 | Americas | Cadejo | Central American folklore; Recinos (1916) | `cadejo` | `quadruped` | goat hooves |
 

@@ -26,6 +26,22 @@ differ:
   film's comic dragon.
 - **Chinese dragon:** red and gold, as at festivals and in temple art; still four claws and no pearl.
 
+## Update: easier to tell apart (2026-12-31)
+
+The user found four sheets hard to read at a glance, so these plans changed, overriding the notes below where they
+differ:
+
+- **Phoenix:** wings raised and spread, a slim eagle's body and long neck, a short eagle's beak (not a parrot's), a tall
+  crest of five flame-shaped plumes and three tail plumes longer than the body. The feather tips are shaped like
+  flames, after the later tales of its rebirth from fire, but nothing burns.
+- **Jörmungandr:** drawn as a great sea serpent, as it usually is today: a big head with a heavy brow, webbed fins at
+  the head, a fin crest along the back, and humps rising from the ring. Still no horns, legs or wings.
+- **Hoop snake:** stands as an upright hoop in every view but one, which shows it stretched out to strike. The sting is
+  larger, and it is glossy black with a red belly, like the mud snake (*Farancia abacura*), which is called the hoop
+  snake in the American South. https://en.wikipedia.org/wiki/Mud_snake
+- **Anzu:** wings spread wide, as on the Tell al-Ubaid relief, with a smaller mane, so it reads as an eagle with a
+  lion's head and not a lion with small wings.
+
 ## Greek and Roman
 
 - **Pegasus.** Hesiod, *Theogony* 280-286 (c. 700 BC). No ancient text calls him white: that is a later convention, so

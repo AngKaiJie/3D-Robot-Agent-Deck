@@ -16,9 +16,9 @@
     "mass_kg": null
   },
   "size_notes": "No source gives a size; a very large eagle, about 1.2 m long with a 2.6 m wingspan (chosen).",
-  "pose": "Stands upright on both feet facing straight ahead, wings folded at its sides, the lion's head seen full face, tail hanging straight down behind it.",
-  "anatomy": "An eagle's body with two broad wings, two strong legs with taloned feet and a short fan-shaped tail, topped by a lion's head with a short mane, round ears and a short muzzle in place of an eagle's head and beak.",
-  "features": "Anzu as the copper relief from Tell al-Ubaid shows it: a lion-headed eagle, its head turned to face the viewer. Colours chosen from the relief's copper and its green patina.",
+  "pose": "Stands upright on both feet facing straight ahead, the lion's head seen full face, with its two broad wings spread wide out to the sides as on the relief and its fan-shaped tail spread low behind it.",
+  "anatomy": "An eagle's body with a broad, feathered chest, two large, broad wings, two strong, scaly bird's legs with taloned feet and a fan-shaped eagle's tail, topped by a lion's head with a short, close mane, round ears and a short muzzle in place of an eagle's head and beak. The lion's head is no wider than the eagle's shoulders: everything below the neck is an eagle.",
+  "features": "Anzu as the copper relief from Tell al-Ubaid shows it: a lion-headed eagle with its wings spread, its head turned to face the viewer. Colours chosen from the relief's copper and its green patina.",
   "parts": ["head:lion"],
   "colours": [
     {"zone": "eagle body and wings", "colour": "copper brown", "hex": "#a8603a"},
@@ -30,7 +30,7 @@
   "eyes": null,
   "segmented": null,
   "extra_views": [],
-  "avoid": "Not a griffin: a lion's head on an eagle's body, with two legs only and no beak. Not the later Assyrian lion-griffin. No stags and no crown; mouth closed.",
+  "avoid": "Not a lion with small wings: the wings are big and spread, and the body, legs and tail are an eagle's. Not a griffin: a lion's head on an eagle's body, with two legs only and no beak. Not the later Assyrian lion-griffin. No stags and no crown; mouth closed.",
   "sources": [
     "https://en.wikipedia.org/wiki/Anz%C3%BB",
     "https://www.britishmuseum.org/collection/object/W_1919-1011-4874"

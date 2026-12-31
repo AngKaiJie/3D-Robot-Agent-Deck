@@ -10,27 +10,27 @@
   "sex": "either",
   "size": {
     "length_m": 1.5,
-    "height_m": 0.06,
+    "height_m": 0.5,
     "tail_m": null,
     "span_m": null,
     "mass_kg": null
   },
-  "size_notes": "The tales give no size; about 1.5 m long (chosen).",
-  "pose": "Lies flat on the ground in a gentle S-curve with the whole body resting on the ground, the head low at the front and facing straight ahead, and the sting at the tail tip lying flat at the end.",
-  "anatomy": "A snake with no legs: a smooth body, a rounded head and a closed mouth, tapering to a tail that ends in a sharp, horn-like sting.",
-  "features": "The hoop snake of American folklore, told of from the 1780s: it takes its tail in its mouth and rolls along like a hoop, and it has a venomous sting in its tail. Colours chosen.",
+  "size_notes": "The tales give no size; about 1.5 m long (chosen), which makes a hoop about 0.5 m across.",
+  "pose": "Stands upright on its edge as a hoop, like a wheel rolling forward: its body bends round into a round, upright ring, with the head on the forward side of the ring biting the tip of its own tail, and the big sting at the tail tip sticking forward past its jaws.",
+  "anatomy": "A snake with no legs: a thick, smooth body, a rounded head and a closed mouth, tapering to a tail that ends in a large, sharp sting like a thorn, about as long as the head. Its jaws close on the tail just behind the sting.",
+  "features": "The hoop snake of American folklore, told of from the 1780s: it takes its tail in its mouth and rolls along like a hoop, then strikes with the venomous sting in its tail. Glossy black with a red belly, like the mud snake, which people in the American South call the hoop snake.",
   "parts": ["tail-tip:sting"],
   "colours": [
-    {"zone": "body and head", "colour": "tan", "hex": "#b8955e"},
-    {"zone": "rings around the body", "colour": "dark brown", "hex": "#4b3322"},
-    {"zone": "belly", "colour": "cream", "hex": "#ece0c2"},
-    {"zone": "sting", "colour": "black", "hex": "#1f1d1c"}
+    {"zone": "back and head", "colour": "glossy black", "hex": "#1c1b1f"},
+    {"zone": "belly and the bars that reach up its sides", "colour": "red", "hex": "#c8323a"},
+    {"zone": "sting", "colour": "bone white", "hex": "#ece3cf"}
   ],
   "eyes": null,
   "segmented": "body and tail",
-  "extra_views": ["a view of it rolling along as an upright hoop, its tail tip held in its mouth"],
-  "avoid": "Only the last view rolls as a hoop; in the other views it lies flat on the ground. No rattle, hood, horns or legs; mouth closed.",
+  "extra_views": ["a view of it lying stretched out flat on the ground, its tail raised behind it to strike with the sting"],
+  "avoid": "In every view except the last it is an upright hoop with its tail in its mouth, standing on its edge with no stand or support. No rattle, hood, horns or legs; no fangs.",
   "sources": [
-    "https://en.wikipedia.org/wiki/Hoop_snake"
+    "https://en.wikipedia.org/wiki/Hoop_snake",
+    "https://en.wikipedia.org/wiki/Mud_snake"
   ]
 }

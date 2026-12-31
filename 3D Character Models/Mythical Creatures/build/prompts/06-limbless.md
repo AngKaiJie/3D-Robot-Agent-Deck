@@ -76,15 +76,15 @@ Using the attached image as the style reference, create a character model sheet 
 
 Show the same Jörmungandr four times in a row, evenly spaced and all the same size: front view, side view facing left, top view and three-quarter view. The front, side and top views are flat orthographic views with no perspective, so they line up like a 3D modelling reference.
 
-Pose: Lies on the ground in a wide ring, its body curving round in a near-circle, with the tip of its own tail held in its mouth at the front and the head facing forward. This is the creature's natural stance as the old sources and artwork show it, not a cartoon character's humanlike pose, and it is the same in every view.
+Pose: Lies on the ground coiled in a wide ring, its body rising in two low arches along the ring like a sea serpent's humps above the waves, with its head raised at the front, biting the tip of its own tail. This is the creature's natural stance as the old sources and artwork show it, not a cartoon character's humanlike pose, and it is the same in every view.
 
-Colours: deep sea green body and head; pale grey-green belly; dark slate blue bands across the back. Markings are simple painted shapes with crisp edges.
+Colours: deep sea green body and head; pale grey-green belly; sea teal back crest and head fins; bone white spines in the fins; dark slate blue ridges over the eyes. Markings are simple painted shapes with crisp edges.
 
-Anatomy, keep it correct: A huge serpent with no legs: a long, thick body that tapers to a thin tail, and a broad head with a heavy brow. Its jaws close gently on the tip of its own tail. The world serpent of the Norse myths, so long that it lies round all the lands and bites its own tail, as Snorri tells it; it is carved on the Altuna and Gosforth stones. Colours chosen from the sea.
+Anatomy, keep it correct: A colossal sea serpent with no legs: a very thick body that tapers to a thin tail, a big, broad head with a heavy, jutting ridge over each eye and a wide jaw, and a pair of spiny, webbed fins swept back from the sides of its head. A tall fin crest of spines joined by webbing runs along the whole length of its back. Its jaws close on the tip of its own tail. The world serpent of the Norse myths, so long that it lies round all the lands and bites its own tail, as Snorri tells it; it is carved on the Altuna and Gosforth stones. Drawn as a great sea serpent, as it usually is today. Colours chosen from the sea.
 
 Its body and tail are built from rounded bead-like segments with small visible joints, like an articulated flexi toy.
 
-Also: No legs, no wings, no horns and no crown; not a dragon. The tail tip is in its mouth, with no fangs or venom showing. No runes, knotwork or patterns copied from carvings.
+Also: No legs, no wings, no horns and no crown: its fins and spines are a sea creature's, not a dragon's. The tail tip is in its mouth, with no fangs or venom showing. No runes, knotwork or patterns copied from carvings.
 
 Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur lines. No smile, no humanlike expression, no eyebrows, no clothing or accessories. Plain white background, soft even studio lighting, faint contact shadows. No text, no labels, no grid, no props.
 ```
@@ -100,17 +100,17 @@ Save as `build/.reference/hoop-snake/model-sheet.jpg`.
 ```
 Using the attached image as the style reference, create a character model sheet of a hoop snake (a legendary creature from American folklore, as told from the 1780s) as a vinyl designer-toy figure, in exactly the same style as the animals in the attached image: a smooth, glossy soft-vinyl surface, chibi proportions (an oversized head, a compact body and short limbs), crisp solid colour zones and big glossy black eyes, each with one small white highlight.
 
-Show the same hoop snake five times in a row, evenly spaced and all the same size: front view, side view facing left, top view, three-quarter view and a view of it rolling along as an upright hoop, its tail tip held in its mouth. The front, side and top views are flat orthographic views with no perspective, so they line up like a 3D modelling reference.
+Show the same hoop snake five times in a row, evenly spaced and all the same size: front view, side view facing left, top view, three-quarter view and a view of it lying stretched out flat on the ground, its tail raised behind it to strike with the sting. The front, side and top views are flat orthographic views with no perspective, so they line up like a 3D modelling reference.
 
-Pose: Lies flat on the ground in a gentle S-curve with the whole body resting on the ground, the head low at the front and facing straight ahead, and the sting at the tail tip lying flat at the end. This is the creature's natural stance as the old sources and artwork show it, not a cartoon character's humanlike pose, and it is the same in every view, except the view of it rolling along as an upright hoop, its tail tip held in its mouth, which shows the pose it describes.
+Pose: Stands upright on its edge as a hoop, like a wheel rolling forward: its body bends round into a round, upright ring, with the head on the forward side of the ring biting the tip of its own tail, and the big sting at the tail tip sticking forward past its jaws. This is the creature's natural stance as the old sources and artwork show it, not a cartoon character's humanlike pose, and it is the same in every view, except the view of it lying stretched out flat on the ground, its tail raised behind it to strike with the sting, which shows the pose it describes.
 
-Colours: tan body and head; dark brown rings around the body; cream belly; black sting. Markings are simple painted shapes with crisp edges.
+Colours: glossy black back and head; red belly and the bars that reach up its sides; bone white sting. Markings are simple painted shapes with crisp edges.
 
-Anatomy, keep it correct: A snake with no legs: a smooth body, a rounded head and a closed mouth, tapering to a tail that ends in a sharp, horn-like sting. The hoop snake of American folklore, told of from the 1780s: it takes its tail in its mouth and rolls along like a hoop, and it has a venomous sting in its tail. Colours chosen.
+Anatomy, keep it correct: A snake with no legs: a thick, smooth body, a rounded head and a closed mouth, tapering to a tail that ends in a large, sharp sting like a thorn, about as long as the head. Its jaws close on the tail just behind the sting. The hoop snake of American folklore, told of from the 1780s: it takes its tail in its mouth and rolls along like a hoop, then strikes with the venomous sting in its tail. Glossy black with a red belly, like the mud snake, which people in the American South call the hoop snake.
 
 Its body and tail are built from rounded bead-like segments with small visible joints, like an articulated flexi toy.
 
-Also: Only the last view rolls as a hoop; in the other views it lies flat on the ground. No rattle, hood, horns or legs; mouth closed.
+Also: In every view except the last it is an upright hoop with its tail in its mouth, standing on its edge with no stand or support. No rattle, hood, horns or legs; no fangs.
 
 Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur lines. No smile, no humanlike expression, no eyebrows, no clothing or accessories. Plain white background, soft even studio lighting, faint contact shadows. No text, no labels, no grid, no props.
 ```
