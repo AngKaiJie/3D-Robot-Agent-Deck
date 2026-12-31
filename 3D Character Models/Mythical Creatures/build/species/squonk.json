@@ -1,0 +1,37 @@
+{
+  "id": "squonk",
+  "name": "Squonk",
+  "origin": "Pennsylvania lumberjack folklore, as Cox's Fearsome Creatures of the Lumberwoods describes it and Coert du Bois drew it",
+  "individual": false,
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Americas",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.7,
+    "height_m": 0.4,
+    "tail_m": 0.1,
+    "span_m": null,
+    "mass_kg": null
+  },
+  "size_notes": "Cox gives no size; about 70 cm long, small and stocky (chosen).",
+  "pose": "Stands on all four legs with its head hanging low and facing straight ahead, shoulders hunched, a single tear on each cheek.",
+  "anatomy": "A small, stocky, four-legged creature with short legs, a blunt snout, small drooping ears and a short tail. Its skin is too big for it and hangs in loose folds, and it is covered with warts and moles.",
+  "features": "The squonk of the hemlock forests of Pennsylvania, as Cox describes it and du Bois drew it: ill-fitting skin covered with warts and moles, and so unhappy with its looks that it is always weeping. Colours chosen.",
+  "parts": [],
+  "colours": [
+    {"zone": "body, head and legs", "colour": "dull olive brown", "hex": "#7d7350"},
+    {"zone": "warts and moles", "colour": "dark brown", "hex": "#4a3a28"},
+    {"zone": "snout and insides of the ears", "colour": "dusty pink", "hex": "#c99a8a"},
+    {"zone": "tears", "colour": "clear pale blue", "hex": "#bfe0ef"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "No smile and no cartoon frown: the sadness shows only in the drooping head and the tears. Not a pig, frog or toad; no tusks or horns.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Squonk",
+    "https://digitalcommons.unl.edu/nebraskianapubs/8"
+  ]
+}

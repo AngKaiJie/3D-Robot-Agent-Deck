@@ -1,0 +1,36 @@
+{
+  "id": "nekomata",
+  "name": "Nekomata",
+  "origin": "Japanese folklore, as Edo-period books describe it and Toriyama Sekien drew it",
+  "individual": false,
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Asia",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.6,
+    "height_m": 0.3,
+    "tail_m": 0.35,
+    "span_m": null,
+    "mass_kg": 6.0
+  },
+  "size_notes": "Edo sources tell of an old cat grown large; the size of a big house cat here (chosen).",
+  "pose": "Sits upright on its haunches like a cat, front legs straight, head facing straight ahead, ears up, its two long tails curving up behind it side by side.",
+  "anatomy": "A cat with four legs, pointed ears and whiskers, and two long tails of the same length, both growing from the base of the spine.",
+  "features": "The nekomata of Japanese folklore, an old cat whose tail has split in two, as the Yamato Kaiki (1708) and Toriyama Sekien's book of 1776 describe and draw it. Grey tabby colours (chosen).",
+  "parts": ["tails:2"],
+  "colours": [
+    {"zone": "body, head, legs and tails", "colour": "smoky grey", "hex": "#7d7b78"},
+    {"zone": "tabby stripes", "colour": "dark grey", "hex": "#45433f"},
+    {"zone": "chest, chin and paws", "colour": "white", "hex": "#f2efe8"},
+    {"zone": "inner ears and nose", "colour": "dusty pink", "hex": "#cf9a96"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Exactly two tails, both plain cat's tails. No flames, fire, glow or flame-shaped tails; not red, orange, cream or blue; no towel, clothes or bell; never stands on two legs.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Nekomata"
+  ]
+}

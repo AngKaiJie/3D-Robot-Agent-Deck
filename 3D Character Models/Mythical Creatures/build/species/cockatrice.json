@@ -1,0 +1,38 @@
+{
+  "id": "cockatrice",
+  "name": "Cockatrice",
+  "origin": "medieval European bestiaries and heraldry",
+  "individual": false,
+  "generator": "bird",
+  "options": ["membrane-wings"],
+  "folder": "Europe",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 1.2,
+    "height_m": 0.8,
+    "tail_m": null,
+    "span_m": 1.6,
+    "mass_kg": null
+  },
+  "size_notes": "No source gives a size; somewhat bigger than a large rooster, about 1.2 m from beak to tail tip (chosen).",
+  "pose": "Stands upright on its two legs like a rooster, chest out, wings folded along its sides, head up and facing straight ahead, the long serpent tail curving out behind it and down to the ground, ending in a barbed tip.",
+  "anatomy": "A rooster's head with a tall comb, two wattles under the beak and a short pointed beak, on a feathered neck; a body and two legs like a rooster's, with spurs and clawed feet; two bat-like wings of skin; and instead of tail feathers, a long serpent's tail with an arrowhead-shaped barb at the tip.",
+  "features": "The cockatrice of medieval bestiaries and heraldry: a rooster in front with bat-like wings and a serpent's tail, drawn in heraldry like a wyvern with a cock's head. Colours chosen.",
+  "parts": ["tail:serpent"],
+  "colours": [
+    {"zone": "head, neck and breast feathers", "colour": "golden orange", "hex": "#e0892f"},
+    {"zone": "comb and wattles", "colour": "red", "hex": "#c9302c"},
+    {"zone": "wings", "colour": "bronze brown", "hex": "#8a5a2b"},
+    {"zone": "serpent tail", "colour": "dark green", "hex": "#3c5a35"},
+    {"zone": "beak, legs and feet", "colour": "yellow", "hex": "#e8c23c"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "No tail feathers: the tail is a serpent's. Two legs and two wings only. Not a plain rooster and not a dragon; mouth closed, no fire.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Cockatrice",
+    "https://bestiary.ca/beasts/beast265.htm"
+  ]
+}

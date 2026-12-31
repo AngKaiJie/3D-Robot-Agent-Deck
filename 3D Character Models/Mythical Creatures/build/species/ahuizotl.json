@@ -1,0 +1,36 @@
+{
+  "id": "ahuizotl",
+  "name": "Ahuizotl",
+  "origin": "Aztec lore, as the Florentine Codex describes and pictures it",
+  "individual": false,
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Americas",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.6,
+    "height_m": 0.3,
+    "tail_m": 0.6,
+    "span_m": null,
+    "mass_kg": null
+  },
+  "size_notes": "The Florentine Codex says it is about the size of a small dog, so about 60 cm long here (estimate).",
+  "pose": "Stands on all four feet with its legs straight under its body, head level and facing straight ahead, ears up, the long tail curving up behind it with the hand at its tip open.",
+  "anatomy": "A small, sleek, dog-like body with short, smooth fur and small pointed ears, and hands and feet like a raccoon's, with long fingers. A long tail that ends in a small, paw-like hand with fingers.",
+  "features": "The ahuizotl of the Florentine Codex: the size of a small dog, with short, smooth black fur, small pointed ears, hands like a raccoon's or a monkey's, and a long tail ending in a hand. Black, as the codex says.",
+  "parts": ["tail-tip:hand"],
+  "colours": [
+    {"zone": "body, head, legs and tail", "colour": "black", "hex": "#232226"},
+    {"zone": "muzzle and inner ears", "colour": "slate grey", "hex": "#6b6a72"},
+    {"zone": "hands, feet and tail hand", "colour": "dark grey", "hex": "#45444a"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Not a blue cartoon creature and not a monkey: a small, dog-like animal on four legs. The hand at the tail tip is small and paw-like. No teeth showing.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Ahuizotl_(creature)",
+    "https://www.loc.gov/item/2021667856/"
+  ]
+}

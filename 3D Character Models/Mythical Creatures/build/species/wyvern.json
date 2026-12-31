@@ -1,0 +1,37 @@
+{
+  "id": "wyvern",
+  "name": "Wyvern",
+  "origin": "English heraldry, as Guillim's Display of Heraldry and the heralds before him describe it",
+  "individual": false,
+  "generator": "bird",
+  "options": ["membrane-wings"],
+  "folder": "Europe",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 3.0,
+    "height_m": 1.6,
+    "tail_m": null,
+    "span_m": 5.0,
+    "mass_kg": null
+  },
+  "size_notes": "Heraldry gives no size; about 3 m from snout to tail tip with a 5 m wingspan (chosen).",
+  "pose": "Stands upright on its two legs with its body tilted forward, wings folded along its sides, neck curved and head facing straight ahead, the long serpent tail curling round on the ground beside its feet and ending in a barbed tip.",
+  "anatomy": "A two-legged dragon: a dragon's head with a pointed snout and two short horns, a long neck, two strong legs like a bird of prey's with taloned feet, two bat-like wings of skin stretched between long fingers, and a long serpent's tail with an arrowhead-shaped barb at the tip. No front legs: the wings take their place.",
+  "features": "The heraldic wyvern, used in English heraldry from the 14th century: a dragon with only two legs, wings, and a serpent's tail that is often barbed. Green and gold, the colours of many heraldic wyverns (chosen).",
+  "parts": ["head:dragon", "tail:serpent"],
+  "colours": [
+    {"zone": "body, neck, head and legs", "colour": "green", "hex": "#3f7a3a"},
+    {"zone": "belly, throat and underside of the tail", "colour": "gold", "hex": "#e1b54a"},
+    {"zone": "wing membranes", "colour": "light green", "hex": "#8fbf6a"},
+    {"zone": "horns, claws and tail barb", "colour": "ivory", "hex": "#ece3c8"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Exactly two legs and two wings, with no front legs; not a four-legged dragon. No fire, flames, smoke or glow; no shield or crest; mouth closed.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Wyvern",
+    "https://en.wikipedia.org/wiki/John_Guillim"
+  ]
+}

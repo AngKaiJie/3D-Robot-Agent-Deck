@@ -1,0 +1,38 @@
+{
+  "id": "horned-hare",
+  "name": "Horned hare",
+  "origin": "Renaissance natural history, as Conrad Gessner's woodcut and Joris Hoefnagel's painting show it",
+  "individual": false,
+  "generator": "quadruped",
+  "options": ["hop"],
+  "folder": "Europe",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.6,
+    "height_m": null,
+    "tail_m": 0.09,
+    "span_m": null,
+    "mass_kg": 4.0
+  },
+  "size_notes": "A European hare's size: head and body about 60 cm, mass about 4 kg (estimate from the European hare).",
+  "pose": "Crouches on all four feet in a hare's resting hunch: long hind feet flat on the ground under its haunches, front legs straight under the chest, back rounded, head level and facing straight ahead, ears upright with the small antlers rising between them.",
+  "anatomy": "A hare: long upright ears, long hind legs and feet, short front legs, a short fluffy tail and a split upper lip. Between the ears grows a pair of small branching antlers like a roe deer's, each with two or three short tines.",
+  "features": "The horned hare (Lepus cornutus) of Renaissance natural history: an ordinary hare with small deer's antlers, as Gessner's woodcut shows it. Brown hare colours.",
+  "parts": [],
+  "colours": [
+    {"zone": "body, head and ears", "colour": "warm brown", "hex": "#9b7146"},
+    {"zone": "belly, chin and underside of the tail", "colour": "cream white", "hex": "#efe6d2"},
+    {"zone": "ear tips", "colour": "black", "hex": "#231f1c"},
+    {"zone": "antlers", "colour": "pale bone", "hex": "#dccfae"},
+    {"zone": "top of the tail", "colour": "dark brown", "hex": "#4a3424"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "No wings, fangs, duck feet or other extra parts; not a rabbit with a cartoon face. The antlers are small with short tines, not large stag antlers.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Wolpertinger",
+    "https://urus.uw.edu.pl/thing/18583"
+  ]
+}

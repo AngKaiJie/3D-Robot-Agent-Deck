@@ -1,0 +1,39 @@
+{
+  "id": "questing-beast",
+  "name": "The Questing Beast",
+  "origin": "Arthurian legend, as Malory describes it in Le Morte d'Arthur",
+  "individual": true,
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Europe",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 1.6,
+    "height_m": 0.75,
+    "tail_m": 0.8,
+    "span_m": null,
+    "mass_kg": null
+  },
+  "size_notes": "Malory gives no size; it has a leopard's body, so it is leopard-sized here (chosen).",
+  "pose": "Stands on all four legs with its legs straight under its body, the serpent's head held level on a long neck and facing straight ahead, tail relaxed behind it.",
+  "anatomy": "A serpent's head with a closed mouth on a long, smooth neck; a leopard's slim, spotted body; haunches and a tufted tail like a lion's; and four slender legs ending in cloven hooves like a deer's.",
+  "features": "Malory's Questing Beast: a head like a serpent's, a body like a leopard's, buttocks like a lion's and feet like a hart's. The colours follow those animals.",
+  "parts": ["head:snake", "feet:hooves"],
+  "colours": [
+    {"zone": "serpent head and neck", "colour": "olive green", "hex": "#5f7a3a"},
+    {"zone": "leopard body", "colour": "golden yellow", "hex": "#d9a648"},
+    {"zone": "spots on the body", "colour": "dark brown", "hex": "#3f2c1e"},
+    {"zone": "hindquarters and tail", "colour": "tawny", "hex": "#c08f52"},
+    {"zone": "tail tuft and hooves", "colour": "very dark brown", "hex": "#2e231b"},
+    {"zone": "belly", "colour": "cream", "hex": "#eee1c0"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Not a dragon, a snake or a cat: the head is a snake's, the body a leopard's and the feet a deer's. No wings and no horns; mouth closed, no fangs.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Questing_Beast",
+    "https://www.gutenberg.org/ebooks/1251"
+  ]
+}

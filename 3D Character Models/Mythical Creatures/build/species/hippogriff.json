@@ -1,0 +1,38 @@
+{
+  "id": "hippogriff",
+  "name": "Hippogriff",
+  "origin": "Italian Renaissance poetry, as Ariosto describes it in Orlando Furioso",
+  "individual": false,
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Europe",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 2.4,
+    "height_m": 1.6,
+    "tail_m": 0.8,
+    "span_m": 4.2,
+    "mass_kg": null
+  },
+  "size_notes": "No source gives a size; horse-sized, about 1.6 m at the shoulder, with a wingspan to suit (chosen).",
+  "pose": "Stands on all four legs with its legs straight under its body, the eagle head held up and facing straight ahead, wings folded along its back, the horse's tail hanging behind it.",
+  "anatomy": "The front of a griffin and the back of a horse: an eagle's head with a hooked beak, a feathered neck and chest, two front legs like an eagle's, scaly with taloned feet, and two large feathered wings from the shoulders. Behind the chest, a horse's body, two hind legs with hooves and a long horse's tail.",
+  "features": "Ariosto's hippogriff: a horse with a griffin's feathers, wings, head, beak and forefeet. Colours chosen: a bay horse with golden-brown feathers.",
+  "parts": ["head:eagle", "wings:feathered", "forelegs:eagle"],
+  "colours": [
+    {"zone": "eagle head, neck, chest and wings", "colour": "golden brown", "hex": "#a8702e"},
+    {"zone": "horse body and hind legs", "colour": "bay brown", "hex": "#7a4628"},
+    {"zone": "face around the eyes and the throat", "colour": "cream", "hex": "#ecdcb6"},
+    {"zone": "tail and hind hooves", "colour": "black", "hex": "#2a2220"},
+    {"zone": "beak and front talons", "colour": "yellow", "hex": "#e0b43a"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Not grey and not a griffin: the back half is a horse's, with hooves and a horse's tail, and the front legs are an eagle's. No rider, saddle or bridle.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Hippogriff",
+    "https://en.wikipedia.org/wiki/Orlando_Furioso"
+  ]
+}

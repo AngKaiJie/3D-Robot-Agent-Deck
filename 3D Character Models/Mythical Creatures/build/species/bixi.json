@@ -1,0 +1,37 @@
+{
+  "id": "bixi",
+  "name": "Bixi",
+  "origin": "Chinese lore, as the stone tortoises that carry steles show it in Qing-dynasty carvings",
+  "individual": false,
+  "generator": "sprawler",
+  "options": ["shell"],
+  "folder": "Asia",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 1.8,
+    "height_m": 0.8,
+    "tail_m": 0.3,
+    "span_m": null,
+    "mass_kg": null
+  },
+  "size_notes": "Carvings come in many sizes; about 1.8 m along the shell (chosen).",
+  "pose": "Rests on its belly with its four short legs planted firmly out to the sides, the dragon head stretched forward on a short neck, raised and facing straight ahead, the short tail resting on the ground.",
+  "anatomy": "A big tortoise with a high, domed shell made of large six-sided plates, four short, sturdy legs with clawed feet and a short tail. The head is a dragon's: a short, blunt snout, two short horns sweeping back, a small beard of whiskers and a mane down the back of the neck.",
+  "features": "The bixi that carries a stone stele on its back, as Qing-dynasty carvings show it: a tortoise with a dragon's head. The stele is a prop, so it is left out; the colours are chosen.",
+  "parts": ["head:dragon"],
+  "colours": [
+    {"zone": "shell", "colour": "dark jade green", "hex": "#3f6a54"},
+    {"zone": "lines between the shell plates", "colour": "pale jade", "hex": "#a9c9b4"},
+    {"zone": "head, legs and tail", "colour": "grey-green", "hex": "#7a8a72"},
+    {"zone": "horns, mane and whiskers", "colour": "dark grey", "hex": "#3d403c"},
+    {"zone": "underside of the shell", "colour": "pale stone grey", "hex": "#c9c6bb"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Nothing on its back: no stele or tablet. Not an ordinary turtle: the head is a dragon's, with horns. No dragon's body or long tail; mouth closed.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Bixi"
+  ]
+}

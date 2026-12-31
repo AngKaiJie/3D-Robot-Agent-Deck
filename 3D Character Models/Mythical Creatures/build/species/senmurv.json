@@ -1,0 +1,39 @@
+{
+  "id": "senmurv",
+  "name": "Senmurv",
+  "origin": "Sasanian Persia, as silks and silver of the 6th and 7th centuries show it",
+  "individual": false,
+  "generator": "bird",
+  "options": [],
+  "folder": "Middle East and Egypt",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 1.8,
+    "height_m": 1.0,
+    "tail_m": null,
+    "span_m": 2.5,
+    "mass_kg": null
+  },
+  "size_notes": "No source gives a size; about 1.8 m from nose to tail tip (chosen).",
+  "pose": "Stands on its two lion's legs, set under the front of the body, with the chest raised, wings held up with their tips curling forward, head up and facing straight ahead, and the peacock tail sweeping up behind it in a curve.",
+  "anatomy": "A dog's head with pointed ears and a closed mouth, and a short ruff on the neck; two lion's legs with paws, and no hind legs; a bird's body with two large wings whose long feathers curl forward at the tips; and a broad peacock's tail that sweeps up and fans out behind.",
+  "features": "The senmurv of Sasanian Persia, as silks and silver of the 6th and 7th centuries show it: a dog's head, a lion's forelegs, wings and a peacock's tail. Colours chosen from Sasanian silks.",
+  "parts": ["head:dog", "forelegs:lion", "tail:peacock-fan"],
+  "colours": [
+    {"zone": "dog head and lion legs", "colour": "warm tan", "hex": "#c79a62"},
+    {"zone": "neck ruff", "colour": "rust red", "hex": "#a24a2c"},
+    {"zone": "wings", "colour": "deep teal", "hex": "#2c6e6a"},
+    {"zone": "curled tips of the wing feathers", "colour": "cream", "hex": "#eee2c4"},
+    {"zone": "peacock tail", "colour": "indigo blue", "hex": "#2f3f7a"},
+    {"zone": "eyespots on the tail", "colour": "gold", "hex": "#d9ae45"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Not a peacock, griffin or phoenix: the head is a dog's, the legs a lion's, and it has only two legs. Not the crested bird with a ribbon tail of later Persian paintings. No pearls, ribbons, roundels or patterns.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Simurgh",
+    "https://collections.vam.ac.uk/item/O85315/woven-silk-unknown"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "cadejo",
+  "name": "Cadejo",
+  "origin": "Central American folklore, as Adrián Recinos recorded it",
+  "individual": false,
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Americas",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 1.1,
+    "height_m": 0.75,
+    "tail_m": 0.45,
+    "span_m": null,
+    "mass_kg": null
+  },
+  "size_notes": "The tales tell of a large dog; about 75 cm at the shoulder (chosen).",
+  "pose": "Stands on all four legs with its legs straight under its body, head level and facing straight ahead, tail hanging low behind it.",
+  "anatomy": "A large, long-legged dog with shaggy fur, pointed ears and a long muzzle; its four feet end in cloven goat's hooves instead of paws.",
+  "features": "The cadejo of Central American folklore: a large black dog with burning red eyes and, in some tellings, goat's hooves. Some places also tell of a white cadejo; this is the black one.",
+  "parts": ["feet:hooves"],
+  "colours": [
+    {"zone": "body, head, legs and tail", "colour": "black", "hex": "#222024"},
+    {"zone": "muzzle and inner ears", "colour": "dark grey", "hex": "#4a484d"},
+    {"zone": "hooves", "colour": "dark horn brown", "hex": "#4e3c2c"}
+  ],
+  "eyes": "big glossy ember-red eyes, each with one small white highlight",
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "No chains, collar or fire; the eyes are red but do not glow or give off light. Not a wolf: the feet are goat's hooves, not paws.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Cadejo"
+  ]
+}

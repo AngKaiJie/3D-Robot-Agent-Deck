@@ -1,0 +1,36 @@
+{
+  "id": "mushussu",
+  "name": "Mušḫuššu",
+  "origin": "ancient Babylon, as the glazed-brick dragons of the Ishtar Gate show it",
+  "individual": false,
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Middle East and Egypt",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 2.5,
+    "height_m": 1.0,
+    "tail_m": 1.0,
+    "span_m": null,
+    "mass_kg": null
+  },
+  "size_notes": "No source gives a size; about 2.5 m long and 1 m at the shoulder (chosen).",
+  "pose": "Stands on all four legs with its legs straight under its body, the long neck held up and the snake's head facing straight ahead, the tail held out behind it with its tip curling up.",
+  "anatomy": "A slender, scaly body on four tall legs: the front legs a lion's, with paws, and the hind legs an eagle's, scaly with large talons. A long neck and a snake's head with a forked tongue, two straight horns pointing back and up, and a curled crest on top of the head. A long, thin tail ending in a small upturned tip.",
+  "features": "The mušḫuššu of the Ishtar Gate of Babylon: a scaly serpent-dragon with lion's forelegs, eagle's hind feet, horns and a crest. Cream and gold, as the glazed bricks show it.",
+  "parts": ["head:snake", "hindlegs:eagle"],
+  "colours": [
+    {"zone": "body, neck, head and legs", "colour": "cream white", "hex": "#efe7d2"},
+    {"zone": "horns, crest, claws and talons", "colour": "golden yellow", "hex": "#d9a83a"},
+    {"zone": "tongue", "colour": "dark red", "hex": "#a8322a"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "No wings and no fire. Not a Chinese or European dragon: a slender beast on tall legs with a snake's head. No blue tiles, wall or other background.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Mu%C5%A1%E1%B8%ABu%C5%A1%C5%A1u",
+    "https://dia.org/collection/mushhushshu-dragon-symbol-god-marduk-55602"
+  ]
+}

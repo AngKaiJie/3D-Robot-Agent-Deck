@@ -1,0 +1,37 @@
+{
+  "id": "sleipnir",
+  "name": "Sleipnir",
+  "origin": "Norse myth, as the Prose Edda describes him and the Tjängvide picture stone shows him",
+  "individual": true,
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Europe",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 2.5,
+    "height_m": 1.55,
+    "tail_m": 0.9,
+    "span_m": null,
+    "mass_kg": null
+  },
+  "size_notes": "No source gives a size; a strong riding horse, about 1.55 m at the shoulder (chosen).",
+  "pose": "Stands on all eight hooves with its legs straight under its body: on each side two front legs side by side and two hind legs side by side, so the legs read as four pairs. Head held up and facing straight ahead, tail hanging relaxed behind it.",
+  "anatomy": "A strong horse with eight legs, four at the front and four at the back, set in pairs, each leg ending in a single round hoof. A long neck with a short mane, two pointed ears and a long tail.",
+  "features": "The eight-legged grey horse of the Prose Edda, called the best of horses, with the legs in pairs as on the Tjängvide picture stone. Grey, as the Edda says; the dapples are chosen.",
+  "parts": ["legs:8"],
+  "colours": [
+    {"zone": "body, head and legs", "colour": "grey", "hex": "#9a9a98"},
+    {"zone": "dapples on the body", "colour": "light grey", "hex": "#c6c6c3"},
+    {"zone": "mane and tail", "colour": "dark grey", "hex": "#4e4e50"},
+    {"zone": "muzzle and hooves", "colour": "charcoal", "hex": "#2f2f31"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "No rider, saddle, bridle or reins; no runes, symbols or decorations; no wings. Exactly eight legs, all of them a horse's legs with hooves, standing in pairs, not spread out like a spider's.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Sleipnir",
+    "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)"
+  ]
+}

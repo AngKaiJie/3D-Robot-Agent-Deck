@@ -1,0 +1,36 @@
+{
+  "id": "qilin",
+  "name": "Qilin",
+  "origin": "Chinese lore, as the Shuowen and the Song shu describe it",
+  "individual": false,
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Asia",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 1.8,
+    "height_m": 1.2,
+    "tail_m": 0.45,
+    "span_m": null,
+    "mass_kg": null
+  },
+  "size_notes": "No source gives a size; it has a deer's body, so it is the size of a large deer here (chosen).",
+  "pose": "Stands on all four legs with its legs straight under its body, head held up and facing straight ahead, the single horn pointing up, the ox's tail hanging behind it.",
+  "anatomy": "A deer's slender body on four legs ending in single horse's hooves, a long neck like a wolf's with a short mane, one short horn in the middle of the forehead with a soft, rounded tip, and an ox's tail: thin, ending in a tuft.",
+  "features": "The qilin of the Shuowen: a deer's body, an ox's tail and one horn. The Song shu adds horse's hooves, a wolf's neck and a yellow colour. The scales and flames of later art are left out.",
+  "parts": [],
+  "colours": [
+    {"zone": "body, head, neck and legs", "colour": "golden yellow", "hex": "#d8ae4c"},
+    {"zone": "belly, throat and muzzle", "colour": "cream", "hex": "#efe3c2"},
+    {"zone": "mane and tail tuft", "colour": "russet brown", "hex": "#8a4f2a"},
+    {"zone": "horn and hooves", "colour": "dark brown", "hex": "#4a3424"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "No scales, flames, clouds or swirls; not a horse with a dragon's head; one horn only and no antlers. Not a giraffe.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Qilin"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "ammit",
+  "name": "Ammit",
+  "origin": "ancient Egypt, as the Papyrus of Hunefer shows her",
+  "individual": true,
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Middle East and Egypt",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 1.8,
+    "height_m": 0.9,
+    "tail_m": 0.4,
+    "span_m": null,
+    "mass_kg": null
+  },
+  "size_notes": "No source gives a size; about 1.8 m long (chosen).",
+  "pose": "Sits on her haunches with her front legs straight, as in the Papyrus of Hunefer, head held up and facing straight ahead, the short tail on the ground behind her.",
+  "anatomy": "A crocodile's head with a long snout and closed jaws; behind it a lion's forequarters, with a mane like a striped wig over the neck and shoulders and two lion's front legs with paws; and the round, heavy hindquarters of a hippopotamus, with short, stout hind legs and a short tail.",
+  "features": "Ammit as the Papyrus of Hunefer shows her: crocodile in front, lion in the middle and hippopotamus behind. The colours follow those animals, as Egyptian painting does.",
+  "parts": ["head:crocodile", "hindlegs:hippopotamus"],
+  "colours": [
+    {"zone": "crocodile head", "colour": "green", "hex": "#5d7a3c"},
+    {"zone": "lion forequarters and front legs", "colour": "ochre yellow", "hex": "#d3a347"},
+    {"zone": "mane", "colour": "dark blue", "hex": "#2c3f6b"},
+    {"zone": "bands across the mane", "colour": "pale ochre", "hex": "#e3c47a"},
+    {"zone": "hippopotamus hindquarters and hind legs", "colour": "reddish brown", "hex": "#9a5a3c"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Not a crocodile, lion or hippopotamus alone, but all three from front to back. No headdress, collar, jewellery, symbols or hieroglyphs. Mouth closed with no teeth showing; never stands on two legs.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Ammit",
+    "https://www.britishmuseum.org/collection/object/Y_EA9901-3"
+  ]
+}

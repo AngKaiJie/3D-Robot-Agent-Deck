@@ -1,0 +1,37 @@
+{
+  "id": "hodag",
+  "name": "Hodag",
+  "origin": "Wisconsin lumberjack folklore, as Eugene Shepard told of it from 1893 and Cox's Fearsome Creatures of the Lumberwoods drew it",
+  "individual": false,
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Americas",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 2.0,
+    "height_m": 0.8,
+    "tail_m": 1.0,
+    "span_m": null,
+    "mass_kg": null
+  },
+  "size_notes": "The tall tales give no reliable size; about 2 m long without the tail (chosen).",
+  "pose": "Stands low on its four short, thick legs with its heavy body close to the ground, head facing straight ahead with the horns pointing forward, the spear-tipped tail held straight out behind it.",
+  "anatomy": "A heavy, stocky body on four short, thick legs with huge curved claws. A wide head like a frog's with a broad closed mouth, two curved horns like a bull's on top, and a row of thick, curved spines down the back from the head to the tail. The tail is long and ends in a spearhead-shaped tip.",
+  "features": "The hodag of Wisconsin lumberjack folklore: a frog's head, short thick legs with huge claws, a bull's horns, spines down the back and a tail ending in a spear, as Shepard told of it and Cox drew it. Colours chosen.",
+  "parts": ["tail-tip:spear"],
+  "colours": [
+    {"zone": "body, head, legs and tail", "colour": "reddish brown", "hex": "#7a4630"},
+    {"zone": "spines along the back", "colour": "dark brown", "hex": "#3c2a20"},
+    {"zone": "horns, claws and tail spear", "colour": "cream", "hex": "#ece2c4"},
+    {"zone": "belly and throat", "colour": "tan", "hex": "#c49a6c"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Not black or dark green with white horns. No grin, fangs or teeth showing; not a dinosaur or a dragon; no wings.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Hodag",
+    "https://en.wikipedia.org/wiki/Fearsome_Creatures_of_the_Lumberwoods"
+  ]
+}

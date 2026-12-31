@@ -1,0 +1,37 @@
+{
+  "id": "ketos",
+  "name": "Ketos",
+  "origin": "Greek myth, as Corinthian vase paintings of the 6th century BC show it",
+  "individual": false,
+  "generator": "fish",
+  "options": [],
+  "folder": "Greek and Roman",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 8.0,
+    "height_m": 1.2,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": null
+  },
+  "size_notes": "No ancient source gives a size; it is a sea monster big enough to threaten a ship, about 8 m long here (chosen).",
+  "pose": "Swims level at the surface, the long body curving in two gentle waves behind the head, front flippers spread to the sides, head held up and facing straight ahead, with the split tail fin at the end.",
+  "anatomy": "A beast's head on a sea serpent's body: a long snout like a greyhound's or a boar's, with the mouth closed, two pointed ears and a frill of fin along the neck. Two front flippers behind the head and no hind legs. A long, thick, serpentine body that tapers to a wide tail fin split into two curling lobes.",
+  "features": "The sea monster of Greek myth as Corinthian vase painters drew it: a long snout, ears, a neck frill, front flippers and a coiling body. Colours chosen.",
+  "parts": ["head:beast"],
+  "colours": [
+    {"zone": "head, back and flippers", "colour": "dark blue-green", "hex": "#255a6b"},
+    {"zone": "belly and throat", "colour": "pale sand", "hex": "#e3d6b0"},
+    {"zone": "neck frill and tail fin", "colour": "sea green", "hex": "#3f9a86"},
+    {"zone": "stripes across the back", "colour": "deep navy", "hex": "#1b3048"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Not a whale, a dragon or a dinosaur: no hind legs, no wings and no spikes; the mouth is closed with no teeth showing.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Cetus_(mythology)",
+    "https://www.theoi.com/Ther/KetosTroias.html"
+  ]
+}

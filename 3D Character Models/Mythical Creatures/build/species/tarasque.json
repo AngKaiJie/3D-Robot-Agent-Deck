@@ -1,0 +1,39 @@
+{
+  "id": "tarasque",
+  "name": "The Tarasque",
+  "origin": "Provençal legend, as the Life of St Martha and the Golden Legend describe it",
+  "individual": true,
+  "generator": "sprawler",
+  "options": ["shell"],
+  "folder": "Europe",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 3.0,
+    "height_m": 1.2,
+    "tail_m": 1.5,
+    "span_m": null,
+    "mass_kg": null
+  },
+  "size_notes": "The Golden Legend says it is bigger than an ox and longer than a horse, so about 3 m long without the tail (estimate).",
+  "pose": "Stands low and sprawled on its six legs, three on each side, the shell-covered body held just off the ground, the lion's head facing straight ahead, the serpent tail lying along the ground behind it.",
+  "anatomy": "A lion's head with a short mane, on a short neck. A broad body covered on top by a rounded, shield-like shell with a row of short, blunt horns along each side of its rim. Six short, thick legs, three on each side, with bear's claws. A long, tapering serpent's tail.",
+  "features": "The Tarasque of Provence: bigger than an ox, with a lion's head, horns on either side and a serpent's tail in the Golden Legend, and six legs with bear's claws and a shell like a shield in the Life of St Martha. Colours chosen.",
+  "parts": ["legs:6", "head:lion"],
+  "colours": [
+    {"zone": "body, legs and tail", "colour": "olive green", "hex": "#6a7440"},
+    {"zone": "shell", "colour": "chestnut brown", "hex": "#7a4a2a"},
+    {"zone": "lion head", "colour": "tawny", "hex": "#c08a48"},
+    {"zone": "mane", "colour": "dark brown", "hex": "#4a3022"},
+    {"zone": "horns on the shell rim and the claws", "colour": "ivory", "hex": "#e9dfc4"},
+    {"zone": "belly", "colour": "pale khaki", "hex": "#cfc59a"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Not a turtle and not a spiky-shelled villain: the shell is rounded and smooth, with only short blunt horns along its rim and no spikes on top. Exactly six legs. No sting, no red hair, no fire; mouth closed; never standing upright.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Tarasque",
+    "https://christianiconography.info/goldenLegend/martha.htm"
+  ]
+}

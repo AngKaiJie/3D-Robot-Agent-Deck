@@ -1,0 +1,37 @@
+{
+  "id": "baku",
+  "name": "Baku",
+  "origin": "Chinese and Japanese lore, as Bai Juyi describes it and Edo-period carvings show it",
+  "individual": false,
+  "generator": "quadruped",
+  "options": ["trunk"],
+  "folder": "Asia",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 1.8,
+    "height_m": 1.0,
+    "tail_m": 0.4,
+    "span_m": null,
+    "mass_kg": null
+  },
+  "size_notes": "No source gives a size; it has a bear's body, so it is the size of a large bear here (chosen).",
+  "pose": "Stands on all four legs with its legs straight under its body, head level and facing straight ahead, the trunk hanging down and curling up at the tip, tail hanging behind it.",
+  "anatomy": "A bear's heavy body on four thick legs with a tiger's clawed paws. The head has a short elephant's trunk, two small tusks curving up from the mouth and a curly mane on the neck. An ox's tail: thin, with a tuft.",
+  "features": "The baku of Chinese and Japanese lore: Bai Juyi gives it an elephant's trunk, a rhinoceros's eyes, an ox's tail and a tiger's feet; Japanese sources add a bear's body and tusks, and Edo-period carvings a curly mane. Colours chosen.",
+  "parts": [],
+  "colours": [
+    {"zone": "body, head and legs", "colour": "warm grey", "hex": "#8b8580"},
+    {"zone": "curly mane and tail tuft", "colour": "cream", "hex": "#ece2c8"},
+    {"zone": "tusks", "colour": "ivory", "hex": "#f2ead6"},
+    {"zone": "claws", "colour": "dark brown", "hex": "#3f3027"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Not a tapir, an elephant or a plain bear: a bear's body with a trunk, tusks and a curly mane. Not black and white, yellow or pink. No clouds, dream bubbles or smoke.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Baku_(mythology)",
+    "https://www.metmuseum.org/art/collection/search/59035"
+  ]
+}

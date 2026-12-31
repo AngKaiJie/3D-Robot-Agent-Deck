@@ -1,0 +1,38 @@
+{
+  "id": "nue",
+  "name": "Nue",
+  "origin": "Japanese legend, as the Tale of the Heike describes it and Toriyama Sekien drew it",
+  "individual": false,
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Asia",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 1.2,
+    "height_m": 0.6,
+    "tail_m": 1.0,
+    "span_m": null,
+    "mass_kg": null
+  },
+  "size_notes": "The Heike gives no size; about 1.2 m long without the snake tail (chosen).",
+  "pose": "Stands on all four legs with its legs straight under its body, the monkey head facing straight ahead, the snake tail curving out behind it with the snake's head raised and facing forward.",
+  "anatomy": "A monkey's head with a red face, small round ears and a short ruff of fur; a stocky tanuki's (raccoon dog's) body; four tiger's legs, striped, with big paws; and a snake for a tail, ending in a snake's head with its mouth closed.",
+  "features": "The nue of the Tale of the Heike: a monkey's head, a tanuki's body, a tiger's limbs and a snake for a tail. The colours follow those animals.",
+  "parts": ["head:monkey", "tail:snake"],
+  "colours": [
+    {"zone": "monkey face", "colour": "pinkish red", "hex": "#cc5a4e"},
+    {"zone": "fur of the head and body", "colour": "grizzled brown", "hex": "#8a6a4a"},
+    {"zone": "tiger legs", "colour": "orange", "hex": "#d98432"},
+    {"zone": "stripes on the legs", "colour": "black", "hex": "#24201c"},
+    {"zone": "snake tail", "colour": "olive green", "hex": "#6a7a3a"},
+    {"zone": "underside of the snake", "colour": "pale yellow", "hex": "#e0d69a"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Not the cat-headed version: the head is a monkey's. No clouds, lightning or black smoke; never a monkey standing on two legs. Mouths closed.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Nue"
+  ]
+}

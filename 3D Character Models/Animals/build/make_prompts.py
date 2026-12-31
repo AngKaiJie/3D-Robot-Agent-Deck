@@ -1,5 +1,6 @@
-"""Check every species plan and write the reference-image prompts, for both collections that share this pipeline:
-Animals (this folder) and Dinosaurs (3D Character Models/Dinosaurs/: dinosaurs and other prehistoric animals).
+"""Check every species plan and write the reference-image prompts, for the three collections that share this pipeline:
+Animals (this folder), Dinosaurs (3D Character Models/Dinosaurs/: dinosaurs and other prehistoric animals) and Mythical Creatures
+(3D Character Models/Mythical Creatures/: legendary creatures from old myths and folklore).
 
     python make_prompts.py            check the plans, then write each collection's build/prompts/ (and
                                       build/prompts/queue.txt, every prompt not made yet, one per line, for pasting
@@ -18,10 +19,11 @@ from pathlib import Path
 
 BUILD = Path(__file__).resolve().parent
 # Each collection's build folder, holding species/, prompts/ and .reference/.
-COLLECTIONS = {"Animals": BUILD, "Dinosaurs": BUILD.parent.parent / "Dinosaurs" / "build"}
+COLLECTIONS = {"Animals": BUILD, "Dinosaurs": BUILD.parent.parent / "Dinosaurs" / "build",
+               "Mythical Creatures": BUILD.parent.parent / "Mythical Creatures" / "build"}
 
 # The catalogue in each collection's PLAN.md, by generator, in build order. Pilots come first in each list. The
-# Dinosaurs have no pilots of their own: they reuse generators whose pilots are Animals.
+# Dinosaurs and Mythical Creatures have no pilots of their own: they reuse generators whose pilots are Animals.
 CATALOGUE = {
     "Animals": {
         "quadruped": [
@@ -93,6 +95,18 @@ CATALOGUE = {
         "soft-body": ["dactylioceras"],
         "limbless": ["titanoboa"],
     },
+    "Mythical Creatures": {
+        "quadruped": [
+            "pegasus", "griffin", "hippogriff", "unicorn", "sleipnir", "chimera", "cerberus", "yale", "horned-hare",
+            "questing-beast", "mushussu", "ammit", "qilin", "xiezhi", "nine-tailed-fox", "nekomata", "baku", "nue",
+            "ahuizotl", "hodag", "squonk", "cadejo",
+        ],
+        "bird": ["phoenix", "wyvern", "cockatrice", "senmurv", "anzu", "bi-fang"],
+        "upright": ["jersey-devil"],
+        "fish": ["hippocampus", "ketos"],
+        "sprawler": ["lindworm", "tarasque", "zmey-gorynych", "chinese-dragon", "bixi"],
+        "limbless": ["hydra", "amphisbaena", "jormungandr", "hoop-snake"],
+    },
 }
 PILOTS = {"red-fox", "chimpanzee", "pigeon", "clownfish", "bottlenose-dolphin", "green-iguana", "sea-turtle",
           "king-cobra", "frog", "honeybee", "garden-spider", "crab", "octopus"}
@@ -103,6 +117,7 @@ FOLDERS = {
     "Animals": {"Mammals", "Birds", "Fish", "Reptiles", "Amphibians", "Insects and Arachnids", "Crustaceans",
                 "Molluscs and Others"},
     "Dinosaurs": {"Paleozoic", "Triassic", "Jurassic", "Cretaceous", "Cenozoic", "Ice Age"},
+    "Mythical Creatures": {"Greek and Roman", "Europe", "Middle East and Egypt", "Asia", "Americas"},
 }
 SEXES = {"male", "female", "either"}
 FIELDS = {
@@ -111,6 +126,13 @@ FIELDS = {
     "eyes": (str, type(None)), "segmented": (str, type(None)), "extra_views": list, "avoid": (str, type(None)),
     "sources": list,
 }
+# Mythical Creatures plans have no scientific name. Instead: origin, where the creature comes from and the sources its
+# look follows, read after "a legendary creature from"; individual, true for one named creature (Pegasus, the Chimera),
+# which the prompt names without "a"; and parts, the parts it has that no animal has, each "kind:value" (see PARTS).
+MYTH_FIELDS = {**{k: v for k, v in FIELDS.items() if k != "scientific_name"},
+               "origin": str, "individual": bool, "parts": list}
+PARTS = {"heads", "tails", "legs", "wings", "head", "forelegs", "hindlegs", "feet", "tail", "tail-tip", "horns", "back"}
+PART = re.compile(r"^([a-z-]+):([a-z0-9-]+)$")
 SIZE_KEYS = ("length_m", "height_m", "tail_m", "span_m", "mass_kg")
 HEX = re.compile(r"^#[0-9a-fA-F]{6}$")
 
@@ -126,13 +148,17 @@ NUMBERS = {3: "three", 4: "four", 5: "five", 6: "six", 7: "seven"}
 PROPER = {"african", "american", "arctic", "asian", "atlantic", "bornean", "burmese", "california", "canada",
           "bengal", "boer", "egyptian", "eurasian", "european", "gaboon", "galápagos", "german", "hereford",
           "hercules", "holstein", "indian", "irish", "japanese", "komodo", "mexican", "nile", "north", "pacific",
-          "siberian", "suffolk", "virginia", "west"}
+          "siberian", "suffolk", "virginia", "west", "chinese"}
+
+
+def fields(collection: str) -> dict:
+    return MYTH_FIELDS if collection == "Mythical Creatures" else FIELDS
 
 
 def problems(path: Path, plan: dict, collection: str) -> list[str]:
     """Everything wrong with one plan in one collection, as messages. Empty if the plan is sound."""
     out = []
-    for key, kind in FIELDS.items():
+    for key, kind in fields(collection).items():
         if key not in plan:
             out.append(f"missing {key}")
         elif not isinstance(plan[key], kind):
@@ -178,14 +204,21 @@ def problems(path: Path, plan: dict, collection: str) -> list[str]:
                 out.append(f"zone {zone['zone']!r} must not start with an article or repeat its colour")
     if not plan["sources"] or not all(isinstance(s, str) and s.startswith("http") for s in plan["sources"]):
         out.append("sources must be one or more URLs")
-    for key in ("name", "scientific_name", "size_notes", "pose", "anatomy", "features"):
+    named = "origin" if collection == "Mythical Creatures" else "scientific_name"
+    for key in ("name", named, "size_notes", "pose", "anatomy", "features"):
         if not plan[key].strip():
             out.append(f"{key} is empty")
+    for part in plan.get("parts", []):
+        m = PART.match(part) if isinstance(part, str) else None
+        if not m or m.group(1) not in PARTS:
+            out.append(f"unknown part {part!r}")
     return out
 
 
 def flies(plan: dict) -> bool:
     o = set(plan["options"])
+    if any(p.startswith("wings:") for p in plan.get("parts", [])):
+        return True
     if plan["generator"] == "bird":
         return "membrane-wings" in o or not ({"flightless", "theropod"} & o)
     return plan["generator"] == "arthropod" and "winged" in o
@@ -224,8 +257,15 @@ def sentence(text: str) -> str:
 
 
 def prompt(plan: dict) -> str:
-    name = in_sentence(plan["name"])
+    myth, individual = "origin" in plan, plan.get("individual", False)
+    # A named creature reads without "a": "Pegasus", or "the Chimera" for a name that starts with "The".
+    the = individual and plan["name"].startswith("The ")
+    name = plan["name"][4:] if the else plan["name"] if individual else in_sentence(plan["name"])
     subject = name if plan["sex"] == "either" else f"adult {plan['sex']} {name}"
+    called = ("the " if the else "") + subject if individual else f"{article(subject)} {subject}"
+    label = f"a legendary creature from {plan['origin'].rstrip('.')}" if myth else plan["scientific_name"]
+    stance = ("This is the creature's natural stance as the old sources and artwork show it" if myth else
+              "This is the real animal's natural stance")
     shown = views(plan)
     flat = [v.split(" view")[0] for v in shown if v.split()[0] in ("front", "side", "back", "top") and "spread" not in v]
     eyes = plan["eyes"] or "big glossy black eyes, each with one small white highlight"
@@ -235,14 +275,14 @@ def prompt(plan: dict) -> str:
     shows = "which shows the pose it describes" if len(special) == 1 else "which show the poses they describe"
     pose_tail = f", except {listing(special)}, {shows}" if special else ""
     parts = [
-        f"Using the attached image as the style reference, create a character model sheet of {article(subject)} {subject} "
-        f"({plan['scientific_name']}) as a vinyl designer-toy figure, in exactly the same style as the animals in the "
+        f"Using the attached image as the style reference, create a character model sheet of {called} "
+        f"({label}) as a vinyl designer-toy figure, in exactly the same style as the animals in the "
         f"attached image: a smooth, glossy soft-vinyl surface, chibi proportions (an oversized head, a compact body and "
         f"short limbs), crisp solid colour zones and {eyes}.",
         f"Show the same {name} {NUMBERS[len(shown)]} times in a row, evenly spaced and all the same size: "
         f"{listing(shown)}. The {listing(flat)} views are flat orthographic views with no perspective, so they line up "
         f"like a 3D modelling reference.",
-        f"Pose: {sentence(plan['pose'])} This is the real animal's natural stance, not a cartoon character's "
+        f"Pose: {sentence(plan['pose'])} {stance}, not a cartoon character's "
         f"humanlike pose, and it is the same in every view{pose_tail}.",
         f"Colours: {colours}. Markings are simple painted shapes with crisp edges.",
         f"Anatomy, keep it correct: {sentence(plan['anatomy'])} {sentence(plan['features'])}",
@@ -272,11 +312,19 @@ def notes(collection: str) -> tuple[str, str]:
         script, anchor = "../Animals/build/make_prompts.py", "the Animals style anchor, `../Animals/build/.reference/style.jpg`"
         run = f"`python {script}`"
     generated = f"Generated by `{script}` from the plans in `build/species/`. Do not edit by hand."
-    how = (f"For each animal: in Google Flow, choose **Image**, **Nano Banana 2.1**, **16:9**, Thinking **High** and "
+    each = "creature" if collection == "Mythical Creatures" else "animal"
+    how = (f"For each {each}: in Google Flow, choose **Image**, **Nano Banana 2.1**, **16:9**, Thinking **High** and "
            f"Extra thorough **x2**. Attach {anchor}, paste the prompt, and save the result you choose as "
-           f"`build/.reference/<id>/model-sheet.jpg` (the path under each animal). Then run {run} again to tick it off "
+           f"`build/.reference/<id>/model-sheet.jpg` (the path under each {each}). Then run {run} again to tick it off "
            f"here.")
     return generated, how
+
+
+def label(plan: dict) -> str:
+    """The line under each prompt's heading: the scientific name, or for a legendary creature its origin."""
+    if "origin" in plan:
+        return "From " + plan["origin"].rstrip(".")
+    return f"*{plan['scientific_name']}*"
 
 
 def write(collection: str, plans: dict[str, dict]) -> Path:
@@ -285,17 +333,18 @@ def write(collection: str, plans: dict[str, dict]) -> Path:
     prompts.mkdir(parents=True, exist_ok=True)
     generated, how = notes(collection)
     made_one = lambda p: done(p, build)
+    kind = "Creature" if collection == "Mythical Creatures" else "Animal"
     for old in prompts.glob("*.md"):
         old.unlink()
     index = ["# Reference prompts", "", generated, "", how, "",
-             "| File | Generator | Animals | Done |", "|---|---|---|---|"]
+             f"| File | Generator | {kind}s | Done |", "|---|---|---|---|"]
     for n, (generator, ids) in enumerate(CATALOGUE[collection].items(), 1):
         present = [plans[i] for i in ids if i in plans]
         file = f"{n:02d}-{generator}.md"
         made = sum(map(made_one, present))
         index.append(f"| [{file}]({file}) | `{generator}` | {len(present)} of {len(ids)} | {made} |")
         lines = [f"# Reference prompts: `{generator}`", "", generated, "",
-                 how, "", "| # | Animal | Folder | Done |", "|---|---|---|---|"]
+                 how, "", f"| # | {kind} | Folder | Done |", "|---|---|---|---|"]
         for k, p in enumerate(present, 1):
             pilot = " (pilot)" if p["pilot"] else ""
             lines.append(f"| {k} | [{p['name']}](#{p['id']}){pilot} | {p['folder']} | {'yes' if made_one(p) else ''} |")
@@ -305,7 +354,7 @@ def write(collection: str, plans: dict[str, dict]) -> Path:
         for k, p in enumerate(present, 1):
             status = "Done: the reference exists." if made_one(p) else "Not made yet."
             lines += ["", f'<a id="{p["id"]}"></a>', "", f"## {k}. {p['name']}" + (" (pilot)" if p["pilot"] else ""),
-                      "", f"*{p['scientific_name']}* · `{p['id']}` · {p['folder']} · {status}", "",
+                      "", f"{label(p)} · `{p['id']}` · {p['folder']} · {status}", "",
                       f"Save as `build/.reference/{p['id']}/model-sheet.jpg`.", "", "```", prompt(p), "```"]
         (prompts / file).write_text("\n".join(lines) + "\n", encoding="utf-8")
     total = sum(len(ids) for ids in CATALOGUE[collection].values())

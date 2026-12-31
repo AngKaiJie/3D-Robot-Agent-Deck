@@ -1,0 +1,37 @@
+{
+  "id": "hydra",
+  "name": "The Lernaean Hydra",
+  "origin": "Greek myth, as Apollodorus describes it and the Caeretan hydria shows it",
+  "individual": true,
+  "generator": "limbless",
+  "options": [],
+  "folder": "Greek and Roman",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 6.0,
+    "height_m": 0.5,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": null
+  },
+  "size_notes": "No ancient source gives a size; about 6 m long with a body 50 cm thick (chosen), so the nine necks have room.",
+  "pose": "Rests on the ground with its thick serpent body in one loose coil, and nine long necks rising from the front of the body and fanning out side by side in an arc, each head facing forward; the middle head is a little larger and stands highest.",
+  "anatomy": "One thick serpent's body with no legs, tapering to a pointed tail. From the front of the body grow nine snake necks, each ending in a snake's head with its mouth closed. The middle head is slightly bigger than the others.",
+  "features": "Nine heads, as Apollodorus gives them, the middle one immortal, on one coiled serpent body, as on the Caeretan hydria. The middle head's gold marks it out; all the colours are chosen.",
+  "parts": ["heads:9"],
+  "colours": [
+    {"zone": "body, necks and heads", "colour": "deep green", "hex": "#2f6b46"},
+    {"zone": "belly and undersides of the necks", "colour": "pale yellow-green", "hex": "#cfdc9a"},
+    {"zone": "middle head", "colour": "bronze gold", "hex": "#b8913a"},
+    {"zone": "spots along the back", "colour": "dark green", "hex": "#1e4630"}
+  ],
+  "eyes": null,
+  "segmented": "body, tail and the nine necks",
+  "extra_views": [],
+  "avoid": "No legs, no wings, no fire, flames, smoke or glow. Exactly nine heads, all of them snake heads; not a dragon.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Lernaean_Hydra",
+    "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0022:text=Library:book=2:chapter=5:section=2"
+  ]
+}

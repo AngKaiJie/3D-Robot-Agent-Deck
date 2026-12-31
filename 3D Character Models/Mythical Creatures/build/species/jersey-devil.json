@@ -1,0 +1,37 @@
+{
+  "id": "jersey-devil",
+  "name": "The Jersey Devil",
+  "origin": "New Jersey folklore, as the Philadelphia Evening Bulletin pictured it in January 1909",
+  "individual": true,
+  "generator": "upright",
+  "options": [],
+  "folder": "Americas",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.9,
+    "height_m": 1.1,
+    "tail_m": 0.8,
+    "span_m": 1.8,
+    "mass_kg": null
+  },
+  "size_notes": "Accounts from 1909 vary; about 1.1 m tall standing (chosen).",
+  "pose": "Stands upright on its two hind legs with the body leaning slightly forward, the small clawed arms held in front of the chest, wings folded behind its back, head up and facing straight ahead, the forked tail resting on the ground behind it.",
+  "anatomy": "A long, horse-like head with two short horns, on a long neck. Two short arms with small clawed hands. Two bat-like wings of skin on its back. Two long hind legs ending in hooves, and a long, thin tail that ends in a fork.",
+  "features": "The Jersey Devil as the Philadelphia Evening Bulletin drew it in 1909: a horse-like head, horns, bat's wings, short clawed arms, hooves and a forked tail. Earlier papers called it the Leeds Devil. Colours chosen.",
+  "parts": ["head:horse", "wings:membrane", "feet:hooves"],
+  "colours": [
+    {"zone": "body, head, arms and legs", "colour": "dark brown", "hex": "#4e3a2e"},
+    {"zone": "muzzle and belly", "colour": "tan", "hex": "#b48e66"},
+    {"zone": "wing membranes", "colour": "grey-brown", "hex": "#7a6a5e"},
+    {"zone": "horns, claws and hooves", "colour": "cream", "hex": "#e6dbc0"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Not red and not a devil or demon figure: no pitchfork, no human face or hands. Not a sports logo. No fire, glow or glowing eyes.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Jersey_Devil",
+    "https://blogs.loc.gov/headlinesandheroes/2022/10/american-cryptids/"
+  ]
+}

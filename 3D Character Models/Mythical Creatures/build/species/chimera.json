@@ -1,0 +1,40 @@
+{
+  "id": "chimera",
+  "name": "The Chimera",
+  "origin": "Greek myth, as Homer and Hesiod describe her and the bronze Chimera of Arezzo shows her",
+  "individual": true,
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Greek and Roman",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 2.0,
+    "height_m": 1.1,
+    "tail_m": 0.9,
+    "span_m": null,
+    "mass_kg": null
+  },
+  "size_notes": "No ancient source gives a size; she has a lion's body, so she is lion-sized here (chosen). The Arezzo bronze is 78 cm tall.",
+  "pose": "Stands on all four legs in a low, braced stance, the lion head facing straight ahead, the goat's head rising from the middle of the back and also facing forward, and the snake tail curving up over the hindquarters with its head looking forward.",
+  "anatomy": "A lion's body with four legs and big paws, and a lion's head with a full mane. From the middle of the back rises a goat's neck and head with a short beard and two horns curving back. The tail is a snake: it grows from the base of the spine and ends in a snake's head with its mouth closed.",
+  "features": "Lion in front, snake behind and goat in the middle, as Homer says, with the goat's head rising from the back as on the bronze Chimera of Arezzo. Colours chosen from the three animals.",
+  "parts": ["heads:goat-on-back", "tail-tip:snake-head"],
+  "colours": [
+    {"zone": "lion body, head and legs", "colour": "tawny gold", "hex": "#c8964a"},
+    {"zone": "mane", "colour": "rust brown", "hex": "#8a4b25"},
+    {"zone": "goat head and neck", "colour": "warm grey-brown", "hex": "#8c7a68"},
+    {"zone": "goat horns", "colour": "ivory", "hex": "#e8dcc0"},
+    {"zone": "snake tail", "colour": "olive green", "hex": "#6b7d3a"},
+    {"zone": "underside of the snake tail", "colour": "pale yellow", "hex": "#e2d79a"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "No wings, no dragon's head and no fire, flames, smoke or glow. The snake's head never bites the goat's horn. Exactly three heads: lion, goat and snake.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Chimera_(mythology)",
+    "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0130:card=304",
+    "https://en.wikipedia.org/wiki/Chimera_of_Arezzo"
+  ]
+}

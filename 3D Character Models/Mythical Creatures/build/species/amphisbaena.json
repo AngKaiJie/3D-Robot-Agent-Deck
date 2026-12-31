@@ -1,0 +1,36 @@
+{
+  "id": "amphisbaena",
+  "name": "Amphisbaena",
+  "origin": "Greek and Roman lore, as Nicander, Lucan and Pliny the Elder describe it",
+  "individual": false,
+  "generator": "limbless",
+  "options": [],
+  "folder": "Greek and Roman",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 1.0,
+    "height_m": 0.06,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": null
+  },
+  "size_notes": "No ancient source gives a size; about 1 m long (chosen), like a medium-sized snake.",
+  "pose": "Lies flat on the ground in a gentle S-curve with the whole body resting on the ground and a head at each end raised just off the ground, both heads facing outward, away from each other.",
+  "anatomy": "A snake's body with no legs and no tail: each end of the body is a head with eyes and a closed mouth, and the two heads are the same size. The body is the same thickness all along.",
+  "features": "A serpent with a head at each end, as Nicander, Lucan and Pliny describe it. Colours chosen.",
+  "parts": ["heads:both-ends"],
+  "colours": [
+    {"zone": "body", "colour": "sandy brown", "hex": "#b08b5a"},
+    {"zone": "bands across the back", "colour": "dark brown", "hex": "#5a3f28"},
+    {"zone": "belly", "colour": "cream", "hex": "#ece0c2"}
+  ],
+  "eyes": null,
+  "segmented": "body",
+  "extra_views": [],
+  "avoid": "Not a two-headed snake with both heads at one end: there is one head at each end of the body. No legs, no wings, no tail tip.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Amphisbaena",
+    "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0137:book=8:chapter=35"
+  ]
+}

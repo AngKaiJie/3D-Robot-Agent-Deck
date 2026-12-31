@@ -1,0 +1,36 @@
+{
+  "id": "bi-fang",
+  "name": "Bi Fang",
+  "origin": "Chinese lore, as the Shan Hai Jing describes it",
+  "individual": false,
+  "generator": "bird",
+  "options": [],
+  "folder": "Asia",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 1.2,
+    "height_m": 1.3,
+    "tail_m": null,
+    "span_m": 2.2,
+    "mass_kg": null
+  },
+  "size_notes": "The Shan Hai Jing says it is like a crane, so it is crane-sized here (estimate from a large crane).",
+  "pose": "Stands upright on its single leg like a resting crane, body level, wings folded along its sides, long neck curved up and head facing straight ahead.",
+  "anatomy": "A crane-like bird with a long neck, a long, straight beak, two long wings and a short tail, and only one long, thin leg, in the middle of the body, ending in a foot with three forward toes.",
+  "features": "The Bi Fang of the Shan Hai Jing: like a crane, with one leg, blue-green with red markings and a white beak.",
+  "parts": ["legs:1"],
+  "colours": [
+    {"zone": "body, neck, head and wings", "colour": "blue-green", "hex": "#2f8a7a"},
+    {"zone": "markings on the wings and back", "colour": "red", "hex": "#c33a2e"},
+    {"zone": "beak", "colour": "white", "hex": "#f4f2ec"},
+    {"zone": "leg and foot", "colour": "dark grey", "hex": "#4a4a4c"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Exactly one leg, in the middle of the body; not a crane standing with one leg tucked up. No human face; no fire, flames or glow.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Bifang"
+  ]
+}

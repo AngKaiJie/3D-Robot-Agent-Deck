@@ -1,0 +1,39 @@
+{
+  "id": "phoenix",
+  "name": "Phoenix",
+  "origin": "Greek and Roman lore, as Herodotus and Pliny the Elder describe it",
+  "individual": false,
+  "generator": "bird",
+  "options": [],
+  "folder": "Greek and Roman",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.9,
+    "height_m": 0.75,
+    "tail_m": null,
+    "span_m": 2.1,
+    "mass_kg": null
+  },
+  "size_notes": "Herodotus says it is like an eagle in outline and size, so it is the size of a golden eagle here (estimate from an eagle's size).",
+  "pose": "Stands upright on both feet with its wings folded along its sides, head up and facing straight ahead with the crest raised, and the long tail hanging straight down behind it to the ground.",
+  "anatomy": "An eagle-like bird with a strong hooked beak, two legs with taloned feet, two broad wings and a long tail. A crest of long feathers on top of the head and a ruff of feathers around the neck.",
+  "features": "Shaped like an eagle, as Herodotus says, with Pliny's colours: a feathered crest, gold around the neck, a purple body and a blue tail with rose-coloured feathers. The fire belongs to later tellings, so there is none.",
+  "parts": [],
+  "colours": [
+    {"zone": "body and wings", "colour": "royal purple", "hex": "#5b2c83"},
+    {"zone": "neck ruff and crest", "colour": "gold", "hex": "#e0b13a"},
+    {"zone": "tail", "colour": "sky blue", "hex": "#4f8fd1"},
+    {"zone": "tips of the tail feathers", "colour": "rose pink", "hex": "#e48aa6"},
+    {"zone": "beak and feet", "colour": "pale gold", "hex": "#e9cf7a"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "No fire, flames, sparks, glow or rays. Not a red-and-orange fire bird, a peacock or a pheasant: the body and beak are an eagle's.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Phoenix_(mythology)",
+    "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=2:chapter=73",
+    "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0137:book=10:chapter=2"
+  ]
+}

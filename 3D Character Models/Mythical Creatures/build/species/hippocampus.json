@@ -1,0 +1,38 @@
+{
+  "id": "hippocampus",
+  "name": "Hippocampus",
+  "origin": "Greek myth, as Greek vase paintings show it and Pausanias describes it",
+  "individual": false,
+  "generator": "fish",
+  "options": [],
+  "folder": "Greek and Roman",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 3.5,
+    "height_m": 0.9,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": null
+  },
+  "size_notes": "No ancient source gives a size; Greek art draws its front half as big as a horse's, so about 3.5 m from nose to tail fin (chosen).",
+  "pose": "Swims level as if in open water: the horse's forequarters upright at the front, head held up and facing straight ahead, both front legs bent and reaching forward in a swimming stroke, and the long fish's tail curving back behind it in one gentle S-curve that ends in the tail fin.",
+  "anatomy": "The front half of a horse: a horse's head with two pointed ears, a neck with a fin-like crest instead of a mane, and two front legs, each ending in a webbed, fin-like hoof. Behind the chest the body becomes a long fish's tail with no hind legs, tapering to a wide tail fin split into two lobes.",
+  "features": "A horse in front and a fish behind, as on Greek vase paintings from the 6th century BC; Pausanias says it is a horse only as far as the chest and a sea monster behind. The colours are chosen.",
+  "parts": ["head:horse", "forelegs:horse"],
+  "colours": [
+    {"zone": "horse head, neck and front legs", "colour": "pale sea-foam grey", "hex": "#d9e3df"},
+    {"zone": "fin-crest on the neck and the fin-like hooves", "colour": "teal", "hex": "#2f8f8a"},
+    {"zone": "fish tail", "colour": "deep sea green", "hex": "#2c6a6a"},
+    {"zone": "belly and underside of the tail", "colour": "pale aqua", "hex": "#bfe3dc"},
+    {"zone": "tail fin", "colour": "teal blue", "hex": "#2a7899"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "No wings, rider, chariot or reins. Not the real sea horse (the small fish): the front is a true horse's head and legs. No spines or frills apart from the neck fin.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Hippocampus_(mythology)",
+    "https://www.theoi.com/Ther/Hippokampoi.html"
+  ]
+}

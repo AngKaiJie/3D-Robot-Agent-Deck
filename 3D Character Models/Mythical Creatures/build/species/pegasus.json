@@ -1,0 +1,39 @@
+{
+  "id": "pegasus",
+  "name": "Pegasus",
+  "origin": "Greek myth, as Hesiod tells of him and archaic Corinthian coins show him",
+  "individual": true,
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Greek and Roman",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 2.4,
+    "height_m": 1.6,
+    "tail_m": 0.9,
+    "span_m": 4.0,
+    "mass_kg": null
+  },
+  "size_notes": "No ancient source gives a size; Greek art draws him as a light horse, so about 1.6 m at the shoulder (chosen). The wingspan is chosen to suit the body.",
+  "pose": "Stands on all four hooves with its legs straight under its body, head held up on an arched neck and facing straight ahead, both wings folded back along its sides with their curled tips rising above the back, tail hanging relaxed behind it.",
+  "anatomy": "A horse with four legs, each ending in a single round hoof, a long arched neck with a short, upright, clipped mane, two pointed ears and a long flowing tail. Two large feathered bird's wings grow from the shoulders. Each wing is long and sickle-shaped, its long flight feathers curling up and forward at the tip, as on archaic Greek coins.",
+  "features": "A winged horse: bird's wings on a horse's body, curled at the tips in the archaic Greek manner. No ancient text gives his colour; white is a later tradition, used here, and the blue-grey wing tips are chosen.",
+  "parts": ["wings:feathered"],
+  "colours": [
+    {"zone": "body, head and legs", "colour": "white", "hex": "#f3f1ec"},
+    {"zone": "mane and tail", "colour": "light silver-grey", "hex": "#c9c9c4"},
+    {"zone": "wings", "colour": "cream white", "hex": "#f1ead8"},
+    {"zone": "curled tips of the long wing feathers", "colour": "pale blue-grey", "hex": "#a7b6c4"},
+    {"zone": "hooves and muzzle", "colour": "warm grey", "hex": "#8a8178"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "No rider, saddle, bridle or reins; no horn; no rainbow or pastel colours, glitter or stars. The wings are feathered bird's wings, never bat wings. Not a pony with a cartoon face.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Pegasus",
+    "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0130:card=270",
+    "https://www.theoi.com/Ther/HipposPegasos.html"
+  ]
+}

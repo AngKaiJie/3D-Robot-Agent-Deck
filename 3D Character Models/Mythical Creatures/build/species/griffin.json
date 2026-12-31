@@ -1,0 +1,39 @@
+{
+  "id": "griffin",
+  "name": "Griffin",
+  "origin": "Greek lore, as Ctesias describes it and archaic Greek bronzes show it",
+  "individual": false,
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Greek and Roman",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 1.9,
+    "height_m": 1.1,
+    "tail_m": 0.8,
+    "span_m": 3.2,
+    "mass_kg": null
+  },
+  "size_notes": "No ancient source gives a size; it has a lion's body, so it is lion-sized here (chosen), with a wingspan to suit.",
+  "pose": "Stands on all four legs with its legs straight under its body, the eagle head held up on a feathered neck and facing straight ahead, wings folded along its back, the lion's tail hanging in a relaxed curve behind it.",
+  "anatomy": "A lion's body with four lion's legs ending in big round paws, front and back, and a long lion's tail with a tuft at the end. An eagle's head with a strong hooked beak on a neck covered in feathers; two tall, upright pointed ears on top of the head and a small rounded knob on the forehead, as on archaic Greek bronzes. Two large feathered wings grow from the shoulders.",
+  "features": "Colours follow Ctesias as Aelian reports him: black feathers along the back, a red breast, white wings and dark-blue feathers on the neck. All four legs are a lion's, as in the oldest sources.",
+  "parts": ["head:eagle", "wings:feathered"],
+  "colours": [
+    {"zone": "eagle head and feathered neck", "colour": "dark blue", "hex": "#2d3f73"},
+    {"zone": "breast", "colour": "red", "hex": "#b8382f"},
+    {"zone": "wings", "colour": "white", "hex": "#f2f0ea"},
+    {"zone": "back of the body", "colour": "black", "hex": "#211f22"},
+    {"zone": "legs, belly, sides and tail", "colour": "tawny gold", "hex": "#c99a4e"},
+    {"zone": "beak", "colour": "golden yellow", "hex": "#e0b23c"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Not the heraldic griffin with eagle's forelegs: all four legs are a lion's, with paws. No crown, collar, shield or emblem, and not styled like a badge or logo.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Griffin",
+    "https://www.theoi.com/Thaumasios/Grypes.html"
+  ]
+}

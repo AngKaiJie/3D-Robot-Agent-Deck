@@ -1,0 +1,37 @@
+{
+  "id": "unicorn",
+  "name": "Unicorn",
+  "origin": "medieval European lore, as the Unicorn Tapestries show it",
+  "individual": false,
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Europe",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 2.1,
+    "height_m": 1.4,
+    "tail_m": 0.7,
+    "span_m": null,
+    "mass_kg": null
+  },
+  "size_notes": "No source gives a size; the tapestries show it about as big as a light horse, about 1.4 m at the shoulder (chosen).",
+  "pose": "Stands on all four legs with its legs straight under its body, head held up and facing straight ahead, the long spiral horn pointing forward and up, tail hanging relaxed behind it.",
+  "anatomy": "A slender, horse-like body on four legs ending in cloven hooves like a goat's. One long, straight, spiral-twisted horn in the middle of the forehead. A small goat's beard under the chin, a short mane, and a lion's tail: thin, with a tuft at the end.",
+  "features": "The unicorn of the Unicorn Tapestries in the Cloisters: white, with cloven hooves, a goat's beard, a lion's tail and one long spiral horn.",
+  "parts": [],
+  "colours": [
+    {"zone": "body, head, legs, mane and beard", "colour": "white", "hex": "#f4f2ed"},
+    {"zone": "horn", "colour": "ivory", "hex": "#ece2c6"},
+    {"zone": "hooves", "colour": "warm grey", "hex": "#8a8178"},
+    {"zone": "muzzle and inner ears", "colour": "soft pink-grey", "hex": "#d8c3bd"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "No rainbow or pastel colours, glitter, stars or sparkles; no wings. Not a pony with a cartoon face: slender and horse-like, with cloven hooves, a goat's beard and a tufted tail. No collar or fence.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Unicorn",
+    "https://www.metmuseum.org/art/collection/search/467642"
+  ]
+}

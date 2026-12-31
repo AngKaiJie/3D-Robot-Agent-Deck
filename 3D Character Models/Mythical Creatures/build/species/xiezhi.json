@@ -1,0 +1,36 @@
+{
+  "id": "xiezhi",
+  "name": "Xiezhi",
+  "origin": "Chinese lore, as Wang Chong describes it in the Lunheng",
+  "individual": false,
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Asia",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 1.3,
+    "height_m": 0.8,
+    "tail_m": 0.15,
+    "span_m": null,
+    "mass_kg": null
+  },
+  "size_notes": "No source gives a size; a large goat, about 80 cm at the shoulder (chosen).",
+  "pose": "Stands on all four legs with its legs straight under its body, head lowered a little and facing straight ahead so that its single horn points forward.",
+  "anatomy": "A sturdy goat with four legs ending in cloven hooves, a short tail and a beard under the chin. One long, straight horn grows from the middle of the forehead and points forward and up.",
+  "features": "The xiezhi of Han China, which Wang Chong describes as a one-horned goat that butts the guilty. Colours chosen.",
+  "parts": [],
+  "colours": [
+    {"zone": "body, head and legs", "colour": "dark slate grey", "hex": "#4f555c"},
+    {"zone": "beard and belly", "colour": "pale grey", "hex": "#c8c9c6"},
+    {"zone": "muzzle", "colour": "light grey", "hex": "#9b9d9b"},
+    {"zone": "horn and hooves", "colour": "black", "hex": "#1f1e1d"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Not a lion, a dog or a horse with a horn: it is a goat, with one horn only, not two. No mane, scales or flames; not yellow.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Xiezhi"
+  ]
+}

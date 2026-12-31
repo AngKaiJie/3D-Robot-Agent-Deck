@@ -1,0 +1,37 @@
+{
+  "id": "lindworm",
+  "name": "Lindworm",
+  "origin": "Central European folklore and heraldry, in its wingless form with only two legs",
+  "individual": false,
+  "generator": "sprawler",
+  "options": [],
+  "folder": "Europe",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 2.5,
+    "height_m": null,
+    "tail_m": 3.0,
+    "span_m": null,
+    "mass_kg": null
+  },
+  "size_notes": "No source gives a size; about 5.5 m from snout to tail tip (chosen).",
+  "pose": "Lies low with its long serpent body stretched along the ground in a gentle S-curve, the front of the body raised a little on its two front legs, head level and facing straight ahead, the long tail trailing behind it on the ground.",
+  "anatomy": "A wingless dragon with only two legs, both at the front: short, strong front legs with clawed feet. Behind them the body is a long serpent's body with no hind legs, lying on the ground and tapering into a long tail. A long dragon's head with a pointed snout and a low crest along the back of the neck.",
+  "features": "The lindworm as heraldry and Central European folklore draw it: a wingless dragon with only two legs, at the front, and a serpent's body behind. Colours chosen.",
+  "parts": ["legs:2-front"],
+  "colours": [
+    {"zone": "body, head and legs", "colour": "dark olive green", "hex": "#4c5a2e"},
+    {"zone": "belly and underside of the tail", "colour": "pale ochre", "hex": "#d8c27a"},
+    {"zone": "neck crest and claws", "colour": "dark brown", "hex": "#4a3626"},
+    {"zone": "spots along the back", "colour": "moss green", "hex": "#78874a"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "No wings and no hind legs: only two legs, both at the front. Not a snake with arms and not a lizard; the body lies on the ground behind the front legs. Mouth closed.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Lindworm",
+    "https://en.wikipedia.org/wiki/Wyvern"
+  ]
+}

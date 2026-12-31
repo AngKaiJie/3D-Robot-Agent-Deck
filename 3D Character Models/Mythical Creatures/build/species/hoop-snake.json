@@ -1,0 +1,36 @@
+{
+  "id": "hoop-snake",
+  "name": "Hoop snake",
+  "origin": "American folklore, as told from the 1780s",
+  "individual": false,
+  "generator": "limbless",
+  "options": [],
+  "folder": "Americas",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 1.5,
+    "height_m": 0.06,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": null
+  },
+  "size_notes": "The tales give no size; about 1.5 m long (chosen).",
+  "pose": "Lies flat on the ground in a gentle S-curve with the whole body resting on the ground, the head low at the front and facing straight ahead, and the sting at the tail tip lying flat at the end.",
+  "anatomy": "A snake with no legs: a smooth body, a rounded head and a closed mouth, tapering to a tail that ends in a sharp, horn-like sting.",
+  "features": "The hoop snake of American folklore, told of from the 1780s: it takes its tail in its mouth and rolls along like a hoop, and it has a venomous sting in its tail. Colours chosen.",
+  "parts": ["tail-tip:sting"],
+  "colours": [
+    {"zone": "body and head", "colour": "tan", "hex": "#b8955e"},
+    {"zone": "rings around the body", "colour": "dark brown", "hex": "#4b3322"},
+    {"zone": "belly", "colour": "cream", "hex": "#ece0c2"},
+    {"zone": "sting", "colour": "black", "hex": "#1f1d1c"}
+  ],
+  "eyes": null,
+  "segmented": "body and tail",
+  "extra_views": ["a view of it rolling along as an upright hoop, its tail tip held in its mouth"],
+  "avoid": "Only the last view rolls as a hoop; in the other views it lies flat on the ground. No rattle, hood, horns or legs; mouth closed.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Hoop_snake"
+  ]
+}

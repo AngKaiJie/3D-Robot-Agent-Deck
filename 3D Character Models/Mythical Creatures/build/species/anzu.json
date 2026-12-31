@@ -1,0 +1,38 @@
+{
+  "id": "anzu",
+  "name": "Anzu",
+  "origin": "Sumerian myth, as the copper relief from Tell al-Ubaid shows it",
+  "individual": true,
+  "generator": "bird",
+  "options": [],
+  "folder": "Middle East and Egypt",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 1.2,
+    "height_m": 1.0,
+    "tail_m": null,
+    "span_m": 2.6,
+    "mass_kg": null
+  },
+  "size_notes": "No source gives a size; a very large eagle, about 1.2 m long with a 2.6 m wingspan (chosen).",
+  "pose": "Stands upright on both feet facing straight ahead, wings folded at its sides, the lion's head seen full face, tail hanging straight down behind it.",
+  "anatomy": "An eagle's body with two broad wings, two strong legs with taloned feet and a short fan-shaped tail, topped by a lion's head with a short mane, round ears and a short muzzle in place of an eagle's head and beak.",
+  "features": "Anzu as the copper relief from Tell al-Ubaid shows it: a lion-headed eagle, its head turned to face the viewer. Colours chosen from the relief's copper and its green patina.",
+  "parts": ["head:lion"],
+  "colours": [
+    {"zone": "eagle body and wings", "colour": "copper brown", "hex": "#a8603a"},
+    {"zone": "lion head", "colour": "tawny gold", "hex": "#c99a4e"},
+    {"zone": "mane", "colour": "dark copper", "hex": "#7a3f24"},
+    {"zone": "long wing feathers and tail", "colour": "verdigris green", "hex": "#5aa08a"},
+    {"zone": "legs and talons", "colour": "golden yellow", "hex": "#d9b04a"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Not a griffin: a lion's head on an eagle's body, with two legs only and no beak. Not the later Assyrian lion-griffin. No stags and no crown; mouth closed.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Anz%C3%BB",
+    "https://www.britishmuseum.org/collection/object/W_1919-1011-4874"
+  ]
+}
