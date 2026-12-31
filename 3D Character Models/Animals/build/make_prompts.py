@@ -1,5 +1,5 @@
 """Check every species plan and write the reference-image prompts, for both collections that share this pipeline:
-Animals (this folder) and Dinosaurs (3D Character Models/Dinosaurs/: dinosaurs, a pterosaur and Ice Age mammals).
+Animals (this folder) and Dinosaurs (3D Character Models/Dinosaurs/: dinosaurs and other prehistoric animals).
 
     python make_prompts.py            check the plans, then write each collection's build/prompts/ (and
                                       build/prompts/queue.txt, every prompt not made yet, one per line, for pasting
@@ -74,8 +74,24 @@ CATALOGUE = {
         "hopper": ["frog", "toad", "tree-frog", "poison-dart-frog", "bullfrog"],
     },
     "Dinosaurs": {
-        "quadruped": ["triceratops", "stegosaurus", "brachiosaurus", "woolly-mammoth", "sabre-toothed-cat"],
-        "bird": ["t-rex", "velociraptor", "pterodactyl"],
+        "quadruped": [
+            "triceratops", "stegosaurus", "brachiosaurus", "mammuthus", "smilodon",
+            "diplodocus", "brontosaurus", "amargasaurus", "kentrosaurus", "ankylosaurus", "styracosaurus",
+            "protoceratops", "parasaurolophus", "iguanodon", "edmontosaurus",
+            "woolly-rhinoceros", "megaloceros", "dire-wolf", "megatherium", "glyptodon",
+        ],
+        "bird": [
+            "tyrannosaurus", "velociraptor", "pteranodon",
+            "coelophysis", "plateosaurus", "allosaurus", "ceratosaurus", "dilophosaurus", "compsognathus",
+            "spinosaurus", "carnotaurus", "giganotosaurus", "baryonyx", "therizinosaurus", "oviraptor", "gallimimus",
+            "pachycephalosaurus", "psittacosaurus",
+            "archaeopteryx", "microraptor", "rhamphorhynchus", "dimorphodon", "quetzalcoatlus", "terror-bird",
+        ],
+        "sprawler": ["dimetrodon", "deinosuchus", "plesiosaurus", "liopleurodon", "mosasaurus"],
+        "fish": ["tiktaalik", "ichthyosaurus", "megalodon"],
+        "arthropod": ["elrathia", "meganeura"],
+        "soft-body": ["dactylioceras"],
+        "limbless": ["titanoboa"],
     },
 }
 PILOTS = {"red-fox", "chimpanzee", "pigeon", "clownfish", "bottlenose-dolphin", "green-iguana", "sea-turtle",
@@ -86,7 +102,7 @@ OPTIONS = {"hop", "trunk", "flightless", "membrane-wings", "theropod", "shell", 
 FOLDERS = {
     "Animals": {"Mammals", "Birds", "Fish", "Reptiles", "Amphibians", "Insects and Arachnids", "Crustaceans",
                 "Molluscs and Others"},
-    "Dinosaurs": {"Jurassic", "Cretaceous", "Ice Age"},
+    "Dinosaurs": {"Paleozoic", "Triassic", "Jurassic", "Cretaceous", "Cenozoic", "Ice Age"},
 }
 SEXES = {"male", "female", "either"}
 FIELDS = {
@@ -109,8 +125,8 @@ NUMBERS = {3: "three", 4: "four", 5: "five", 6: "six", 7: "seven"}
 # First words kept capitalised inside a sentence. A miss only changes a capital letter, which the image model ignores.
 PROPER = {"african", "american", "arctic", "asian", "atlantic", "bornean", "burmese", "california", "canada",
           "bengal", "boer", "egyptian", "eurasian", "european", "gaboon", "galápagos", "german", "hereford",
-          "hercules", "holstein", "indian", "japanese", "komodo", "mexican", "nile", "north", "pacific", "siberian",
-          "suffolk", "virginia", "west"}
+          "hercules", "holstein", "indian", "irish", "japanese", "komodo", "mexican", "nile", "north", "pacific",
+          "siberian", "suffolk", "virginia", "west"}
 
 
 def problems(path: Path, plan: dict, collection: str) -> list[str]:

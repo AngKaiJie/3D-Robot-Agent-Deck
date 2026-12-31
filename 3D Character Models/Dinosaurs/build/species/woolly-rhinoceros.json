@@ -1,0 +1,34 @@
+{
+  "id": "woolly-rhinoceros",
+  "name": "Woolly rhinoceros",
+  "scientific_name": "Coelodonta antiquitatis",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Ice Age",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 3.4,
+    "height_m": 1.5,
+    "tail_m": 0.48,
+    "span_m": null,
+    "mass_kg": 1800.0
+  },
+  "size_notes": "Adults 3.2-3.6 m from head to the base of the tail and 1.45-1.6 m at the shoulder (some estimates up to about 1.9 m); tail about 45-50 cm with a tuft of coarse hair; mass about 1.5-2 tonnes (some estimates 2.4-2.9 tonnes). Front horn typically 1-1.35 m long in adults, rear horn up to about 47 cm; ears no longer than about 24 cm (estimates from fossils and frozen carcasses).",
+  "pose": "Stands on all four short sturdy legs with the legs straight under its body, the long head held low and facing straight ahead, the long front horn sweeping forward and up, the shoulder hump high, short tail hanging down.",
+  "anatomy": "Four short sturdy legs, each foot with three hoofed toes. Two horns in a line on the nose: one very long front horn, flattened from side to side and curving forward and up, and one much shorter rear horn between the eyes. A long low head, two small pointed ears, a tall hump over the shoulders and one short tail ending in a tuft of hair.",
+  "features": "A very long blade-like front horn, flattened sideways, in front of a short second horn; a long head carried low; a fatty hump over the shoulders; short legs; small ears; and a long shaggy coat, longest on the hump, neck and lower flanks, shown as smooth vinyl shapes with no fur texture. The colouring is a reconstruction based on preserved hair, which is brown in frozen adult carcasses.",
+  "colours": [
+    {"zone": "body, head and upper legs", "colour": "golden brown", "hex": "#a8743e"},
+    {"zone": "long hair on the hump, neck, chin and lower flanks, and the tail tuft", "colour": "dark brown", "hex": "#5c3e28"},
+    {"zone": "horns", "colour": "dark horn grey", "hex": "#4b443d"},
+    {"zone": "hooves", "colour": "near-black", "hex": "#2c2622"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "The shaggy coat as a few smooth sculpted vinyl shapes, no fur strands or texture; two horns in a line on the nose, the front one long and flattened sideways, not a round cone; small ears; mouth closed; natural adult proportions.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Woolly_rhinoceros"
+  ]
+}

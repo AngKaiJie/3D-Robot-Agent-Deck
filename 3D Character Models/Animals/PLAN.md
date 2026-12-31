@@ -6,12 +6,13 @@ Blender by script, working from generated reference images, as the robots were b
 images guide the modelling and are never part of a model. No third-party models, textures, HDRIs or image-to-3D
 services are used. Each animal is exported as a self-contained `.glb` that the React app finds on its own.
 
-**Status (2026-12-30): planned, not built.** The style is chosen: glossy vinyl designer toys (see
+**Status (2026-12-31): planned, not built.** The style is chosen: glossy vinyl designer toys (see
 [The style](#the-style-glossy-vinyl-designer-toys)). Every animal has a plan in `build/species/` and a reference-image
-prompt in `build/prompts/`. The style anchor is made, and so are 13 model sheets: the fox and the 12 pilots that test
-the body plans. The other 196 are not. Nothing is modelled yet, and Blender is not installed on this machine yet
-(Step 0). On 2026-12-30 the dinosaurs, the pterosaur and the Ice Age mammals moved to a collection of their own
-beside this one, [Dinosaurs](../Dinosaurs/PLAN.md). This folder's generators and prompt script build them too.
+prompt in `build/prompts/`. The style anchor is made, and so are all 209 model sheets: the fox and the 12 pilots that
+test the body plans on 2026-12-30, the other 196 on 2026-12-31. Nothing is modelled yet, and Blender is not installed
+on this machine yet (Step 0). On 2026-12-30 the dinosaurs, the pterosaur and the Ice Age mammals moved to a collection
+of their own beside this one, [Dinosaurs](../Dinosaurs/PLAN.md), which now plans 56 prehistoric animals. This folder's
+generators and prompt script build them too.
 
 ## How to get a lot of animals
 
@@ -97,10 +98,10 @@ The pilot species of each generator is in **bold**: the first one built, which p
    spider, scorpion, **crab**, hermit crab, lobster, shrimp, crayfish, horseshoe crab.
 10. **Soft-body (10):** **octopus**, squid, cuttlefish, jellyfish, nautilus, snail, slug, starfish, sea urchin, sea
     anemone.
-209 in all, plus 8 in [Dinosaurs](../Dinosaurs/PLAN.md): the dinosaurs, a pterosaur and two Ice Age mammals, built
-by the `quadruped` and `bird` generators here. Every one is a generic real species. None is a copy of a named character, mascot or a model from a
-game or film. The exact species behind each name (for example, "parrot" is the African grey parrot) is in its plan,
-`build/species/<id>.json`.
+209 in all, plus 56 in [Dinosaurs](../Dinosaurs/PLAN.md): dinosaurs, pterosaurs, sea reptiles and other prehistoric
+animals, built by the generators here. Every one is a generic real species. None is a copy of a named character,
+mascot or a model from a game or film. The exact species behind each name (for example, "parrot" is the African grey
+parrot) is in its plan, `build/species/<id>.json`.
 
 ## Steps
 

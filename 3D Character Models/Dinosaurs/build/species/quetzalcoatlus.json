@@ -1,0 +1,35 @@
+{
+  "id": "quetzalcoatlus",
+  "name": "Quetzalcoatlus",
+  "scientific_name": "Quetzalcoatlus northropi",
+  "generator": "bird",
+  "options": ["membrane-wings"],
+  "folder": "Cretaceous",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 7.0,
+    "height_m": 4.5,
+    "tail_m": null,
+    "span_m": 10.5,
+    "mass_kg": 200.0
+  },
+  "size_notes": "All estimates. Wingspan about 10-11 m in recent estimates (older ones ranged far wider); mass mostly estimated at 200-250 kg, with one recent study at about 150 kg. About 2-3 m tall at the shoulder, with the head reaching over 4 m up when standing (height_m is that head height). No skull or full body is known for this species, so its head follows its smaller relative Quetzalcoatlus lawsoni, and its length of about 7 m from beak tip to tail is a rough estimate scaled from that relative (about 3.5 m long).",
+  "pose": "Stands tall on all fours like a giraffe: wings folded so each long wing finger tucks up and back along the arm, the long straight arms acting as front legs resting on the three small clawed fingers, hind legs straight under the hips, body sloping up steeply to the shoulders, the long stiff neck raised up and forward, the long head held level facing straight ahead.",
+  "anatomy": "Two arms that are also the wings, each with one hugely long wing finger and three small clawed fingers that touch the ground; each wing is a skin membrane stretched from the wing finger to the hind leg. Two hind legs, each foot flat on the ground with four clawed toes. A very long, straight, stiff neck, a huge long head with a straight, pointed, toothless beak and a low crest on top of the skull, a small body and a tiny tail.",
+  "features": "Giraffe-tall when standing, with an enormous long, pointed, toothless beak, a very long straight neck, long front limbs made of the folded wings, a small body and short hind legs. The colouring is a reconstruction.",
+  "colours": [
+    {"zone": "body, neck, head and legs", "colour": "ash grey", "hex": "#a6a299"},
+    {"zone": "throat and belly", "colour": "off-white", "hex": "#ece9e1"},
+    {"zone": "wing membranes and arms", "colour": "dark chestnut", "hex": "#5c3828"},
+    {"zone": "beak", "colour": "pale bone", "hex": "#e6dbbf"},
+    {"zone": "feet and claws", "colour": "dark grey", "hex": "#3a3736"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "A pterosaur, not a bird or a bat: no bird feathers, no teeth, each wing held by one long finger; on the ground it stands and walks on all fours with the wings folded, never upright on two legs; no tall or backswept crest; a very short tail.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Quetzalcoatlus"
+  ]
+}

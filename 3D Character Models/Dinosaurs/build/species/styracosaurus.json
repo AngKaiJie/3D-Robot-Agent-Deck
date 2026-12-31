@@ -1,0 +1,35 @@
+{
+  "id": "styracosaurus",
+  "name": "Styracosaurus",
+  "scientific_name": "Styracosaurus albertensis",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Cretaceous",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 3.8,
+    "height_m": 1.5,
+    "tail_m": 1.7,
+    "span_m": null,
+    "mass_kg": 2200.0
+  },
+  "size_notes": "S. albertensis was about 5.5-5.8 m long and stood about 1.65 m at the hips; mass is estimated at about 1.8-2.7 tonnes. The nose horn and the longest frill spikes were each about 50-60 cm long. Head-body (about 3.8 m, including a large skull) and tail (about 1.7 m) are split from a 5.5 m total, and the shoulder height of about 1.5 m is an estimate.",
+  "pose": "Stands on all four legs with the back nearly level, the big head held low and facing straight ahead with the frill raised behind it, front legs semi-upright with the elbows slightly out, tail held straight out behind, clear of the ground.",
+  "anatomy": "Four sturdy legs: short front feet with five fingers, the inner three bearing blunt hoof-like nails, and hind feet with four hoofed toes. One long straight nose horn pointing upwards, and only low bumps over the eyes, no brow horns. A solid bony frill with six long spikes, three on each side, fanning out backwards from its top edge, the longest about as long as the nose horn, and small knobs along its side edges. A narrow parrot-like beak, one fairly short thick tail.",
+  "features": "A crown of six long spikes around the top of the frill, one tall straight nose horn, no brow horns, a deep barrel body on stout legs and a short thick tail. The colouring is a reconstruction.",
+  "colours": [
+    {"zone": "body, head, legs and tail", "colour": "stone grey", "hex": "#9a9488"},
+    {"zone": "throat, belly and under the tail", "colour": "pale cream", "hex": "#e8dfc8"},
+    {"zone": "frill", "colour": "crimson", "hex": "#ad2f2c"},
+    {"zone": "nose horn, frill spikes and beak", "colour": "pale horn", "hex": "#ece0c2"},
+    {"zone": "hoof-like nails", "colour": "dark grey-brown", "hex": "#463c34"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Current science: front legs semi-upright with the fingers pointing outwards, not sprawling like a lizard's, and no hands turned palm-down (no pronated wrists); a solid frill with no holes; no long brow horns; no spikes, quills or plates along the back; tail held clear of the ground, not dragging.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Styracosaurus"
+  ]
+}

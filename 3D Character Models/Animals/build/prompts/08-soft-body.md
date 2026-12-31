@@ -7,15 +7,15 @@ For each animal: in Google Flow, choose **Image**, **Nano Banana 2.1**, **16:9**
 | # | Animal | Folder | Done |
 |---|---|---|---|
 | 1 | [Common octopus](#octopus) (pilot) | Molluscs and Others | yes |
-| 2 | [European squid](#squid) | Molluscs and Others |  |
-| 3 | [Common cuttlefish](#cuttlefish) | Molluscs and Others |  |
-| 4 | [Moon jellyfish](#jellyfish) | Molluscs and Others |  |
-| 5 | [Chambered nautilus](#nautilus) | Molluscs and Others |  |
-| 6 | [Garden snail](#snail) | Molluscs and Others |  |
-| 7 | [Pacific banana slug](#slug) | Molluscs and Others |  |
-| 8 | [Common starfish](#starfish) | Molluscs and Others |  |
-| 9 | [Purple sea urchin](#sea-urchin) | Molluscs and Others |  |
-| 10 | [Beadlet anemone](#sea-anemone) | Molluscs and Others |  |
+| 2 | [European squid](#squid) | Molluscs and Others | yes |
+| 3 | [Common cuttlefish](#cuttlefish) | Molluscs and Others | yes |
+| 4 | [Moon jellyfish](#jellyfish) | Molluscs and Others | yes |
+| 5 | [Chambered nautilus](#nautilus) | Molluscs and Others | yes |
+| 6 | [Garden snail](#snail) | Molluscs and Others | yes |
+| 7 | [Pacific banana slug](#slug) | Molluscs and Others | yes |
+| 8 | [Common starfish](#starfish) | Molluscs and Others | yes |
+| 9 | [Purple sea urchin](#sea-urchin) | Molluscs and Others | yes |
+| 10 | [Beadlet anemone](#sea-anemone) | Molluscs and Others | yes |
 
 <a id="octopus"></a>
 
@@ -47,7 +47,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 2. European squid
 
-*Loligo vulgaris* · `squid` · Molluscs and Others · Not made yet.
+*Loligo vulgaris* · `squid` · Molluscs and Others · Done: the reference exists.
 
 Save as `build/.reference/squid/model-sheet.jpg`.
 
@@ -73,7 +73,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 3. Common cuttlefish
 
-*Sepia officinalis* · `cuttlefish` · Molluscs and Others · Not made yet.
+*Sepia officinalis* · `cuttlefish` · Molluscs and Others · Done: the reference exists.
 
 Save as `build/.reference/cuttlefish/model-sheet.jpg`.
 
@@ -99,7 +99,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 4. Moon jellyfish
 
-*Aurelia aurita* · `jellyfish` · Molluscs and Others · Not made yet.
+*Aurelia aurita* · `jellyfish` · Molluscs and Others · Done: the reference exists.
 
 Save as `build/.reference/jellyfish/model-sheet.jpg`.
 
@@ -123,7 +123,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 5. Chambered nautilus
 
-*Nautilus pompilius* · `nautilus` · Molluscs and Others · Not made yet.
+*Nautilus pompilius* · `nautilus` · Molluscs and Others · Done: the reference exists.
 
 Save as `build/.reference/nautilus/model-sheet.jpg`.
 
@@ -147,7 +147,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 6. Garden snail
 
-*Cornu aspersum* · `snail` · Molluscs and Others · Not made yet.
+*Cornu aspersum* · `snail` · Molluscs and Others · Done: the reference exists.
 
 Save as `build/.reference/snail/model-sheet.jpg`.
 
@@ -171,7 +171,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 7. Pacific banana slug
 
-*Ariolimax columbianus* · `slug` · Molluscs and Others · Not made yet.
+*Ariolimax columbianus* · `slug` · Molluscs and Others · Done: the reference exists.
 
 Save as `build/.reference/slug/model-sheet.jpg`.
 
@@ -195,7 +195,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 8. Common starfish
 
-*Asterias rubens* · `starfish` · Molluscs and Others · Not made yet.
+*Asterias rubens* · `starfish` · Molluscs and Others · Done: the reference exists.
 
 Save as `build/.reference/starfish/model-sheet.jpg`.
 
@@ -219,7 +219,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 9. Purple sea urchin
 
-*Strongylocentrotus purpuratus* · `sea-urchin` · Molluscs and Others · Not made yet.
+*Strongylocentrotus purpuratus* · `sea-urchin` · Molluscs and Others · Done: the reference exists.
 
 Save as `build/.reference/sea-urchin/model-sheet.jpg`.
 
@@ -243,7 +243,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 10. Beadlet anemone
 
-*Actinia equina* · `sea-anemone` · Molluscs and Others · Not made yet.
+*Actinia equina* · `sea-anemone` · Molluscs and Others · Done: the reference exists.
 
 Save as `build/.reference/sea-anemone/model-sheet.jpg`.
 

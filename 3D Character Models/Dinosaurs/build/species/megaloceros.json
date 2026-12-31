@@ -1,0 +1,35 @@
+{
+  "id": "megaloceros",
+  "name": "Megaloceros",
+  "scientific_name": "Megaloceros giganteus",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Ice Age",
+  "pilot": false,
+  "sex": "male",
+  "size": {
+    "length_m": 3.0,
+    "height_m": 2.0,
+    "tail_m": 0.18,
+    "span_m": null,
+    "mass_kg": 600.0
+  },
+  "size_notes": "About 2-2.1 m at the shoulder and 450-600 kg, up to 700 kg or more in big males; antlers up to about 3.6 m from tip to tip and 40 kg. Head-body about 3 m and a tail of about 18 cm are estimates, by comparison with the moose (a deer of similar body size) and the fallow deer (its closest living relative).",
+  "pose": "Stands on all four long legs with the legs straight under its body, head held level at shoulder height facing straight ahead, the huge antlers spread out wide to the sides, tail down.",
+  "anatomy": "Four long legs, each ending in a cloven hoof of two toes. Two enormous antlers spreading out sideways: each has a forward-pointing brow tine near the base, a long beam and a broad flat palm with a row of short points along its back edge. Two ears, a tall hump over the shoulders, one short tail.",
+  "features": "The largest antlers of any deer, each a broad flat palm on a long beam; a tall dark hump over the shoulders; a slender deer-like head with no overhanging muzzle or throat bell, unlike a moose; and long slender legs. The colouring is a reconstruction based on Upper Palaeolithic cave paintings, which show a light coat with a dark stripe along the back, a dark stripe on each flank, a dark collar on the throat and a dark chin strap.",
+  "colours": [
+    {"zone": "body, head, neck and upper legs", "colour": "light fawn", "hex": "#cfa974"},
+    {"zone": "shoulder hump, stripe along the back, stripe along each flank from shoulder to haunch, collar on the throat and chin strap", "colour": "dark brown", "hex": "#4f3a28"},
+    {"zone": "belly and inner legs", "colour": "cream", "hex": "#efe4cc"},
+    {"zone": "antlers", "colour": "pale bone", "hex": "#e9dcbc"},
+    {"zone": "nose and hooves", "colour": "near-black brown", "hex": "#2e241d"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Not a moose: broad palmate antlers on long beams with a brow tine at the base, a deer-like muzzle with no overhanging nose and no hanging throat bell; mouth closed; natural adult proportions.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Irish_elk"
+  ]
+}

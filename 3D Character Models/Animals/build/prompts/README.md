@@ -6,17 +6,17 @@ For each animal: in Google Flow, choose **Image**, **Nano Banana 2.1**, **16:9**
 
 | File | Generator | Animals | Done |
 |---|---|---|---|
-| [01-quadruped.md](01-quadruped.md) | `quadruped` | 62 of 62 | 1 |
-| [02-bird.md](02-bird.md) | `bird` | 39 of 39 | 1 |
-| [03-arthropod.md](03-arthropod.md) | `arthropod` | 25 of 25 | 3 |
-| [04-fish.md](04-fish.md) | `fish` | 23 of 23 | 1 |
-| [05-sprawler.md](05-sprawler.md) | `sprawler` | 17 of 17 | 2 |
-| [06-marine-mammal.md](06-marine-mammal.md) | `marine-mammal` | 12 of 12 | 1 |
-| [07-upright.md](07-upright.md) | `upright` | 10 of 10 | 1 |
-| [08-soft-body.md](08-soft-body.md) | `soft-body` | 10 of 10 | 1 |
-| [09-limbless.md](09-limbless.md) | `limbless` | 6 of 6 | 1 |
-| [10-hopper.md](10-hopper.md) | `hopper` | 5 of 5 | 1 |
+| [01-quadruped.md](01-quadruped.md) | `quadruped` | 62 of 62 | 62 |
+| [02-bird.md](02-bird.md) | `bird` | 39 of 39 | 39 |
+| [03-arthropod.md](03-arthropod.md) | `arthropod` | 25 of 25 | 25 |
+| [04-fish.md](04-fish.md) | `fish` | 23 of 23 | 23 |
+| [05-sprawler.md](05-sprawler.md) | `sprawler` | 17 of 17 | 17 |
+| [06-marine-mammal.md](06-marine-mammal.md) | `marine-mammal` | 12 of 12 | 12 |
+| [07-upright.md](07-upright.md) | `upright` | 10 of 10 | 10 |
+| [08-soft-body.md](08-soft-body.md) | `soft-body` | 10 of 10 | 10 |
+| [09-limbless.md](09-limbless.md) | `limbless` | 6 of 6 | 6 |
+| [10-hopper.md](10-hopper.md) | `hopper` | 5 of 5 | 5 |
 
-209 of 209 plans written, 13 model sheets made.
+209 of 209 plans written, 209 model sheets made.
 
-[queue.txt](queue.txt) holds the 196 prompts not made yet, one per line with a blank line between, in build order, for pasting in bulk. Each one still needs `style.jpg` attached. It shrinks each time this script runs.
+[queue.txt](queue.txt) holds the 0 prompts not made yet, one per line with a blank line between, in build order, for pasting in bulk. Each one still needs `style.jpg` attached. It shrinks each time this script runs.

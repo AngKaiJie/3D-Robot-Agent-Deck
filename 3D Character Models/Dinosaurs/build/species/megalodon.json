@@ -1,0 +1,33 @@
+{
+  "id": "megalodon",
+  "name": "Megalodon",
+  "scientific_name": "Otodus megalodon",
+  "generator": "fish",
+  "options": [],
+  "folder": "Cenozoic",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 15.0,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 23000.0
+  },
+  "size_notes": "Known only from teeth and vertebrae, so all sizes are estimates. Mature males are estimated at about 10.5-14.3 m and females at about 13.3-17 m; maximum estimates range from about 14 to 24 m. Recent studies (2024-2025) favour a longer, more slender body than a scaled-up great white, which gives lower masses: a 16.4 m specimen is estimated at 27-34 tonnes. A typical adult is taken as about 15 m and about 23 tonnes, scaled from that specimen; body depth is not known.",
+  "pose": "Swims level with its body straight, mouth closed, pectoral fins held out to the sides, tail fin straight behind it and head facing straight ahead along the body.",
+  "anatomy": "Five gill slits on each side, two large pectoral fins, one large triangular first dorsal fin, one small second dorsal fin, two pelvic fins, one small anal fin and one tall crescent-shaped tail fin.",
+  "features": "A giant shark with a long streamlined body, slimmer than a great white's, a conical snout, a big head with wide jaws and a large triangular dorsal fin. Its exact shape is uncertain because no skeleton survives; recent studies favour a longer, slimmer build than older reconstructions. The colouring is a reconstruction.",
+  "colours": [
+    {"zone": "back, upper sides, top of the head and tops of the fins", "colour": "dark steel grey", "hex": "#505a63"},
+    {"zone": "belly, lower sides and lower jaw", "colour": "cream white", "hex": "#f0ebde"},
+    {"zone": "trailing edges of the dorsal, pectoral and tail fins", "colour": "charcoal", "hex": "#2f3236"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Not just a scaled-up great white shark: a longer, slimmer body; mouth closed, no teeth showing, no grin or frown.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Megalodon"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "ichthyosaurus",
+  "name": "Ichthyosaurus",
+  "scientific_name": "Ichthyosaurus communis",
+  "generator": "fish",
+  "options": [],
+  "folder": "Jurassic",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 1.7,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": null
+  },
+  "size_notes": "Adults up to about 2 m in total length; a typical adult is taken as about 1.7 m (estimate). No reliable mass estimate is published. The largest known Ichthyosaurus, of another species, is estimated at about 3 m.",
+  "pose": "Swims level with its body straight, the four flippers held out to the sides and angled slightly back, the tall tail fin straight behind it and the head facing straight ahead along the body, mouth closed.",
+  "anatomy": "Four flippers: two broad front flippers and two much smaller back flippers. One triangular fleshy dorsal fin on the middle of the back and one tall crescent-shaped tail fin standing upright, with the backbone running down into its lower lobe. A long, narrow, pointed snout, very large eyes and a smooth dolphin-shaped body with no visible neck.",
+  "features": "A dolphin-shaped reptile: a smooth streamlined body, a long thin beak-like snout, huge eyes, a triangular dorsal fin, a tall upright crescent tail fin, broad front flippers and small back flippers. It breathed air and lived its whole life at sea. Pigment preserved in related ichthyosaurs points to a dark back over a lighter belly. The colouring is a reconstruction.",
+  "colours": [
+    {"zone": "back, top of the head and snout, dorsal fin, tail fin and tops of the flippers", "colour": "dark chocolate brown", "hex": "#5a4436"},
+    {"zone": "throat, belly, lower jaw and undersides of the flippers", "colour": "pale sand", "hex": "#e6d8bf"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "A reptile, not a dolphin or a fish: four flippers and no blowhole on top of the head; the tail fin stands upright, not flat like a dolphin's flukes; never on land; mouth closed, no grin.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Ichthyosaurus",
+    "https://app.pan.pl/archive/published/app62/app003762017.html"
+  ]
+}

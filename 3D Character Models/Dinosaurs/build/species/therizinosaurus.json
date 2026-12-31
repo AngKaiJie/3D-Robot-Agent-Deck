@@ -1,0 +1,35 @@
+{
+  "id": "therizinosaurus",
+  "name": "Therizinosaurus",
+  "scientific_name": "Therizinosaurus cheloniformis",
+  "generator": "bird",
+  "options": ["theropod"],
+  "folder": "Cretaceous",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 9.0,
+    "height_m": 3.0,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 5000.0
+  },
+  "size_notes": "Adults about 9-10 m long, 4-5 m tall with the neck raised, and about 3-6.6 tonnes (estimates vary; about 5 tonnes is often given). Its hind legs were about 3 m long, so the hip height of about 3 m is an estimate. It is known mainly from arms, claws and leg bones, so its body shape is reconstructed from its relatives.",
+  "pose": "Stands on its two thick legs with the wide body held fairly level, tilted up a little at the chest, the short tail held out behind, clear of the ground, the long neck curving up and forward so the small head faces straight ahead, the long arms folded against the sides with the huge claws hanging down and back, clear of the ground.",
+  "anatomy": "Two thick legs, each foot with four broad clawed toes, all four touching the ground (the inner toe shorter). Two long arms, each with three fingers ending in enormous, long, flattened, gently curved claws, palms facing inwards. A small head with a toothless beak at the front and the mouth closed (its skull is not known, so the head follows its relatives), a long neck, a wide pot-bellied body, broad hips and a short tail. No wings. A coat of simple feathers on the head, neck, body, arms and tail, as in its smaller relatives, shown as smooth sculpted shapes, with longer feathers on the arms; the lower legs and feet bare.",
+  "features": "A towering feathered plant-eater with a small beaked head on a long neck, a wide pot belly, thick four-toed legs, a short tail and three giant scythe-like claws on each hand, among the longest claws of any land animal. The colouring is a reconstruction.",
+  "colours": [
+    {"zone": "body, neck, arms, upper legs and tail feathers", "colour": "chocolate brown", "hex": "#5e4232"},
+    {"zone": "head and throat", "colour": "cream", "hex": "#ede2c8"},
+    {"zone": "lower legs and feet (bare skin)", "colour": "grey", "hex": "#7e7870"},
+    {"zone": "beak", "colour": "dark grey", "hex": "#3a3634"},
+    {"zone": "claws", "colour": "pale horn", "hex": "#e8dcc0"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Current science: feathered, not scaly; a plant-eater with a small toothless beak, not a meat-eater with fangs; the claws are long and flattened, not short hooks; walks on two legs, never on all fours, and is not upright like a kangaroo; tail held out clear of the ground; palms facing inwards, no pronated wrists; no flight feathers forming wings.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Therizinosaurus"
+  ]
+}

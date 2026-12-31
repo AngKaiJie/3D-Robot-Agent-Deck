@@ -1,6 +1,6 @@
 {
-  "id": "woolly-mammoth",
-  "name": "Woolly mammoth",
+  "id": "mammuthus",
+  "name": "Mammuthus",
   "scientific_name": "Mammuthus primigenius",
   "generator": "quadruped",
   "options": ["trunk"],

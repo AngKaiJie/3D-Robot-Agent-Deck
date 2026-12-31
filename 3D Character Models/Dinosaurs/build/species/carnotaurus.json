@@ -1,0 +1,34 @@
+{
+  "id": "carnotaurus",
+  "name": "Carnotaurus",
+  "scientific_name": "Carnotaurus sastrei",
+  "generator": "bird",
+  "options": ["theropod"],
+  "folder": "Cretaceous",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 7.8,
+    "height_m": 2.4,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 1500.0
+  },
+  "size_notes": "Known from one skeleton, estimated at about 7.5-8 m long and about 1.3-2.1 tonnes (estimates). The hip height of about 2.4 m is an estimate from its 1.03 m thigh bone.",
+  "pose": "Stands on its two long legs with the body level and horizontal, the tail held straight out behind, clear of the ground, the short deep head held forward on a thick neck, facing straight ahead, the tiny arms held at the sides.",
+  "anatomy": "Two long slender legs, each foot with three large forward-pointing toes and a small dewclaw held off the ground. Two extremely small stubby arms, far smaller than a tyrannosaur's, each ending in two short stiff fingers with no large claws, palms facing inwards. A short, deep head with one thick cone-shaped horn above each eye, pointing up and out to the side, an upward-curving lower jaw and lips covering the teeth. One long tail, thick at the base. No wings.",
+  "features": "A short, deep head with two thick horns over the eyes like a bull's, tiny stubby arms, long slender running legs, a deep body and large low rounded bumps scattered along the neck, back and sides. The colouring is a reconstruction.",
+  "colours": [
+    {"zone": "body, neck, head, legs and tail", "colour": "brick red", "hex": "#a6473a"},
+    {"zone": "throat, belly and under the tail", "colour": "sand", "hex": "#e2cba6"},
+    {"zone": "bands across the back and tail", "colour": "dark red-brown", "hex": "#5e2a24"},
+    {"zone": "horns and claws", "colour": "dark grey", "hex": "#3a3432"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Current science: the large bumps are scattered, not in neat rows; the arms are tiny with no grasping claws; the horns are short and thick, not long; body horizontal and tail held straight out, not upright like a kangaroo and not dragging; mouth closed with lips covering the teeth; palms facing inwards, no pronated wrists; no feathers.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Carnotaurus"
+  ]
+}

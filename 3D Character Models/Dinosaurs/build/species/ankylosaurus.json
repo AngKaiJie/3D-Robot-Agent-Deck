@@ -1,0 +1,34 @@
+{
+  "id": "ankylosaurus",
+  "name": "Ankylosaurus",
+  "scientific_name": "Ankylosaurus magniventris",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Cretaceous",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 4.6,
+    "height_m": 1.4,
+    "tail_m": 2.4,
+    "span_m": null,
+    "mass_kg": 6000.0
+  },
+  "size_notes": "Estimated at 6-8 m in total length and 4.8-8 tonnes, standing about 1.4-1.7 m at the hips; the skull is up to about 65 cm long and 75 cm wide, and the tail club up to about 60 cm long. Head-body (about 4.6 m) and tail with its club (about 2.4 m) are split from a 7 m total, and the shoulder height of about 1.4 m is an estimate: the hind legs are longer than the front legs.",
+  "pose": "Stands on all four legs held fairly upright under a broad, low body, the back gently arched, the wide head held low and facing straight ahead, the tail held straight out behind, clear of the ground, with the club raised off the ground at its tip.",
+  "anatomy": "Four short, sturdy legs, the hind legs longer than the front legs: five short hoof-like toes on each front foot and three on each hind foot. A broad head wider than it is long, with four short pyramid-shaped horns: two at the back corners of the skull pointing backwards and out to the sides, and two on the cheeks below them pointing backwards and down. Two bony half-rings over the top of the neck, each set with keeled plates. Bands of flat, oval, keeled plates across the back and sides, with small round studs between them. One stiff tail ending in a broad, rounded bony club made of two large knobs side by side.",
+  "features": "A very wide, low, tank-like body covered in bands of bony plates, a broad triangular head with short horns at its back corners, a stiff tail ending in a heavy rounded club, and short sturdy legs. The colouring is a reconstruction.",
+  "colours": [
+    {"zone": "body, head, legs and tail", "colour": "dark umber", "hex": "#5c4434"},
+    {"zone": "armour plates, neck half-rings, head horns and tail club", "colour": "sand", "hex": "#d4b67e"},
+    {"zone": "throat and belly", "colour": "pale buff", "hex": "#e2d1a8"},
+    {"zone": "beak and toenails", "colour": "black-brown", "hex": "#2e2622"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Tail and club held clear of the ground, not dragging; legs fairly upright under the body, not sprawling like a lizard's; no long spikes along the sides or back; no tall upright plates on the back; the club is a smooth rounded knob with no spikes.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Ankylosaurus"
+  ]
+}

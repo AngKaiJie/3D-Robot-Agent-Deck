@@ -1,0 +1,34 @@
+{
+  "id": "giganotosaurus",
+  "name": "Giganotosaurus",
+  "scientific_name": "Giganotosaurus carolinii",
+  "generator": "bird",
+  "options": ["theropod"],
+  "folder": "Cretaceous",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 12.5,
+    "height_m": 3.6,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 6800.0
+  },
+  "size_notes": "Adults about 12-13 m long (the type specimen about 12.5 m); mass estimates range widely, from about 4.2 to 13.8 tonnes, with most recent ones about 5.5-8.5 tonnes. The hip height of about 3.6 m is an estimate from its 1.37 m thigh bone.",
+  "pose": "Stands on its two legs with the body level and horizontal, the tail held straight out behind as a counterbalance, clear of the ground, the long low head held forward on a thick S-curved neck, facing straight ahead, short arms tucked in.",
+  "anatomy": "Two massive legs, each foot with three large forward-pointing toes and a small dewclaw held off the ground. Two short arms, each with three clawed fingers (as in its close relatives; its hands are not known), palms facing inwards. A long, low, narrow head with rough low ridges along the top of the snout and a short backward-angled crest just in front of each eye, lips covering the teeth; one long heavy tail. No wings.",
+  "features": "A huge predator with a long, low, narrow head, narrower than a tyrannosaur's, with rough ridges along the snout, a deep body, short three-fingered arms, massive legs and a long tail. The colouring is a reconstruction.",
+  "colours": [
+    {"zone": "body, neck, head, legs and tail", "colour": "warm grey", "hex": "#8c8278"},
+    {"zone": "throat, belly and under the tail", "colour": "pale cream", "hex": "#e9e1d0"},
+    {"zone": "stripes across the back and tail", "colour": "dark grey-brown", "hex": "#4a423c"},
+    {"zone": "claws", "colour": "pale horn", "hex": "#e3d7bd"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Not a tyrannosaur: head long, low and narrow, not wide at the back; three fingers on each hand, not two; body horizontal and tail held straight out, not upright like a kangaroo and not dragging; mouth closed with lips covering the teeth; palms facing inwards, no pronated wrists; scaly skin shown smooth, with no feather coat; no horns or sail.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Giganotosaurus"
+  ]
+}

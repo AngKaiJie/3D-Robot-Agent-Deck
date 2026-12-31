@@ -1,0 +1,34 @@
+{
+  "id": "titanoboa",
+  "name": "Titanoboa",
+  "scientific_name": "Titanoboa cerrejonensis",
+  "generator": "limbless",
+  "options": [],
+  "folder": "Cenozoic",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 12.8,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 1000.0
+  },
+  "size_notes": "Estimated at about 12.8 m total length (give or take about 2.2 m) from its vertebrae, and up to about 14.3 m in a later skull-based estimate; mass estimates run from about 730 to 1,135 kg, so a typical adult here is about 1,000 kg (estimated). No measured body diameter is known; popular accounts give up to about 1 m at the thickest point.",
+  "pose": "Lies stretched out flat on the ground in one long, gentle S-curve, the whole body resting on the ground from neck to tail, never coiled or piled up; the head is held low just above the ground at the front of the body, no higher than the body is thick, level and facing straight ahead.",
+  "anatomy": "No legs. One extremely long, massively thick and heavy body that tapers to a short tail; a broad, blunt head, a little wider than the neck.",
+  "features": "An enormous, very thick, heavy boa-like body, a broad blunt head and large dark blotches along the back and sides. The colouring is a reconstruction.",
+  "colours": [
+    {"zone": "body and head", "colour": "dark grey-green", "hex": "#5c6650"},
+    {"zone": "oval blotches along the back and sides", "colour": "black", "hex": "#22231e"},
+    {"zone": "belly", "colour": "pale yellow", "hex": "#e2d28a"}
+  ],
+  "eyes": null,
+  "segmented": "body and tail",
+  "extra_views": [],
+  "avoid": "No hypnotic or spiral eyes and no grin; mouth closed with no fangs showing; no rattle, hood or horns; natural snake posture lying stretched out along the ground, not wrapped around anything; never rearing up like a cobra and never coiled in a pile; the neck is not raised upright in any view, including the front and three-quarter views.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Titanoboa",
+    "https://www.floridamuseum.ufl.edu/science/at-45-feet-long-titanoboa-snake-ruled-the-amazon/"
+  ]
+}

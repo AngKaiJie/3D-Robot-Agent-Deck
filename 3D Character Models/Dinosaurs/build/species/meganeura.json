@@ -1,0 +1,36 @@
+{
+  "id": "meganeura",
+  "name": "Meganeura",
+  "scientific_name": "Meganeura monyi",
+  "generator": "arthropod",
+  "options": ["winged"],
+  "folder": "Paleozoic",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.4,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": 0.7,
+    "mass_kg": 0.06
+  },
+  "size_notes": "Wingspan about 65-75 cm, each wing up to 32 cm long. Body length is not well known: a specimen is described as almost 40 cm long, and some estimates are longer. Mass estimates range from about 18 g to 150 g; 60 g is taken here. All estimates. Late Carboniferous, about 300 million years ago, France.",
+  "pose": "Perches with its long body level and low on six legs, all four wings held open and flat out to the sides at right angles to the body, head facing straight ahead, abdomen held straight out behind.",
+  "anatomy": "Six strong spiny legs, held forward close under the thorax. Two short bristle-like antennae. Four long, narrow wings of similar size (two forewings and two hindwings) with a dense net of fine veins. A rounded head with two large compound eyes and strong toothed jaws, a large thorax, and a long abdomen of ten segments, nearly as thick as the thorax, with two small appendages at its tip.",
+  "features": "A giant griffinfly, a relative of dragonflies rather than a true dragonfly: four huge, finely veined wings held flat, a big head with large eyes, a bulky thorax, spiny legs and a long, thick abdomen. The colouring is a reconstruction.",
+  "colours": [
+    {"zone": "abdomen", "colour": "deep teal", "hex": "#2e6c76"},
+    {"zone": "thorax and head", "colour": "bronze", "hex": "#9a7a3c"},
+    {"zone": "rings between the abdomen segments, and legs", "colour": "black", "hex": "#1e1c1c"},
+    {"zone": "wings, with fine dark veins", "colour": "clear smoky amber", "hex": "#ece2c8"}
+  ],
+  "eyes": null,
+  "segmented": "six legs",
+  "extra_views": [],
+  "avoid": "A griffinfly, not a modern dragonfly: no dark spot near the wing tips; the abdomen nearly as thick as the thorax, not needle-thin. Natural posture with the body level and the wings flat out to the sides, never standing upright. No smile, no humanlike face, no hands.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Meganeura",
+    "https://en.wikipedia.org/wiki/Griffinfly",
+    "https://theconversation.com/are-the-paleozoic-eras-giant-dragonflies-still-among-us-102384"
+  ]
+}

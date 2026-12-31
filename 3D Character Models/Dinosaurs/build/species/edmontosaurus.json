@@ -1,0 +1,35 @@
+{
+  "id": "edmontosaurus",
+  "name": "Edmontosaurus",
+  "scientific_name": "Edmontosaurus annectens",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Cretaceous",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 5.5,
+    "height_m": 2.2,
+    "tail_m": 5.5,
+    "span_m": null,
+    "mass_kg": 5600.0
+  },
+  "size_notes": "Large adult E. annectens reached about 12 m long, with an average full-grown mass of about 5.6 tonnes; a few rare giants may have neared 15 m. Head-body (about 5.5 m) and tail (about 5.5 m) are split from an 11 m total, and the shoulder height of about 2.2 m when standing on all fours is an estimate.",
+  "pose": "Stands on all four legs with the hips higher than the shoulders, the front of the back curving down to the shoulders, the neck curving up so the long head is held level and facing straight ahead, the stiff tail held straight out behind, clear of the ground.",
+  "anatomy": "Four legs, the front legs much shorter and slimmer than the hind legs: four fingers on each hand, three of them joined in a narrow fleshy mitten ending in small hooves and a short separate little finger; three toes with wedge-shaped hooves and a fleshy heel pad on each hind foot. A long, low head with no crest, ending in a broad, flat, toothless duck-like bill. A low fleshy crest along the middle of the neck and back that becomes a single row of small spikes along the top of the tail. One long, deep tail.",
+  "features": "A long, low head with a wide flat duck bill and no head crest, a low fleshy ridge down the neck and back that turns into a row of small spikes along the tail, strong hind legs, slim hoofed front legs and a long level tail. The ridge, spikes and hooves follow fossil 'mummies' described in 2025. The colouring is a reconstruction.",
+  "colours": [
+    {"zone": "body, head, legs and tail", "colour": "charcoal grey", "hex": "#4c4d4f"},
+    {"zone": "throat, belly and under the tail", "colour": "pale grey-cream", "hex": "#e0dccd"},
+    {"zone": "fleshy ridge and tail spikes", "colour": "brick red", "hex": "#a8402c"},
+    {"zone": "bill and hooves", "colour": "pale horn", "hex": "#e6d8b6"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Resting on all four legs, not upright like a kangaroo; no bony crest, comb or wattle on the head; no frill or plates on the back, only the low fleshy ridge and the small tail spikes; tail held clear of the ground, not dragging.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Edmontosaurus",
+    "https://news.uchicago.edu/story/uchicago-paleontologists-unveil-duck-billed-dinosaur-mummies"
+  ]
+}

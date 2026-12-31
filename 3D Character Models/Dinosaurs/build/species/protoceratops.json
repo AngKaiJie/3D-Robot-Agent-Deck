@@ -1,0 +1,34 @@
+{
+  "id": "protoceratops",
+  "name": "Protoceratops",
+  "scientific_name": "Protoceratops andrewsi",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Cretaceous",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 1.1,
+    "height_m": 0.5,
+    "tail_m": 0.7,
+    "span_m": null,
+    "mass_kg": 80.0
+  },
+  "size_notes": "Adults reached up to about 2-2.5 m in length and about 62-104 kg. Head-body (about 1.1 m, including a large head) and tail (about 0.7 m) are split from a 1.8 m total, and the shoulder height of about 0.5 m is an estimate: the hind legs are longer than the front legs.",
+  "pose": "Stands on all four legs with the hips a little higher than the shoulders, the big head held low and facing straight ahead with the frill swept back over the neck, front legs semi-upright with the elbows slightly out, tail held straight out behind, clear of the ground.",
+  "anatomy": "Four legs, the hind legs longer than the front legs: five fingers on each front foot, the inner three with blunt claws, and four toes on each hind foot with broad, flat, shovel-like claws. No horns: a low pointed bump on top of the snout and one short downward-pointing point on each cheek. A large, solid frill swept back over the neck, a deep, narrow, parrot-like beak, and one tail that is deep from top to bottom, with a low sail-like ridge along the top of its front half.",
+  "features": "A big head with a deep hooked beak, a broad fan-shaped frill swept back over the neck, no horns, a compact body and a deep tail with a low ridge along its top. The colouring is a reconstruction.",
+  "colours": [
+    {"zone": "body, head, legs and tail", "colour": "pale khaki", "hex": "#bdae7e"},
+    {"zone": "throat, belly and under the tail", "colour": "cream", "hex": "#eee4c6"},
+    {"zone": "stripes across the back and tail", "colour": "dark brown", "hex": "#5a4230"},
+    {"zone": "beak and claws", "colour": "dark grey", "hex": "#3c3834"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "No nose or brow horns; a solid frill with no holes; front legs semi-upright, not sprawling like a lizard's, and no hands turned palm-down (no pronated wrists); no spikes or plates along the back; tail held clear of the ground, not dragging.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Protoceratops"
+  ]
+}

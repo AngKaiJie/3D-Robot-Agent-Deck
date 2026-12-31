@@ -1,0 +1,35 @@
+{
+  "id": "psittacosaurus",
+  "name": "Psittacosaurus",
+  "scientific_name": "Psittacosaurus mongoliensis",
+  "generator": "bird",
+  "options": ["theropod"],
+  "folder": "Cretaceous",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 1.8,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 18.0
+  },
+  "size_notes": "Adults reach about 2 m long and probably over 20 kg at their largest (the largest known thigh bone is about 21 cm), so a typical adult is taken as about 1.8 m and 18 kg (estimates). No hip height was found. Adults walked on two legs; the young walked on all four.",
+  "pose": "Stands on its two legs with the body level and horizontal, the long tail held straight out behind, clear of the ground, the quills on the tail standing up, head held forward facing straight ahead, short arms held up off the ground with palms facing inwards.",
+  "anatomy": "Two legs, each foot with four toes: three long forward-pointing toes with blunt claws and a short inner toe. Two short arms, each hand with four fingers (not five). A short, tall, boxy head with a deep, rounded, parrot-like beak on both jaws and a short pointed flare sticking out from each cheek. One long tail with a row of long, stiff, bristle-like quills standing up along the top of its front half. No horns on the nose or above the eyes, no neck frill.",
+  "features": "A short, deep head with a parrot-like beak and pointed cheek flares, a compact body on two legs, short four-fingered arms and a long tail topped with a crest of long quills. The countershading, darker above and paler below with dark patches on the face and shoulders, follows the colour preserved in a Psittacosaurus fossil; the exact shades are a reconstruction.",
+  "colours": [
+    {"zone": "back, sides, head, legs and top of the tail", "colour": "chocolate brown", "hex": "#6e4a32"},
+    {"zone": "throat, belly, inner legs and under the tail", "colour": "pale cream", "hex": "#efe2c6"},
+    {"zone": "patches on the face and shoulders", "colour": "dark brown", "hex": "#3e2b20"},
+    {"zone": "tail quills", "colour": "tan", "hex": "#b89068"},
+    {"zone": "beak and claws", "colour": "dark grey", "hex": "#3a3634"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Current science: adults stand on two legs, not on all four; scaly skin, shown smooth, with no feather coat, only the row of quills on the tail, shaped as smooth sculpted spines; no horns on the nose or above the eyes, no neck frill; tail held straight out, clear of the ground.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Psittacosaurus"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "pachycephalosaurus",
+  "name": "Pachycephalosaurus",
+  "scientific_name": "Pachycephalosaurus wyomingensis",
+  "generator": "bird",
+  "options": ["theropod"],
+  "folder": "Cretaceous",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 4.5,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 410.0
+  },
+  "size_notes": "About 4.5 m long and an estimated 370-450 kg. These are estimates: the skeleton below the head is poorly known, so the body is reconstructed from the skull and from smaller relatives. The skull dome is up to about 22-25 cm thick. No hip height was found.",
+  "pose": "Stands on its two strong legs with the body level and horizontal, the heavy tail held straight out behind, clear of the ground, the domed head held forward on a short thick neck facing straight ahead, short arms tucked in with palms facing inwards.",
+  "anatomy": "Two long strong legs, each foot with three forward-pointing toes ending in blunt claws and a small inner toe set higher up. Two short arms with small five-fingered hands, palms facing inwards. A big skull with a thick, smooth, rounded bony dome on top, a ring of bony knobs and short blunt spikes around the back and sides of the dome, small knobs on top of the snout, and a small pointed beak with tiny leaf-shaped teeth behind it. One long, heavy, stiff tail. No horns, no frill, no wings.",
+  "features": "A tall, smooth, rounded dome on top of the head like a helmet, ringed at the back with knobbly bumps and short blunt spikes, a short knobbly snout with a small pointed beak, a deep wide body, strong legs, short arms and a long, thick, stiff tail. The colouring is a reconstruction.",
+  "colours": [
+    {"zone": "body, head, legs and tail", "colour": "dusty teal", "hex": "#4f837d"},
+    {"zone": "throat, belly and under the tail", "colour": "pale sage", "hex": "#d4dcc0"},
+    {"zone": "skull dome", "colour": "ivory", "hex": "#efe6d0"},
+    {"zone": "knobs and spikes around the dome and on the snout", "colour": "dark brown", "hex": "#4a3628"},
+    {"zone": "beak and claws", "colour": "dark grey", "hex": "#3a3836"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Current science: body level and tail held straight out, not upright like a kangaroo and not dragging; scaly skin, shown smooth, with no feathers; mouth closed; the top of the dome is smooth and rounded, with the knobs and spikes only around its back and sides and on the snout; head facing forward, not lowered to butt.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Pachycephalosaurus"
+  ]
+}

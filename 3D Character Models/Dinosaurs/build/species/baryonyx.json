@@ -1,0 +1,34 @@
+{
+  "id": "baryonyx",
+  "name": "Baryonyx",
+  "scientific_name": "Baryonyx walkeri",
+  "generator": "bird",
+  "options": ["theropod"],
+  "folder": "Cretaceous",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 8.5,
+    "height_m": 2.5,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 1700.0
+  },
+  "size_notes": "The only good skeleton, which may not have been fully grown, is estimated at about 7.5-10 m long, 2.5 m tall at the hips and 1.2-2 tonnes (estimates); adults may have been larger.",
+  "pose": "Stands on its two legs with the body level and horizontal, the long tail held straight out behind, clear of the ground, the long low snout held forward on a fairly straight neck, facing straight ahead, the strong arms folded in against the chest with the big thumb claws curving down.",
+  "anatomy": "Two strong legs, each foot with three large forward-pointing toes and a small dewclaw held off the ground. Two strong arms, each with three clawed fingers, the thumb carrying a huge curved claw about 30 cm long, palms facing inwards. A long, low, narrow snout like a gharial's with a rounded spoon-shaped tip, a notch in the upper jaw behind the tip and a small triangular crest on top of the snout, lips covering the teeth. A long, fairly straight neck, at most a low ridge along the back, and one long tail. No wings, no sail.",
+  "features": "A long, narrow, crocodile-like snout with a rounded spoon-shaped tip, a small crest on the snout, a long straight neck, sturdy arms with a huge hooked claw on each thumb and a long tail; a fish-eater. The colouring is a reconstruction.",
+  "colours": [
+    {"zone": "body, neck, head, legs and tail", "colour": "khaki", "hex": "#a3995f"},
+    {"zone": "throat, belly and under the tail", "colour": "pale cream", "hex": "#ece5c8"},
+    {"zone": "stripes across the back and tail", "colour": "dark brown", "hex": "#554430"},
+    {"zone": "claws", "colour": "pale horn", "hex": "#e6dabe"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "No tall sail, only a low ridge along the back at most; neck straighter than other big meat-eaters'; body horizontal and tail held straight out, not upright like a kangaroo and not dragging; mouth closed with lips covering the teeth; palms facing inwards, no pronated wrists; scaly skin shown smooth, with no feather coat.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Baryonyx"
+  ]
+}

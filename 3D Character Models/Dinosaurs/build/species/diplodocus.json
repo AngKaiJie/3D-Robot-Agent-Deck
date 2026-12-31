@@ -1,0 +1,35 @@
+{
+  "id": "diplodocus",
+  "name": "Diplodocus",
+  "scientific_name": "Diplodocus carnegii",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Jurassic",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 11.5,
+    "height_m": 3.3,
+    "tail_m": 13.5,
+    "span_m": null,
+    "mass_kg": 13000.0
+  },
+  "size_notes": "D. carnegii is estimated at 24-26 m in total length (the type specimen about 26 m) and 12-14.8 tonnes in modern estimates. The tail is about 55% of the total length, so head-body including the neck (about 11.5 m) and tail (about 13.5 m) are split from a 25 m total. The shoulder height of about 3.3 m is an estimate: the front legs were slightly shorter than the hind legs, so the hips stood a little higher.",
+  "pose": "Stands on all four pillar-like legs with the back nearly level and the hips slightly higher than the shoulders, the long neck held out forward almost level with the back, rising only gently (about 15-20 degrees), the small head level and facing straight ahead, the very long tail held straight out behind, clear of the ground, thinning to a whip-like tip.",
+  "anatomy": "Four column-like legs, the front legs slightly shorter than the hind legs: each front foot is a round stump with one thumb claw on the inner side, each hind foot has three large claws on its inner toes. One very long, slender neck; a small, long, low head; one extremely long tail ending in a thin whiplash.",
+  "features": "A long, low, slender body, a very long thin neck held out almost level, a small long head, a tail even longer than the neck that thins to a whip, and fairly slim legs: slimmer and lighter-built than Brontosaurus. The colouring is a reconstruction.",
+  "colours": [
+    {"zone": "body, neck, head, legs and tail", "colour": "sandy tan", "hex": "#c8a26a"},
+    {"zone": "throat, belly and under the tail", "colour": "cream", "hex": "#ece0c0"},
+    {"zone": "broad bands across the neck, back and tail", "colour": "chestnut brown", "hex": "#86502e"},
+    {"zone": "claws", "colour": "dark grey", "hex": "#3e3a36"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Tail held clear of the ground, not dragging; neck held out forward, not straight up like a giraffe's; a slim neck, not deep and heavy; nostrils at the front of the snout, no snorkel on top of the head; a land animal, not standing in water; no spikes, plates or frills along the back.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Diplodocus",
+    "https://www.nhm.ac.uk/discover/quick-questions/how-big-was-diplodocus-carnegii.html"
+  ]
+}

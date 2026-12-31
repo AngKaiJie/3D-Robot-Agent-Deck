@@ -1,0 +1,36 @@
+{
+  "id": "glyptodon",
+  "name": "Glyptodon",
+  "scientific_name": "Glyptodon clavipes",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Ice Age",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 2.3,
+    "height_m": 1.4,
+    "tail_m": 1.2,
+    "span_m": null,
+    "mass_kg": 2000.0
+  },
+  "size_notes": "A partial skeleton of G. clavipes measures about 3.5 m in total length with a shell 1.7 m long, the shell about 60% as tall as it is long; mass about 2 tonnes for G. clavipes (other species about 0.4-1.2 tonnes, and estimates vary widely). Head-body about 2.3 m, tail about 1.2 m and a height of about 1.4 m to the top of the shell are estimates split from those figures.",
+  "pose": "Stands on all four short thick legs with the high domed shell over its body, the short deep head level and facing straight ahead, the armoured tail held straight out behind, just clear of the ground.",
+  "anatomy": "Four short thick column-like legs: four toes on each front foot and five on each hind foot, each with a short blunt hoof-like nail. One solid domed shell with no flexible bands, a separate armoured cap on top of the head, and one thick armoured tail made of eight or nine bony rings ending in a short armoured tube. A short deep head with a wide blunt muzzle.",
+  "features": "A giant armoured relative of armadillos with one solid, high, rounded shell like an upturned bowl, made of hundreds of small fused bony plates often arranged in rosettes; an armoured cap on the head; a short deep face; and a thick tail ringed with armour. Unlike an armadillo's, the shell has no bands across the middle and cannot bend. The colouring is a reconstruction.",
+  "colours": [
+    {"zone": "shell, head cap and tail rings", "colour": "dark taupe brown", "hex": "#6f5f4e"},
+    {"zone": "rosette rings on the shell", "colour": "cream", "hex": "#e6d7b5"},
+    {"zone": "face, legs and skin between the tail rings", "colour": "warm grey", "hex": "#9a8f82"},
+    {"zone": "hoof-like nails", "colour": "dark grey", "hex": "#3c3834"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "One solid rigid shell with no bands across the middle, not an armadillo's banded shell; no spikes or club on the tail; the legs show beneath the shell; natural adult proportions.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Glyptodon",
+    "https://tetzoo.com/blog/2025/11/18/the-life-appearance-of-glyptodonts",
+    "https://etc.usf.edu/clipart/69900/69975/69975_glyptodon.htm"
+  ]
+}

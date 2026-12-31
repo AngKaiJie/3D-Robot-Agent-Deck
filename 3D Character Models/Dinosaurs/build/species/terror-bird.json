@@ -1,0 +1,36 @@
+{
+  "id": "terror-bird",
+  "name": "Terror bird",
+  "scientific_name": "Phorusrhacos longissimus",
+  "generator": "bird",
+  "options": ["flightless"],
+  "folder": "Cenozoic",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 1.7,
+    "height_m": 1.7,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 100.0
+  },
+  "size_notes": "Standing height estimated at 1.4-1.9 m (one estimate 2.4 m) and mass at about 93-130 kg; the skull alone is about 52-65 cm long. All estimates. No bill-to-tail length was found, so length_m repeats the standing height. No wingspan is known. Lived in Patagonia in the Miocene, about 18-13 million years ago.",
+  "pose": "Stands on both long legs with its body level, small wings folded against its sides, the strong neck raised in an S-curve, the huge head held level facing straight ahead, the short tail held clear of the ground.",
+  "anatomy": "Two long slender legs, each foot with four toes: three large forward-pointing toes with big curved claws on the ground and a small first toe at the back held off the ground. Two small folded wings; it could not fly. A huge, tall, narrow head with a deep, sharply hooked beak, a strong neck and one short tail.",
+  "features": "A giant flightless hunting bird: an enormous axe-shaped head with a tall, narrow, hooked beak, a thick neck, a compact feathered body with small wings and long running legs. The colouring is a reconstruction.",
+  "colours": [
+    {"zone": "body, neck, head and wings", "colour": "dusky grey-brown", "hex": "#6f6358"},
+    {"zone": "throat, chest and belly", "colour": "cream", "hex": "#ece0c8"},
+    {"zone": "bars across the wings and tail", "colour": "dark brown", "hex": "#3e3028"},
+    {"zone": "beak, legs and feet", "colour": "mustard yellow", "hex": "#d9a83a"},
+    {"zone": "claws", "colour": "black", "hex": "#24201e"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "A bird, not a dinosaur: a toothless hooked beak, no teeth; short tail feathers, no long bony tail; feathers as smooth sculpted shapes; head up and facing forward, not striking downwards.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Phorusrhacos",
+    "https://en.wikipedia.org/wiki/Terror_bird"
+  ]
+}

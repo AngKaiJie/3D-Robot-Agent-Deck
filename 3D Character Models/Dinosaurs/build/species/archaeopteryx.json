@@ -1,0 +1,34 @@
+{
+  "id": "archaeopteryx",
+  "name": "Archaeopteryx",
+  "scientific_name": "Archaeopteryx lithographica",
+  "generator": "bird",
+  "options": [],
+  "folder": "Jurassic",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.45,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": 0.6,
+    "mass_kg": 0.75
+  },
+  "size_notes": "Known specimens range from small juveniles up to about 50 cm long with a wingspan of about 70 cm, and mass is estimated at 0.5-1 kg. A typical adult is taken as about 45 cm from snout to tail tip, with a 60 cm wingspan and 0.75 kg (estimates). Roughly raven-sized.",
+  "pose": "Stands on the ground on its two legs with the body level, the long feathered tail held straight out behind, clear of the ground, head held forward facing straight ahead, wings folded against the sides with palms facing inwards and the three claws showing at the front of each wing.",
+  "anatomy": "Two legs, each foot with four clawed toes: three forward-pointing toes and a short first toe on the inner side. Two broad wings with long flight feathers, each with three separate clawed fingers at its front edge. A narrow snout with small teeth instead of a beak, feathered 'trousers' on the legs, and one long bony tail with a pair of feathers on each segment, forming a long feathered frond.",
+  "features": "A raven-sized feathered dinosaur with broad rounded wings, three claws on each wing, a toothed snout instead of a beak, feathered legs and a long bony tail fringed with feathers along both sides. The black wings follow the colour found in a fossil feather; the rest of the colouring is a reconstruction.",
+  "colours": [
+    {"zone": "head, neck, body and leg feathers", "colour": "smoky grey", "hex": "#8c8884"},
+    {"zone": "wings and tail feathers", "colour": "matte black", "hex": "#201e20"},
+    {"zone": "throat and chest", "colour": "pale grey", "hex": "#d6d2ca"},
+    {"zone": "jaws, feet and claws", "colour": "dark slate", "hex": "#45484c"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Not a modern bird: small teeth, not a beak; a long bony tail fringed with feathers, not a short fan of tail feathers; three free clawed fingers on each wing; palms facing inwards, no pronated wrists; feathers as smooth sculpted shapes.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Archaeopteryx"
+  ]
+}

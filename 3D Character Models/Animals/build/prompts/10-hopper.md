@@ -7,10 +7,10 @@ For each animal: in Google Flow, choose **Image**, **Nano Banana 2.1**, **16:9**
 | # | Animal | Folder | Done |
 |---|---|---|---|
 | 1 | [Common frog](#frog) (pilot) | Amphibians | yes |
-| 2 | [Common toad](#toad) | Amphibians |  |
-| 3 | [Red-eyed tree frog](#tree-frog) | Amphibians |  |
-| 4 | [Blue poison dart frog](#poison-dart-frog) | Amphibians |  |
-| 5 | [American bullfrog](#bullfrog) | Amphibians |  |
+| 2 | [Common toad](#toad) | Amphibians | yes |
+| 3 | [Red-eyed tree frog](#tree-frog) | Amphibians | yes |
+| 4 | [Blue poison dart frog](#poison-dart-frog) | Amphibians | yes |
+| 5 | [American bullfrog](#bullfrog) | Amphibians | yes |
 
 <a id="frog"></a>
 
@@ -40,7 +40,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 2. Common toad
 
-*Bufo bufo* · `toad` · Amphibians · Not made yet.
+*Bufo bufo* · `toad` · Amphibians · Done: the reference exists.
 
 Save as `build/.reference/toad/model-sheet.jpg`.
 
@@ -64,7 +64,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 3. Red-eyed tree frog
 
-*Agalychnis callidryas* · `tree-frog` · Amphibians · Not made yet.
+*Agalychnis callidryas* · `tree-frog` · Amphibians · Done: the reference exists.
 
 Save as `build/.reference/tree-frog/model-sheet.jpg`.
 
@@ -86,7 +86,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 4. Blue poison dart frog
 
-*Dendrobates tinctorius (azureus)* · `poison-dart-frog` · Amphibians · Not made yet.
+*Dendrobates tinctorius (azureus)* · `poison-dart-frog` · Amphibians · Done: the reference exists.
 
 Save as `build/.reference/poison-dart-frog/model-sheet.jpg`.
 
@@ -108,7 +108,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 5. American bullfrog
 
-*Lithobates catesbeianus* · `bullfrog` · Amphibians · Not made yet.
+*Lithobates catesbeianus* · `bullfrog` · Amphibians · Done: the reference exists.
 
 Save as `build/.reference/bullfrog/model-sheet.jpg`.
 
