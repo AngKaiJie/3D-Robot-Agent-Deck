@@ -5,13 +5,15 @@ self-contained `.glb` (glTF 2.0 binary) that drops into three.js, React Three Fi
 Blender or any other glTF viewer. The build plan is in [PLAN.md](PLAN.md).
 
 **Status (2026-12-31):** the red fox, the first pilot of the `quadruped` generator, is built and passed Gate 1. The
-clownfish, the first pilot of the `fish` generator, is built and passed its gate.
+pigeon, the pilot of the `bird` generator, and the clownfish, the first pilot of the `fish` generator, are built and
+passed their gates. The other 10 pilots are not built yet.
 
 ## The animals
 
 | Animal | File | Generator | Triangles | Size | Real size | Clips | Ground speed |
 |---|---|---|---|---|---|---|---|
 | Red fox (*Vulpes vulpes*) | `Mammals/red-fox.glb` | `quadruped` | 10,720 | 412 KB | head-body 0.69 m, shoulder 0.44 m, tail 0.43 m | Idle, Walk, Run, Eat, Look, Sit | Walk 0.38 m/s, Run 1.50 m/s |
+| Rock dove (*Columba livia*) | `Birds/pigeon.glb` | `bird` | 10,128 | 315 KB | length 0.33 m, wingspan 0.65 m | Idle, Walk, Peck, Fly, Glide | Walk 0.25 m/s |
 | Ocellaris clownfish (*Amphiprion ocellaris*) | `Fish/clownfish.glb` | `fish` | 11,414 | 296 KB | total length 0.08 m | Swim, Idle, Dart | Swim 0.095 m/s |
 
 ## Scale, axes and pivot
@@ -38,6 +40,23 @@ will be bound fully to one bone each.
   `hindfoot`, `hindtoe`; each leg `.L` and `.R`. 33 bones.
 - `hips` is the only bone that moves (translates) as well as turns; every other bone only rotates.
 
+### `bird` (pigeon)
+
+- Bones: `root`, `hips`, `chest`, `neck.1` to `neck.3` (3 to 8 by species), `head`, `beak.upper`, `beak.lower`,
+  `tail.1` (base), `tail.2` (centre feathers), `tail.L/R` (side feathers); wings `upperarm`, `forearm`, `hand`,
+  `secondaries`, `primaries.1` to `primaries.5`; legs `thigh`, `shin`, `foot`, `toe`; each wing and leg `.L` and
+  `.R`. 39 bones.
+- The body, neck and head are one smooth skin. The wings, tail feathers, bill and legs are rigid pieces, each fully on
+  one bone, like the parts of an articulated toy, so nothing stretches.
+- Each wing is one outline (thick along the leading edge, thin at the scalloped trailing edge) cut into rigid pieces:
+  the inner wing rides on `secondaries`, and the outer wing is a fan of five primary sectors about one pivot at the
+  wrist, each on its own `primaries.N` bone. Spread, the pieces join back into the one wing, the feathers overlapping
+  slightly; folded, the fan closes and the sectors stack under the first.
+- The wing folds like a real one: in the rest pose the upper arm points back, the forearm forward and the hand back,
+  with the closed primaries under the inner wing. Spread (as in `Glide`), the same bones lay the wing out flat at the
+  real wingspan.
+- `hips` is the only bone that moves (translates) as well as turns; every other bone only rotates.
+
 ### `fish` (clownfish)
 
 - Bones: `root`, `spine.1` to `spine.6` (the body from just behind the head to the base of the tail, front to
@@ -54,7 +73,7 @@ will be bound fully to one bone each.
 
 Clips at 30 fps. They play in place, with no root motion: move and turn the animal yourself.
 
-### `quadruped` (red fox)
+### `quadruped`
 
 | Clip | Length | Loops | Motion |
 |---|---|---|---|
@@ -71,7 +90,21 @@ Every clip except the two gaits starts and ends exactly in the rest pose, the an
 walk or run cycle can't have all four feet on their rest spots at once, so `Walk` and `Run` instead start and end on
 the same frame of the cycle and loop seamlessly. Cross-fade into and out of them, as you would with any gait.
 
-### `fish` (clownfish)
+### `bird`
+
+| Clip | Length | Loops | Motion |
+|---|---|---|---|
+| `Idle` | 4.0 s | yes | Breathing, quick looks to each side with the head tilted, a tail flick and a wing shuffle |
+| `Walk` | 0.6 s | yes | Walk with the pigeon head-bob (the head holds still while the body walks under it, then thrusts forward, once per step); planted feet move back at 0.25 m/s |
+| `Peck` | 2.4 s | no | Leans forward over its planted feet, pecks the ground three times (the bill touches it), stands up again |
+| `Fly` | 0.3 s | yes | Flapping flight with the feet tucked: a full downstroke, then an upstroke with the wrist flexed and the primaries swept back |
+| `Glide` | 2.0 s | yes | Wings spread to the full wingspan, tail fanned, banking gently one way and the other, feet tucked |
+
+`Idle` and `Peck` start and end exactly in the rest pose. `Walk`, `Fly` and `Glide` loop on themselves instead (a
+bird in the air can't start from its standing pose); cross-fade into and out of them. `Fly` and `Glide` keep the
+bird at its standing height: lift it into the air yourself.
+
+### `fish`
 
 | Clip | Length | Loops | Motion |
 |---|---|---|---|
@@ -145,7 +178,8 @@ Options: `--outline on|off` (default off: see above), `--no-render`, `--quick` (
 
 Each build writes `<folder>/<id>.glb`, checks it (Step 5 of the plan: clip names and lengths, start and end poses,
 triangles, file size, embedded files, extensions, origin, facing, size against the plan within 5 %, and planted feet
-moving at the ground speed) into `build/.renders/<id>/checks.txt`, saves `build/.blend/<id>.blend`, and renders the
+moving at the ground speed; for birds so far also the floor check: every frame of every clip skinned from the file, no
+point more than 3 mm under the floor and planted feet within 3 mm of it) into `build/.renders/<id>/checks.txt`, saves `build/.blend/<id>.blend`, and renders the
 review sheet `build/.renders/<id>/review.jpg` and the gallery picture `<folder>/screenshots/<id>.jpg`. The fox builds
 in about 6 seconds and renders in about 2 minutes on a CPU.
 
@@ -154,7 +188,10 @@ in about 6 seconds and renders in about 2 minutes on a CPU.
   skin weights), `anim.py` (FK, leg IK, gaits), `export.py`, `glbopt.py` (packs the file), `glbcheck.py` (the
   checks), `render.py` (Cycles review sheets and pictures), `loft.py` (a body lofted through cross-sections and fins
   as rounded plates, for swimmers), `refine.py` (splits triangles where a colour zone is narrower than they are,
-  before `patterns.py` cuts it), `sheets.py` (finds the views on a model sheet whose animal has white markings).
+  before `patterns.py` cuts it), `sheets.py` (finds the views on a model sheet whose animal has white markings),
+  `pieces.py` (rigid pieces drawn in one pose and moved into another, flat blades cut from one outline for wings and
+  fins, skinned positions of a posed `.glb`), `floorcheck.py` (nothing goes through the floor in any frame, planted
+  feet stay on it).
 - `build/plans/<generator>.py`: one generator per body plan, with a shape preset per species read off its model sheet.
 - `build/species/<id>.json`: the species plans (sizes, pose, anatomy, colours).
 
