@@ -24,7 +24,7 @@ import bmesh  # noqa: E402
 from common import anim, export, materials, render, rig, util  # noqa: E402
 from common.util import FPS, log  # noqa: E402
 
-GENERATORS = {"quadruped"}          # generators written so far; the others join as each gate is passed
+GENERATORS = {"quadruped", "bird"}        # generators written so far; the others join as each gate is passed
 
 
 def reset_scene():
@@ -96,6 +96,8 @@ def build_species(plan, args):
     path = util.out_path(plan)
     export.export_glb(path, model.armature, model.meshes)
     report = export.check(path, gen.check_spec(plan, model))
+    if hasattr(gen, "extra_checks"):        # a generator's own checks on the file, beyond glbcheck's
+        gen.extra_checks(path, model, report)
     util.ensure_dir(os.path.join(util.RENDERS, plan["id"]))
     with open(os.path.join(util.RENDERS, plan["id"], "checks.txt"), "w", encoding="utf-8") as f:
         f.write(report.text() + "\n")
