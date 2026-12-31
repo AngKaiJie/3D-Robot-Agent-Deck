@@ -177,8 +177,8 @@ once a session has it in its brief, and "built, approved" once its gate passed a
 
 | # | Species | id | Options | Output file | Status |
 |---|---|---|---|---|---|
-| 150 | Green iguana (*Iguana iguana*) | `green-iguana` | – | `Reptiles/green-iguana.glb` | in progress (sprawler pilots) |
-| 151 | Green sea turtle (*Chelonia mydas*) | `sea-turtle` | shell, swimmer | `Reptiles/sea-turtle.glb` | in progress (sprawler pilots) |
+| 150 | Green iguana (*Iguana iguana*) | `green-iguana` | – | `Reptiles/green-iguana.glb` | built, approved |
+| 151 | Green sea turtle (*Chelonia mydas*) | `sea-turtle` | shell, swimmer | `Reptiles/sea-turtle.glb` | built, approved |
 | 152 | Axolotl (*Ambystoma mexicanum (leucistic)*) | `axolotl` | swimmer | `Amphibians/axolotl.glb` |  |
 | 153 | Fire salamander (*Salamandra salamandra*) | `salamander` | – | `Amphibians/salamander.glb` |  |
 | 154 | Great crested newt (*Triturus cristatus*) | `newt` | swimmer | `Amphibians/newt.glb` |  |

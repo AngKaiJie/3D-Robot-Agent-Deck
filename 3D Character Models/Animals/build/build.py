@@ -24,7 +24,8 @@ import bmesh  # noqa: E402
 from common import anim, export, materials, render, rig, util  # noqa: E402
 from common.util import FPS, log  # noqa: E402
 
-GENERATORS = {"quadruped", "bird", "fish", "arthropod"}  # generators written so far; the others join as each gate is passed
+# generators written so far; the others join as each gate is passed
+GENERATORS = {"quadruped", "bird", "fish", "arthropod", "sprawler"}
 
 
 def reset_scene():
