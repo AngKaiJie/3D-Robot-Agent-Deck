@@ -6,7 +6,8 @@ Blender or any other glTF viewer. The build plan is in [PLAN.md](PLAN.md).
 
 **Status (2026-12-31):** the red fox, the first pilot of the `quadruped` generator, is built and passed Gate 1. The
 pigeon, the pilot of the `bird` generator, and the clownfish, the first pilot of the `fish` generator, are built and
-passed their gates. The other 10 pilots are not built yet.
+passed their gates, and so are the green iguana and the green sea turtle, the two pilots of the `sprawler` generator.
+The other 8 pilots are not built yet.
 
 ## The animals
 
@@ -15,6 +16,8 @@ passed their gates. The other 10 pilots are not built yet.
 | Red fox (*Vulpes vulpes*) | `Mammals/red-fox.glb` | `quadruped` | 10,720 | 412 KB | head-body 0.69 m, shoulder 0.44 m, tail 0.43 m | Idle, Walk, Run, Eat, Look, Sit | Walk 0.38 m/s, Run 1.50 m/s |
 | Rock dove (*Columba livia*) | `Birds/pigeon.glb` | `bird` | 10,128 | 315 KB | length 0.33 m, wingspan 0.65 m | Idle, Walk, Peck, Fly, Glide | Walk 0.25 m/s |
 | Ocellaris clownfish (*Amphiprion ocellaris*) | `Fish/clownfish.glb` | `fish` | 11,414 | 296 KB | total length 0.08 m | Swim, Idle, Dart | Swim 0.095 m/s |
+| Green iguana (*Iguana iguana*) | `Reptiles/green-iguana.glb` | `sprawler` | 11,838 | 383 KB | snout-vent 0.36 m, tail 1.05 m | Idle, Walk, Run, Look | Walk 0.22 m/s, Run 0.85 m/s |
+| Green sea turtle (*Chelonia mydas*) | `Reptiles/sea-turtle.glb` | `sprawler` (shell, swimmer) | 11,854 | 332 KB | carapace 0.95 m | Idle, Walk, Look, Swim | Walk (crawl) 0.08 m/s, Swim 0.55 m/s |
 
 ## Scale, axes and pivot
 
@@ -69,6 +72,24 @@ will be bound fully to one bone each.
 - Other fish will use the same names: more spine bones for longer bodies (up to `spine.12` for an eel), and only
   the fins a species has.
 
+### `sprawler` (green iguana, green sea turtle)
+
+- Bones: `root`, `hips` (the pelvis), `spine.1` to `spine.N` (4 for the iguana; none for turtles, whose spine is fused
+  to the shell), `chest` (the shoulders), `neck.1`, `neck.2`, `head`, `jaw`, `dewlap` (lizards that have one),
+  `tail.1` to `tail.K` (10 for the iguana, 2 for the sea turtle); front legs `upperarm`, `forearm`, `frontfoot`,
+  `fronttoe`; hind legs `thigh`, `shin`, `hindfoot`, `hindtoe`; each leg `.L` and `.R`. 38 bones for the iguana, 26
+  for the sea turtle.
+- The legs sprawl: the upper arm and thigh stick out sideways, the elbows and knees are out and up, and the forearms
+  and shins come down to feet planted flat. A planted foot keeps its own orientation, so its long toes never tip.
+- Lizards: the body, neck, head, dewlap, legs and tail are one smooth skin. Each foot (a palm on the foot bone and five
+  long toes on the toe bone) and each soft spine of the dorsal crest (rigid on the bone under its base) is meshed on
+  its own, so they never fuse with the body.
+- Turtles (option `shell`): the shell, carapace and plastron, rides rigidly on `chest`, with grooves and painted seams
+  between its plates. Each flipper is a flat paddle bound along its four bones: `upperarm` (or `thigh`) lies inside
+  the shell, `forearm` (or `shin`) is the paddle's root, `frontfoot` and `fronttoe` (or `hindfoot` and `hindtoe`) its
+  blade and tip.
+- `hips` is the only bone that moves (translates) as well as turns; every other bone only rotates.
+
 ## Animations
 
 Clips at 30 fps. They play in place, with no root motion: move and turn the animal yourself.
@@ -117,6 +138,23 @@ tail beat: fish cruise at a Strouhal number of about 0.3 (tail-beat frequency ti
 travel, divided by speed). `Idle` and `Dart` start and end in the rest pose; `Swim` closes on itself like a gait.
 `Dart` plays in place: move the fish forward in a quick burst while it plays. No fin passes through the body in
 any frame: each fin's swing is kept inside limits measured against the body.
+
+### `sprawler`
+
+| Clip | Length | Loops | Motion |
+|---|---|---|---|
+| `Idle` | 4.0 s | yes | Iguana: breathing, a slow look round, the head-bob display (three quick bobs with the dewlap spread), the tail tip swaying. Sea turtle: two slow breaths that lift the head, a look round |
+| `Walk` | iguana 0.9 s, sea turtle 2.4 s | yes | Iguana: diagonal pairs of legs (each hind foot lands a frame before its fore foot) while the trunk bends from side to side in a standing wave, the shoulders and hips turning opposite ways, and the tail follows it in an S; planted feet move back at 0.22 m/s. Sea turtle: the green turtle's crawl on land: both front flippers reach forward together and pull while both hind flippers push, the body surges forward, then rests on its plastron while the flippers come forward again; planted flippers move back at 0.08 m/s |
+| `Run` | 0.4 s | yes | Lizards: a fast trot with a bigger body wave and the tail lifted off the floor near its base; planted feet move back at 0.85 m/s |
+| `Look` | 3.0 s | no | Turns its head to its left, then to its right, then back. The sea turtle draws its neck back a little between the two looks: a sea turtle cannot pull its head into its shell |
+| `Swim` | 1.8 s | yes | Swimmers. Sea turtle: the flying stroke: both front flippers beat down and back with the leading edge pitched down, then up and forward pitched up; the hind flippers trail as rudders with small steering strokes; 0.55 m/s |
+
+Move the animal at a gait's ground speed (times any scale you apply) and its planted feet won't slide. The sea
+turtle's crawl surges: its body speeds up and stops again within each stroke, so move the model at the steady 0.08
+m/s and the clip does the surging. `Swim` holds the turtle about 24 cm above its resting height, so the bottom of
+the downstroke clears the floor; in water, place it where you like. `Idle` and `Look` start and end in the rest pose;
+`Walk`, `Run` and `Swim` close on themselves. In no frame of any clip does anything go under the floor, a flipper or
+the head into the shell, or the tail into a hind leg.
 
 ## No toon outline
 
@@ -178,8 +216,10 @@ Options: `--outline on|off` (default off: see above), `--no-render`, `--quick` (
 
 Each build writes `<folder>/<id>.glb`, checks it (Step 5 of the plan: clip names and lengths, start and end poses,
 triangles, file size, embedded files, extensions, origin, facing, size against the plan within 5 %, and planted feet
-moving at the ground speed; for birds so far also the floor check: every frame of every clip skinned from the file, no
-point more than 3 mm under the floor and planted feet within 3 mm of it) into `build/.renders/<id>/checks.txt`, saves `build/.blend/<id>.blend`, and renders the
+moving at the ground speed; for birds and sprawlers so far also the floor check: every frame of every clip skinned from
+the file, no point more than 3 mm under the floor and planted feet within 3 mm of it; for sprawlers also that nothing
+passes through the body: no flipper or head vertex into the shell, the tail clear of the hind legs, each hind foot
+clear of its front foot) into `build/.renders/<id>/checks.txt`, saves `build/.blend/<id>.blend`, and renders the
 review sheet `build/.renders/<id>/review.jpg` and the gallery picture `<folder>/screenshots/<id>.jpg`. The fox builds
 in about 6 seconds and renders in about 2 minutes on a CPU.
 
@@ -193,6 +233,8 @@ in about 6 seconds and renders in about 2 minutes on a CPU.
   fins, skinned positions of a posed `.glb`), `floorcheck.py` (nothing goes through the floor in any frame, planted
   feet stay on it).
 - `build/plans/<generator>.py`: one generator per body plan, with a shape preset per species read off its model sheet.
+  `sprawler.py` also paints lines narrower than its triangles (a turtle's scute seams and the pale outlines of its
+  scales): each line's two edges are cut exactly into the mesh, then the triangles between them are painted.
 - `build/species/<id>.json`: the species plans (sizes, pose, anatomy, colours).
 
 ## How they were made
