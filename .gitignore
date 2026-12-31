@@ -12,3 +12,6 @@ dist/
 # Starter packs zipped for other machines, and Blender files saved beside script-built models
 .starter-pack/
 3D Character Models/*/build/.blend/
+
+# Python caches left by running the Blender build scripts
+__pycache__/
