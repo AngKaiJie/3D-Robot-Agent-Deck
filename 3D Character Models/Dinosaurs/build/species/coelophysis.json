@@ -1,0 +1,35 @@
+{
+  "id": "coelophysis",
+  "name": "Coelophysis",
+  "scientific_name": "Coelophysis bauri",
+  "generator": "bird",
+  "options": ["theropod"],
+  "folder": "Triassic",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 2.5,
+    "height_m": 0.6,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 20.0
+  },
+  "size_notes": "Adults about 2-3 m long including the long tail (up to 3 m) and about 15-25 kg (estimates: 15 kg for slender and 20 kg for robust individuals, later revised to 25 kg). Hip height is not well established: Wikipedia gives over 1 m, but thigh bones of about 20-23 cm in coelophysoids suggest nearer 0.6 m, used here as an estimate.",
+  "pose": "Stands on its two slender legs with the body level and horizontal, the long thin tail held straight out behind, clear of the ground, the long S-curved neck holding the narrow head forward, facing straight ahead, small arms tucked in against the chest.",
+  "anatomy": "Two long slender legs, each foot with three forward-pointing toes and a small dewclaw held off the ground. Two short arms, each with three clawed fingers, palms facing inwards. A long, narrow, pointed head with large eyes, a small notch in the upper jaw near the snout tip and lips covering the teeth; a long slender S-curved neck and one long thin tail. No wings, no crest.",
+  "features": "Slim and lightly built, with a long narrow pointed head, large eyes, a long thin S-curved neck, long bird-like legs and a very long thin tail. The colouring is a reconstruction.",
+  "colours": [
+    {"zone": "body, neck, head, legs and tail", "colour": "ochre yellow", "hex": "#d1a243"},
+    {"zone": "throat, belly and under the tail", "colour": "cream", "hex": "#f0e4c0"},
+    {"zone": "thin stripes along the back and tail", "colour": "dark brown", "hex": "#5a3e26"},
+    {"zone": "claws", "colour": "dark grey", "hex": "#3a3632"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Current science: body horizontal and tail held straight out, not upright like a kangaroo and not dragging; mouth closed with lips covering the teeth; palms facing inwards, no pronated wrists; scaly skin shown smooth, with no feather coat; no crest, frill or horns.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Coelophysis",
+    "https://www.dimensions.com/element/coelophysis-coelurus-bauri"
+  ]
+}

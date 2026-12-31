@@ -7,11 +7,11 @@ For each animal: in Google Flow, choose **Image**, **Nano Banana 2.1**, **16:9**
 | # | Animal | Folder | Done |
 |---|---|---|---|
 | 1 | [King cobra](#king-cobra) (pilot) | Reptiles | yes |
-| 2 | [Burmese python](#python) | Reptiles |  |
-| 3 | [Western diamondback rattlesnake](#rattlesnake) | Reptiles |  |
-| 4 | [Gaboon viper](#viper) | Reptiles |  |
-| 5 | [Common earthworm](#earthworm) | Molluscs and Others |  |
-| 6 | [Monarch butterfly caterpillar](#caterpillar) | Insects and Arachnids |  |
+| 2 | [Burmese python](#python) | Reptiles | yes |
+| 3 | [Western diamondback rattlesnake](#rattlesnake) | Reptiles | yes |
+| 4 | [Gaboon viper](#viper) | Reptiles | yes |
+| 5 | [Common earthworm](#earthworm) | Molluscs and Others | yes |
+| 6 | [Monarch butterfly caterpillar](#caterpillar) | Insects and Arachnids | yes |
 
 <a id="king-cobra"></a>
 
@@ -43,7 +43,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 2. Burmese python
 
-*Python bivittatus* · `python` · Reptiles · Not made yet.
+*Python bivittatus* · `python` · Reptiles · Done: the reference exists.
 
 Save as `build/.reference/python/model-sheet.jpg`.
 
@@ -69,7 +69,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 3. Western diamondback rattlesnake
 
-*Crotalus atrox* · `rattlesnake` · Reptiles · Not made yet.
+*Crotalus atrox* · `rattlesnake` · Reptiles · Done: the reference exists.
 
 Save as `build/.reference/rattlesnake/model-sheet.jpg`.
 
@@ -95,7 +95,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 4. Gaboon viper
 
-*Bitis gabonica* · `viper` · Reptiles · Not made yet.
+*Bitis gabonica* · `viper` · Reptiles · Done: the reference exists.
 
 Save as `build/.reference/viper/model-sheet.jpg`.
 
@@ -119,7 +119,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 5. Common earthworm
 
-*Lumbricus terrestris* · `earthworm` · Molluscs and Others · Not made yet.
+*Lumbricus terrestris* · `earthworm` · Molluscs and Others · Done: the reference exists.
 
 Save as `build/.reference/earthworm/model-sheet.jpg`.
 
@@ -145,7 +145,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 6. Monarch butterfly caterpillar
 
-*Danaus plexippus* · `caterpillar` · Insects and Arachnids · Not made yet.
+*Danaus plexippus* · `caterpillar` · Insects and Arachnids · Done: the reference exists.
 
 Save as `build/.reference/caterpillar/model-sheet.jpg`.
 

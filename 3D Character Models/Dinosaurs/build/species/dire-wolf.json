@@ -1,0 +1,36 @@
+{
+  "id": "dire-wolf",
+  "name": "Dire wolf",
+  "scientific_name": "Aenocyon dirus",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Ice Age",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 1.25,
+    "height_m": 0.8,
+    "tail_m": 0.6,
+    "span_m": null,
+    "mass_kg": 65.0
+  },
+  "size_notes": "Head-body about 1.25 m, shoulder height about 80 cm and tail about 60 cm (estimates from skeletons); mass on average about 60 kg in A. d. guildayi and 68 kg in A. d. dirus, never more than about 110 kg. About as long as a large grey wolf but heavier, with a bigger head and smaller feet.",
+  "pose": "Stands on all four feet with its legs straight under its body, head level with its back and facing straight ahead, mouth closed, bushy tail hanging low and relaxed behind it, clear of the hind legs.",
+  "anatomy": "Four sturdy legs with four toes showing on each foot, one bushy tail, two upright ears with rounded tips, a broad head with a long deep muzzle and a dark nose.",
+  "features": "A heavy-set wolf-like hunter with a big broad head, a deep muzzle and wide cheeks, a thick neck, a deep chest, sturdy legs with fairly small feet and a bushy tail. It is not a big grey wolf but a separate lineage that split from the grey wolf's ancestors millions of years ago and came to look similar. The colouring is a reconstruction based on a 2025 ancient-DNA study that points to a light coat, a finding not yet settled.",
+  "colours": [
+    {"zone": "body, head, upper legs and tail", "colour": "pale cream-buff", "hex": "#e6d6b6"},
+    {"zone": "saddle over the back and shoulders, and top of the tail", "colour": "light golden tan", "hex": "#c8a46e"},
+    {"zone": "muzzle, throat, chest, belly and inner legs", "colour": "off-white", "hex": "#f5efe2"},
+    {"zone": "nose", "colour": "black", "hex": "#1e1a1a"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Not a grey wolf and not a fantasy giant wolf: natural wolf size and proportions, with a heavier build and a broader head; mouth closed, no bared teeth or snarl; no human posture.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Dire_wolf",
+    "https://ielc.libguides.com/sdzg/factsheets/extinctdirewolf/characteristics",
+    "https://gizmodo.com/this-gene-tech-is-more-impressive-than-the-extinct-dire-wolves-it-created-heres-why-2000811099"
+  ]
+}

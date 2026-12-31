@@ -7,28 +7,28 @@ For each animal: in Google Flow, choose **Image**, **Nano Banana 2.1**, **16:9**
 | # | Animal | Folder | Done |
 |---|---|---|---|
 | 1 | [Ocellaris clownfish](#clownfish) (pilot) | Fish | yes |
-| 2 | [Common goldfish](#goldfish) | Fish |  |
-| 3 | [Kohaku koi](#koi) | Fish |  |
-| 4 | [Siamese fighting fish](#betta) | Fish |  |
-| 5 | [Freshwater angelfish](#angelfish) | Fish |  |
-| 6 | [Atlantic salmon](#salmon) | Fish |  |
-| 7 | [Rainbow trout](#trout) | Fish |  |
-| 8 | [Atlantic bluefin tuna](#tuna) | Fish |  |
-| 9 | [Swordfish](#swordfish) | Fish |  |
-| 10 | [Atlantic blue marlin](#marlin) | Fish |  |
-| 11 | [Great barracuda](#barracuda) | Fish |  |
-| 12 | [Red-bellied piranha](#piranha) | Fish |  |
-| 13 | [Channel catfish](#catfish) | Fish |  |
-| 14 | [White-spotted puffer](#pufferfish) | Fish |  |
-| 15 | [Red lionfish](#lionfish) | Fish |  |
-| 16 | [Humpback anglerfish](#anglerfish) | Fish |  |
-| 17 | [Great white shark](#great-white-shark) | Fish |  |
-| 18 | [Great hammerhead](#hammerhead-shark) | Fish |  |
-| 19 | [Whale shark](#whale-shark) | Fish |  |
-| 20 | [Giant oceanic manta ray](#manta-ray) | Fish |  |
-| 21 | [Southern stingray](#stingray) | Fish |  |
-| 22 | [Green moray](#eel) | Fish |  |
-| 23 | [Lined seahorse](#seahorse) | Fish |  |
+| 2 | [Common goldfish](#goldfish) | Fish | yes |
+| 3 | [Kohaku koi](#koi) | Fish | yes |
+| 4 | [Siamese fighting fish](#betta) | Fish | yes |
+| 5 | [Freshwater angelfish](#angelfish) | Fish | yes |
+| 6 | [Atlantic salmon](#salmon) | Fish | yes |
+| 7 | [Rainbow trout](#trout) | Fish | yes |
+| 8 | [Atlantic bluefin tuna](#tuna) | Fish | yes |
+| 9 | [Swordfish](#swordfish) | Fish | yes |
+| 10 | [Atlantic blue marlin](#marlin) | Fish | yes |
+| 11 | [Great barracuda](#barracuda) | Fish | yes |
+| 12 | [Red-bellied piranha](#piranha) | Fish | yes |
+| 13 | [Channel catfish](#catfish) | Fish | yes |
+| 14 | [White-spotted puffer](#pufferfish) | Fish | yes |
+| 15 | [Red lionfish](#lionfish) | Fish | yes |
+| 16 | [Humpback anglerfish](#anglerfish) | Fish | yes |
+| 17 | [Great white shark](#great-white-shark) | Fish | yes |
+| 18 | [Great hammerhead](#hammerhead-shark) | Fish | yes |
+| 19 | [Whale shark](#whale-shark) | Fish | yes |
+| 20 | [Giant oceanic manta ray](#manta-ray) | Fish | yes |
+| 21 | [Southern stingray](#stingray) | Fish | yes |
+| 22 | [Green moray](#eel) | Fish | yes |
+| 23 | [Lined seahorse](#seahorse) | Fish | yes |
 
 <a id="clownfish"></a>
 
@@ -58,7 +58,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 2. Common goldfish
 
-*Carassius auratus (common goldfish)* · `goldfish` · Fish · Not made yet.
+*Carassius auratus (common goldfish)* · `goldfish` · Fish · Done: the reference exists.
 
 Save as `build/.reference/goldfish/model-sheet.jpg`.
 
@@ -82,7 +82,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 3. Kohaku koi
 
-*Cyprinus rubrofuscus (Kohaku koi)* · `koi` · Fish · Not made yet.
+*Cyprinus rubrofuscus (Kohaku koi)* · `koi` · Fish · Done: the reference exists.
 
 Save as `build/.reference/koi/model-sheet.jpg`.
 
@@ -106,7 +106,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 4. Siamese fighting fish
 
-*Betta splendens* · `betta` · Fish · Not made yet.
+*Betta splendens* · `betta` · Fish · Done: the reference exists.
 
 Save as `build/.reference/betta/model-sheet.jpg`.
 
@@ -130,7 +130,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 5. Freshwater angelfish
 
-*Pterophyllum scalare* · `angelfish` · Fish · Not made yet.
+*Pterophyllum scalare* · `angelfish` · Fish · Done: the reference exists.
 
 Save as `build/.reference/angelfish/model-sheet.jpg`.
 
@@ -154,7 +154,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 6. Atlantic salmon
 
-*Salmo salar* · `salmon` · Fish · Not made yet.
+*Salmo salar* · `salmon` · Fish · Done: the reference exists.
 
 Save as `build/.reference/salmon/model-sheet.jpg`.
 
@@ -178,7 +178,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 7. Rainbow trout
 
-*Oncorhynchus mykiss* · `trout` · Fish · Not made yet.
+*Oncorhynchus mykiss* · `trout` · Fish · Done: the reference exists.
 
 Save as `build/.reference/trout/model-sheet.jpg`.
 
@@ -200,7 +200,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 8. Atlantic bluefin tuna
 
-*Thunnus thynnus* · `tuna` · Fish · Not made yet.
+*Thunnus thynnus* · `tuna` · Fish · Done: the reference exists.
 
 Save as `build/.reference/tuna/model-sheet.jpg`.
 
@@ -222,7 +222,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 9. Swordfish
 
-*Xiphias gladius* · `swordfish` · Fish · Not made yet.
+*Xiphias gladius* · `swordfish` · Fish · Done: the reference exists.
 
 Save as `build/.reference/swordfish/model-sheet.jpg`.
 
@@ -246,7 +246,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 10. Atlantic blue marlin
 
-*Makaira nigricans* · `marlin` · Fish · Not made yet.
+*Makaira nigricans* · `marlin` · Fish · Done: the reference exists.
 
 Save as `build/.reference/marlin/model-sheet.jpg`.
 
@@ -270,7 +270,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 11. Great barracuda
 
-*Sphyraena barracuda* · `barracuda` · Fish · Not made yet.
+*Sphyraena barracuda* · `barracuda` · Fish · Done: the reference exists.
 
 Save as `build/.reference/barracuda/model-sheet.jpg`.
 
@@ -294,7 +294,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 12. Red-bellied piranha
 
-*Pygocentrus nattereri* · `piranha` · Fish · Not made yet.
+*Pygocentrus nattereri* · `piranha` · Fish · Done: the reference exists.
 
 Save as `build/.reference/piranha/model-sheet.jpg`.
 
@@ -318,7 +318,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 13. Channel catfish
 
-*Ictalurus punctatus* · `catfish` · Fish · Not made yet.
+*Ictalurus punctatus* · `catfish` · Fish · Done: the reference exists.
 
 Save as `build/.reference/catfish/model-sheet.jpg`.
 
@@ -340,7 +340,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 14. White-spotted puffer
 
-*Arothron hispidus* · `pufferfish` · Fish · Not made yet.
+*Arothron hispidus* · `pufferfish` · Fish · Done: the reference exists.
 
 Save as `build/.reference/pufferfish/model-sheet.jpg`.
 
@@ -364,7 +364,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 15. Red lionfish
 
-*Pterois volitans* · `lionfish` · Fish · Not made yet.
+*Pterois volitans* · `lionfish` · Fish · Done: the reference exists.
 
 Save as `build/.reference/lionfish/model-sheet.jpg`.
 
@@ -388,7 +388,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 16. Humpback anglerfish
 
-*Melanocetus johnsonii* · `anglerfish` · Fish · Not made yet.
+*Melanocetus johnsonii* · `anglerfish` · Fish · Done: the reference exists.
 
 Save as `build/.reference/anglerfish/model-sheet.jpg`.
 
@@ -412,7 +412,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 17. Great white shark
 
-*Carcharodon carcharias* · `great-white-shark` · Fish · Not made yet.
+*Carcharodon carcharias* · `great-white-shark` · Fish · Done: the reference exists.
 
 Save as `build/.reference/great-white-shark/model-sheet.jpg`.
 
@@ -436,7 +436,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 18. Great hammerhead
 
-*Sphyrna mokarran* · `hammerhead-shark` · Fish · Not made yet.
+*Sphyrna mokarran* · `hammerhead-shark` · Fish · Done: the reference exists.
 
 Save as `build/.reference/hammerhead-shark/model-sheet.jpg`.
 
@@ -460,7 +460,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 19. Whale shark
 
-*Rhincodon typus* · `whale-shark` · Fish · Not made yet.
+*Rhincodon typus* · `whale-shark` · Fish · Done: the reference exists.
 
 Save as `build/.reference/whale-shark/model-sheet.jpg`.
 
@@ -484,7 +484,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 20. Giant oceanic manta ray
 
-*Mobula birostris* · `manta-ray` · Fish · Not made yet.
+*Mobula birostris* · `manta-ray` · Fish · Done: the reference exists.
 
 Save as `build/.reference/manta-ray/model-sheet.jpg`.
 
@@ -508,7 +508,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 21. Southern stingray
 
-*Hypanus americanus* · `stingray` · Fish · Not made yet.
+*Hypanus americanus* · `stingray` · Fish · Done: the reference exists.
 
 Save as `build/.reference/stingray/model-sheet.jpg`.
 
@@ -530,7 +530,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 22. Green moray
 
-*Gymnothorax funebris* · `eel` · Fish · Not made yet.
+*Gymnothorax funebris* · `eel` · Fish · Done: the reference exists.
 
 Save as `build/.reference/eel/model-sheet.jpg`.
 
@@ -554,7 +554,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 23. Lined seahorse
 
-*Hippocampus erectus* · `seahorse` · Fish · Not made yet.
+*Hippocampus erectus* · `seahorse` · Fish · Done: the reference exists.
 
 Save as `build/.reference/seahorse/model-sheet.jpg`.
 

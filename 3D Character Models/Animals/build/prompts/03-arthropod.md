@@ -9,28 +9,28 @@ For each animal: in Google Flow, choose **Image**, **Nano Banana 2.1**, **16:9**
 | 1 | [Western honey bee](#honeybee) (pilot) | Insects and Arachnids | yes |
 | 2 | [European garden spider](#garden-spider) (pilot) | Insects and Arachnids | yes |
 | 3 | [Sally Lightfoot crab](#crab) (pilot) | Crustaceans | yes |
-| 4 | [Red wood ant](#ant) | Insects and Arachnids |  |
-| 5 | [Common wasp](#wasp) | Insects and Arachnids |  |
-| 6 | [Buff-tailed bumblebee](#bumblebee) | Insects and Arachnids |  |
-| 7 | [Monarch butterfly](#monarch-butterfly) | Insects and Arachnids |  |
-| 8 | [Luna moth](#moth) | Insects and Arachnids |  |
-| 9 | [Emperor dragonfly](#dragonfly) | Insects and Arachnids |  |
-| 10 | [Seven-spot ladybird](#ladybug) | Insects and Arachnids |  |
-| 11 | [European stag beetle](#stag-beetle) | Insects and Arachnids |  |
-| 12 | [Hercules beetle](#rhinoceros-beetle) | Insects and Arachnids |  |
-| 13 | [Common green grasshopper](#grasshopper) | Insects and Arachnids |  |
-| 14 | [European mantis](#praying-mantis) | Insects and Arachnids |  |
-| 15 | [Housefly](#housefly) | Insects and Arachnids |  |
-| 16 | [Common eastern firefly](#firefly) | Insects and Arachnids |  |
-| 17 | [Pharaoh cicada](#cicada) | Insects and Arachnids |  |
-| 18 | [Mexican red-knee tarantula](#tarantula) | Insects and Arachnids |  |
-| 19 | [Regal jumping spider](#jumping-spider) | Insects and Arachnids |  |
-| 20 | [Emperor scorpion](#scorpion) | Insects and Arachnids |  |
-| 21 | [Caribbean hermit crab](#hermit-crab) | Crustaceans |  |
-| 22 | [European lobster](#lobster) | Crustaceans |  |
-| 23 | [Pacific cleaner shrimp](#shrimp) | Crustaceans |  |
-| 24 | [Red swamp crayfish](#crayfish) | Crustaceans |  |
-| 25 | [Atlantic horseshoe crab](#horseshoe-crab) | Insects and Arachnids |  |
+| 4 | [Red wood ant](#ant) | Insects and Arachnids | yes |
+| 5 | [Common wasp](#wasp) | Insects and Arachnids | yes |
+| 6 | [Buff-tailed bumblebee](#bumblebee) | Insects and Arachnids | yes |
+| 7 | [Monarch butterfly](#monarch-butterfly) | Insects and Arachnids | yes |
+| 8 | [Luna moth](#moth) | Insects and Arachnids | yes |
+| 9 | [Emperor dragonfly](#dragonfly) | Insects and Arachnids | yes |
+| 10 | [Seven-spot ladybird](#ladybug) | Insects and Arachnids | yes |
+| 11 | [European stag beetle](#stag-beetle) | Insects and Arachnids | yes |
+| 12 | [Hercules beetle](#rhinoceros-beetle) | Insects and Arachnids | yes |
+| 13 | [Common green grasshopper](#grasshopper) | Insects and Arachnids | yes |
+| 14 | [European mantis](#praying-mantis) | Insects and Arachnids | yes |
+| 15 | [Housefly](#housefly) | Insects and Arachnids | yes |
+| 16 | [Common eastern firefly](#firefly) | Insects and Arachnids | yes |
+| 17 | [Pharaoh cicada](#cicada) | Insects and Arachnids | yes |
+| 18 | [Mexican red-knee tarantula](#tarantula) | Insects and Arachnids | yes |
+| 19 | [Regal jumping spider](#jumping-spider) | Insects and Arachnids | yes |
+| 20 | [Emperor scorpion](#scorpion) | Insects and Arachnids | yes |
+| 21 | [Caribbean hermit crab](#hermit-crab) | Crustaceans | yes |
+| 22 | [European lobster](#lobster) | Crustaceans | yes |
+| 23 | [Pacific cleaner shrimp](#shrimp) | Crustaceans | yes |
+| 24 | [Red swamp crayfish](#crayfish) | Crustaceans | yes |
+| 25 | [Atlantic horseshoe crab](#horseshoe-crab) | Insects and Arachnids | yes |
 
 <a id="honeybee"></a>
 
@@ -114,7 +114,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 4. Red wood ant
 
-*Formica rufa* · `ant` · Insects and Arachnids · Not made yet.
+*Formica rufa* · `ant` · Insects and Arachnids · Done: the reference exists.
 
 Save as `build/.reference/ant/model-sheet.jpg`.
 
@@ -140,7 +140,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 5. Common wasp
 
-*Vespula vulgaris* · `wasp` · Insects and Arachnids · Not made yet.
+*Vespula vulgaris* · `wasp` · Insects and Arachnids · Done: the reference exists.
 
 Save as `build/.reference/wasp/model-sheet.jpg`.
 
@@ -166,7 +166,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 6. Buff-tailed bumblebee
 
-*Bombus terrestris* · `bumblebee` · Insects and Arachnids · Not made yet.
+*Bombus terrestris* · `bumblebee` · Insects and Arachnids · Done: the reference exists.
 
 Save as `build/.reference/bumblebee/model-sheet.jpg`.
 
@@ -192,7 +192,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 7. Monarch butterfly
 
-*Danaus plexippus* · `monarch-butterfly` · Insects and Arachnids · Not made yet.
+*Danaus plexippus* · `monarch-butterfly` · Insects and Arachnids · Done: the reference exists.
 
 Save as `build/.reference/monarch-butterfly/model-sheet.jpg`.
 
@@ -218,7 +218,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 8. Luna moth
 
-*Actias luna* · `moth` · Insects and Arachnids · Not made yet.
+*Actias luna* · `moth` · Insects and Arachnids · Done: the reference exists.
 
 Save as `build/.reference/moth/model-sheet.jpg`.
 
@@ -244,7 +244,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 9. Emperor dragonfly
 
-*Anax imperator* · `dragonfly` · Insects and Arachnids · Not made yet.
+*Anax imperator* · `dragonfly` · Insects and Arachnids · Done: the reference exists.
 
 Save as `build/.reference/dragonfly/model-sheet.jpg`.
 
@@ -270,7 +270,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 10. Seven-spot ladybird
 
-*Coccinella septempunctata* · `ladybug` · Insects and Arachnids · Not made yet.
+*Coccinella septempunctata* · `ladybug` · Insects and Arachnids · Done: the reference exists.
 
 Save as `build/.reference/ladybug/model-sheet.jpg`.
 
@@ -296,7 +296,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 11. European stag beetle
 
-*Lucanus cervus* · `stag-beetle` · Insects and Arachnids · Not made yet.
+*Lucanus cervus* · `stag-beetle` · Insects and Arachnids · Done: the reference exists.
 
 Save as `build/.reference/stag-beetle/model-sheet.jpg`.
 
@@ -322,7 +322,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 12. Hercules beetle
 
-*Dynastes hercules* · `rhinoceros-beetle` · Insects and Arachnids · Not made yet.
+*Dynastes hercules* · `rhinoceros-beetle` · Insects and Arachnids · Done: the reference exists.
 
 Save as `build/.reference/rhinoceros-beetle/model-sheet.jpg`.
 
@@ -348,7 +348,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 13. Common green grasshopper
 
-*Omocestus viridulus* · `grasshopper` · Insects and Arachnids · Not made yet.
+*Omocestus viridulus* · `grasshopper` · Insects and Arachnids · Done: the reference exists.
 
 Save as `build/.reference/grasshopper/model-sheet.jpg`.
 
@@ -374,7 +374,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 14. European mantis
 
-*Mantis religiosa* · `praying-mantis` · Insects and Arachnids · Not made yet.
+*Mantis religiosa* · `praying-mantis` · Insects and Arachnids · Done: the reference exists.
 
 Save as `build/.reference/praying-mantis/model-sheet.jpg`.
 
@@ -400,7 +400,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 15. Housefly
 
-*Musca domestica* · `housefly` · Insects and Arachnids · Not made yet.
+*Musca domestica* · `housefly` · Insects and Arachnids · Done: the reference exists.
 
 Save as `build/.reference/housefly/model-sheet.jpg`.
 
@@ -426,7 +426,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 16. Common eastern firefly
 
-*Photinus pyralis* · `firefly` · Insects and Arachnids · Not made yet.
+*Photinus pyralis* · `firefly` · Insects and Arachnids · Done: the reference exists.
 
 Save as `build/.reference/firefly/model-sheet.jpg`.
 
@@ -452,7 +452,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 17. Pharaoh cicada
 
-*Magicicada septendecim* · `cicada` · Insects and Arachnids · Not made yet.
+*Magicicada septendecim* · `cicada` · Insects and Arachnids · Done: the reference exists.
 
 Save as `build/.reference/cicada/model-sheet.jpg`.
 
@@ -478,7 +478,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 18. Mexican red-knee tarantula
 
-*Brachypelma hamorii* · `tarantula` · Insects and Arachnids · Not made yet.
+*Brachypelma hamorii* · `tarantula` · Insects and Arachnids · Done: the reference exists.
 
 Save as `build/.reference/tarantula/model-sheet.jpg`.
 
@@ -504,7 +504,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 19. Regal jumping spider
 
-*Phidippus regius* · `jumping-spider` · Insects and Arachnids · Not made yet.
+*Phidippus regius* · `jumping-spider` · Insects and Arachnids · Done: the reference exists.
 
 Save as `build/.reference/jumping-spider/model-sheet.jpg`.
 
@@ -530,7 +530,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 20. Emperor scorpion
 
-*Pandinus imperator* · `scorpion` · Insects and Arachnids · Not made yet.
+*Pandinus imperator* · `scorpion` · Insects and Arachnids · Done: the reference exists.
 
 Save as `build/.reference/scorpion/model-sheet.jpg`.
 
@@ -556,7 +556,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 21. Caribbean hermit crab
 
-*Coenobita clypeatus* · `hermit-crab` · Crustaceans · Not made yet.
+*Coenobita clypeatus* · `hermit-crab` · Crustaceans · Done: the reference exists.
 
 Save as `build/.reference/hermit-crab/model-sheet.jpg`.
 
@@ -582,7 +582,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 22. European lobster
 
-*Homarus gammarus* · `lobster` · Crustaceans · Not made yet.
+*Homarus gammarus* · `lobster` · Crustaceans · Done: the reference exists.
 
 Save as `build/.reference/lobster/model-sheet.jpg`.
 
@@ -608,7 +608,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 23. Pacific cleaner shrimp
 
-*Lysmata amboinensis* · `shrimp` · Crustaceans · Not made yet.
+*Lysmata amboinensis* · `shrimp` · Crustaceans · Done: the reference exists.
 
 Save as `build/.reference/shrimp/model-sheet.jpg`.
 
@@ -634,7 +634,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 24. Red swamp crayfish
 
-*Procambarus clarkii* · `crayfish` · Crustaceans · Not made yet.
+*Procambarus clarkii* · `crayfish` · Crustaceans · Done: the reference exists.
 
 Save as `build/.reference/crayfish/model-sheet.jpg`.
 
@@ -660,7 +660,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 25. Atlantic horseshoe crab
 
-*Limulus polyphemus* · `horseshoe-crab` · Insects and Arachnids · Not made yet.
+*Limulus polyphemus* · `horseshoe-crab` · Insects and Arachnids · Done: the reference exists.
 
 Save as `build/.reference/horseshoe-crab/model-sheet.jpg`.
 

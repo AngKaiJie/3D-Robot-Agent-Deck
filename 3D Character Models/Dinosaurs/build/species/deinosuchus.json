@@ -1,0 +1,34 @@
+{
+  "id": "deinosuchus",
+  "name": "Deinosuchus",
+  "scientific_name": "Deinosuchus riograndensis",
+  "generator": "sprawler",
+  "options": [],
+  "folder": "Cretaceous",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 3.6,
+    "height_m": null,
+    "tail_m": 3.4,
+    "span_m": null,
+    "mass_kg": 2500.0
+  },
+  "size_notes": "A 2025 study gives a mean total length of about 5.8 m, about 7.7 m for large individuals and about 10.5 m at most; older estimates of up to 12 m used alligator proportions, which overestimate it because its skull is longer. The largest skull is about 1.5 m long. Mass estimates for big adults run from 2.5 to 5 tonnes. A typical adult is taken as about 7 m, split into snout-vent length (about 3.6 m) and tail (about 3.4 m) (estimates).",
+  "pose": "Lies flat with its belly on the ground, short legs splayed out to the sides with elbows and knees bent and feet flat, the huge head low and facing straight ahead with the jaws closed, the long tail lying straight behind.",
+  "anatomy": "Four short legs splayed out to the sides; five clawed toes on each front foot and four webbed, clawed toes on each back foot; one long, thick, muscular tail flattened from side to side, with two rows of raised scutes on top that merge into one; rows of large rounded dome-shaped armour plates along the neck and back; eyes and nostrils raised on top of the head; thick blunt upper teeth showing over the lower jaw when the mouth is closed, as in an alligator.",
+  "features": "A giant crocodylian with a long, broad, alligator-like snout that swells slightly at the tip around the nostrils, a long heavy head, unusually big domed armour plates down the back and a long tail with a saw-tooth crest. The colouring is a reconstruction.",
+  "colours": [
+    {"zone": "back, head, legs and tail", "colour": "dark grey-brown", "hex": "#5e554a"},
+    {"zone": "bands across the back and tail", "colour": "near-black", "hex": "#2a2826"},
+    {"zone": "throat and belly", "colour": "pale cream", "hex": "#e6dfc6"},
+    {"zone": "teeth", "colour": "off-white", "hex": "#f2ecda"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Natural crocodylian posture lying on its belly, never standing upright or walking high on straight legs; jaws closed with no grin; a broad alligator-like snout, not the slender snout of a gharial.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Deinosuchus"
+  ]
+}

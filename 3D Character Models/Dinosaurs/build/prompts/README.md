@@ -6,9 +6,14 @@ For each animal: in Google Flow, choose **Image**, **Nano Banana 2.1**, **16:9**
 
 | File | Generator | Animals | Done |
 |---|---|---|---|
-| [01-quadruped.md](01-quadruped.md) | `quadruped` | 5 of 5 | 0 |
-| [02-bird.md](02-bird.md) | `bird` | 3 of 3 | 0 |
+| [01-quadruped.md](01-quadruped.md) | `quadruped` | 20 of 20 | 20 |
+| [02-bird.md](02-bird.md) | `bird` | 24 of 24 | 24 |
+| [03-sprawler.md](03-sprawler.md) | `sprawler` | 5 of 5 | 5 |
+| [04-fish.md](04-fish.md) | `fish` | 3 of 3 | 3 |
+| [05-arthropod.md](05-arthropod.md) | `arthropod` | 2 of 2 | 2 |
+| [06-soft-body.md](06-soft-body.md) | `soft-body` | 1 of 1 | 1 |
+| [07-limbless.md](07-limbless.md) | `limbless` | 1 of 1 | 1 |
 
-8 of 8 plans written, 0 model sheets made.
+56 of 56 plans written, 56 model sheets made.
 
-[queue.txt](queue.txt) holds the 8 prompts not made yet, one per line with a blank line between, in build order, for pasting in bulk. Each one still needs `style.jpg` attached. It shrinks each time this script runs.
+[queue.txt](queue.txt) holds the 0 prompts not made yet, one per line with a blank line between, in build order, for pasting in bulk. Each one still needs `style.jpg` attached. It shrinks each time this script runs.

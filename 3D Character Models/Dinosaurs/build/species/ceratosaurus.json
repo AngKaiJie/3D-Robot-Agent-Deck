@@ -1,0 +1,35 @@
+{
+  "id": "ceratosaurus",
+  "name": "Ceratosaurus",
+  "scientific_name": "Ceratosaurus nasicornis",
+  "generator": "bird",
+  "options": ["theropod"],
+  "folder": "Jurassic",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 6.0,
+    "height_m": 1.6,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 600.0
+  },
+  "size_notes": "Adults about 5.3-7 m long; mass estimates for different specimens range widely, about 420-1,240 kg (most about 450-700 kg), so a typical adult is taken as about 6 m and 600 kg. The hip height of about 1.6 m is an estimate from its leg bones.",
+  "pose": "Stands on its two legs with the body level and horizontal, the deep tail held straight out behind, clear of the ground, the big head held forward on an S-curved neck, facing straight ahead, short arms tucked in against the chest.",
+  "anatomy": "Two strong legs, each foot with three large forward-pointing toes and a small dewclaw held off the ground. Two short arms, each with four short fingers, the first three clawed and the fourth a small stub, palms facing inwards. A large head with one tall, narrow, blade-like horn on top of the snout and a low rounded horn ridge in front of each eye, lips covering the long teeth. A single row of small, low bony plates along the middle of the back from the neck onto the tail. One long tail, deep from top to bottom and narrow from side to side. No wings.",
+  "features": "A blade-like horn on the nose and a smaller rounded horn ridge in front of each eye, a big head, a row of small bony plates down the middle of the back and a deep, flattened tail making up about half its length. The colouring is a reconstruction.",
+  "colours": [
+    {"zone": "body, neck, head, legs and tail", "colour": "mauve-grey", "hex": "#7a6a78"},
+    {"zone": "throat, belly and under the tail", "colour": "pale grey", "hex": "#d9d3cc"},
+    {"zone": "bands across the back and tail", "colour": "charcoal", "hex": "#2f2a30"},
+    {"zone": "nose horn, horn ridges in front of the eyes and row of bony plates along the back", "colour": "orange", "hex": "#d8742e"},
+    {"zone": "claws", "colour": "dark grey", "hex": "#3c383a"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Current science: body horizontal and tail held straight out, not upright like a kangaroo and not dragging; mouth closed with lips covering the teeth; palms facing inwards, no pronated wrists; scaly skin shown smooth, with no feather coat; the bony plates on the back are small and low, not tall spikes or a sail.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Ceratosaurus"
+  ]
+}

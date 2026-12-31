@@ -1,0 +1,34 @@
+{
+  "id": "amargasaurus",
+  "name": "Amargasaurus",
+  "scientific_name": "Amargasaurus cazaui",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Cretaceous",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 5.5,
+    "height_m": 2.0,
+    "tail_m": 4.5,
+    "span_m": null,
+    "mass_kg": 3000.0
+  },
+  "size_notes": "Estimated at 9-13 m in total length and about 2.5-4 tonnes; the neck is about 2.4 m long, short for a sauropod, and the tallest neck spines are about 60 cm. Head-body including the neck (about 5.5 m) and tail (about 4.5 m) are split from a 10 m total, and the shoulder height of about 2 m is an estimate; most of the tail is not known from fossils.",
+  "pose": "Stands on all four pillar-like legs with the back nearly level, the fairly short neck held forward and angled slightly downward so the head is carried low, the head facing straight ahead, the tail held straight out behind, clear of the ground, thinning to a slender tip.",
+  "anatomy": "Four column-like legs, the front legs slightly shorter than the hind legs: each front foot is a round stump with one thumb claw on the inner side, each hind foot has three large claws on its inner toes. Two parallel rows of long, thin spines along the top of the neck, curving backwards, tallest at mid-neck and shorter towards the head; the two rows continue as much shorter spines along the back to the hips. A short neck for a sauropod, a small, long, low head, one long tail.",
+  "features": "Two rows of tall, thin, backward-curving spines down the neck like a double comb, a short neck for a sauropod carried low, a small head and a long tapering tail. The spines are shown as separate bare spines with no skin sail between them; whether they carried a sail of skin or horn sheaths in life is uncertain. The colouring is a reconstruction.",
+  "colours": [
+    {"zone": "body, neck, head, legs and tail", "colour": "terracotta", "hex": "#b5643c"},
+    {"zone": "throat, belly and under the tail", "colour": "pale sand", "hex": "#e6d2a8"},
+    {"zone": "neck and back spines", "colour": "ivory", "hex": "#efe4c8"},
+    {"zone": "claws", "colour": "dark brown", "hex": "#3e3028"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Spines in two separate rows side by side, not one row; no skin sail or web between the spines; spines curve backwards, not forwards; tail held clear of the ground, not dragging; no plates or frills; a land animal, not standing in water.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Amargasaurus"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "microraptor",
+  "name": "Microraptor",
+  "scientific_name": "Microraptor zhaoianus",
+  "generator": "bird",
+  "options": [],
+  "folder": "Cretaceous",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.77,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": 0.9,
+    "mass_kg": 1.0
+  },
+  "size_notes": "About 77 cm long with an arm wingspan of about 88-94 cm and an estimated 0.5-1.4 kg (the holotype of M. gui, usually treated as the same species as M. zhaoianus); larger specimens reach at least 80 cm long and over 99 cm wingspan. Wingspans and masses are estimates. No hip height was found.",
+  "pose": "Stands on its two legs with the body level and horizontal, the long stiff tail held straight out behind, clear of the ground, head held forward facing straight ahead, arm wings folded against the sides like a bird's with palms facing inwards, the long leg feathers lying back along the legs.",
+  "anatomy": "Four wings: two on the arms and two on the legs, all made of long flight feathers; the leg wings grow from the upper and lower legs and the upper feet. Two legs, each foot walking on two toes (the third and fourth); the second toe carries a curved sickle claw held up off the ground, and a small first toe sits higher up. Two arms, each with three long clawed fingers. A small head with a narrow snout and lips covering the small teeth, and one long stiff tail ending in a diamond-shaped fan of feathers with two long, narrow central plumes.",
+  "features": "A small, fully feathered dinosaur with four wings, long flight feathers on its arms and its legs, a long stiff tail ending in a feather fan with two long central plumes, and a raised sickle claw on each foot. The glossy black plumage with a blue iridescent sheen follows the colour preserved in a fossil.",
+  "colours": [
+    {"zone": "body, head, wings, leg wings and tail", "colour": "glossy blue-black", "hex": "#1c2230"},
+    {"zone": "iridescent sheen along the edges of the wing, leg and tail feathers", "colour": "petrol blue", "hex": "#2e5470"},
+    {"zone": "feet and claws (bare skin)", "colour": "dark grey", "hex": "#45434a"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Current science: four wings, with long flight feathers on the legs as well as the arms; glossy black all over, not brightly coloured; feathers as smooth sculpted shapes; mouth closed with lips covering the teeth; palms facing inwards, no pronated wrists; tail held straight out, clear of the ground.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Microraptor"
+  ]
+}

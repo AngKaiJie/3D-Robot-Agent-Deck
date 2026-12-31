@@ -1,0 +1,35 @@
+{
+  "id": "parasaurolophus",
+  "name": "Parasaurolophus",
+  "scientific_name": "Parasaurolophus walkeri",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Cretaceous",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 4.3,
+    "height_m": 1.8,
+    "tail_m": 4.2,
+    "span_m": null,
+    "mass_kg": 3000.0
+  },
+  "size_notes": "The type specimen of P. walkeri is estimated at about 9.5 m long; an average adult has been estimated at about 7.5 m and 2.6 tonnes, while a 9 m individual would have weighed over 5 tonnes. The skull including the crest is about 1.6 m long. Head-body (about 4.3 m) and tail (about 4.2 m) are split from an 8.5 m total, and the shoulder height of about 1.8 m when standing on all fours is an estimate.",
+  "pose": "Stands on all four legs with the hips higher than the shoulders, the front of the back sloping down to the shoulders, the neck curving up so the head is held level and facing straight ahead with the crest sweeping back over the neck, the stiff tail held straight out behind, clear of the ground.",
+  "anatomy": "Four legs, the front legs much shorter and slimmer than the hind legs: four fingers on each hand, three of them joined in a narrow fleshy mitten ending in small hooves and a short separate little finger; three toes with broad hooves on each hind foot. One long, hollow, tube-shaped crest about as long as the rest of the skull, sweeping backwards from the top of the head in a gentle curve over the neck. A broad, flat, toothless duck-like beak, one long, deep tail.",
+  "features": "One long backward-curving tube-shaped crest, a duck-like beak, a deep body, strong hind legs, slimmer front legs and a long deep tail held level. The colouring is a reconstruction.",
+  "colours": [
+    {"zone": "body, head, legs and tail", "colour": "deep teal", "hex": "#3e7268"},
+    {"zone": "throat, belly and under the tail", "colour": "cream", "hex": "#ebe0c2"},
+    {"zone": "crest", "colour": "golden orange", "hex": "#d88a2c"},
+    {"zone": "beak and hooves", "colour": "dark grey", "hex": "#393634"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Resting on all four legs, not upright like a kangaroo; one single crest, with no skin flap joining the crest to the neck; tail held clear of the ground, not dragging; no spikes, frills or plates along the back.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Parasaurolophus",
+    "https://en.wikipedia.org/wiki/Edmontosaurus"
+  ]
+}

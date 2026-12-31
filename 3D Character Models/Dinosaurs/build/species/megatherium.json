@@ -1,0 +1,34 @@
+{
+  "id": "megatherium",
+  "name": "Megatherium",
+  "scientific_name": "Megatherium americanum",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Ice Age",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 4.5,
+    "height_m": 2.0,
+    "tail_m": 1.5,
+    "span_m": null,
+    "mass_kg": 3800.0
+  },
+  "size_notes": "Total length about 6 m and mass about 3.7-4 tonnes (volumetric estimate) for a full-grown adult; a mounted skeleton measures about 5.5 m, of which the tail is about 1.5 m. Head-body about 4.5 m, tail about 1.5 m and a shoulder height on all fours of about 2 m are estimates. Rearing on its hind legs it stood about 3.5 m or more.",
+  "pose": "Stands on all fours, head level and facing straight ahead, the front feet resting on their outer edges and knuckles with three huge, long, pale curved claws on each curled inwards and plainly visible in every view, the hind feet resting on their outer edges and heels, the thick tail held low behind with its tip near the ground.",
+  "anatomy": "Four legs. Each front foot has three huge curved claws on the middle three fingers and one short clawless outer finger, and rests on its outer edge and knuckles with the claws turned inwards. Each hind foot is turned so the sole faces inwards and the weight rests on the outer edge and heel, with one big claw curled inwards. A narrow muzzle with a thick upper lip, two small ears, one long thick tail.",
+  "features": "An elephant-sized ground sloth: a massive pear-shaped body with very broad hips, huge, long, curved front claws turned inwards (its most recognisable feature), feet resting on their outer edges, a small narrow head with a thick upper lip and a long, thick, muscular tail. The colouring is a reconstruction: no Megatherium hair has been found, and how thick its coat was is debated.",
+  "colours": [
+    {"zone": "body, head, upper legs and tail", "colour": "sandy grey-brown", "hex": "#a08a6c"},
+    {"zone": "face, throat and belly", "colour": "pale buff", "hex": "#e0cfae"},
+    {"zone": "lower legs and feet", "colour": "dark brown", "hex": "#5a4434"},
+    {"zone": "claws", "colour": "pale horn", "hex": "#d9ccb0"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Natural ground-sloth stance on all fours, not standing upright on its hind legs like a person and not hanging from a branch; the claws curled inwards, not walking on flat soles like a bear; no long tongue sticking out; not a small tree sloth.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Megatherium"
+  ]
+}

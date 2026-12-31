@@ -7,44 +7,44 @@ For each animal: in Google Flow, choose **Image**, **Nano Banana 2.1**, **16:9**
 | # | Animal | Folder | Done |
 |---|---|---|---|
 | 1 | [Rock dove](#pigeon) (pilot) | Birds | yes |
-| 2 | [House sparrow](#sparrow) | Birds |  |
-| 3 | [European robin](#robin) | Birds |  |
-| 4 | [Northern cardinal](#cardinal) | Birds |  |
-| 5 | [Blue jay](#blue-jay) | Birds |  |
-| 6 | [Carrion crow](#crow) | Birds |  |
-| 7 | [African grey parrot](#parrot) | Birds |  |
-| 8 | [Scarlet macaw](#macaw) | Birds |  |
-| 9 | [Sulphur-crested cockatoo](#cockatoo) | Birds |  |
-| 10 | [Western barn owl](#owl) | Birds |  |
-| 11 | [Bald eagle](#bald-eagle) | Birds |  |
-| 12 | [Red-tailed hawk](#hawk) | Birds |  |
-| 13 | [Peregrine falcon](#falcon) | Birds |  |
-| 14 | [Griffon vulture](#vulture) | Birds |  |
-| 15 | [European herring gull](#seagull) | Birds |  |
-| 16 | [Wandering albatross](#albatross) | Birds |  |
-| 17 | [Mallard](#duck) | Birds |  |
-| 18 | [Mute swan](#swan) | Birds |  |
-| 19 | [Canada goose](#goose) | Birds |  |
-| 20 | [American flamingo](#flamingo) | Birds |  |
-| 21 | [Grey heron](#heron) | Birds |  |
-| 22 | [White stork](#stork) | Birds |  |
-| 23 | [Great white pelican](#pelican) | Birds |  |
-| 24 | [Toco toucan](#toucan) | Birds |  |
-| 25 | [Ruby-throated hummingbird](#hummingbird) | Birds |  |
-| 26 | [Common kingfisher](#kingfisher) | Birds |  |
-| 27 | [Great spotted woodpecker](#woodpecker) | Birds |  |
-| 28 | [Domestic hen](#chicken) | Birds |  |
-| 29 | [Domestic rooster](#rooster) | Birds |  |
-| 30 | [Wild turkey](#turkey) | Birds |  |
-| 31 | [Indian peafowl](#peacock) | Birds |  |
-| 32 | [Common ostrich](#ostrich) | Birds |  |
-| 33 | [Emu](#emu) | Birds |  |
-| 34 | [North Island brown kiwi](#kiwi) | Birds |  |
-| 35 | [Emperor penguin](#emperor-penguin) | Birds |  |
-| 36 | [Atlantic puffin](#puffin) | Birds |  |
-| 37 | [Indian flying fox](#fruit-bat) | Mammals |  |
-| 38 | [Common vampire bat](#vampire-bat) | Mammals |  |
-| 39 | [Dodo](#dodo) | Birds |  |
+| 2 | [House sparrow](#sparrow) | Birds | yes |
+| 3 | [European robin](#robin) | Birds | yes |
+| 4 | [Northern cardinal](#cardinal) | Birds | yes |
+| 5 | [Blue jay](#blue-jay) | Birds | yes |
+| 6 | [Carrion crow](#crow) | Birds | yes |
+| 7 | [African grey parrot](#parrot) | Birds | yes |
+| 8 | [Scarlet macaw](#macaw) | Birds | yes |
+| 9 | [Sulphur-crested cockatoo](#cockatoo) | Birds | yes |
+| 10 | [Western barn owl](#owl) | Birds | yes |
+| 11 | [Bald eagle](#bald-eagle) | Birds | yes |
+| 12 | [Red-tailed hawk](#hawk) | Birds | yes |
+| 13 | [Peregrine falcon](#falcon) | Birds | yes |
+| 14 | [Griffon vulture](#vulture) | Birds | yes |
+| 15 | [European herring gull](#seagull) | Birds | yes |
+| 16 | [Wandering albatross](#albatross) | Birds | yes |
+| 17 | [Mallard](#duck) | Birds | yes |
+| 18 | [Mute swan](#swan) | Birds | yes |
+| 19 | [Canada goose](#goose) | Birds | yes |
+| 20 | [American flamingo](#flamingo) | Birds | yes |
+| 21 | [Grey heron](#heron) | Birds | yes |
+| 22 | [White stork](#stork) | Birds | yes |
+| 23 | [Great white pelican](#pelican) | Birds | yes |
+| 24 | [Toco toucan](#toucan) | Birds | yes |
+| 25 | [Ruby-throated hummingbird](#hummingbird) | Birds | yes |
+| 26 | [Common kingfisher](#kingfisher) | Birds | yes |
+| 27 | [Great spotted woodpecker](#woodpecker) | Birds | yes |
+| 28 | [Domestic hen](#chicken) | Birds | yes |
+| 29 | [Domestic rooster](#rooster) | Birds | yes |
+| 30 | [Wild turkey](#turkey) | Birds | yes |
+| 31 | [Indian peafowl](#peacock) | Birds | yes |
+| 32 | [Common ostrich](#ostrich) | Birds | yes |
+| 33 | [Emu](#emu) | Birds | yes |
+| 34 | [North Island brown kiwi](#kiwi) | Birds | yes |
+| 35 | [Emperor penguin](#emperor-penguin) | Birds | yes |
+| 36 | [Atlantic puffin](#puffin) | Birds | yes |
+| 37 | [Indian flying fox](#fruit-bat) | Mammals | yes |
+| 38 | [Common vampire bat](#vampire-bat) | Mammals | yes |
+| 39 | [Dodo](#dodo) | Birds | yes |
 
 <a id="pigeon"></a>
 
@@ -74,7 +74,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 2. House sparrow
 
-*Passer domesticus* · `sparrow` · Birds · Not made yet.
+*Passer domesticus* · `sparrow` · Birds · Done: the reference exists.
 
 Save as `build/.reference/sparrow/model-sheet.jpg`.
 
@@ -96,7 +96,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 3. European robin
 
-*Erithacus rubecula* · `robin` · Birds · Not made yet.
+*Erithacus rubecula* · `robin` · Birds · Done: the reference exists.
 
 Save as `build/.reference/robin/model-sheet.jpg`.
 
@@ -118,7 +118,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 4. Northern cardinal
 
-*Cardinalis cardinalis* · `cardinal` · Birds · Not made yet.
+*Cardinalis cardinalis* · `cardinal` · Birds · Done: the reference exists.
 
 Save as `build/.reference/cardinal/model-sheet.jpg`.
 
@@ -142,7 +142,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 5. Blue jay
 
-*Cyanocitta cristata* · `blue-jay` · Birds · Not made yet.
+*Cyanocitta cristata* · `blue-jay` · Birds · Done: the reference exists.
 
 Save as `build/.reference/blue-jay/model-sheet.jpg`.
 
@@ -166,7 +166,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 6. Carrion crow
 
-*Corvus corone* · `crow` · Birds · Not made yet.
+*Corvus corone* · `crow` · Birds · Done: the reference exists.
 
 Save as `build/.reference/crow/model-sheet.jpg`.
 
@@ -188,7 +188,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 7. African grey parrot
 
-*Psittacus erithacus* · `parrot` · Birds · Not made yet.
+*Psittacus erithacus* · `parrot` · Birds · Done: the reference exists.
 
 Save as `build/.reference/parrot/model-sheet.jpg`.
 
@@ -210,7 +210,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 8. Scarlet macaw
 
-*Ara macao* · `macaw` · Birds · Not made yet.
+*Ara macao* · `macaw` · Birds · Done: the reference exists.
 
 Save as `build/.reference/macaw/model-sheet.jpg`.
 
@@ -232,7 +232,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 9. Sulphur-crested cockatoo
 
-*Cacatua galerita* · `cockatoo` · Birds · Not made yet.
+*Cacatua galerita* · `cockatoo` · Birds · Done: the reference exists.
 
 Save as `build/.reference/cockatoo/model-sheet.jpg`.
 
@@ -254,7 +254,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 10. Western barn owl
 
-*Tyto alba* · `owl` · Birds · Not made yet.
+*Tyto alba* · `owl` · Birds · Done: the reference exists.
 
 Save as `build/.reference/owl/model-sheet.jpg`.
 
@@ -278,7 +278,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 11. Bald eagle
 
-*Haliaeetus leucocephalus* · `bald-eagle` · Birds · Not made yet.
+*Haliaeetus leucocephalus* · `bald-eagle` · Birds · Done: the reference exists.
 
 Save as `build/.reference/bald-eagle/model-sheet.jpg`.
 
@@ -302,7 +302,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 12. Red-tailed hawk
 
-*Buteo jamaicensis* · `hawk` · Birds · Not made yet.
+*Buteo jamaicensis* · `hawk` · Birds · Done: the reference exists.
 
 Save as `build/.reference/hawk/model-sheet.jpg`.
 
@@ -324,7 +324,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 13. Peregrine falcon
 
-*Falco peregrinus* · `falcon` · Birds · Not made yet.
+*Falco peregrinus* · `falcon` · Birds · Done: the reference exists.
 
 Save as `build/.reference/falcon/model-sheet.jpg`.
 
@@ -346,7 +346,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 14. Griffon vulture
 
-*Gyps fulvus* · `vulture` · Birds · Not made yet.
+*Gyps fulvus* · `vulture` · Birds · Done: the reference exists.
 
 Save as `build/.reference/vulture/model-sheet.jpg`.
 
@@ -370,7 +370,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 15. European herring gull
 
-*Larus argentatus* · `seagull` · Birds · Not made yet.
+*Larus argentatus* · `seagull` · Birds · Done: the reference exists.
 
 Save as `build/.reference/seagull/model-sheet.jpg`.
 
@@ -392,7 +392,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 16. Wandering albatross
 
-*Diomedea exulans* · `albatross` · Birds · Not made yet.
+*Diomedea exulans* · `albatross` · Birds · Done: the reference exists.
 
 Save as `build/.reference/albatross/model-sheet.jpg`.
 
@@ -414,7 +414,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 17. Mallard
 
-*Anas platyrhynchos* · `duck` · Birds · Not made yet.
+*Anas platyrhynchos* · `duck` · Birds · Done: the reference exists.
 
 Save as `build/.reference/duck/model-sheet.jpg`.
 
@@ -438,7 +438,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 18. Mute swan
 
-*Cygnus olor* · `swan` · Birds · Not made yet.
+*Cygnus olor* · `swan` · Birds · Done: the reference exists.
 
 Save as `build/.reference/swan/model-sheet.jpg`.
 
@@ -460,7 +460,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 19. Canada goose
 
-*Branta canadensis* · `goose` · Birds · Not made yet.
+*Branta canadensis* · `goose` · Birds · Done: the reference exists.
 
 Save as `build/.reference/goose/model-sheet.jpg`.
 
@@ -482,7 +482,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 20. American flamingo
 
-*Phoenicopterus ruber* · `flamingo` · Birds · Not made yet.
+*Phoenicopterus ruber* · `flamingo` · Birds · Done: the reference exists.
 
 Save as `build/.reference/flamingo/model-sheet.jpg`.
 
@@ -506,7 +506,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 21. Grey heron
 
-*Ardea cinerea* · `heron` · Birds · Not made yet.
+*Ardea cinerea* · `heron` · Birds · Done: the reference exists.
 
 Save as `build/.reference/heron/model-sheet.jpg`.
 
@@ -528,7 +528,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 22. White stork
 
-*Ciconia ciconia* · `stork` · Birds · Not made yet.
+*Ciconia ciconia* · `stork` · Birds · Done: the reference exists.
 
 Save as `build/.reference/stork/model-sheet.jpg`.
 
@@ -552,7 +552,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 23. Great white pelican
 
-*Pelecanus onocrotalus* · `pelican` · Birds · Not made yet.
+*Pelecanus onocrotalus* · `pelican` · Birds · Done: the reference exists.
 
 Save as `build/.reference/pelican/model-sheet.jpg`.
 
@@ -576,7 +576,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 24. Toco toucan
 
-*Ramphastos toco* · `toucan` · Birds · Not made yet.
+*Ramphastos toco* · `toucan` · Birds · Done: the reference exists.
 
 Save as `build/.reference/toucan/model-sheet.jpg`.
 
@@ -600,7 +600,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 25. Ruby-throated hummingbird
 
-*Archilochus colubris* · `hummingbird` · Birds · Not made yet.
+*Archilochus colubris* · `hummingbird` · Birds · Done: the reference exists.
 
 Save as `build/.reference/hummingbird/model-sheet.jpg`.
 
@@ -622,7 +622,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 26. Common kingfisher
 
-*Alcedo atthis* · `kingfisher` · Birds · Not made yet.
+*Alcedo atthis* · `kingfisher` · Birds · Done: the reference exists.
 
 Save as `build/.reference/kingfisher/model-sheet.jpg`.
 
@@ -644,7 +644,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 27. Great spotted woodpecker
 
-*Dendrocopos major* · `woodpecker` · Birds · Not made yet.
+*Dendrocopos major* · `woodpecker` · Birds · Done: the reference exists.
 
 Save as `build/.reference/woodpecker/model-sheet.jpg`.
 
@@ -668,7 +668,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 28. Domestic hen
 
-*Gallus gallus domesticus (Rhode Island Red)* · `chicken` · Birds · Not made yet.
+*Gallus gallus domesticus (Rhode Island Red)* · `chicken` · Birds · Done: the reference exists.
 
 Save as `build/.reference/chicken/model-sheet.jpg`.
 
@@ -692,7 +692,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 29. Domestic rooster
 
-*Gallus gallus domesticus (Rhode Island Red)* · `rooster` · Birds · Not made yet.
+*Gallus gallus domesticus (Rhode Island Red)* · `rooster` · Birds · Done: the reference exists.
 
 Save as `build/.reference/rooster/model-sheet.jpg`.
 
@@ -716,7 +716,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 30. Wild turkey
 
-*Meleagris gallopavo* · `turkey` · Birds · Not made yet.
+*Meleagris gallopavo* · `turkey` · Birds · Done: the reference exists.
 
 Save as `build/.reference/turkey/model-sheet.jpg`.
 
@@ -740,7 +740,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 31. Indian peafowl
 
-*Pavo cristatus* · `peacock` · Birds · Not made yet.
+*Pavo cristatus* · `peacock` · Birds · Done: the reference exists.
 
 Save as `build/.reference/peacock/model-sheet.jpg`.
 
@@ -764,7 +764,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 32. Common ostrich
 
-*Struthio camelus* · `ostrich` · Birds · Not made yet.
+*Struthio camelus* · `ostrich` · Birds · Done: the reference exists.
 
 Save as `build/.reference/ostrich/model-sheet.jpg`.
 
@@ -788,7 +788,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 33. Emu
 
-*Dromaius novaehollandiae* · `emu` · Birds · Not made yet.
+*Dromaius novaehollandiae* · `emu` · Birds · Done: the reference exists.
 
 Save as `build/.reference/emu/model-sheet.jpg`.
 
@@ -810,7 +810,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 34. North Island brown kiwi
 
-*Apteryx mantelli* · `kiwi` · Birds · Not made yet.
+*Apteryx mantelli* · `kiwi` · Birds · Done: the reference exists.
 
 Save as `build/.reference/kiwi/model-sheet.jpg`.
 
@@ -832,7 +832,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 35. Emperor penguin
 
-*Aptenodytes forsteri* · `emperor-penguin` · Birds · Not made yet.
+*Aptenodytes forsteri* · `emperor-penguin` · Birds · Done: the reference exists.
 
 Save as `build/.reference/emperor-penguin/model-sheet.jpg`.
 
@@ -856,7 +856,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 36. Atlantic puffin
 
-*Fratercula arctica* · `puffin` · Birds · Not made yet.
+*Fratercula arctica* · `puffin` · Birds · Done: the reference exists.
 
 Save as `build/.reference/puffin/model-sheet.jpg`.
 
@@ -878,7 +878,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 37. Indian flying fox
 
-*Pteropus medius* · `fruit-bat` · Mammals · Not made yet.
+*Pteropus medius* · `fruit-bat` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/fruit-bat/model-sheet.jpg`.
 
@@ -902,7 +902,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 38. Common vampire bat
 
-*Desmodus rotundus* · `vampire-bat` · Mammals · Not made yet.
+*Desmodus rotundus* · `vampire-bat` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/vampire-bat/model-sheet.jpg`.
 
@@ -926,7 +926,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 39. Dodo
 
-*Raphus cucullatus* · `dodo` · Birds · Not made yet.
+*Raphus cucullatus* · `dodo` · Birds · Done: the reference exists.
 
 Save as `build/.reference/dodo/model-sheet.jpg`.
 

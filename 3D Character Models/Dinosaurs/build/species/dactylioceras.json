@@ -1,0 +1,33 @@
+{
+  "id": "dactylioceras",
+  "name": "Dactylioceras",
+  "scientific_name": "Dactylioceras commune",
+  "generator": "soft-body",
+  "options": ["shell"],
+  "folder": "Jurassic",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.06,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": 0.06,
+    "mass_kg": null
+  },
+  "size_notes": "Shell diameter typically about 5-7 cm (the genus averages about 65 mm); some sources give up to 9-11 cm for this species. length_m and span_m are both the shell diameter. No mass is known. Early Jurassic (Toarcian), about 180 million years ago.",
+  "pose": "Floats level in the water with its coiled shell upright, the coil standing vertical like a wheel and the opening facing forward, the head and a ring of short arms poking out of the opening, facing straight ahead.",
+  "anatomy": "One shell coiled flat in one plane, loosely coiled so every whorl shows from the side, the whorls round in cross-section with no keel along the outer edge, and the living chamber open at the front. Many close-set raised ribs run straight across each whorl and over the outer edge, coarser on the outer whorl and finer towards the centre; some fork in two near the outer edge. The soft body is a reconstruction, since it is not preserved in fossils: a head with two eyes, a ring of ten short arms around the mouth and one funnel (siphon) under the head.",
+  "features": "A small, round shell coiled flat like a wheel, with every whorl visible and a wide shallow hollow at the centre, covered in many fine raised ribs radiating across each whorl, and a short ring of arms at the opening. The colouring is a reconstruction.",
+  "colours": [
+    {"zone": "shell", "colour": "pale apricot", "hex": "#f0c898"},
+    {"zone": "inner whorls at the centre of the coil", "colour": "rust brown", "hex": "#a45a34"},
+    {"zone": "head and arms", "colour": "dusky rose", "hex": "#c47a78"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Natural floating posture with the shell coil upright and the arms facing forward, never standing on its arms. No hood over the opening like a nautilus, no snail body or snail foot, no long tentacles. No smile, no humanlike face.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Dactylioceras"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "brontosaurus",
+  "name": "Brontosaurus",
+  "scientific_name": "Brontosaurus excelsus",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Jurassic",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 10.0,
+    "height_m": 3.9,
+    "tail_m": 12.0,
+    "span_m": null,
+    "mass_kg": 16000.0
+  },
+  "size_notes": "B. excelsus is estimated at about 21-23 m in total length and about 15-20 tonnes in published estimates. The tail is about 56% of the total length, so head-body including the neck (about 10 m) and tail (about 12 m) are split from a 22 m total. The shoulder height of about 3.9 m is an estimate, based on the close relative Apatosaurus, usually given as about 4.1-4.5 m tall at the hips; the front legs were slightly shorter than the hind legs.",
+  "pose": "Stands on all four thick pillar-like legs with the back nearly level and the hips slightly higher than the shoulders, the deep, heavy neck raised forward at a moderate angle (about 30 degrees), the small head level and facing straight ahead, the long tail held straight out behind, clear of the ground, thinning to a whip-like tip.",
+  "anatomy": "Four thick column-like legs, the front legs slightly shorter than the hind legs: each front foot is a round stump with one large thumb claw on the inner side, each hind foot has three large claws on its inner toes. One long neck that is very deep from top to bottom and broad, triangular in cross-section; a small, long, low head; a deep, wide body; one long tail ending in a thin whiplash.",
+  "features": "A massive, deep, broad neck much thicker than Diplodocus's, a bulky deep body, thick sturdy legs, a small head and a long whip-like tail: heavier and stockier than Diplodocus. The colouring is a reconstruction.",
+  "colours": [
+    {"zone": "body, neck, head, legs and tail", "colour": "slate blue-grey", "hex": "#6d7d8e"},
+    {"zone": "throat, belly and under the tail", "colour": "pale grey", "hex": "#d8d9d0"},
+    {"zone": "claws", "colour": "charcoal", "hex": "#34363a"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Tail held clear of the ground, not dragging; neck held forward at a moderate angle, not straight up; a small, long, low head, not a short rounded head; nostrils at the front of the snout, no snorkel on top of the head; a land animal, not standing in water; no spikes, plates or frills along the back.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Brontosaurus",
+    "https://en.wikipedia.org/wiki/Apatosaurus"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "allosaurus",
+  "name": "Allosaurus",
+  "scientific_name": "Allosaurus fragilis",
+  "generator": "bird",
+  "options": ["theropod"],
+  "folder": "Jurassic",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 8.0,
+    "height_m": 2.4,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 1800.0
+  },
+  "size_notes": "Adults of A. fragilis about 7-9 m long, averaging 7.5-8 m; mass estimates range widely, about 1-2.7 tonnes (1.7-2.7 t in the figures most often given, lower in others). The hip height of about 2.4 m is an estimate.",
+  "pose": "Stands on its two legs with the body level and horizontal, the tail held straight out behind as a counterbalance, clear of the ground, the long narrow head held forward on an S-curved neck, facing straight ahead, arms folded in against the chest.",
+  "anatomy": "Two strong legs, each foot with three large forward-pointing toes and a small dewclaw held off the ground. Two fairly short, strong arms, each with three fingers ending in large curved claws, the thumb claw biggest, palms facing inwards. A long, narrow head with a small blunt horn just above and in front of each eye and a pair of low ridges running along the top of the snout to the horns, lips covering the teeth; one long heavy tail. No wings.",
+  "features": "A long, narrow, boxy head with a small horn in front of each eye and twin ridges along the snout, a sturdy body, strong three-fingered arms with big hooked claws, powerful legs and a long tapering tail. The colouring is a reconstruction.",
+  "colours": [
+    {"zone": "body, neck, head, legs and tail", "colour": "sandy beige", "hex": "#c9ad80"},
+    {"zone": "throat, belly and under the tail", "colour": "pale cream", "hex": "#efe6cf"},
+    {"zone": "bands across the back and tail", "colour": "dark brown", "hex": "#5c4030"},
+    {"zone": "horns in front of the eyes", "colour": "red", "hex": "#b8412e"},
+    {"zone": "claws", "colour": "dark grey", "hex": "#3a3532"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Current science: body horizontal and tail held straight out, not upright like a kangaroo and not dragging; mouth closed with lips covering the teeth; palms facing inwards, no pronated wrists; scaly skin shown smooth, with no feather coat; the horns are small and blunt, not long spikes; three fingers on each hand, not two.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Allosaurus"
+  ]
+}

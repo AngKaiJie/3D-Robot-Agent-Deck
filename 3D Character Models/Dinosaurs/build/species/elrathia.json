@@ -1,0 +1,35 @@
+{
+  "id": "elrathia",
+  "name": "Elrathia",
+  "scientific_name": "Elrathia kingii",
+  "generator": "arthropod",
+  "options": ["flat"],
+  "folder": "Paleozoic",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.025,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": 0.017,
+    "mass_kg": null
+  },
+  "size_notes": "Adults range from about 16 to 40 mm long; a typical adult is taken as 25 mm. The shield is a smooth oval tapering to the rear, roughly two-thirds as wide as it is long; span_m is that shield width (an estimate), since the legs stay under the shield. No mass is known. Middle Cambrian, about 500 million years ago, Utah.",
+  "pose": "Lies flat on the sea floor with its body level, the oval shield covering its legs so only their tips show at the edges, the two antennae reaching forward, head shield facing straight ahead.",
+  "anatomy": "A body divided lengthways into three lobes (a raised middle lobe and two flatter side lobes) and from front to back into a half-moon head shield, a thorax of 13 jointed segments and a small tail shield with a shallow notch in its back edge. Two antennae at the front. Many pairs of small jointed legs under the shield: three pairs under the head, one pair under each of the 13 thoracic segments and a few under the tail shield. Two small crescent-shaped eyes on the head shield, one on each side of the raised bump in its middle (the glabella), and short points at the back corners of the head shield.",
+  "features": "A smooth, flat, oval shield tapering to the rear, with a raised ridge down the middle, 13 neat ribbed segments across the body, a half-moon head and a small rounded tail shield. Seen from above it is almost all shield. The legs and antennae are not preserved in this species and follow better-preserved trilobites. The colouring is a reconstruction.",
+  "colours": [
+    {"zone": "top of the shield", "colour": "burnt orange", "hex": "#c46a32"},
+    {"zone": "raised middle lobe and head bump", "colour": "deep rust brown", "hex": "#7a3a22"},
+    {"zone": "underside, legs and antennae", "colour": "pale tan", "hex": "#e2c49a"}
+  ],
+  "eyes": null,
+  "segmented": "two antennae and small legs",
+  "extra_views": [],
+  "avoid": "Natural trilobite posture, flat on the sea floor, never standing up or rolled into a ball. No pincers, no tail spine, no eye stalks, only one pair of antennae. No smile, no humanlike face.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Elrathia_kingii",
+    "https://en.wikipedia.org/wiki/Elrathia",
+    "https://lanwebs.lander.edu/faculty/rsfox/invertebrates/elrathia.html"
+  ]
+}

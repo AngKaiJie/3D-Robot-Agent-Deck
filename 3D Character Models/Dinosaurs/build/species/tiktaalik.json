@@ -1,0 +1,37 @@
+{
+  "id": "tiktaalik",
+  "name": "Tiktaalik",
+  "scientific_name": "Tiktaalik roseae",
+  "generator": "fish",
+  "options": [],
+  "folder": "Paleozoic",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 2.0,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": null
+  },
+  "size_notes": "Estimated at 1.25-2.75 m long from different specimens, the largest at about 2.75 m; no typical size is given, so about 2 m, the middle of that range, is used here (estimate). The longest lower jaws are about 31 cm. No mass estimate is published.",
+  "pose": "Lies low on the bottom in shallow water like a fish, its belly resting on the ground along the whole length of the body, the front of the body lifted only slightly by its two big front fins, which are spread flat out to the sides like paddles. The long, flat head is held low and level, close to the ground, facing straight ahead; the hind fins lie flat out to the sides and the body and tail lie straight out behind it on the ground. In the front view the wide, flat head is seen straight on, low to the ground, with the front fins spread flat to either side.",
+  "anatomy": "A long, low, flat, wedge-shaped head, much wider than it is high, like a crocodile's snout, with the eyes on top of the head and a small slit (a spiracle) on top of the head behind each eye; no bony gill covers, so it has a short neck and the head can turn. A long, tubular fish's body, slightly flattened underneath. Two large front (pectoral) fins and two hind (pelvic) fins almost as large: each is a flat, fan-shaped paddle, a short, thick fleshy lobe at the base with a wide fringe of fin rays all round its edge, with no fingers, toes or feet. No fins on the back. The body tapers to a tail with a low fringe of fin rays above and below its end.",
+  "features": "A long, flat, crocodile-like head with the eyes on top, a neck that lets the head turn, and big, sturdy lobed front fins: a lobe-finned fish, close to the ancestors of the first four-legged animals. The tail and tail fin are not preserved and follow its close relative Elpistostege. The colouring is a reconstruction.",
+  "colours": [
+    {"zone": "back, sides and top of the head", "colour": "olive green", "hex": "#6b7a4a"},
+    {"zone": "irregular blotches along the back", "colour": "dark moss green", "hex": "#3f4a2c"},
+    {"zone": "belly, throat and underside of the head", "colour": "sandy cream", "hex": "#ddd2a8"},
+    {"zone": "fin-ray fringes of the front, hind and tail fins", "colour": "dusky brown-green", "hex": "#55573a"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Not a frog, toad, salamander, newt, lizard or crocodile: the body is a fish's and lies low on its belly; the fins are flat paddles edged with fin rays, never legs, feet, toes or claws, and they never stand under the body or hold it up off the ground; it never sits up or stands on its fins; the head is long, flat and low, never a round frog's head held up high; the eyes sit on top of the head; no fin, crest or spikes on the back; mouth closed with no teeth showing.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Tiktaalik",
+    "https://science.psu.edu/news/Stewart4-2024",
+    "https://thecanadianencyclopedia.ca/en/article/tiktaalik",
+    "https://evolution.berkeley.edu/evolibrary/news/060501_tiktaalik"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "iguanodon",
+  "name": "Iguanodon",
+  "scientific_name": "Iguanodon bernissartensis",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Cretaceous",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 4.5,
+    "height_m": 2.0,
+    "tail_m": 4.5,
+    "span_m": null,
+    "mass_kg": 3500.0
+  },
+  "size_notes": "Adult I. bernissartensis are estimated at about 9 m long (reported maximum about 11 m) and about 3-4.5 tonnes in published estimates. Head-body (about 4.5 m) and tail (about 4.5 m) are split from the 9 m total, and the shoulder height of about 2 m when standing on all fours is an estimate.",
+  "pose": "Stands on all four legs with the hips higher than the shoulders and the back nearly level, the head held forward and level, facing straight ahead, the hands flat on the ground with the big pale thumb spikes pointing up and inwards, clear of the ground and plainly visible in every view, the stiff tail held straight out behind, clear of the ground.",
+  "anatomy": "Four legs, the front legs shorter than the hind legs: five fingers on each hand, a large, pale, cone-shaped thumb spike about as long as the hand, sticking up and inwards from the inner side of the wrist, three stout middle fingers joined together and ending in hoof-like nails, and a long flexible little finger; three hoofed toes on each hind foot. A long, deep, narrow head with a toothless beak at the front, one long, deep, stiff tail.",
+  "features": "A large, pale, cone-shaped spike for a thumb on each hand, its most recognisable feature, a long horse-like head with a beak, a bulky body, strong hind legs and a long stiff tail held level. The colouring is a reconstruction.",
+  "colours": [
+    {"zone": "body, head, legs and tail", "colour": "bottle green", "hex": "#4b6542"},
+    {"zone": "throat, belly and under the tail", "colour": "pale cream", "hex": "#e8e0c2"},
+    {"zone": "thumb spikes", "colour": "pale horn", "hex": "#ece2c6"},
+    {"zone": "beak and hooves", "colour": "dark grey-brown", "hex": "#3e3630"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Resting on all four legs, not standing upright with the tail on the ground; spikes on the thumbs, never on the nose; tail held clear of the ground, not dragging; no crest, frill or spikes on the head or back.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Iguanodon"
+  ]
+}

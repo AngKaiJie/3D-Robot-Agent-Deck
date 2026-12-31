@@ -8,21 +8,21 @@ For each animal: in Google Flow, choose **Image**, **Nano Banana 2.1**, **16:9**
 |---|---|---|---|
 | 1 | [Green iguana](#green-iguana) (pilot) | Reptiles | yes |
 | 2 | [Green sea turtle](#sea-turtle) (pilot) | Reptiles | yes |
-| 3 | [Leopard gecko](#gecko) | Reptiles |  |
-| 4 | [Veiled chameleon](#chameleon) | Reptiles |  |
-| 5 | [Komodo dragon](#komodo-dragon) | Reptiles |  |
-| 6 | [Nile monitor](#monitor-lizard) | Reptiles |  |
-| 7 | [Central bearded dragon](#bearded-dragon) | Reptiles |  |
-| 8 | [Frill-necked lizard](#frilled-lizard) | Reptiles |  |
-| 9 | [Nile crocodile](#crocodile) | Reptiles |  |
-| 10 | [American alligator](#alligator) | Reptiles |  |
-| 11 | [Gharial](#gharial) | Reptiles |  |
-| 12 | [Fire salamander](#salamander) | Amphibians |  |
-| 13 | [Axolotl](#axolotl) | Amphibians |  |
-| 14 | [Great crested newt](#newt) | Amphibians |  |
-| 15 | [Galápagos giant tortoise](#tortoise) | Reptiles |  |
-| 16 | [Common snapping turtle](#snapping-turtle) | Reptiles |  |
-| 17 | [Eastern box turtle](#box-turtle) | Reptiles |  |
+| 3 | [Leopard gecko](#gecko) | Reptiles | yes |
+| 4 | [Veiled chameleon](#chameleon) | Reptiles | yes |
+| 5 | [Komodo dragon](#komodo-dragon) | Reptiles | yes |
+| 6 | [Nile monitor](#monitor-lizard) | Reptiles | yes |
+| 7 | [Central bearded dragon](#bearded-dragon) | Reptiles | yes |
+| 8 | [Frill-necked lizard](#frilled-lizard) | Reptiles | yes |
+| 9 | [Nile crocodile](#crocodile) | Reptiles | yes |
+| 10 | [American alligator](#alligator) | Reptiles | yes |
+| 11 | [Gharial](#gharial) | Reptiles | yes |
+| 12 | [Fire salamander](#salamander) | Amphibians | yes |
+| 13 | [Axolotl](#axolotl) | Amphibians | yes |
+| 14 | [Great crested newt](#newt) | Amphibians | yes |
+| 15 | [Galápagos giant tortoise](#tortoise) | Reptiles | yes |
+| 16 | [Common snapping turtle](#snapping-turtle) | Reptiles | yes |
+| 17 | [Eastern box turtle](#box-turtle) | Reptiles | yes |
 
 <a id="green-iguana"></a>
 
@@ -74,7 +74,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 3. Leopard gecko
 
-*Eublepharis macularius* · `gecko` · Reptiles · Not made yet.
+*Eublepharis macularius* · `gecko` · Reptiles · Done: the reference exists.
 
 Save as `build/.reference/gecko/model-sheet.jpg`.
 
@@ -98,7 +98,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 4. Veiled chameleon
 
-*Chamaeleo calyptratus* · `chameleon` · Reptiles · Not made yet.
+*Chamaeleo calyptratus* · `chameleon` · Reptiles · Done: the reference exists.
 
 Save as `build/.reference/chameleon/model-sheet.jpg`.
 
@@ -122,7 +122,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 5. Komodo dragon
 
-*Varanus komodoensis* · `komodo-dragon` · Reptiles · Not made yet.
+*Varanus komodoensis* · `komodo-dragon` · Reptiles · Done: the reference exists.
 
 Save as `build/.reference/komodo-dragon/model-sheet.jpg`.
 
@@ -144,7 +144,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 6. Nile monitor
 
-*Varanus niloticus* · `monitor-lizard` · Reptiles · Not made yet.
+*Varanus niloticus* · `monitor-lizard` · Reptiles · Done: the reference exists.
 
 Save as `build/.reference/monitor-lizard/model-sheet.jpg`.
 
@@ -166,7 +166,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 7. Central bearded dragon
 
-*Pogona vitticeps* · `bearded-dragon` · Reptiles · Not made yet.
+*Pogona vitticeps* · `bearded-dragon` · Reptiles · Done: the reference exists.
 
 Save as `build/.reference/bearded-dragon/model-sheet.jpg`.
 
@@ -188,7 +188,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 8. Frill-necked lizard
 
-*Chlamydosaurus kingii* · `frilled-lizard` · Reptiles · Not made yet.
+*Chlamydosaurus kingii* · `frilled-lizard` · Reptiles · Done: the reference exists.
 
 Save as `build/.reference/frilled-lizard/model-sheet.jpg`.
 
@@ -212,7 +212,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 9. Nile crocodile
 
-*Crocodylus niloticus* · `crocodile` · Reptiles · Not made yet.
+*Crocodylus niloticus* · `crocodile` · Reptiles · Done: the reference exists.
 
 Save as `build/.reference/crocodile/model-sheet.jpg`.
 
@@ -236,7 +236,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 10. American alligator
 
-*Alligator mississippiensis* · `alligator` · Reptiles · Not made yet.
+*Alligator mississippiensis* · `alligator` · Reptiles · Done: the reference exists.
 
 Save as `build/.reference/alligator/model-sheet.jpg`.
 
@@ -260,7 +260,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 11. Gharial
 
-*Gavialis gangeticus* · `gharial` · Reptiles · Not made yet.
+*Gavialis gangeticus* · `gharial` · Reptiles · Done: the reference exists.
 
 Save as `build/.reference/gharial/model-sheet.jpg`.
 
@@ -282,7 +282,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 12. Fire salamander
 
-*Salamandra salamandra* · `salamander` · Amphibians · Not made yet.
+*Salamandra salamandra* · `salamander` · Amphibians · Done: the reference exists.
 
 Save as `build/.reference/salamander/model-sheet.jpg`.
 
@@ -304,7 +304,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 13. Axolotl
 
-*Ambystoma mexicanum (leucistic)* · `axolotl` · Amphibians · Not made yet.
+*Ambystoma mexicanum (leucistic)* · `axolotl` · Amphibians · Done: the reference exists.
 
 Save as `build/.reference/axolotl/model-sheet.jpg`.
 
@@ -328,7 +328,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 14. Great crested newt
 
-*Triturus cristatus* · `newt` · Amphibians · Not made yet.
+*Triturus cristatus* · `newt` · Amphibians · Done: the reference exists.
 
 Save as `build/.reference/newt/model-sheet.jpg`.
 
@@ -350,7 +350,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 15. Galápagos giant tortoise
 
-*Chelonoidis niger* · `tortoise` · Reptiles · Not made yet.
+*Chelonoidis niger* · `tortoise` · Reptiles · Done: the reference exists.
 
 Save as `build/.reference/tortoise/model-sheet.jpg`.
 
@@ -372,7 +372,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 16. Common snapping turtle
 
-*Chelydra serpentina* · `snapping-turtle` · Reptiles · Not made yet.
+*Chelydra serpentina* · `snapping-turtle` · Reptiles · Done: the reference exists.
 
 Save as `build/.reference/snapping-turtle/model-sheet.jpg`.
 
@@ -394,7 +394,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 17. Eastern box turtle
 
-*Terrapene carolina carolina* · `box-turtle` · Reptiles · Not made yet.
+*Terrapene carolina carolina* · `box-turtle` · Reptiles · Done: the reference exists.
 
 Save as `build/.reference/box-turtle/model-sheet.jpg`.
 

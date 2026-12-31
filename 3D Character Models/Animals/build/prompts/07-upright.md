@@ -7,15 +7,15 @@ For each animal: in Google Flow, choose **Image**, **Nano Banana 2.1**, **16:9**
 | # | Animal | Folder | Done |
 |---|---|---|---|
 | 1 | [Common chimpanzee](#chimpanzee) (pilot) | Mammals | yes |
-| 2 | [Western lowland gorilla](#gorilla) | Mammals |  |
-| 3 | [Bornean orangutan](#orangutan) | Mammals |  |
-| 4 | [Japanese macaque](#macaque) | Mammals |  |
-| 5 | [Olive baboon](#baboon) | Mammals |  |
-| 6 | [Ring-tailed lemur](#ring-tailed-lemur) | Mammals |  |
-| 7 | [Red kangaroo](#kangaroo) | Mammals |  |
-| 8 | [Meerkat](#meerkat) | Mammals |  |
-| 9 | [Koala](#koala) | Mammals |  |
-| 10 | [Brown-throated three-toed sloth](#sloth) | Mammals |  |
+| 2 | [Western lowland gorilla](#gorilla) | Mammals | yes |
+| 3 | [Bornean orangutan](#orangutan) | Mammals | yes |
+| 4 | [Japanese macaque](#macaque) | Mammals | yes |
+| 5 | [Olive baboon](#baboon) | Mammals | yes |
+| 6 | [Ring-tailed lemur](#ring-tailed-lemur) | Mammals | yes |
+| 7 | [Red kangaroo](#kangaroo) | Mammals | yes |
+| 8 | [Meerkat](#meerkat) | Mammals | yes |
+| 9 | [Koala](#koala) | Mammals | yes |
+| 10 | [Brown-throated three-toed sloth](#sloth) | Mammals | yes |
 
 <a id="chimpanzee"></a>
 
@@ -45,7 +45,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 2. Western lowland gorilla
 
-*Gorilla gorilla gorilla* · `gorilla` · Mammals · Not made yet.
+*Gorilla gorilla gorilla* · `gorilla` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/gorilla/model-sheet.jpg`.
 
@@ -69,7 +69,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 3. Bornean orangutan
 
-*Pongo pygmaeus* · `orangutan` · Mammals · Not made yet.
+*Pongo pygmaeus* · `orangutan` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/orangutan/model-sheet.jpg`.
 
@@ -93,7 +93,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 4. Japanese macaque
 
-*Macaca fuscata* · `macaque` · Mammals · Not made yet.
+*Macaca fuscata* · `macaque` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/macaque/model-sheet.jpg`.
 
@@ -117,7 +117,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 5. Olive baboon
 
-*Papio anubis* · `baboon` · Mammals · Not made yet.
+*Papio anubis* · `baboon` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/baboon/model-sheet.jpg`.
 
@@ -141,7 +141,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 6. Ring-tailed lemur
 
-*Lemur catta* · `ring-tailed-lemur` · Mammals · Not made yet.
+*Lemur catta* · `ring-tailed-lemur` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/ring-tailed-lemur/model-sheet.jpg`.
 
@@ -165,7 +165,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 7. Red kangaroo
 
-*Osphranter rufus* · `kangaroo` · Mammals · Not made yet.
+*Osphranter rufus* · `kangaroo` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/kangaroo/model-sheet.jpg`.
 
@@ -189,7 +189,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 8. Meerkat
 
-*Suricata suricatta* · `meerkat` · Mammals · Not made yet.
+*Suricata suricatta* · `meerkat` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/meerkat/model-sheet.jpg`.
 
@@ -213,7 +213,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 9. Koala
 
-*Phascolarctos cinereus* · `koala` · Mammals · Not made yet.
+*Phascolarctos cinereus* · `koala` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/koala/model-sheet.jpg`.
 
@@ -237,7 +237,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 10. Brown-throated three-toed sloth
 
-*Bradypus variegatus* · `sloth` · Mammals · Not made yet.
+*Bradypus variegatus* · `sloth` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/sloth/model-sheet.jpg`.
 

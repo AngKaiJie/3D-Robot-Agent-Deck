@@ -7,67 +7,67 @@ For each animal: in Google Flow, choose **Image**, **Nano Banana 2.1**, **16:9**
 | # | Animal | Folder | Done |
 |---|---|---|---|
 | 1 | [Red fox](#red-fox) (pilot) | Mammals | yes |
-| 2 | [Grey wolf](#grey-wolf) | Mammals |  |
-| 3 | [Coyote](#coyote) | Mammals |  |
-| 4 | [Arctic fox](#arctic-fox) | Mammals |  |
-| 5 | [Fennec fox](#fennec-fox) | Mammals |  |
-| 6 | [Spotted hyena](#hyena) | Mammals |  |
-| 7 | [German shepherd](#german-shepherd) | Mammals |  |
-| 8 | [Golden retriever](#golden-retriever) | Mammals |  |
-| 9 | [Dachshund](#dachshund) | Mammals |  |
-| 10 | [Siberian husky](#siberian-husky) | Mammals |  |
-| 11 | [Domestic shorthair cat](#house-cat) | Mammals |  |
-| 12 | [African lion](#lion) | Mammals |  |
-| 13 | [African lioness](#lioness) | Mammals |  |
-| 14 | [Bengal tiger](#tiger) | Mammals |  |
-| 15 | [African leopard](#leopard) | Mammals |  |
-| 16 | [Jaguar](#jaguar) | Mammals |  |
-| 17 | [Cheetah](#cheetah) | Mammals |  |
-| 18 | [Snow leopard](#snow-leopard) | Mammals |  |
-| 19 | [Eurasian lynx](#lynx) | Mammals |  |
-| 20 | [Brown bear](#brown-bear) | Mammals |  |
-| 21 | [Polar bear](#polar-bear) | Mammals |  |
-| 22 | [Giant panda](#giant-panda) | Mammals |  |
-| 23 | [Red panda](#red-panda) | Mammals |  |
-| 24 | [Common raccoon](#raccoon) | Mammals |  |
-| 25 | [Horse](#horse) | Mammals |  |
-| 26 | [Plains zebra](#zebra) | Mammals |  |
-| 27 | [Donkey](#donkey) | Mammals |  |
-| 28 | [Holstein Friesian cow](#cow) | Mammals |  |
-| 29 | [Hereford bull](#bull) | Mammals |  |
-| 30 | [American bison](#bison) | Mammals |  |
-| 31 | [Suffolk sheep](#sheep) | Mammals |  |
-| 32 | [Boer goat](#goat) | Mammals |  |
-| 33 | [Large White pig](#pig) | Mammals |  |
-| 34 | [Wild boar](#wild-boar) | Mammals |  |
-| 35 | [Red deer](#deer) | Mammals |  |
-| 36 | [Moose](#moose) | Mammals |  |
-| 37 | [Reindeer](#reindeer) | Mammals |  |
-| 38 | [Impala](#antelope) | Mammals |  |
-| 39 | [Reticulated giraffe](#giraffe) | Mammals |  |
-| 40 | [Dromedary](#camel) | Mammals |  |
-| 41 | [Llama](#llama) | Mammals |  |
-| 42 | [African bush elephant](#african-elephant) | Mammals |  |
-| 43 | [Asian elephant](#asian-elephant) | Mammals |  |
-| 44 | [Southern white rhinoceros](#rhinoceros) | Mammals |  |
-| 45 | [Common hippopotamus](#hippopotamus) | Mammals |  |
-| 46 | [European rabbit](#rabbit) | Mammals |  |
-| 47 | [Eurasian red squirrel](#squirrel) | Mammals |  |
-| 48 | [House mouse](#mouse) | Mammals |  |
-| 49 | [Brown rat](#rat) | Mammals |  |
-| 50 | [Golden hamster](#hamster) | Mammals |  |
-| 51 | [European hedgehog](#hedgehog) | Mammals |  |
-| 52 | [Crested porcupine](#porcupine) | Mammals |  |
-| 53 | [Striped skunk](#skunk) | Mammals |  |
-| 54 | [European badger](#badger) | Mammals |  |
-| 55 | [Eurasian otter](#otter) | Mammals |  |
-| 56 | [North American beaver](#beaver) | Mammals |  |
-| 57 | [Capybara](#capybara) | Mammals |  |
-| 58 | [Nine-banded armadillo](#armadillo) | Mammals |  |
-| 59 | [Giant anteater](#anteater) | Mammals |  |
-| 60 | [European mole](#mole) | Mammals |  |
-| 61 | [Ferret](#ferret) | Mammals |  |
-| 62 | [Virginia opossum](#opossum) | Mammals |  |
+| 2 | [Grey wolf](#grey-wolf) | Mammals | yes |
+| 3 | [Coyote](#coyote) | Mammals | yes |
+| 4 | [Arctic fox](#arctic-fox) | Mammals | yes |
+| 5 | [Fennec fox](#fennec-fox) | Mammals | yes |
+| 6 | [Spotted hyena](#hyena) | Mammals | yes |
+| 7 | [German shepherd](#german-shepherd) | Mammals | yes |
+| 8 | [Golden retriever](#golden-retriever) | Mammals | yes |
+| 9 | [Dachshund](#dachshund) | Mammals | yes |
+| 10 | [Siberian husky](#siberian-husky) | Mammals | yes |
+| 11 | [Domestic shorthair cat](#house-cat) | Mammals | yes |
+| 12 | [African lion](#lion) | Mammals | yes |
+| 13 | [African lioness](#lioness) | Mammals | yes |
+| 14 | [Bengal tiger](#tiger) | Mammals | yes |
+| 15 | [African leopard](#leopard) | Mammals | yes |
+| 16 | [Jaguar](#jaguar) | Mammals | yes |
+| 17 | [Cheetah](#cheetah) | Mammals | yes |
+| 18 | [Snow leopard](#snow-leopard) | Mammals | yes |
+| 19 | [Eurasian lynx](#lynx) | Mammals | yes |
+| 20 | [Brown bear](#brown-bear) | Mammals | yes |
+| 21 | [Polar bear](#polar-bear) | Mammals | yes |
+| 22 | [Giant panda](#giant-panda) | Mammals | yes |
+| 23 | [Red panda](#red-panda) | Mammals | yes |
+| 24 | [Common raccoon](#raccoon) | Mammals | yes |
+| 25 | [Horse](#horse) | Mammals | yes |
+| 26 | [Plains zebra](#zebra) | Mammals | yes |
+| 27 | [Donkey](#donkey) | Mammals | yes |
+| 28 | [Holstein Friesian cow](#cow) | Mammals | yes |
+| 29 | [Hereford bull](#bull) | Mammals | yes |
+| 30 | [American bison](#bison) | Mammals | yes |
+| 31 | [Suffolk sheep](#sheep) | Mammals | yes |
+| 32 | [Boer goat](#goat) | Mammals | yes |
+| 33 | [Large White pig](#pig) | Mammals | yes |
+| 34 | [Wild boar](#wild-boar) | Mammals | yes |
+| 35 | [Red deer](#deer) | Mammals | yes |
+| 36 | [Moose](#moose) | Mammals | yes |
+| 37 | [Reindeer](#reindeer) | Mammals | yes |
+| 38 | [Impala](#antelope) | Mammals | yes |
+| 39 | [Reticulated giraffe](#giraffe) | Mammals | yes |
+| 40 | [Dromedary](#camel) | Mammals | yes |
+| 41 | [Llama](#llama) | Mammals | yes |
+| 42 | [African bush elephant](#african-elephant) | Mammals | yes |
+| 43 | [Asian elephant](#asian-elephant) | Mammals | yes |
+| 44 | [Southern white rhinoceros](#rhinoceros) | Mammals | yes |
+| 45 | [Common hippopotamus](#hippopotamus) | Mammals | yes |
+| 46 | [European rabbit](#rabbit) | Mammals | yes |
+| 47 | [Eurasian red squirrel](#squirrel) | Mammals | yes |
+| 48 | [House mouse](#mouse) | Mammals | yes |
+| 49 | [Brown rat](#rat) | Mammals | yes |
+| 50 | [Golden hamster](#hamster) | Mammals | yes |
+| 51 | [European hedgehog](#hedgehog) | Mammals | yes |
+| 52 | [Crested porcupine](#porcupine) | Mammals | yes |
+| 53 | [Striped skunk](#skunk) | Mammals | yes |
+| 54 | [European badger](#badger) | Mammals | yes |
+| 55 | [Eurasian otter](#otter) | Mammals | yes |
+| 56 | [North American beaver](#beaver) | Mammals | yes |
+| 57 | [Capybara](#capybara) | Mammals | yes |
+| 58 | [Nine-banded armadillo](#armadillo) | Mammals | yes |
+| 59 | [Giant anteater](#anteater) | Mammals | yes |
+| 60 | [European mole](#mole) | Mammals | yes |
+| 61 | [Ferret](#ferret) | Mammals | yes |
+| 62 | [Virginia opossum](#opossum) | Mammals | yes |
 
 <a id="red-fox"></a>
 
@@ -95,7 +95,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 2. Grey wolf
 
-*Canis lupus* · `grey-wolf` · Mammals · Not made yet.
+*Canis lupus* · `grey-wolf` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/grey-wolf/model-sheet.jpg`.
 
@@ -119,7 +119,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 3. Coyote
 
-*Canis latrans* · `coyote` · Mammals · Not made yet.
+*Canis latrans* · `coyote` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/coyote/model-sheet.jpg`.
 
@@ -143,7 +143,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 4. Arctic fox
 
-*Vulpes lagopus* · `arctic-fox` · Mammals · Not made yet.
+*Vulpes lagopus* · `arctic-fox` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/arctic-fox/model-sheet.jpg`.
 
@@ -167,7 +167,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 5. Fennec fox
 
-*Vulpes zerda* · `fennec-fox` · Mammals · Not made yet.
+*Vulpes zerda* · `fennec-fox` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/fennec-fox/model-sheet.jpg`.
 
@@ -191,7 +191,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 6. Spotted hyena
 
-*Crocuta crocuta* · `hyena` · Mammals · Not made yet.
+*Crocuta crocuta* · `hyena` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/hyena/model-sheet.jpg`.
 
@@ -215,7 +215,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 7. German shepherd
 
-*Canis familiaris (German Shepherd)* · `german-shepherd` · Mammals · Not made yet.
+*Canis familiaris (German Shepherd)* · `german-shepherd` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/german-shepherd/model-sheet.jpg`.
 
@@ -239,7 +239,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 8. Golden retriever
 
-*Canis familiaris (Golden Retriever)* · `golden-retriever` · Mammals · Not made yet.
+*Canis familiaris (Golden Retriever)* · `golden-retriever` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/golden-retriever/model-sheet.jpg`.
 
@@ -263,7 +263,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 9. Dachshund
 
-*Canis familiaris (smooth-haired Dachshund)* · `dachshund` · Mammals · Not made yet.
+*Canis familiaris (smooth-haired Dachshund)* · `dachshund` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/dachshund/model-sheet.jpg`.
 
@@ -287,7 +287,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 10. Siberian husky
 
-*Canis familiaris (Siberian Husky)* · `siberian-husky` · Mammals · Not made yet.
+*Canis familiaris (Siberian Husky)* · `siberian-husky` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/siberian-husky/model-sheet.jpg`.
 
@@ -311,7 +311,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 11. Domestic shorthair cat
 
-*Felis catus (grey tabby domestic shorthair)* · `house-cat` · Mammals · Not made yet.
+*Felis catus (grey tabby domestic shorthair)* · `house-cat` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/house-cat/model-sheet.jpg`.
 
@@ -335,7 +335,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 12. African lion
 
-*Panthera leo* · `lion` · Mammals · Not made yet.
+*Panthera leo* · `lion` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/lion/model-sheet.jpg`.
 
@@ -359,7 +359,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 13. African lioness
 
-*Panthera leo* · `lioness` · Mammals · Not made yet.
+*Panthera leo* · `lioness` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/lioness/model-sheet.jpg`.
 
@@ -383,7 +383,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 14. Bengal tiger
 
-*Panthera tigris tigris* · `tiger` · Mammals · Not made yet.
+*Panthera tigris tigris* · `tiger` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/tiger/model-sheet.jpg`.
 
@@ -407,7 +407,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 15. African leopard
 
-*Panthera pardus pardus* · `leopard` · Mammals · Not made yet.
+*Panthera pardus pardus* · `leopard` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/leopard/model-sheet.jpg`.
 
@@ -431,7 +431,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 16. Jaguar
 
-*Panthera onca* · `jaguar` · Mammals · Not made yet.
+*Panthera onca* · `jaguar` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/jaguar/model-sheet.jpg`.
 
@@ -455,7 +455,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 17. Cheetah
 
-*Acinonyx jubatus* · `cheetah` · Mammals · Not made yet.
+*Acinonyx jubatus* · `cheetah` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/cheetah/model-sheet.jpg`.
 
@@ -479,7 +479,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 18. Snow leopard
 
-*Panthera uncia* · `snow-leopard` · Mammals · Not made yet.
+*Panthera uncia* · `snow-leopard` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/snow-leopard/model-sheet.jpg`.
 
@@ -503,7 +503,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 19. Eurasian lynx
 
-*Lynx lynx* · `lynx` · Mammals · Not made yet.
+*Lynx lynx* · `lynx` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/lynx/model-sheet.jpg`.
 
@@ -527,7 +527,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 20. Brown bear
 
-*Ursus arctos* · `brown-bear` · Mammals · Not made yet.
+*Ursus arctos* · `brown-bear` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/brown-bear/model-sheet.jpg`.
 
@@ -551,7 +551,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 21. Polar bear
 
-*Ursus maritimus* · `polar-bear` · Mammals · Not made yet.
+*Ursus maritimus* · `polar-bear` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/polar-bear/model-sheet.jpg`.
 
@@ -575,7 +575,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 22. Giant panda
 
-*Ailuropoda melanoleuca* · `giant-panda` · Mammals · Not made yet.
+*Ailuropoda melanoleuca* · `giant-panda` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/giant-panda/model-sheet.jpg`.
 
@@ -599,7 +599,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 23. Red panda
 
-*Ailurus fulgens* · `red-panda` · Mammals · Not made yet.
+*Ailurus fulgens* · `red-panda` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/red-panda/model-sheet.jpg`.
 
@@ -623,7 +623,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 24. Common raccoon
 
-*Procyon lotor* · `raccoon` · Mammals · Not made yet.
+*Procyon lotor* · `raccoon` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/raccoon/model-sheet.jpg`.
 
@@ -647,7 +647,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 25. Horse
 
-*Equus ferus caballus* · `horse` · Mammals · Not made yet.
+*Equus ferus caballus* · `horse` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/horse/model-sheet.jpg`.
 
@@ -671,7 +671,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 26. Plains zebra
 
-*Equus quagga* · `zebra` · Mammals · Not made yet.
+*Equus quagga* · `zebra` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/zebra/model-sheet.jpg`.
 
@@ -695,7 +695,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 27. Donkey
 
-*Equus africanus asinus* · `donkey` · Mammals · Not made yet.
+*Equus africanus asinus* · `donkey` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/donkey/model-sheet.jpg`.
 
@@ -719,7 +719,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 28. Holstein Friesian cow
 
-*Bos taurus (Holstein Friesian)* · `cow` · Mammals · Not made yet.
+*Bos taurus (Holstein Friesian)* · `cow` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/cow/model-sheet.jpg`.
 
@@ -743,7 +743,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 29. Hereford bull
 
-*Bos taurus (Hereford)* · `bull` · Mammals · Not made yet.
+*Bos taurus (Hereford)* · `bull` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/bull/model-sheet.jpg`.
 
@@ -767,7 +767,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 30. American bison
 
-*Bison bison* · `bison` · Mammals · Not made yet.
+*Bison bison* · `bison` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/bison/model-sheet.jpg`.
 
@@ -791,7 +791,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 31. Suffolk sheep
 
-*Ovis aries (Suffolk)* · `sheep` · Mammals · Not made yet.
+*Ovis aries (Suffolk)* · `sheep` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/sheep/model-sheet.jpg`.
 
@@ -815,7 +815,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 32. Boer goat
 
-*Capra hircus (Boer)* · `goat` · Mammals · Not made yet.
+*Capra hircus (Boer)* · `goat` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/goat/model-sheet.jpg`.
 
@@ -839,7 +839,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 33. Large White pig
 
-*Sus domesticus (Large White)* · `pig` · Mammals · Not made yet.
+*Sus domesticus (Large White)* · `pig` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/pig/model-sheet.jpg`.
 
@@ -863,7 +863,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 34. Wild boar
 
-*Sus scrofa* · `wild-boar` · Mammals · Not made yet.
+*Sus scrofa* · `wild-boar` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/wild-boar/model-sheet.jpg`.
 
@@ -887,7 +887,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 35. Red deer
 
-*Cervus elaphus* · `deer` · Mammals · Not made yet.
+*Cervus elaphus* · `deer` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/deer/model-sheet.jpg`.
 
@@ -911,7 +911,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 36. Moose
 
-*Alces alces* · `moose` · Mammals · Not made yet.
+*Alces alces* · `moose` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/moose/model-sheet.jpg`.
 
@@ -935,7 +935,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 37. Reindeer
 
-*Rangifer tarandus* · `reindeer` · Mammals · Not made yet.
+*Rangifer tarandus* · `reindeer` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/reindeer/model-sheet.jpg`.
 
@@ -959,7 +959,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 38. Impala
 
-*Aepyceros melampus* · `antelope` · Mammals · Not made yet.
+*Aepyceros melampus* · `antelope` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/antelope/model-sheet.jpg`.
 
@@ -983,7 +983,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 39. Reticulated giraffe
 
-*Giraffa camelopardalis reticulata* · `giraffe` · Mammals · Not made yet.
+*Giraffa camelopardalis reticulata* · `giraffe` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/giraffe/model-sheet.jpg`.
 
@@ -1007,7 +1007,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 40. Dromedary
 
-*Camelus dromedarius* · `camel` · Mammals · Not made yet.
+*Camelus dromedarius* · `camel` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/camel/model-sheet.jpg`.
 
@@ -1031,7 +1031,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 41. Llama
 
-*Lama glama* · `llama` · Mammals · Not made yet.
+*Lama glama* · `llama` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/llama/model-sheet.jpg`.
 
@@ -1055,7 +1055,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 42. African bush elephant
 
-*Loxodonta africana* · `african-elephant` · Mammals · Not made yet.
+*Loxodonta africana* · `african-elephant` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/african-elephant/model-sheet.jpg`.
 
@@ -1079,7 +1079,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 43. Asian elephant
 
-*Elephas maximus* · `asian-elephant` · Mammals · Not made yet.
+*Elephas maximus* · `asian-elephant` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/asian-elephant/model-sheet.jpg`.
 
@@ -1103,7 +1103,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 44. Southern white rhinoceros
 
-*Ceratotherium simum simum* · `rhinoceros` · Mammals · Not made yet.
+*Ceratotherium simum simum* · `rhinoceros` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/rhinoceros/model-sheet.jpg`.
 
@@ -1127,7 +1127,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 45. Common hippopotamus
 
-*Hippopotamus amphibius* · `hippopotamus` · Mammals · Not made yet.
+*Hippopotamus amphibius* · `hippopotamus` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/hippopotamus/model-sheet.jpg`.
 
@@ -1151,7 +1151,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 46. European rabbit
 
-*Oryctolagus cuniculus* · `rabbit` · Mammals · Not made yet.
+*Oryctolagus cuniculus* · `rabbit` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/rabbit/model-sheet.jpg`.
 
@@ -1175,7 +1175,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 47. Eurasian red squirrel
 
-*Sciurus vulgaris* · `squirrel` · Mammals · Not made yet.
+*Sciurus vulgaris* · `squirrel` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/squirrel/model-sheet.jpg`.
 
@@ -1199,7 +1199,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 48. House mouse
 
-*Mus musculus* · `mouse` · Mammals · Not made yet.
+*Mus musculus* · `mouse` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/mouse/model-sheet.jpg`.
 
@@ -1223,7 +1223,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 49. Brown rat
 
-*Rattus norvegicus* · `rat` · Mammals · Not made yet.
+*Rattus norvegicus* · `rat` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/rat/model-sheet.jpg`.
 
@@ -1247,7 +1247,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 50. Golden hamster
 
-*Mesocricetus auratus* · `hamster` · Mammals · Not made yet.
+*Mesocricetus auratus* · `hamster` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/hamster/model-sheet.jpg`.
 
@@ -1269,7 +1269,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 51. European hedgehog
 
-*Erinaceus europaeus* · `hedgehog` · Mammals · Not made yet.
+*Erinaceus europaeus* · `hedgehog` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/hedgehog/model-sheet.jpg`.
 
@@ -1293,7 +1293,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 52. Crested porcupine
 
-*Hystrix cristata* · `porcupine` · Mammals · Not made yet.
+*Hystrix cristata* · `porcupine` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/porcupine/model-sheet.jpg`.
 
@@ -1315,7 +1315,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 53. Striped skunk
 
-*Mephitis mephitis* · `skunk` · Mammals · Not made yet.
+*Mephitis mephitis* · `skunk` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/skunk/model-sheet.jpg`.
 
@@ -1339,7 +1339,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 54. European badger
 
-*Meles meles* · `badger` · Mammals · Not made yet.
+*Meles meles* · `badger` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/badger/model-sheet.jpg`.
 
@@ -1361,7 +1361,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 55. Eurasian otter
 
-*Lutra lutra* · `otter` · Mammals · Not made yet.
+*Lutra lutra* · `otter` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/otter/model-sheet.jpg`.
 
@@ -1383,7 +1383,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 56. North American beaver
 
-*Castor canadensis* · `beaver` · Mammals · Not made yet.
+*Castor canadensis* · `beaver` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/beaver/model-sheet.jpg`.
 
@@ -1407,7 +1407,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 57. Capybara
 
-*Hydrochoerus hydrochaeris* · `capybara` · Mammals · Not made yet.
+*Hydrochoerus hydrochaeris* · `capybara` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/capybara/model-sheet.jpg`.
 
@@ -1429,7 +1429,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 58. Nine-banded armadillo
 
-*Dasypus novemcinctus* · `armadillo` · Mammals · Not made yet.
+*Dasypus novemcinctus* · `armadillo` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/armadillo/model-sheet.jpg`.
 
@@ -1451,7 +1451,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 59. Giant anteater
 
-*Myrmecophaga tridactyla* · `anteater` · Mammals · Not made yet.
+*Myrmecophaga tridactyla* · `anteater` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/anteater/model-sheet.jpg`.
 
@@ -1473,7 +1473,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 60. European mole
 
-*Talpa europaea* · `mole` · Mammals · Not made yet.
+*Talpa europaea* · `mole` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/mole/model-sheet.jpg`.
 
@@ -1497,7 +1497,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 61. Ferret
 
-*Mustela furo* · `ferret` · Mammals · Not made yet.
+*Mustela furo* · `ferret` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/ferret/model-sheet.jpg`.
 
@@ -1519,7 +1519,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 62. Virginia opossum
 
-*Didelphis virginiana* · `opossum` · Mammals · Not made yet.
+*Didelphis virginiana* · `opossum` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/opossum/model-sheet.jpg`.
 

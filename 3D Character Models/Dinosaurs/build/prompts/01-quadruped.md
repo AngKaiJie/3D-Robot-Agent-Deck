@@ -6,17 +6,32 @@ For each animal: in Google Flow, choose **Image**, **Nano Banana 2.1**, **16:9**
 
 | # | Animal | Folder | Done |
 |---|---|---|---|
-| 1 | [Triceratops](#triceratops) | Cretaceous |  |
-| 2 | [Stegosaurus](#stegosaurus) | Jurassic |  |
-| 3 | [Brachiosaurus](#brachiosaurus) | Jurassic |  |
-| 4 | [Woolly mammoth](#woolly-mammoth) | Ice Age |  |
-| 5 | [Sabre-toothed cat](#sabre-toothed-cat) | Ice Age |  |
+| 1 | [Triceratops](#triceratops) | Cretaceous | yes |
+| 2 | [Stegosaurus](#stegosaurus) | Jurassic | yes |
+| 3 | [Brachiosaurus](#brachiosaurus) | Jurassic | yes |
+| 4 | [Mammuthus](#mammuthus) | Ice Age | yes |
+| 5 | [Smilodon](#smilodon) | Ice Age | yes |
+| 6 | [Diplodocus](#diplodocus) | Jurassic | yes |
+| 7 | [Brontosaurus](#brontosaurus) | Jurassic | yes |
+| 8 | [Amargasaurus](#amargasaurus) | Cretaceous | yes |
+| 9 | [Kentrosaurus](#kentrosaurus) | Jurassic | yes |
+| 10 | [Ankylosaurus](#ankylosaurus) | Cretaceous | yes |
+| 11 | [Styracosaurus](#styracosaurus) | Cretaceous | yes |
+| 12 | [Protoceratops](#protoceratops) | Cretaceous | yes |
+| 13 | [Parasaurolophus](#parasaurolophus) | Cretaceous | yes |
+| 14 | [Iguanodon](#iguanodon) | Cretaceous | yes |
+| 15 | [Edmontosaurus](#edmontosaurus) | Cretaceous | yes |
+| 16 | [Woolly rhinoceros](#woolly-rhinoceros) | Ice Age | yes |
+| 17 | [Megaloceros](#megaloceros) | Ice Age | yes |
+| 18 | [Dire wolf](#dire-wolf) | Ice Age | yes |
+| 19 | [Megatherium](#megatherium) | Ice Age | yes |
+| 20 | [Glyptodon](#glyptodon) | Ice Age | yes |
 
 <a id="triceratops"></a>
 
 ## 1. Triceratops
 
-*Triceratops horridus* · `triceratops` · Cretaceous · Not made yet.
+*Triceratops horridus* · `triceratops` · Cretaceous · Done: the reference exists.
 
 Save as `build/.reference/triceratops/model-sheet.jpg`.
 
@@ -40,7 +55,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 2. Stegosaurus
 
-*Stegosaurus stenops* · `stegosaurus` · Jurassic · Not made yet.
+*Stegosaurus stenops* · `stegosaurus` · Jurassic · Done: the reference exists.
 
 Save as `build/.reference/stegosaurus/model-sheet.jpg`.
 
@@ -64,7 +79,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 3. Brachiosaurus
 
-*Brachiosaurus altithorax* · `brachiosaurus` · Jurassic · Not made yet.
+*Brachiosaurus altithorax* · `brachiosaurus` · Jurassic · Done: the reference exists.
 
 Save as `build/.reference/brachiosaurus/model-sheet.jpg`.
 
@@ -84,18 +99,18 @@ Also: Tail held clear of the ground, not dragging; nostrils at the front of the 
 Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur lines. No smile, no humanlike expression, no eyebrows, no clothing or accessories. Plain white background, soft even studio lighting, faint contact shadows. No text, no labels, no grid, no props.
 ```
 
-<a id="woolly-mammoth"></a>
+<a id="mammuthus"></a>
 
-## 4. Woolly mammoth
+## 4. Mammuthus
 
-*Mammuthus primigenius* · `woolly-mammoth` · Ice Age · Not made yet.
+*Mammuthus primigenius* · `mammuthus` · Ice Age · Done: the reference exists.
 
-Save as `build/.reference/woolly-mammoth/model-sheet.jpg`.
+Save as `build/.reference/mammuthus/model-sheet.jpg`.
 
 ```
-Using the attached image as the style reference, create a character model sheet of an adult male woolly mammoth (Mammuthus primigenius) as a vinyl designer-toy figure, in exactly the same style as the animals in the attached image: a smooth, glossy soft-vinyl surface, chibi proportions (an oversized head, a compact body and short limbs), crisp solid colour zones and big glossy black eyes, each with one small white highlight.
+Using the attached image as the style reference, create a character model sheet of an adult male mammuthus (Mammuthus primigenius) as a vinyl designer-toy figure, in exactly the same style as the animals in the attached image: a smooth, glossy soft-vinyl surface, chibi proportions (an oversized head, a compact body and short limbs), crisp solid colour zones and big glossy black eyes, each with one small white highlight.
 
-Show the same woolly mammoth four times in a row, evenly spaced and all the same size: front view, side view facing left, back view and three-quarter view. The front, side and back views are flat orthographic views with no perspective, so they line up like a 3D modelling reference.
+Show the same mammuthus four times in a row, evenly spaced and all the same size: front view, side view facing left, back view and three-quarter view. The front, side and back views are flat orthographic views with no perspective, so they line up like a 3D modelling reference.
 
 Pose: Stands on all four pillar-like legs with the legs straight under its body, head facing straight ahead, trunk hanging straight down in front, tusks curving out and up, short tail down. This is the real animal's natural stance, not a cartoon character's humanlike pose, and it is the same in every view.
 
@@ -108,18 +123,18 @@ Also: The shaggy coat as a few smooth sculpted vinyl shapes, no fur strands or t
 Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur lines. No smile, no humanlike expression, no eyebrows, no clothing or accessories. Plain white background, soft even studio lighting, faint contact shadows. No text, no labels, no grid, no props.
 ```
 
-<a id="sabre-toothed-cat"></a>
+<a id="smilodon"></a>
 
-## 5. Sabre-toothed cat
+## 5. Smilodon
 
-*Smilodon fatalis* · `sabre-toothed-cat` · Ice Age · Not made yet.
+*Smilodon fatalis* · `smilodon` · Ice Age · Done: the reference exists.
 
-Save as `build/.reference/sabre-toothed-cat/model-sheet.jpg`.
+Save as `build/.reference/smilodon/model-sheet.jpg`.
 
 ```
-Using the attached image as the style reference, create a character model sheet of a sabre-toothed cat (Smilodon fatalis) as a vinyl designer-toy figure, in exactly the same style as the animals in the attached image: a smooth, glossy soft-vinyl surface, chibi proportions (an oversized head, a compact body and short limbs), crisp solid colour zones and big glossy black eyes, each with one small white highlight.
+Using the attached image as the style reference, create a character model sheet of a smilodon (Smilodon fatalis) as a vinyl designer-toy figure, in exactly the same style as the animals in the attached image: a smooth, glossy soft-vinyl surface, chibi proportions (an oversized head, a compact body and short limbs), crisp solid colour zones and big glossy black eyes, each with one small white highlight.
 
-Show the same sabre-toothed cat four times in a row, evenly spaced and all the same size: front view, side view facing left, back view and three-quarter view. The front, side and back views are flat orthographic views with no perspective, so they line up like a 3D modelling reference.
+Show the same smilodon four times in a row, evenly spaced and all the same size: front view, side view facing left, back view and three-quarter view. The front, side and back views are flat orthographic views with no perspective, so they line up like a 3D modelling reference.
 
 Pose: Stands on all four legs with the legs straight under its body, head level and facing straight ahead, mouth closed with the two sabre teeth showing, short tail hanging down. This is the real animal's natural stance, not a cartoon character's humanlike pose, and it is the same in every view.
 
@@ -128,6 +143,366 @@ Colours: tawny body, head, legs and tail; cream muzzle, chin, throat, chest and 
 Anatomy, keep it correct: Four powerful legs, with five toes on each front paw and four on each hind paw, claws drawn in. Two long flat blade-like upper canine teeth reaching below the chin, two small rounded ears, one short tail. Two long blade-like canines hanging below a closed mouth, a big head on a thick neck, massive muscular forelegs and shoulders, a back sloping down from high shoulders, short legs for a cat of its size and a short bobbed tail. The colouring is a reconstruction.
 
 Also: Not a tiger: no stripes; a short bobbed tail, not long like a lion's; the sabre teeth hang down as flat blades outside the closed lower jaw, not tusks pointing forward.
+
+Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur lines. No smile, no humanlike expression, no eyebrows, no clothing or accessories. Plain white background, soft even studio lighting, faint contact shadows. No text, no labels, no grid, no props.
+```
+
+<a id="diplodocus"></a>
+
+## 6. Diplodocus
+
+*Diplodocus carnegii* · `diplodocus` · Jurassic · Done: the reference exists.
+
+Save as `build/.reference/diplodocus/model-sheet.jpg`.
+
+```
+Using the attached image as the style reference, create a character model sheet of a diplodocus (Diplodocus carnegii) as a vinyl designer-toy figure, in exactly the same style as the animals in the attached image: a smooth, glossy soft-vinyl surface, chibi proportions (an oversized head, a compact body and short limbs), crisp solid colour zones and big glossy black eyes, each with one small white highlight.
+
+Show the same diplodocus four times in a row, evenly spaced and all the same size: front view, side view facing left, back view and three-quarter view. The front, side and back views are flat orthographic views with no perspective, so they line up like a 3D modelling reference.
+
+Pose: Stands on all four pillar-like legs with the back nearly level and the hips slightly higher than the shoulders, the long neck held out forward almost level with the back, rising only gently (about 15-20 degrees), the small head level and facing straight ahead, the very long tail held straight out behind, clear of the ground, thinning to a whip-like tip. This is the real animal's natural stance, not a cartoon character's humanlike pose, and it is the same in every view.
+
+Colours: sandy tan body, neck, head, legs and tail; cream throat, belly and under the tail; chestnut brown broad bands across the neck, back and tail; dark grey claws. Markings are simple painted shapes with crisp edges.
+
+Anatomy, keep it correct: Four column-like legs, the front legs slightly shorter than the hind legs: each front foot is a round stump with one thumb claw on the inner side, each hind foot has three large claws on its inner toes. One very long, slender neck; a small, long, low head; one extremely long tail ending in a thin whiplash. A long, low, slender body, a very long thin neck held out almost level, a small long head, a tail even longer than the neck that thins to a whip, and fairly slim legs: slimmer and lighter-built than Brontosaurus. The colouring is a reconstruction.
+
+Also: Tail held clear of the ground, not dragging; neck held out forward, not straight up like a giraffe's; a slim neck, not deep and heavy; nostrils at the front of the snout, no snorkel on top of the head; a land animal, not standing in water; no spikes, plates or frills along the back.
+
+Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur lines. No smile, no humanlike expression, no eyebrows, no clothing or accessories. Plain white background, soft even studio lighting, faint contact shadows. No text, no labels, no grid, no props.
+```
+
+<a id="brontosaurus"></a>
+
+## 7. Brontosaurus
+
+*Brontosaurus excelsus* · `brontosaurus` · Jurassic · Done: the reference exists.
+
+Save as `build/.reference/brontosaurus/model-sheet.jpg`.
+
+```
+Using the attached image as the style reference, create a character model sheet of a brontosaurus (Brontosaurus excelsus) as a vinyl designer-toy figure, in exactly the same style as the animals in the attached image: a smooth, glossy soft-vinyl surface, chibi proportions (an oversized head, a compact body and short limbs), crisp solid colour zones and big glossy black eyes, each with one small white highlight.
+
+Show the same brontosaurus four times in a row, evenly spaced and all the same size: front view, side view facing left, back view and three-quarter view. The front, side and back views are flat orthographic views with no perspective, so they line up like a 3D modelling reference.
+
+Pose: Stands on all four thick pillar-like legs with the back nearly level and the hips slightly higher than the shoulders, the deep, heavy neck raised forward at a moderate angle (about 30 degrees), the small head level and facing straight ahead, the long tail held straight out behind, clear of the ground, thinning to a whip-like tip. This is the real animal's natural stance, not a cartoon character's humanlike pose, and it is the same in every view.
+
+Colours: slate blue-grey body, neck, head, legs and tail; pale grey throat, belly and under the tail; charcoal claws. Markings are simple painted shapes with crisp edges.
+
+Anatomy, keep it correct: Four thick column-like legs, the front legs slightly shorter than the hind legs: each front foot is a round stump with one large thumb claw on the inner side, each hind foot has three large claws on its inner toes. One long neck that is very deep from top to bottom and broad, triangular in cross-section; a small, long, low head; a deep, wide body; one long tail ending in a thin whiplash. A massive, deep, broad neck much thicker than Diplodocus's, a bulky deep body, thick sturdy legs, a small head and a long whip-like tail: heavier and stockier than Diplodocus. The colouring is a reconstruction.
+
+Also: Tail held clear of the ground, not dragging; neck held forward at a moderate angle, not straight up; a small, long, low head, not a short rounded head; nostrils at the front of the snout, no snorkel on top of the head; a land animal, not standing in water; no spikes, plates or frills along the back.
+
+Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur lines. No smile, no humanlike expression, no eyebrows, no clothing or accessories. Plain white background, soft even studio lighting, faint contact shadows. No text, no labels, no grid, no props.
+```
+
+<a id="amargasaurus"></a>
+
+## 8. Amargasaurus
+
+*Amargasaurus cazaui* · `amargasaurus` · Cretaceous · Done: the reference exists.
+
+Save as `build/.reference/amargasaurus/model-sheet.jpg`.
+
+```
+Using the attached image as the style reference, create a character model sheet of an amargasaurus (Amargasaurus cazaui) as a vinyl designer-toy figure, in exactly the same style as the animals in the attached image: a smooth, glossy soft-vinyl surface, chibi proportions (an oversized head, a compact body and short limbs), crisp solid colour zones and big glossy black eyes, each with one small white highlight.
+
+Show the same amargasaurus four times in a row, evenly spaced and all the same size: front view, side view facing left, back view and three-quarter view. The front, side and back views are flat orthographic views with no perspective, so they line up like a 3D modelling reference.
+
+Pose: Stands on all four pillar-like legs with the back nearly level, the fairly short neck held forward and angled slightly downward so the head is carried low, the head facing straight ahead, the tail held straight out behind, clear of the ground, thinning to a slender tip. This is the real animal's natural stance, not a cartoon character's humanlike pose, and it is the same in every view.
+
+Colours: terracotta body, neck, head, legs and tail; pale sand throat, belly and under the tail; ivory neck and back spines; dark brown claws. Markings are simple painted shapes with crisp edges.
+
+Anatomy, keep it correct: Four column-like legs, the front legs slightly shorter than the hind legs: each front foot is a round stump with one thumb claw on the inner side, each hind foot has three large claws on its inner toes. Two parallel rows of long, thin spines along the top of the neck, curving backwards, tallest at mid-neck and shorter towards the head; the two rows continue as much shorter spines along the back to the hips. A short neck for a sauropod, a small, long, low head, one long tail. Two rows of tall, thin, backward-curving spines down the neck like a double comb, a short neck for a sauropod carried low, a small head and a long tapering tail. The spines are shown as separate bare spines with no skin sail between them; whether they carried a sail of skin or horn sheaths in life is uncertain. The colouring is a reconstruction.
+
+Also: Spines in two separate rows side by side, not one row; no skin sail or web between the spines; spines curve backwards, not forwards; tail held clear of the ground, not dragging; no plates or frills; a land animal, not standing in water.
+
+Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur lines. No smile, no humanlike expression, no eyebrows, no clothing or accessories. Plain white background, soft even studio lighting, faint contact shadows. No text, no labels, no grid, no props.
+```
+
+<a id="kentrosaurus"></a>
+
+## 9. Kentrosaurus
+
+*Kentrosaurus aethiopicus* · `kentrosaurus` · Jurassic · Done: the reference exists.
+
+Save as `build/.reference/kentrosaurus/model-sheet.jpg`.
+
+```
+Using the attached image as the style reference, create a character model sheet of a kentrosaurus (Kentrosaurus aethiopicus) as a vinyl designer-toy figure, in exactly the same style as the animals in the attached image: a smooth, glossy soft-vinyl surface, chibi proportions (an oversized head, a compact body and short limbs), crisp solid colour zones and big glossy black eyes, each with one small white highlight.
+
+Show the same kentrosaurus four times in a row, evenly spaced and all the same size: front view, side view facing left, back view and three-quarter view. The front, side and back views are flat orthographic views with no perspective, so they line up like a 3D modelling reference.
+
+Pose: Stands on all four legs with the hips high and the shoulders low, the small head held low and facing straight ahead, the tail held straight out behind, clear of the ground, with its spikes pointing up, out and back. This is the real animal's natural stance, not a cartoon character's humanlike pose, and it is the same in every view.
+
+Colours: mustard yellow body, head, legs and tail; cream throat, belly and under the tail; dark chocolate brown plates, back and tail spikes, and shoulder spikes; dark grey beak and toenails. Markings are simple painted shapes with crisp edges.
+
+Anatomy, keep it correct: Four legs: short front legs with five toes on each front foot, longer straight hind legs with three hoof-like toes on each hind foot. Two rows of armour in side-by-side pairs along the back: about six pairs of small, flat, upright plates along the neck and the front half of the back, changing over the middle of the back into about seven pairs of long, narrow, pointed spikes running over the hips and down the tail, the longest near the tail tip. One long spike on each shoulder pointing backwards. A small narrow head with a beak, one long tail. Small plates on the neck and front of the back that turn into long sharp spikes from the middle of the back to the tail tip, a long spike on each shoulder, a tiny head held low and short front legs: smaller and spikier than Stegosaurus. The colouring is a reconstruction.
+
+Also: Plates only on the neck and front of the back, then spikes to the tail tip, not plates all the way; the long side spike sits on the shoulder, not the hip; plates and spikes in side-by-side pairs; tail held clear of the ground, not dragging.
+
+Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur lines. No smile, no humanlike expression, no eyebrows, no clothing or accessories. Plain white background, soft even studio lighting, faint contact shadows. No text, no labels, no grid, no props.
+```
+
+<a id="ankylosaurus"></a>
+
+## 10. Ankylosaurus
+
+*Ankylosaurus magniventris* · `ankylosaurus` · Cretaceous · Done: the reference exists.
+
+Save as `build/.reference/ankylosaurus/model-sheet.jpg`.
+
+```
+Using the attached image as the style reference, create a character model sheet of an ankylosaurus (Ankylosaurus magniventris) as a vinyl designer-toy figure, in exactly the same style as the animals in the attached image: a smooth, glossy soft-vinyl surface, chibi proportions (an oversized head, a compact body and short limbs), crisp solid colour zones and big glossy black eyes, each with one small white highlight.
+
+Show the same ankylosaurus four times in a row, evenly spaced and all the same size: front view, side view facing left, back view and three-quarter view. The front, side and back views are flat orthographic views with no perspective, so they line up like a 3D modelling reference.
+
+Pose: Stands on all four legs held fairly upright under a broad, low body, the back gently arched, the wide head held low and facing straight ahead, the tail held straight out behind, clear of the ground, with the club raised off the ground at its tip. This is the real animal's natural stance, not a cartoon character's humanlike pose, and it is the same in every view.
+
+Colours: dark umber body, head, legs and tail; sand armour plates, neck half-rings, head horns and tail club; pale buff throat and belly; black-brown beak and toenails. Markings are simple painted shapes with crisp edges.
+
+Anatomy, keep it correct: Four short, sturdy legs, the hind legs longer than the front legs: five short hoof-like toes on each front foot and three on each hind foot. A broad head wider than it is long, with four short pyramid-shaped horns: two at the back corners of the skull pointing backwards and out to the sides, and two on the cheeks below them pointing backwards and down. Two bony half-rings over the top of the neck, each set with keeled plates. Bands of flat, oval, keeled plates across the back and sides, with small round studs between them. One stiff tail ending in a broad, rounded bony club made of two large knobs side by side. A very wide, low, tank-like body covered in bands of bony plates, a broad triangular head with short horns at its back corners, a stiff tail ending in a heavy rounded club, and short sturdy legs. The colouring is a reconstruction.
+
+Also: Tail and club held clear of the ground, not dragging; legs fairly upright under the body, not sprawling like a lizard's; no long spikes along the sides or back; no tall upright plates on the back; the club is a smooth rounded knob with no spikes.
+
+Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur lines. No smile, no humanlike expression, no eyebrows, no clothing or accessories. Plain white background, soft even studio lighting, faint contact shadows. No text, no labels, no grid, no props.
+```
+
+<a id="styracosaurus"></a>
+
+## 11. Styracosaurus
+
+*Styracosaurus albertensis* · `styracosaurus` · Cretaceous · Done: the reference exists.
+
+Save as `build/.reference/styracosaurus/model-sheet.jpg`.
+
+```
+Using the attached image as the style reference, create a character model sheet of a styracosaurus (Styracosaurus albertensis) as a vinyl designer-toy figure, in exactly the same style as the animals in the attached image: a smooth, glossy soft-vinyl surface, chibi proportions (an oversized head, a compact body and short limbs), crisp solid colour zones and big glossy black eyes, each with one small white highlight.
+
+Show the same styracosaurus four times in a row, evenly spaced and all the same size: front view, side view facing left, back view and three-quarter view. The front, side and back views are flat orthographic views with no perspective, so they line up like a 3D modelling reference.
+
+Pose: Stands on all four legs with the back nearly level, the big head held low and facing straight ahead with the frill raised behind it, front legs semi-upright with the elbows slightly out, tail held straight out behind, clear of the ground. This is the real animal's natural stance, not a cartoon character's humanlike pose, and it is the same in every view.
+
+Colours: stone grey body, head, legs and tail; pale cream throat, belly and under the tail; crimson frill; pale horn nose horn, frill spikes and beak; dark grey-brown hoof-like nails. Markings are simple painted shapes with crisp edges.
+
+Anatomy, keep it correct: Four sturdy legs: short front feet with five fingers, the inner three bearing blunt hoof-like nails, and hind feet with four hoofed toes. One long straight nose horn pointing upwards, and only low bumps over the eyes, no brow horns. A solid bony frill with six long spikes, three on each side, fanning out backwards from its top edge, the longest about as long as the nose horn, and small knobs along its side edges. A narrow parrot-like beak, one fairly short thick tail. A crown of six long spikes around the top of the frill, one tall straight nose horn, no brow horns, a deep barrel body on stout legs and a short thick tail. The colouring is a reconstruction.
+
+Also: Current science: front legs semi-upright with the fingers pointing outwards, not sprawling like a lizard's, and no hands turned palm-down (no pronated wrists); a solid frill with no holes; no long brow horns; no spikes, quills or plates along the back; tail held clear of the ground, not dragging.
+
+Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur lines. No smile, no humanlike expression, no eyebrows, no clothing or accessories. Plain white background, soft even studio lighting, faint contact shadows. No text, no labels, no grid, no props.
+```
+
+<a id="protoceratops"></a>
+
+## 12. Protoceratops
+
+*Protoceratops andrewsi* · `protoceratops` · Cretaceous · Done: the reference exists.
+
+Save as `build/.reference/protoceratops/model-sheet.jpg`.
+
+```
+Using the attached image as the style reference, create a character model sheet of a protoceratops (Protoceratops andrewsi) as a vinyl designer-toy figure, in exactly the same style as the animals in the attached image: a smooth, glossy soft-vinyl surface, chibi proportions (an oversized head, a compact body and short limbs), crisp solid colour zones and big glossy black eyes, each with one small white highlight.
+
+Show the same protoceratops four times in a row, evenly spaced and all the same size: front view, side view facing left, back view and three-quarter view. The front, side and back views are flat orthographic views with no perspective, so they line up like a 3D modelling reference.
+
+Pose: Stands on all four legs with the hips a little higher than the shoulders, the big head held low and facing straight ahead with the frill swept back over the neck, front legs semi-upright with the elbows slightly out, tail held straight out behind, clear of the ground. This is the real animal's natural stance, not a cartoon character's humanlike pose, and it is the same in every view.
+
+Colours: pale khaki body, head, legs and tail; cream throat, belly and under the tail; dark brown stripes across the back and tail; dark grey beak and claws. Markings are simple painted shapes with crisp edges.
+
+Anatomy, keep it correct: Four legs, the hind legs longer than the front legs: five fingers on each front foot, the inner three with blunt claws, and four toes on each hind foot with broad, flat, shovel-like claws. No horns: a low pointed bump on top of the snout and one short downward-pointing point on each cheek. A large, solid frill swept back over the neck, a deep, narrow, parrot-like beak, and one tail that is deep from top to bottom, with a low sail-like ridge along the top of its front half. A big head with a deep hooked beak, a broad fan-shaped frill swept back over the neck, no horns, a compact body and a deep tail with a low ridge along its top. The colouring is a reconstruction.
+
+Also: No nose or brow horns; a solid frill with no holes; front legs semi-upright, not sprawling like a lizard's, and no hands turned palm-down (no pronated wrists); no spikes or plates along the back; tail held clear of the ground, not dragging.
+
+Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur lines. No smile, no humanlike expression, no eyebrows, no clothing or accessories. Plain white background, soft even studio lighting, faint contact shadows. No text, no labels, no grid, no props.
+```
+
+<a id="parasaurolophus"></a>
+
+## 13. Parasaurolophus
+
+*Parasaurolophus walkeri* · `parasaurolophus` · Cretaceous · Done: the reference exists.
+
+Save as `build/.reference/parasaurolophus/model-sheet.jpg`.
+
+```
+Using the attached image as the style reference, create a character model sheet of a parasaurolophus (Parasaurolophus walkeri) as a vinyl designer-toy figure, in exactly the same style as the animals in the attached image: a smooth, glossy soft-vinyl surface, chibi proportions (an oversized head, a compact body and short limbs), crisp solid colour zones and big glossy black eyes, each with one small white highlight.
+
+Show the same parasaurolophus four times in a row, evenly spaced and all the same size: front view, side view facing left, back view and three-quarter view. The front, side and back views are flat orthographic views with no perspective, so they line up like a 3D modelling reference.
+
+Pose: Stands on all four legs with the hips higher than the shoulders, the front of the back sloping down to the shoulders, the neck curving up so the head is held level and facing straight ahead with the crest sweeping back over the neck, the stiff tail held straight out behind, clear of the ground. This is the real animal's natural stance, not a cartoon character's humanlike pose, and it is the same in every view.
+
+Colours: deep teal body, head, legs and tail; cream throat, belly and under the tail; golden orange crest; dark grey beak and hooves. Markings are simple painted shapes with crisp edges.
+
+Anatomy, keep it correct: Four legs, the front legs much shorter and slimmer than the hind legs: four fingers on each hand, three of them joined in a narrow fleshy mitten ending in small hooves and a short separate little finger; three toes with broad hooves on each hind foot. One long, hollow, tube-shaped crest about as long as the rest of the skull, sweeping backwards from the top of the head in a gentle curve over the neck. A broad, flat, toothless duck-like beak, one long, deep tail. One long backward-curving tube-shaped crest, a duck-like beak, a deep body, strong hind legs, slimmer front legs and a long deep tail held level. The colouring is a reconstruction.
+
+Also: Resting on all four legs, not upright like a kangaroo; one single crest, with no skin flap joining the crest to the neck; tail held clear of the ground, not dragging; no spikes, frills or plates along the back.
+
+Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur lines. No smile, no humanlike expression, no eyebrows, no clothing or accessories. Plain white background, soft even studio lighting, faint contact shadows. No text, no labels, no grid, no props.
+```
+
+<a id="iguanodon"></a>
+
+## 14. Iguanodon
+
+*Iguanodon bernissartensis* · `iguanodon` · Cretaceous · Done: the reference exists.
+
+Save as `build/.reference/iguanodon/model-sheet.jpg`.
+
+```
+Using the attached image as the style reference, create a character model sheet of an iguanodon (Iguanodon bernissartensis) as a vinyl designer-toy figure, in exactly the same style as the animals in the attached image: a smooth, glossy soft-vinyl surface, chibi proportions (an oversized head, a compact body and short limbs), crisp solid colour zones and big glossy black eyes, each with one small white highlight.
+
+Show the same iguanodon four times in a row, evenly spaced and all the same size: front view, side view facing left, back view and three-quarter view. The front, side and back views are flat orthographic views with no perspective, so they line up like a 3D modelling reference.
+
+Pose: Stands on all four legs with the hips higher than the shoulders and the back nearly level, the head held forward and level, facing straight ahead, the hands flat on the ground with the big pale thumb spikes pointing up and inwards, clear of the ground and plainly visible in every view, the stiff tail held straight out behind, clear of the ground. This is the real animal's natural stance, not a cartoon character's humanlike pose, and it is the same in every view.
+
+Colours: bottle green body, head, legs and tail; pale cream throat, belly and under the tail; pale horn thumb spikes; dark grey-brown beak and hooves. Markings are simple painted shapes with crisp edges.
+
+Anatomy, keep it correct: Four legs, the front legs shorter than the hind legs: five fingers on each hand, a large, pale, cone-shaped thumb spike about as long as the hand, sticking up and inwards from the inner side of the wrist, three stout middle fingers joined together and ending in hoof-like nails, and a long flexible little finger; three hoofed toes on each hind foot. A long, deep, narrow head with a toothless beak at the front, one long, deep, stiff tail. A large, pale, cone-shaped spike for a thumb on each hand, its most recognisable feature, a long horse-like head with a beak, a bulky body, strong hind legs and a long stiff tail held level. The colouring is a reconstruction.
+
+Also: Resting on all four legs, not standing upright with the tail on the ground; spikes on the thumbs, never on the nose; tail held clear of the ground, not dragging; no crest, frill or spikes on the head or back.
+
+Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur lines. No smile, no humanlike expression, no eyebrows, no clothing or accessories. Plain white background, soft even studio lighting, faint contact shadows. No text, no labels, no grid, no props.
+```
+
+<a id="edmontosaurus"></a>
+
+## 15. Edmontosaurus
+
+*Edmontosaurus annectens* · `edmontosaurus` · Cretaceous · Done: the reference exists.
+
+Save as `build/.reference/edmontosaurus/model-sheet.jpg`.
+
+```
+Using the attached image as the style reference, create a character model sheet of an edmontosaurus (Edmontosaurus annectens) as a vinyl designer-toy figure, in exactly the same style as the animals in the attached image: a smooth, glossy soft-vinyl surface, chibi proportions (an oversized head, a compact body and short limbs), crisp solid colour zones and big glossy black eyes, each with one small white highlight.
+
+Show the same edmontosaurus four times in a row, evenly spaced and all the same size: front view, side view facing left, back view and three-quarter view. The front, side and back views are flat orthographic views with no perspective, so they line up like a 3D modelling reference.
+
+Pose: Stands on all four legs with the hips higher than the shoulders, the front of the back curving down to the shoulders, the neck curving up so the long head is held level and facing straight ahead, the stiff tail held straight out behind, clear of the ground. This is the real animal's natural stance, not a cartoon character's humanlike pose, and it is the same in every view.
+
+Colours: charcoal grey body, head, legs and tail; pale grey-cream throat, belly and under the tail; brick red fleshy ridge and tail spikes; pale horn bill and hooves. Markings are simple painted shapes with crisp edges.
+
+Anatomy, keep it correct: Four legs, the front legs much shorter and slimmer than the hind legs: four fingers on each hand, three of them joined in a narrow fleshy mitten ending in small hooves and a short separate little finger; three toes with wedge-shaped hooves and a fleshy heel pad on each hind foot. A long, low head with no crest, ending in a broad, flat, toothless duck-like bill. A low fleshy crest along the middle of the neck and back that becomes a single row of small spikes along the top of the tail. One long, deep tail. A long, low head with a wide flat duck bill and no head crest, a low fleshy ridge down the neck and back that turns into a row of small spikes along the tail, strong hind legs, slim hoofed front legs and a long level tail. The ridge, spikes and hooves follow fossil 'mummies' described in 2025. The colouring is a reconstruction.
+
+Also: Resting on all four legs, not upright like a kangaroo; no bony crest, comb or wattle on the head; no frill or plates on the back, only the low fleshy ridge and the small tail spikes; tail held clear of the ground, not dragging.
+
+Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur lines. No smile, no humanlike expression, no eyebrows, no clothing or accessories. Plain white background, soft even studio lighting, faint contact shadows. No text, no labels, no grid, no props.
+```
+
+<a id="woolly-rhinoceros"></a>
+
+## 16. Woolly rhinoceros
+
+*Coelodonta antiquitatis* · `woolly-rhinoceros` · Ice Age · Done: the reference exists.
+
+Save as `build/.reference/woolly-rhinoceros/model-sheet.jpg`.
+
+```
+Using the attached image as the style reference, create a character model sheet of a woolly rhinoceros (Coelodonta antiquitatis) as a vinyl designer-toy figure, in exactly the same style as the animals in the attached image: a smooth, glossy soft-vinyl surface, chibi proportions (an oversized head, a compact body and short limbs), crisp solid colour zones and big glossy black eyes, each with one small white highlight.
+
+Show the same woolly rhinoceros four times in a row, evenly spaced and all the same size: front view, side view facing left, back view and three-quarter view. The front, side and back views are flat orthographic views with no perspective, so they line up like a 3D modelling reference.
+
+Pose: Stands on all four short sturdy legs with the legs straight under its body, the long head held low and facing straight ahead, the long front horn sweeping forward and up, the shoulder hump high, short tail hanging down. This is the real animal's natural stance, not a cartoon character's humanlike pose, and it is the same in every view.
+
+Colours: golden brown body, head and upper legs; dark brown long hair on the hump, neck, chin and lower flanks, and the tail tuft; dark horn grey horns; near-black hooves. Markings are simple painted shapes with crisp edges.
+
+Anatomy, keep it correct: Four short sturdy legs, each foot with three hoofed toes. Two horns in a line on the nose: one very long front horn, flattened from side to side and curving forward and up, and one much shorter rear horn between the eyes. A long low head, two small pointed ears, a tall hump over the shoulders and one short tail ending in a tuft of hair. A very long blade-like front horn, flattened sideways, in front of a short second horn; a long head carried low; a fatty hump over the shoulders; short legs; small ears; and a long shaggy coat, longest on the hump, neck and lower flanks, shown as smooth vinyl shapes with no fur texture. The colouring is a reconstruction based on preserved hair, which is brown in frozen adult carcasses.
+
+Also: The shaggy coat as a few smooth sculpted vinyl shapes, no fur strands or texture; two horns in a line on the nose, the front one long and flattened sideways, not a round cone; small ears; mouth closed; natural adult proportions.
+
+Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur lines. No smile, no humanlike expression, no eyebrows, no clothing or accessories. Plain white background, soft even studio lighting, faint contact shadows. No text, no labels, no grid, no props.
+```
+
+<a id="megaloceros"></a>
+
+## 17. Megaloceros
+
+*Megaloceros giganteus* · `megaloceros` · Ice Age · Done: the reference exists.
+
+Save as `build/.reference/megaloceros/model-sheet.jpg`.
+
+```
+Using the attached image as the style reference, create a character model sheet of an adult male megaloceros (Megaloceros giganteus) as a vinyl designer-toy figure, in exactly the same style as the animals in the attached image: a smooth, glossy soft-vinyl surface, chibi proportions (an oversized head, a compact body and short limbs), crisp solid colour zones and big glossy black eyes, each with one small white highlight.
+
+Show the same megaloceros four times in a row, evenly spaced and all the same size: front view, side view facing left, back view and three-quarter view. The front, side and back views are flat orthographic views with no perspective, so they line up like a 3D modelling reference.
+
+Pose: Stands on all four long legs with the legs straight under its body, head held level at shoulder height facing straight ahead, the huge antlers spread out wide to the sides, tail down. This is the real animal's natural stance, not a cartoon character's humanlike pose, and it is the same in every view.
+
+Colours: light fawn body, head, neck and upper legs; dark brown shoulder hump, stripe along the back, stripe along each flank from shoulder to haunch, collar on the throat and chin strap; cream belly and inner legs; pale bone antlers; near-black brown nose and hooves. Markings are simple painted shapes with crisp edges.
+
+Anatomy, keep it correct: Four long legs, each ending in a cloven hoof of two toes. Two enormous antlers spreading out sideways: each has a forward-pointing brow tine near the base, a long beam and a broad flat palm with a row of short points along its back edge. Two ears, a tall hump over the shoulders, one short tail. The largest antlers of any deer, each a broad flat palm on a long beam; a tall dark hump over the shoulders; a slender deer-like head with no overhanging muzzle or throat bell, unlike a moose; and long slender legs. The colouring is a reconstruction based on Upper Palaeolithic cave paintings, which show a light coat with a dark stripe along the back, a dark stripe on each flank, a dark collar on the throat and a dark chin strap.
+
+Also: Not a moose: broad palmate antlers on long beams with a brow tine at the base, a deer-like muzzle with no overhanging nose and no hanging throat bell; mouth closed; natural adult proportions.
+
+Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur lines. No smile, no humanlike expression, no eyebrows, no clothing or accessories. Plain white background, soft even studio lighting, faint contact shadows. No text, no labels, no grid, no props.
+```
+
+<a id="dire-wolf"></a>
+
+## 18. Dire wolf
+
+*Aenocyon dirus* · `dire-wolf` · Ice Age · Done: the reference exists.
+
+Save as `build/.reference/dire-wolf/model-sheet.jpg`.
+
+```
+Using the attached image as the style reference, create a character model sheet of a dire wolf (Aenocyon dirus) as a vinyl designer-toy figure, in exactly the same style as the animals in the attached image: a smooth, glossy soft-vinyl surface, chibi proportions (an oversized head, a compact body and short limbs), crisp solid colour zones and big glossy black eyes, each with one small white highlight.
+
+Show the same dire wolf four times in a row, evenly spaced and all the same size: front view, side view facing left, back view and three-quarter view. The front, side and back views are flat orthographic views with no perspective, so they line up like a 3D modelling reference.
+
+Pose: Stands on all four feet with its legs straight under its body, head level with its back and facing straight ahead, mouth closed, bushy tail hanging low and relaxed behind it, clear of the hind legs. This is the real animal's natural stance, not a cartoon character's humanlike pose, and it is the same in every view.
+
+Colours: pale cream-buff body, head, upper legs and tail; light golden tan saddle over the back and shoulders, and top of the tail; off-white muzzle, throat, chest, belly and inner legs; black nose. Markings are simple painted shapes with crisp edges.
+
+Anatomy, keep it correct: Four sturdy legs with four toes showing on each foot, one bushy tail, two upright ears with rounded tips, a broad head with a long deep muzzle and a dark nose. A heavy-set wolf-like hunter with a big broad head, a deep muzzle and wide cheeks, a thick neck, a deep chest, sturdy legs with fairly small feet and a bushy tail. It is not a big grey wolf but a separate lineage that split from the grey wolf's ancestors millions of years ago and came to look similar. The colouring is a reconstruction based on a 2025 ancient-DNA study that points to a light coat, a finding not yet settled.
+
+Also: Not a grey wolf and not a fantasy giant wolf: natural wolf size and proportions, with a heavier build and a broader head; mouth closed, no bared teeth or snarl; no human posture.
+
+Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur lines. No smile, no humanlike expression, no eyebrows, no clothing or accessories. Plain white background, soft even studio lighting, faint contact shadows. No text, no labels, no grid, no props.
+```
+
+<a id="megatherium"></a>
+
+## 19. Megatherium
+
+*Megatherium americanum* · `megatherium` · Ice Age · Done: the reference exists.
+
+Save as `build/.reference/megatherium/model-sheet.jpg`.
+
+```
+Using the attached image as the style reference, create a character model sheet of a megatherium (Megatherium americanum) as a vinyl designer-toy figure, in exactly the same style as the animals in the attached image: a smooth, glossy soft-vinyl surface, chibi proportions (an oversized head, a compact body and short limbs), crisp solid colour zones and big glossy black eyes, each with one small white highlight.
+
+Show the same megatherium four times in a row, evenly spaced and all the same size: front view, side view facing left, back view and three-quarter view. The front, side and back views are flat orthographic views with no perspective, so they line up like a 3D modelling reference.
+
+Pose: Stands on all fours, head level and facing straight ahead, the front feet resting on their outer edges and knuckles with three huge, long, pale curved claws on each curled inwards and plainly visible in every view, the hind feet resting on their outer edges and heels, the thick tail held low behind with its tip near the ground. This is the real animal's natural stance, not a cartoon character's humanlike pose, and it is the same in every view.
+
+Colours: sandy grey-brown body, head, upper legs and tail; pale buff face, throat and belly; dark brown lower legs and feet; pale horn claws. Markings are simple painted shapes with crisp edges.
+
+Anatomy, keep it correct: Four legs. Each front foot has three huge curved claws on the middle three fingers and one short clawless outer finger, and rests on its outer edge and knuckles with the claws turned inwards. Each hind foot is turned so the sole faces inwards and the weight rests on the outer edge and heel, with one big claw curled inwards. A narrow muzzle with a thick upper lip, two small ears, one long thick tail. An elephant-sized ground sloth: a massive pear-shaped body with very broad hips, huge, long, curved front claws turned inwards (its most recognisable feature), feet resting on their outer edges, a small narrow head with a thick upper lip and a long, thick, muscular tail. The colouring is a reconstruction: no Megatherium hair has been found, and how thick its coat was is debated.
+
+Also: Natural ground-sloth stance on all fours, not standing upright on its hind legs like a person and not hanging from a branch; the claws curled inwards, not walking on flat soles like a bear; no long tongue sticking out; not a small tree sloth.
+
+Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur lines. No smile, no humanlike expression, no eyebrows, no clothing or accessories. Plain white background, soft even studio lighting, faint contact shadows. No text, no labels, no grid, no props.
+```
+
+<a id="glyptodon"></a>
+
+## 20. Glyptodon
+
+*Glyptodon clavipes* · `glyptodon` · Ice Age · Done: the reference exists.
+
+Save as `build/.reference/glyptodon/model-sheet.jpg`.
+
+```
+Using the attached image as the style reference, create a character model sheet of a glyptodon (Glyptodon clavipes) as a vinyl designer-toy figure, in exactly the same style as the animals in the attached image: a smooth, glossy soft-vinyl surface, chibi proportions (an oversized head, a compact body and short limbs), crisp solid colour zones and big glossy black eyes, each with one small white highlight.
+
+Show the same glyptodon four times in a row, evenly spaced and all the same size: front view, side view facing left, back view and three-quarter view. The front, side and back views are flat orthographic views with no perspective, so they line up like a 3D modelling reference.
+
+Pose: Stands on all four short thick legs with the high domed shell over its body, the short deep head level and facing straight ahead, the armoured tail held straight out behind, just clear of the ground. This is the real animal's natural stance, not a cartoon character's humanlike pose, and it is the same in every view.
+
+Colours: dark taupe brown shell, head cap and tail rings; cream rosette rings on the shell; warm grey face, legs and skin between the tail rings; dark grey hoof-like nails. Markings are simple painted shapes with crisp edges.
+
+Anatomy, keep it correct: Four short thick column-like legs: four toes on each front foot and five on each hind foot, each with a short blunt hoof-like nail. One solid domed shell with no flexible bands, a separate armoured cap on top of the head, and one thick armoured tail made of eight or nine bony rings ending in a short armoured tube. A short deep head with a wide blunt muzzle. A giant armoured relative of armadillos with one solid, high, rounded shell like an upturned bowl, made of hundreds of small fused bony plates often arranged in rosettes; an armoured cap on the head; a short deep face; and a thick tail ringed with armour. Unlike an armadillo's, the shell has no bands across the middle and cannot bend. The colouring is a reconstruction.
+
+Also: One solid rigid shell with no bands across the middle, not an armadillo's banded shell; no spikes or club on the tail; the legs show beneath the shell; natural adult proportions.
 
 Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur lines. No smile, no humanlike expression, no eyebrows, no clothing or accessories. Plain white background, soft even studio lighting, faint contact shadows. No text, no labels, no grid, no props.
 ```

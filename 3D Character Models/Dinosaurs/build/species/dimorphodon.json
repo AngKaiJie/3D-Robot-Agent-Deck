@@ -1,0 +1,35 @@
+{
+  "id": "dimorphodon",
+  "name": "Dimorphodon",
+  "scientific_name": "Dimorphodon macronyx",
+  "generator": "bird",
+  "options": ["membrane-wings"],
+  "folder": "Jurassic",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 1.0,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": 1.45,
+    "mass_kg": null
+  },
+  "size_notes": "About 1 m long including the tail, with a wingspan of about 1.45 m; the skull alone is about 23 cm long. No reliable mass estimate was found.",
+  "pose": "Rests on all fours on the ground: wings folded so each long wing finger tucks up and back along the arm, the arms acting as front legs resting on the three clawed fingers, hind legs under the hips, body sloping up to the shoulders, neck raised, the big head level facing straight ahead, the long stiff tail held straight out behind, clear of the ground.",
+  "anatomy": "Two arms that are also the wings, each with one long wing finger and three fingers with large curved claws; each wing is a skin membrane stretched from the wing finger to the hind leg. Two hind legs, each foot with four clawed toes and a long clawless fifth toe pointing out to the side. A huge, deep, short head with large openings in the skull and jaws with a few long fang-like teeth at the front and many tiny pointed teeth behind. One long stiff tail.",
+  "features": "A big, tall, deep head almost like a puffin's, far bigger than the body suggests, on a short strong neck, a small body, short wings folded into front legs, large hand claws and a long thin tail. The colouring is a reconstruction.",
+  "colours": [
+    {"zone": "body, neck, legs and tail", "colour": "deep forest green", "hex": "#2f5a3e"},
+    {"zone": "head", "colour": "coral red", "hex": "#d8573e"},
+    {"zone": "wing membranes and arms", "colour": "slate grey", "hex": "#4b5054"},
+    {"zone": "throat and belly", "colour": "pale grey", "hex": "#d8d8ce"},
+    {"zone": "feet and claws", "colour": "black", "hex": "#221f1e"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "A pterosaur, not a bird or a bat: no bird feathers, no beak, each wing held by one long finger; on the ground it walks on all fours with the wings folded, never standing upright; no crest; no vane on the tail tip, since none has been found.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Dimorphodon"
+  ]
+}

@@ -6,17 +6,38 @@ For each animal: in Google Flow, choose **Image**, **Nano Banana 2.1**, **16:9**
 
 | # | Animal | Folder | Done |
 |---|---|---|---|
-| 1 | [Tyrannosaurus](#t-rex) | Cretaceous |  |
-| 2 | [Velociraptor](#velociraptor) | Cretaceous |  |
-| 3 | [Pteranodon](#pterodactyl) | Cretaceous |  |
+| 1 | [Tyrannosaurus](#tyrannosaurus) | Cretaceous | yes |
+| 2 | [Velociraptor](#velociraptor) | Cretaceous | yes |
+| 3 | [Pteranodon](#pteranodon) | Cretaceous | yes |
+| 4 | [Coelophysis](#coelophysis) | Triassic | yes |
+| 5 | [Plateosaurus](#plateosaurus) | Triassic | yes |
+| 6 | [Allosaurus](#allosaurus) | Jurassic | yes |
+| 7 | [Ceratosaurus](#ceratosaurus) | Jurassic | yes |
+| 8 | [Dilophosaurus](#dilophosaurus) | Jurassic | yes |
+| 9 | [Compsognathus](#compsognathus) | Jurassic | yes |
+| 10 | [Spinosaurus](#spinosaurus) | Cretaceous | yes |
+| 11 | [Carnotaurus](#carnotaurus) | Cretaceous | yes |
+| 12 | [Giganotosaurus](#giganotosaurus) | Cretaceous | yes |
+| 13 | [Baryonyx](#baryonyx) | Cretaceous | yes |
+| 14 | [Therizinosaurus](#therizinosaurus) | Cretaceous | yes |
+| 15 | [Oviraptor](#oviraptor) | Cretaceous | yes |
+| 16 | [Gallimimus](#gallimimus) | Cretaceous | yes |
+| 17 | [Pachycephalosaurus](#pachycephalosaurus) | Cretaceous | yes |
+| 18 | [Psittacosaurus](#psittacosaurus) | Cretaceous | yes |
+| 19 | [Archaeopteryx](#archaeopteryx) | Jurassic | yes |
+| 20 | [Microraptor](#microraptor) | Cretaceous | yes |
+| 21 | [Rhamphorhynchus](#rhamphorhynchus) | Jurassic | yes |
+| 22 | [Dimorphodon](#dimorphodon) | Jurassic | yes |
+| 23 | [Quetzalcoatlus](#quetzalcoatlus) | Cretaceous | yes |
+| 24 | [Terror bird](#terror-bird) | Cenozoic | yes |
 
-<a id="t-rex"></a>
+<a id="tyrannosaurus"></a>
 
 ## 1. Tyrannosaurus
 
-*Tyrannosaurus rex* · `t-rex` · Cretaceous · Not made yet.
+*Tyrannosaurus rex* · `tyrannosaurus` · Cretaceous · Done: the reference exists.
 
-Save as `build/.reference/t-rex/model-sheet.jpg`.
+Save as `build/.reference/tyrannosaurus/model-sheet.jpg`.
 
 ```
 Using the attached image as the style reference, create a character model sheet of a tyrannosaurus (Tyrannosaurus rex) as a vinyl designer-toy figure, in exactly the same style as the animals in the attached image: a smooth, glossy soft-vinyl surface, chibi proportions (an oversized head, a compact body and short limbs), crisp solid colour zones and big glossy black eyes, each with one small white highlight.
@@ -38,7 +59,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 2. Velociraptor
 
-*Velociraptor mongoliensis* · `velociraptor` · Cretaceous · Not made yet.
+*Velociraptor mongoliensis* · `velociraptor` · Cretaceous · Done: the reference exists.
 
 Save as `build/.reference/velociraptor/model-sheet.jpg`.
 
@@ -58,13 +79,13 @@ Also: Current science: feathered, not scaly; turkey-sized, not the large scaly h
 Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur lines. No smile, no humanlike expression, no eyebrows, no clothing or accessories. Plain white background, soft even studio lighting, faint contact shadows. No text, no labels, no grid, no props.
 ```
 
-<a id="pterodactyl"></a>
+<a id="pteranodon"></a>
 
 ## 3. Pteranodon
 
-*Pteranodon longiceps* · `pterodactyl` · Cretaceous · Not made yet.
+*Pteranodon longiceps* · `pteranodon` · Cretaceous · Done: the reference exists.
 
-Save as `build/.reference/pterodactyl/model-sheet.jpg`.
+Save as `build/.reference/pteranodon/model-sheet.jpg`.
 
 ```
 Using the attached image as the style reference, create a character model sheet of an adult male pteranodon (Pteranodon longiceps) as a vinyl designer-toy figure, in exactly the same style as the animals in the attached image: a smooth, glossy soft-vinyl surface, chibi proportions (an oversized head, a compact body and short limbs), crisp solid colour zones and big glossy black eyes, each with one small white highlight.
@@ -78,6 +99,510 @@ Colours: white body, neck and head; dark grey-brown wing membranes and arms; rus
 Anatomy, keep it correct: Two arms that are also the wings, each with one hugely long wing finger and three small clawed fingers; each wing is a skin membrane stretched from the wing finger to the hind leg. Two hind legs with four clawed toes each. A long pointed toothless beak, one long crest sweeping straight back from the skull, a very short tail. A long pointed toothless beak balanced by a long backswept crest, a big head on a long neck, a small body, folded wings forming long front limbs and short hind legs. The colouring is a reconstruction.
 
 Also: A pterosaur, not a bird or a bat: no bird feathers, no teeth, each wing held by one long finger; on the ground it walks on all fours with the wings folded, never standing upright; a very short tail, not a long tail with a vane; the crest points back, not up.
+
+Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur lines. No smile, no humanlike expression, no eyebrows, no clothing or accessories. Plain white background, soft even studio lighting, faint contact shadows. No text, no labels, no grid, no props.
+```
+
+<a id="coelophysis"></a>
+
+## 4. Coelophysis
+
+*Coelophysis bauri* · `coelophysis` · Triassic · Done: the reference exists.
+
+Save as `build/.reference/coelophysis/model-sheet.jpg`.
+
+```
+Using the attached image as the style reference, create a character model sheet of a coelophysis (Coelophysis bauri) as a vinyl designer-toy figure, in exactly the same style as the animals in the attached image: a smooth, glossy soft-vinyl surface, chibi proportions (an oversized head, a compact body and short limbs), crisp solid colour zones and big glossy black eyes, each with one small white highlight.
+
+Show the same coelophysis four times in a row, evenly spaced and all the same size: front view, side view facing left, back view and three-quarter view. The front, side and back views are flat orthographic views with no perspective, so they line up like a 3D modelling reference.
+
+Pose: Stands on its two slender legs with the body level and horizontal, the long thin tail held straight out behind, clear of the ground, the long S-curved neck holding the narrow head forward, facing straight ahead, small arms tucked in against the chest. This is the real animal's natural stance, not a cartoon character's humanlike pose, and it is the same in every view.
+
+Colours: ochre yellow body, neck, head, legs and tail; cream throat, belly and under the tail; dark brown thin stripes along the back and tail; dark grey claws. Markings are simple painted shapes with crisp edges.
+
+Anatomy, keep it correct: Two long slender legs, each foot with three forward-pointing toes and a small dewclaw held off the ground. Two short arms, each with three clawed fingers, palms facing inwards. A long, narrow, pointed head with large eyes, a small notch in the upper jaw near the snout tip and lips covering the teeth; a long slender S-curved neck and one long thin tail. No wings, no crest. Slim and lightly built, with a long narrow pointed head, large eyes, a long thin S-curved neck, long bird-like legs and a very long thin tail. The colouring is a reconstruction.
+
+Also: Current science: body horizontal and tail held straight out, not upright like a kangaroo and not dragging; mouth closed with lips covering the teeth; palms facing inwards, no pronated wrists; scaly skin shown smooth, with no feather coat; no crest, frill or horns.
+
+Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur lines. No smile, no humanlike expression, no eyebrows, no clothing or accessories. Plain white background, soft even studio lighting, faint contact shadows. No text, no labels, no grid, no props.
+```
+
+<a id="plateosaurus"></a>
+
+## 5. Plateosaurus
+
+*Plateosaurus trossingensis* · `plateosaurus` · Triassic · Done: the reference exists.
+
+Save as `build/.reference/plateosaurus/model-sheet.jpg`.
+
+```
+Using the attached image as the style reference, create a character model sheet of a plateosaurus (Plateosaurus trossingensis) as a vinyl designer-toy figure, in exactly the same style as the animals in the attached image: a smooth, glossy soft-vinyl surface, chibi proportions (an oversized head, a compact body and short limbs), crisp solid colour zones and big glossy black eyes, each with one small white highlight.
+
+Show the same plateosaurus four times in a row, evenly spaced and all the same size: front view, side view facing left, back view and three-quarter view. The front, side and back views are flat orthographic views with no perspective, so they line up like a 3D modelling reference.
+
+Pose: Stands on its two strong hind legs with the back level and horizontal, the long tail held straight out behind, clear of the ground, the long neck curving gently up and forward so the small head faces straight ahead, the arms held off the ground with the hands tucked in, palms facing inwards. This is the real animal's natural stance, not a cartoon character's humanlike pose, and it is the same in every view.
+
+Colours: blue-grey body, neck, head, legs and tail; pale cream throat, belly and under the tail; dark slate broad bands across the back and tail; pale horn claws. Markings are simple painted shapes with crisp edges.
+
+Anatomy, keep it correct: Two strong hind legs, each foot with three long forward-pointing clawed toes and a shorter clawed inner toe. Two fairly long arms, each with a five-fingered grasping hand: a big curved thumb claw, smaller claws on the second and third fingers and two small clawless outer fingers, palms facing inwards; it could not turn its palms down to walk on its hands. A small, narrow head with small leaf-shaped plant-eating teeth hidden by the lips, a long flexible neck, a deep body and one long tail. No wings. A two-legged, long-necked plant-eater, an early relative of the giant long-necked dinosaurs rather than a meat-eater: a small narrow head on a long neck, a deep barrel-shaped body, strong hind legs, grasping hands with big thumb claws and a long tapering tail. The colouring is a reconstruction.
+
+Also: Current science: walks on two legs, never on all fours, with the hands held off the ground and palms facing inwards, no pronated wrists; body horizontal and tail held straight out, not upright like a kangaroo and not dragging; mouth closed with small blunt teeth hidden by the lips, no fangs; no crest, horns, plates or spikes; scaly skin shown smooth.
+
+Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur lines. No smile, no humanlike expression, no eyebrows, no clothing or accessories. Plain white background, soft even studio lighting, faint contact shadows. No text, no labels, no grid, no props.
+```
+
+<a id="allosaurus"></a>
+
+## 6. Allosaurus
+
+*Allosaurus fragilis* · `allosaurus` · Jurassic · Done: the reference exists.
+
+Save as `build/.reference/allosaurus/model-sheet.jpg`.
+
+```
+Using the attached image as the style reference, create a character model sheet of an allosaurus (Allosaurus fragilis) as a vinyl designer-toy figure, in exactly the same style as the animals in the attached image: a smooth, glossy soft-vinyl surface, chibi proportions (an oversized head, a compact body and short limbs), crisp solid colour zones and big glossy black eyes, each with one small white highlight.
+
+Show the same allosaurus four times in a row, evenly spaced and all the same size: front view, side view facing left, back view and three-quarter view. The front, side and back views are flat orthographic views with no perspective, so they line up like a 3D modelling reference.
+
+Pose: Stands on its two legs with the body level and horizontal, the tail held straight out behind as a counterbalance, clear of the ground, the long narrow head held forward on an S-curved neck, facing straight ahead, arms folded in against the chest. This is the real animal's natural stance, not a cartoon character's humanlike pose, and it is the same in every view.
+
+Colours: sandy beige body, neck, head, legs and tail; pale cream throat, belly and under the tail; dark brown bands across the back and tail; red horns in front of the eyes; dark grey claws. Markings are simple painted shapes with crisp edges.
+
+Anatomy, keep it correct: Two strong legs, each foot with three large forward-pointing toes and a small dewclaw held off the ground. Two fairly short, strong arms, each with three fingers ending in large curved claws, the thumb claw biggest, palms facing inwards. A long, narrow head with a small blunt horn just above and in front of each eye and a pair of low ridges running along the top of the snout to the horns, lips covering the teeth; one long heavy tail. No wings. A long, narrow, boxy head with a small horn in front of each eye and twin ridges along the snout, a sturdy body, strong three-fingered arms with big hooked claws, powerful legs and a long tapering tail. The colouring is a reconstruction.
+
+Also: Current science: body horizontal and tail held straight out, not upright like a kangaroo and not dragging; mouth closed with lips covering the teeth; palms facing inwards, no pronated wrists; scaly skin shown smooth, with no feather coat; the horns are small and blunt, not long spikes; three fingers on each hand, not two.
+
+Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur lines. No smile, no humanlike expression, no eyebrows, no clothing or accessories. Plain white background, soft even studio lighting, faint contact shadows. No text, no labels, no grid, no props.
+```
+
+<a id="ceratosaurus"></a>
+
+## 7. Ceratosaurus
+
+*Ceratosaurus nasicornis* · `ceratosaurus` · Jurassic · Done: the reference exists.
+
+Save as `build/.reference/ceratosaurus/model-sheet.jpg`.
+
+```
+Using the attached image as the style reference, create a character model sheet of a ceratosaurus (Ceratosaurus nasicornis) as a vinyl designer-toy figure, in exactly the same style as the animals in the attached image: a smooth, glossy soft-vinyl surface, chibi proportions (an oversized head, a compact body and short limbs), crisp solid colour zones and big glossy black eyes, each with one small white highlight.
+
+Show the same ceratosaurus four times in a row, evenly spaced and all the same size: front view, side view facing left, back view and three-quarter view. The front, side and back views are flat orthographic views with no perspective, so they line up like a 3D modelling reference.
+
+Pose: Stands on its two legs with the body level and horizontal, the deep tail held straight out behind, clear of the ground, the big head held forward on an S-curved neck, facing straight ahead, short arms tucked in against the chest. This is the real animal's natural stance, not a cartoon character's humanlike pose, and it is the same in every view.
+
+Colours: mauve-grey body, neck, head, legs and tail; pale grey throat, belly and under the tail; charcoal bands across the back and tail; orange nose horn, horn ridges in front of the eyes and row of bony plates along the back; dark grey claws. Markings are simple painted shapes with crisp edges.
+
+Anatomy, keep it correct: Two strong legs, each foot with three large forward-pointing toes and a small dewclaw held off the ground. Two short arms, each with four short fingers, the first three clawed and the fourth a small stub, palms facing inwards. A large head with one tall, narrow, blade-like horn on top of the snout and a low rounded horn ridge in front of each eye, lips covering the long teeth. A single row of small, low bony plates along the middle of the back from the neck onto the tail. One long tail, deep from top to bottom and narrow from side to side. No wings. A blade-like horn on the nose and a smaller rounded horn ridge in front of each eye, a big head, a row of small bony plates down the middle of the back and a deep, flattened tail making up about half its length. The colouring is a reconstruction.
+
+Also: Current science: body horizontal and tail held straight out, not upright like a kangaroo and not dragging; mouth closed with lips covering the teeth; palms facing inwards, no pronated wrists; scaly skin shown smooth, with no feather coat; the bony plates on the back are small and low, not tall spikes or a sail.
+
+Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur lines. No smile, no humanlike expression, no eyebrows, no clothing or accessories. Plain white background, soft even studio lighting, faint contact shadows. No text, no labels, no grid, no props.
+```
+
+<a id="dilophosaurus"></a>
+
+## 8. Dilophosaurus
+
+*Dilophosaurus wetherilli* · `dilophosaurus` · Jurassic · Done: the reference exists.
+
+Save as `build/.reference/dilophosaurus/model-sheet.jpg`.
+
+```
+Using the attached image as the style reference, create a character model sheet of a dilophosaurus (Dilophosaurus wetherilli) as a vinyl designer-toy figure, in exactly the same style as the animals in the attached image: a smooth, glossy soft-vinyl surface, chibi proportions (an oversized head, a compact body and short limbs), crisp solid colour zones and big glossy black eyes, each with one small white highlight.
+
+Show the same dilophosaurus four times in a row, evenly spaced and all the same size: front view, side view facing left, back view and three-quarter view. The front, side and back views are flat orthographic views with no perspective, so they line up like a 3D modelling reference.
+
+Pose: Stands on its two legs with the body level and horizontal, the long tail held straight out behind, clear of the ground, the head held forward on a long S-curved neck, facing straight ahead, the two crests standing up along the top of the head, arms tucked in against the chest. This is the real animal's natural stance, not a cartoon character's humanlike pose, and it is the same in every view.
+
+Colours: sienna brown body, neck, head, legs and tail; pale cream throat, belly and under the tail; ivory crests; dark chocolate stripes across the back and tail; dark grey claws. Markings are simple painted shapes with crisp edges.
+
+Anatomy, keep it correct: Two long legs, each foot with three large forward-pointing toes and a small dewclaw held off the ground. Two arms, each with three clawed fingers (a short strong first finger with a large claw and two longer, slimmer fingers) and a tiny fourth finger, palms facing inwards. A long narrow head with a distinct notch in the upper jaw behind the snout tip and lips covering the teeth. Two thin, tall, arched crests standing side by side along the top of the skull, running from above the nostrils to above the eyes and angled slightly outwards. One long tail. No wings, no neck frill. A large, slender adult predator with two thin, rounded, plate-like crests running in parallel along the top of the head, a kinked upper jaw near the snout tip, a long neck, long legs and a long tail. The colouring is a reconstruction.
+
+Also: Current science: a large adult, not a small dog-sized animal; no neck frill and no spitting or venom; exactly two thin parallel crests, not one crest or a fan; body horizontal and tail held straight out, not upright like a kangaroo and not dragging; mouth closed with lips covering the teeth; palms facing inwards, no pronated wrists; scaly skin shown smooth, with no feather coat.
+
+Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur lines. No smile, no humanlike expression, no eyebrows, no clothing or accessories. Plain white background, soft even studio lighting, faint contact shadows. No text, no labels, no grid, no props.
+```
+
+<a id="compsognathus"></a>
+
+## 9. Compsognathus
+
+*Compsognathus longipes* · `compsognathus` · Jurassic · Done: the reference exists.
+
+Save as `build/.reference/compsognathus/model-sheet.jpg`.
+
+```
+Using the attached image as the style reference, create a character model sheet of a compsognathus (Compsognathus longipes) as a vinyl designer-toy figure, in exactly the same style as the animals in the attached image: a smooth, glossy soft-vinyl surface, chibi proportions (an oversized head, a compact body and short limbs), crisp solid colour zones and big glossy black eyes, each with one small white highlight.
+
+Show the same compsognathus four times in a row, evenly spaced and all the same size: front view, side view facing left, back view and three-quarter view. The front, side and back views are flat orthographic views with no perspective, so they line up like a 3D modelling reference.
+
+Pose: Stands on its two long slender legs with the body level and horizontal, the long thin tail held straight out behind, clear of the ground, the narrow head held forward on a slender S-curved neck, facing straight ahead, small arms folded against the chest. This is the real animal's natural stance, not a cartoon character's humanlike pose, and it is the same in every view.
+
+Colours: ginger orange body, neck, head, arms and tail (short feather coat); white throat, chest and belly; dark brown rings around the tail; grey snout, lower legs and feet (bare skin); dark grey claws. Markings are simple painted shapes with crisp edges.
+
+Anatomy, keep it correct: Two long slender legs, each foot with three forward-pointing toes and a small dewclaw held off the ground. Two short arms, each with three clawed fingers, the third much shorter and slimmer than the other two, palms facing inwards. A long, narrow, pointed head with large eyes and lips covering the teeth, a slender neck and one long thin tail. No wings. A short coat of simple fuzzy feathers over the head, body, arms and tail, shown as one smooth sculpted layer; the snout, lower legs and feet bare. A small, slender hunter with long legs, a long narrow pointed head with big eyes, short arms with two long fingers and a much shorter third and a long thin tail, with a short coat of simple fuzz like its close relatives (no feathers are preserved with its own fossils). The colouring is a reconstruction.
+
+Also: Fuzz as one short smooth sculpted coat, with no long wing feathers or tail fan; three fingers on each hand, the third much shorter; body horizontal and tail held straight out, not upright and not dragging; mouth closed with lips covering the teeth; palms facing inwards, no pronated wrists.
+
+Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur lines. No smile, no humanlike expression, no eyebrows, no clothing or accessories. Plain white background, soft even studio lighting, faint contact shadows. No text, no labels, no grid, no props.
+```
+
+<a id="spinosaurus"></a>
+
+## 10. Spinosaurus
+
+*Spinosaurus aegyptiacus* · `spinosaurus` · Cretaceous · Done: the reference exists.
+
+Save as `build/.reference/spinosaurus/model-sheet.jpg`.
+
+```
+Using the attached image as the style reference, create a character model sheet of a spinosaurus (Spinosaurus aegyptiacus) as a vinyl designer-toy figure, in exactly the same style as the animals in the attached image: a smooth, glossy soft-vinyl surface, chibi proportions (an oversized head, a compact body and short limbs), crisp solid colour zones and big glossy black eyes, each with one small white highlight.
+
+Show the same spinosaurus four times in a row, evenly spaced and all the same size: front view, side view facing left, back view and three-quarter view. The front, side and back views are flat orthographic views with no perspective, so they line up like a 3D modelling reference.
+
+Pose: Stands on its two short hind legs with the body level and horizontal, the deep tail held straight out behind, clear of the ground, the long low snout held forward on a long neck, facing straight ahead, the strong arms folded in against the chest. This is the real animal's natural stance, not a cartoon character's humanlike pose, and it is the same in every view.
+
+Colours: dark teal body, neck, head, legs and tail; pale grey throat, belly and under the tail; burnt orange sail; dark grey claws. Markings are simple painted shapes with crisp edges.
+
+Anatomy, keep it correct: Two short hind legs, each foot with three long forward-pointing toes and a smaller inner toe set low enough to touch the ground, all with flat-bottomed claws. Two strong arms, each with three fingers, the first with a very large curved claw, palms facing inwards. A long, low, narrow crocodile-like snout with the nostrils set well back, a rounded tip and a small low crest on top of the head in front of the eyes, lips covering the teeth. A tall, roughly rectangular sail along the back, made of long spines covered in skin. One long tail, deep from top to bottom and narrow from side to side, forming a paddle-like fin. No wings. A long, low, crocodile-like snout, a tall sail along the back, short hind legs, a big claw on each thumb and a deep paddle-like tail. Its exact proportions, sail outline and posture are still debated; this follows current reconstructions. The colouring is a reconstruction.
+
+Also: Current reconstruction: short hind legs and a long low snout, not long legs and a tall deep head; tail deep and fin-like, not thin; the sail is skin over spines, not a fatty hump or separate spikes; no webbed feet; body horizontal and tail held straight out, not upright like a kangaroo and not dragging; mouth closed with lips covering the teeth; palms facing inwards, no pronated wrists; scaly skin shown smooth, with no feather coat.
+
+Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur lines. No smile, no humanlike expression, no eyebrows, no clothing or accessories. Plain white background, soft even studio lighting, faint contact shadows. No text, no labels, no grid, no props.
+```
+
+<a id="carnotaurus"></a>
+
+## 11. Carnotaurus
+
+*Carnotaurus sastrei* · `carnotaurus` · Cretaceous · Done: the reference exists.
+
+Save as `build/.reference/carnotaurus/model-sheet.jpg`.
+
+```
+Using the attached image as the style reference, create a character model sheet of a carnotaurus (Carnotaurus sastrei) as a vinyl designer-toy figure, in exactly the same style as the animals in the attached image: a smooth, glossy soft-vinyl surface, chibi proportions (an oversized head, a compact body and short limbs), crisp solid colour zones and big glossy black eyes, each with one small white highlight.
+
+Show the same carnotaurus four times in a row, evenly spaced and all the same size: front view, side view facing left, back view and three-quarter view. The front, side and back views are flat orthographic views with no perspective, so they line up like a 3D modelling reference.
+
+Pose: Stands on its two long legs with the body level and horizontal, the tail held straight out behind, clear of the ground, the short deep head held forward on a thick neck, facing straight ahead, the tiny arms held at the sides. This is the real animal's natural stance, not a cartoon character's humanlike pose, and it is the same in every view.
+
+Colours: brick red body, neck, head, legs and tail; sand throat, belly and under the tail; dark red-brown bands across the back and tail; dark grey horns and claws. Markings are simple painted shapes with crisp edges.
+
+Anatomy, keep it correct: Two long slender legs, each foot with three large forward-pointing toes and a small dewclaw held off the ground. Two extremely small stubby arms, far smaller than a tyrannosaur's, each ending in two short stiff fingers with no large claws, palms facing inwards. A short, deep head with one thick cone-shaped horn above each eye, pointing up and out to the side, an upward-curving lower jaw and lips covering the teeth. One long tail, thick at the base. No wings. A short, deep head with two thick horns over the eyes like a bull's, tiny stubby arms, long slender running legs, a deep body and large low rounded bumps scattered along the neck, back and sides. The colouring is a reconstruction.
+
+Also: Current science: the large bumps are scattered, not in neat rows; the arms are tiny with no grasping claws; the horns are short and thick, not long; body horizontal and tail held straight out, not upright like a kangaroo and not dragging; mouth closed with lips covering the teeth; palms facing inwards, no pronated wrists; no feathers.
+
+Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur lines. No smile, no humanlike expression, no eyebrows, no clothing or accessories. Plain white background, soft even studio lighting, faint contact shadows. No text, no labels, no grid, no props.
+```
+
+<a id="giganotosaurus"></a>
+
+## 12. Giganotosaurus
+
+*Giganotosaurus carolinii* · `giganotosaurus` · Cretaceous · Done: the reference exists.
+
+Save as `build/.reference/giganotosaurus/model-sheet.jpg`.
+
+```
+Using the attached image as the style reference, create a character model sheet of a giganotosaurus (Giganotosaurus carolinii) as a vinyl designer-toy figure, in exactly the same style as the animals in the attached image: a smooth, glossy soft-vinyl surface, chibi proportions (an oversized head, a compact body and short limbs), crisp solid colour zones and big glossy black eyes, each with one small white highlight.
+
+Show the same giganotosaurus four times in a row, evenly spaced and all the same size: front view, side view facing left, back view and three-quarter view. The front, side and back views are flat orthographic views with no perspective, so they line up like a 3D modelling reference.
+
+Pose: Stands on its two legs with the body level and horizontal, the tail held straight out behind as a counterbalance, clear of the ground, the long low head held forward on a thick S-curved neck, facing straight ahead, short arms tucked in. This is the real animal's natural stance, not a cartoon character's humanlike pose, and it is the same in every view.
+
+Colours: warm grey body, neck, head, legs and tail; pale cream throat, belly and under the tail; dark grey-brown stripes across the back and tail; pale horn claws. Markings are simple painted shapes with crisp edges.
+
+Anatomy, keep it correct: Two massive legs, each foot with three large forward-pointing toes and a small dewclaw held off the ground. Two short arms, each with three clawed fingers (as in its close relatives; its hands are not known), palms facing inwards. A long, low, narrow head with rough low ridges along the top of the snout and a short backward-angled crest just in front of each eye, lips covering the teeth; one long heavy tail. No wings. A huge predator with a long, low, narrow head, narrower than a tyrannosaur's, with rough ridges along the snout, a deep body, short three-fingered arms, massive legs and a long tail. The colouring is a reconstruction.
+
+Also: Not a tyrannosaur: head long, low and narrow, not wide at the back; three fingers on each hand, not two; body horizontal and tail held straight out, not upright like a kangaroo and not dragging; mouth closed with lips covering the teeth; palms facing inwards, no pronated wrists; scaly skin shown smooth, with no feather coat; no horns or sail.
+
+Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur lines. No smile, no humanlike expression, no eyebrows, no clothing or accessories. Plain white background, soft even studio lighting, faint contact shadows. No text, no labels, no grid, no props.
+```
+
+<a id="baryonyx"></a>
+
+## 13. Baryonyx
+
+*Baryonyx walkeri* · `baryonyx` · Cretaceous · Done: the reference exists.
+
+Save as `build/.reference/baryonyx/model-sheet.jpg`.
+
+```
+Using the attached image as the style reference, create a character model sheet of a baryonyx (Baryonyx walkeri) as a vinyl designer-toy figure, in exactly the same style as the animals in the attached image: a smooth, glossy soft-vinyl surface, chibi proportions (an oversized head, a compact body and short limbs), crisp solid colour zones and big glossy black eyes, each with one small white highlight.
+
+Show the same baryonyx four times in a row, evenly spaced and all the same size: front view, side view facing left, back view and three-quarter view. The front, side and back views are flat orthographic views with no perspective, so they line up like a 3D modelling reference.
+
+Pose: Stands on its two legs with the body level and horizontal, the long tail held straight out behind, clear of the ground, the long low snout held forward on a fairly straight neck, facing straight ahead, the strong arms folded in against the chest with the big thumb claws curving down. This is the real animal's natural stance, not a cartoon character's humanlike pose, and it is the same in every view.
+
+Colours: khaki body, neck, head, legs and tail; pale cream throat, belly and under the tail; dark brown stripes across the back and tail; pale horn claws. Markings are simple painted shapes with crisp edges.
+
+Anatomy, keep it correct: Two strong legs, each foot with three large forward-pointing toes and a small dewclaw held off the ground. Two strong arms, each with three clawed fingers, the thumb carrying a huge curved claw about 30 cm long, palms facing inwards. A long, low, narrow snout like a gharial's with a rounded spoon-shaped tip, a notch in the upper jaw behind the tip and a small triangular crest on top of the snout, lips covering the teeth. A long, fairly straight neck, at most a low ridge along the back, and one long tail. No wings, no sail. A long, narrow, crocodile-like snout with a rounded spoon-shaped tip, a small crest on the snout, a long straight neck, sturdy arms with a huge hooked claw on each thumb and a long tail; a fish-eater. The colouring is a reconstruction.
+
+Also: No tall sail, only a low ridge along the back at most; neck straighter than other big meat-eaters'; body horizontal and tail held straight out, not upright like a kangaroo and not dragging; mouth closed with lips covering the teeth; palms facing inwards, no pronated wrists; scaly skin shown smooth, with no feather coat.
+
+Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur lines. No smile, no humanlike expression, no eyebrows, no clothing or accessories. Plain white background, soft even studio lighting, faint contact shadows. No text, no labels, no grid, no props.
+```
+
+<a id="therizinosaurus"></a>
+
+## 14. Therizinosaurus
+
+*Therizinosaurus cheloniformis* · `therizinosaurus` · Cretaceous · Done: the reference exists.
+
+Save as `build/.reference/therizinosaurus/model-sheet.jpg`.
+
+```
+Using the attached image as the style reference, create a character model sheet of a therizinosaurus (Therizinosaurus cheloniformis) as a vinyl designer-toy figure, in exactly the same style as the animals in the attached image: a smooth, glossy soft-vinyl surface, chibi proportions (an oversized head, a compact body and short limbs), crisp solid colour zones and big glossy black eyes, each with one small white highlight.
+
+Show the same therizinosaurus four times in a row, evenly spaced and all the same size: front view, side view facing left, back view and three-quarter view. The front, side and back views are flat orthographic views with no perspective, so they line up like a 3D modelling reference.
+
+Pose: Stands on its two thick legs with the wide body held fairly level, tilted up a little at the chest, the short tail held out behind, clear of the ground, the long neck curving up and forward so the small head faces straight ahead, the long arms folded against the sides with the huge claws hanging down and back, clear of the ground. This is the real animal's natural stance, not a cartoon character's humanlike pose, and it is the same in every view.
+
+Colours: chocolate brown body, neck, arms, upper legs and tail feathers; cream head and throat; grey lower legs and feet (bare skin); dark grey beak; pale horn claws. Markings are simple painted shapes with crisp edges.
+
+Anatomy, keep it correct: Two thick legs, each foot with four broad clawed toes, all four touching the ground (the inner toe shorter). Two long arms, each with three fingers ending in enormous, long, flattened, gently curved claws, palms facing inwards. A small head with a toothless beak at the front and the mouth closed (its skull is not known, so the head follows its relatives), a long neck, a wide pot-bellied body, broad hips and a short tail. No wings. A coat of simple feathers on the head, neck, body, arms and tail, as in its smaller relatives, shown as smooth sculpted shapes, with longer feathers on the arms; the lower legs and feet bare. A towering feathered plant-eater with a small beaked head on a long neck, a wide pot belly, thick four-toed legs, a short tail and three giant scythe-like claws on each hand, among the longest claws of any land animal. The colouring is a reconstruction.
+
+Also: Current science: feathered, not scaly; a plant-eater with a small toothless beak, not a meat-eater with fangs; the claws are long and flattened, not short hooks; walks on two legs, never on all fours, and is not upright like a kangaroo; tail held out clear of the ground; palms facing inwards, no pronated wrists; no flight feathers forming wings.
+
+Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur lines. No smile, no humanlike expression, no eyebrows, no clothing or accessories. Plain white background, soft even studio lighting, faint contact shadows. No text, no labels, no grid, no props.
+```
+
+<a id="oviraptor"></a>
+
+## 15. Oviraptor
+
+*Oviraptor philoceratops* · `oviraptor` · Cretaceous · Done: the reference exists.
+
+Save as `build/.reference/oviraptor/model-sheet.jpg`.
+
+```
+Using the attached image as the style reference, create a character model sheet of an oviraptor (Oviraptor philoceratops) as a vinyl designer-toy figure, in exactly the same style as the animals in the attached image: a smooth, glossy soft-vinyl surface, chibi proportions (an oversized head, a compact body and short limbs), crisp solid colour zones and big glossy black eyes, each with one small white highlight.
+
+Show the same oviraptor four times in a row, evenly spaced and all the same size: front view, side view facing left, back view and three-quarter view. The front, side and back views are flat orthographic views with no perspective, so they line up like a 3D modelling reference.
+
+Pose: Stands on its two long legs with the body level and horizontal, the short feathered tail held straight out behind, clear of the ground, the head held up and forward on an S-curved neck, facing straight ahead, the feathered arms folded against the sides like a bird's wings. This is the real animal's natural stance, not a cartoon character's humanlike pose, and it is the same in every view.
+
+Colours: black body, neck, wing and tail feathers; blue-grey face around the eyes and lower legs (bare skin); orange-red crest; white tips of the wing and tail feathers; pale horn beak and claws. Markings are simple painted shapes with crisp edges.
+
+Anatomy, keep it correct: Two long legs, each foot with three forward-pointing toes and a small dewclaw held off the ground. Two arms, each with three long clawed fingers, covered in long feathers that form small folded wings; it could not fly. A short, deep head with a toothless, parrot-like beak, the mouth closed, and a crest on top of the head and snout. A short tail ending in a fan of feathers. A coat of feathers on the body and neck, shown as smooth sculpted shapes. A bird-like feathered dinosaur with a short, deep, toothless parrot-like beak, a crest on its head, folded feathered arms, long legs and a short fan-tipped tail. Its only skull is crushed, so the crest's shape is unknown (the skull roof suggests a well-developed one); it is shown as a modest rounded crest, not the tall crest of a specimen now thought to be a related animal. The colouring is a reconstruction.
+
+Also: Current science: feathered, not scaly; a toothless beak with no teeth; the crest is modest and rounded, not a tall blade; hands folded with palms facing inwards like a bird's wing, no pronated wrists; feathers as smooth sculpted shapes; no eggs or nest.
+
+Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur lines. No smile, no humanlike expression, no eyebrows, no clothing or accessories. Plain white background, soft even studio lighting, faint contact shadows. No text, no labels, no grid, no props.
+```
+
+<a id="gallimimus"></a>
+
+## 16. Gallimimus
+
+*Gallimimus bullatus* · `gallimimus` · Cretaceous · Done: the reference exists.
+
+Save as `build/.reference/gallimimus/model-sheet.jpg`.
+
+```
+Using the attached image as the style reference, create a character model sheet of a gallimimus (Gallimimus bullatus) as a vinyl designer-toy figure, in exactly the same style as the animals in the attached image: a smooth, glossy soft-vinyl surface, chibi proportions (an oversized head, a compact body and short limbs), crisp solid colour zones and big glossy black eyes, each with one small white highlight.
+
+Show the same gallimimus four times in a row, evenly spaced and all the same size: front view, side view facing left, back view and three-quarter view. The front, side and back views are flat orthographic views with no perspective, so they line up like a 3D modelling reference.
+
+Pose: Stands on its two long legs with the body level and horizontal, the long tail held straight out behind, clear of the ground, the long neck curving up in an S with the small head held forward facing straight ahead, feathered arms folded against the sides like small wings, palms facing inwards. This is the real animal's natural stance, not a cartoon character's humanlike pose, and it is the same in every view.
+
+Colours: slate blue-grey body, neck, head and upper legs; white throat, chest and belly; charcoal wing feathers and tail tip; pinkish grey lower legs and feet (bare skin); pale horn beak; black claws. Markings are simple painted shapes with crisp edges.
+
+Anatomy, keep it correct: Two long slender legs, each foot with three forward-pointing clawed toes and no back toe. Two arms, each with three fingers ending in curved claws, covered in feathers that form small folded wings; it could not fly. A small head with large eyes on the sides and a long, low, toothless beak, a long slender neck and one long stiff tail. An ostrich-like dinosaur: a small head with big eyes and a long toothless beak on a long S-curved neck, a feathered body, small feathered wings on the arms, long bare lower legs and a long, stiff, feathered tail. The colouring is a reconstruction.
+
+Also: Current science: feathered, not scaly, with bare skin only on the lower legs; a toothless beak, no teeth; hands folded with palms facing inwards like a bird's wing, no pronated wrists; only three toes on each foot; tail held straight out, clear of the ground.
+
+Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur lines. No smile, no humanlike expression, no eyebrows, no clothing or accessories. Plain white background, soft even studio lighting, faint contact shadows. No text, no labels, no grid, no props.
+```
+
+<a id="pachycephalosaurus"></a>
+
+## 17. Pachycephalosaurus
+
+*Pachycephalosaurus wyomingensis* · `pachycephalosaurus` · Cretaceous · Done: the reference exists.
+
+Save as `build/.reference/pachycephalosaurus/model-sheet.jpg`.
+
+```
+Using the attached image as the style reference, create a character model sheet of a pachycephalosaurus (Pachycephalosaurus wyomingensis) as a vinyl designer-toy figure, in exactly the same style as the animals in the attached image: a smooth, glossy soft-vinyl surface, chibi proportions (an oversized head, a compact body and short limbs), crisp solid colour zones and big glossy black eyes, each with one small white highlight.
+
+Show the same pachycephalosaurus four times in a row, evenly spaced and all the same size: front view, side view facing left, back view and three-quarter view. The front, side and back views are flat orthographic views with no perspective, so they line up like a 3D modelling reference.
+
+Pose: Stands on its two strong legs with the body level and horizontal, the heavy tail held straight out behind, clear of the ground, the domed head held forward on a short thick neck facing straight ahead, short arms tucked in with palms facing inwards. This is the real animal's natural stance, not a cartoon character's humanlike pose, and it is the same in every view.
+
+Colours: dusty teal body, head, legs and tail; pale sage throat, belly and under the tail; ivory skull dome; dark brown knobs and spikes around the dome and on the snout; dark grey beak and claws. Markings are simple painted shapes with crisp edges.
+
+Anatomy, keep it correct: Two long strong legs, each foot with three forward-pointing toes ending in blunt claws and a small inner toe set higher up. Two short arms with small five-fingered hands, palms facing inwards. A big skull with a thick, smooth, rounded bony dome on top, a ring of bony knobs and short blunt spikes around the back and sides of the dome, small knobs on top of the snout, and a small pointed beak with tiny leaf-shaped teeth behind it. One long, heavy, stiff tail. No horns, no frill, no wings. A tall, smooth, rounded dome on top of the head like a helmet, ringed at the back with knobbly bumps and short blunt spikes, a short knobbly snout with a small pointed beak, a deep wide body, strong legs, short arms and a long, thick, stiff tail. The colouring is a reconstruction.
+
+Also: Current science: body level and tail held straight out, not upright like a kangaroo and not dragging; scaly skin, shown smooth, with no feathers; mouth closed; the top of the dome is smooth and rounded, with the knobs and spikes only around its back and sides and on the snout; head facing forward, not lowered to butt.
+
+Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur lines. No smile, no humanlike expression, no eyebrows, no clothing or accessories. Plain white background, soft even studio lighting, faint contact shadows. No text, no labels, no grid, no props.
+```
+
+<a id="psittacosaurus"></a>
+
+## 18. Psittacosaurus
+
+*Psittacosaurus mongoliensis* · `psittacosaurus` · Cretaceous · Done: the reference exists.
+
+Save as `build/.reference/psittacosaurus/model-sheet.jpg`.
+
+```
+Using the attached image as the style reference, create a character model sheet of a psittacosaurus (Psittacosaurus mongoliensis) as a vinyl designer-toy figure, in exactly the same style as the animals in the attached image: a smooth, glossy soft-vinyl surface, chibi proportions (an oversized head, a compact body and short limbs), crisp solid colour zones and big glossy black eyes, each with one small white highlight.
+
+Show the same psittacosaurus four times in a row, evenly spaced and all the same size: front view, side view facing left, back view and three-quarter view. The front, side and back views are flat orthographic views with no perspective, so they line up like a 3D modelling reference.
+
+Pose: Stands on its two legs with the body level and horizontal, the long tail held straight out behind, clear of the ground, the quills on the tail standing up, head held forward facing straight ahead, short arms held up off the ground with palms facing inwards. This is the real animal's natural stance, not a cartoon character's humanlike pose, and it is the same in every view.
+
+Colours: chocolate brown back, sides, head, legs and top of the tail; pale cream throat, belly, inner legs and under the tail; dark brown patches on the face and shoulders; tan tail quills; dark grey beak and claws. Markings are simple painted shapes with crisp edges.
+
+Anatomy, keep it correct: Two legs, each foot with four toes: three long forward-pointing toes with blunt claws and a short inner toe. Two short arms, each hand with four fingers (not five). A short, tall, boxy head with a deep, rounded, parrot-like beak on both jaws and a short pointed flare sticking out from each cheek. One long tail with a row of long, stiff, bristle-like quills standing up along the top of its front half. No horns on the nose or above the eyes, no neck frill. A short, deep head with a parrot-like beak and pointed cheek flares, a compact body on two legs, short four-fingered arms and a long tail topped with a crest of long quills. The countershading, darker above and paler below with dark patches on the face and shoulders, follows the colour preserved in a Psittacosaurus fossil; the exact shades are a reconstruction.
+
+Also: Current science: adults stand on two legs, not on all four; scaly skin, shown smooth, with no feather coat, only the row of quills on the tail, shaped as smooth sculpted spines; no horns on the nose or above the eyes, no neck frill; tail held straight out, clear of the ground.
+
+Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur lines. No smile, no humanlike expression, no eyebrows, no clothing or accessories. Plain white background, soft even studio lighting, faint contact shadows. No text, no labels, no grid, no props.
+```
+
+<a id="archaeopteryx"></a>
+
+## 19. Archaeopteryx
+
+*Archaeopteryx lithographica* · `archaeopteryx` · Jurassic · Done: the reference exists.
+
+Save as `build/.reference/archaeopteryx/model-sheet.jpg`.
+
+```
+Using the attached image as the style reference, create a character model sheet of an archaeopteryx (Archaeopteryx lithographica) as a vinyl designer-toy figure, in exactly the same style as the animals in the attached image: a smooth, glossy soft-vinyl surface, chibi proportions (an oversized head, a compact body and short limbs), crisp solid colour zones and big glossy black eyes, each with one small white highlight.
+
+Show the same archaeopteryx five times in a row, evenly spaced and all the same size: front view, side view facing left, back view, three-quarter view and a top view with the wings fully spread. The front, side and back views are flat orthographic views with no perspective, so they line up like a 3D modelling reference.
+
+Pose: Stands on the ground on its two legs with the body level, the long feathered tail held straight out behind, clear of the ground, head held forward facing straight ahead, wings folded against the sides with palms facing inwards and the three claws showing at the front of each wing. This is the real animal's natural stance, not a cartoon character's humanlike pose, and it is the same in every view, except the wings-spread view, which shows the pose it describes.
+
+Colours: smoky grey head, neck, body and leg feathers; matte black wings and tail feathers; pale grey throat and chest; dark slate jaws, feet and claws. Markings are simple painted shapes with crisp edges.
+
+Anatomy, keep it correct: Two legs, each foot with four clawed toes: three forward-pointing toes and a short first toe on the inner side. Two broad wings with long flight feathers, each with three separate clawed fingers at its front edge. A narrow snout with small teeth instead of a beak, feathered 'trousers' on the legs, and one long bony tail with a pair of feathers on each segment, forming a long feathered frond. A raven-sized feathered dinosaur with broad rounded wings, three claws on each wing, a toothed snout instead of a beak, feathered legs and a long bony tail fringed with feathers along both sides. The black wings follow the colour found in a fossil feather; the rest of the colouring is a reconstruction.
+
+Also: Not a modern bird: small teeth, not a beak; a long bony tail fringed with feathers, not a short fan of tail feathers; three free clawed fingers on each wing; palms facing inwards, no pronated wrists; feathers as smooth sculpted shapes.
+
+Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur lines. No smile, no humanlike expression, no eyebrows, no clothing or accessories. Plain white background, soft even studio lighting, faint contact shadows. No text, no labels, no grid, no props.
+```
+
+<a id="microraptor"></a>
+
+## 20. Microraptor
+
+*Microraptor zhaoianus* · `microraptor` · Cretaceous · Done: the reference exists.
+
+Save as `build/.reference/microraptor/model-sheet.jpg`.
+
+```
+Using the attached image as the style reference, create a character model sheet of a microraptor (Microraptor zhaoianus) as a vinyl designer-toy figure, in exactly the same style as the animals in the attached image: a smooth, glossy soft-vinyl surface, chibi proportions (an oversized head, a compact body and short limbs), crisp solid colour zones and big glossy black eyes, each with one small white highlight.
+
+Show the same microraptor five times in a row, evenly spaced and all the same size: front view, side view facing left, back view, three-quarter view and a top view with the wings fully spread. The front, side and back views are flat orthographic views with no perspective, so they line up like a 3D modelling reference.
+
+Pose: Stands on its two legs with the body level and horizontal, the long stiff tail held straight out behind, clear of the ground, head held forward facing straight ahead, arm wings folded against the sides like a bird's with palms facing inwards, the long leg feathers lying back along the legs. This is the real animal's natural stance, not a cartoon character's humanlike pose, and it is the same in every view, except the wings-spread view, which shows the pose it describes.
+
+Colours: glossy blue-black body, head, wings, leg wings and tail; petrol blue iridescent sheen along the edges of the wing, leg and tail feathers; dark grey feet and claws (bare skin). Markings are simple painted shapes with crisp edges.
+
+Anatomy, keep it correct: Four wings: two on the arms and two on the legs, all made of long flight feathers; the leg wings grow from the upper and lower legs and the upper feet. Two legs, each foot walking on two toes (the third and fourth); the second toe carries a curved sickle claw held up off the ground, and a small first toe sits higher up. Two arms, each with three long clawed fingers. A small head with a narrow snout and lips covering the small teeth, and one long stiff tail ending in a diamond-shaped fan of feathers with two long, narrow central plumes. A small, fully feathered dinosaur with four wings, long flight feathers on its arms and its legs, a long stiff tail ending in a feather fan with two long central plumes, and a raised sickle claw on each foot. The glossy black plumage with a blue iridescent sheen follows the colour preserved in a fossil.
+
+Also: Current science: four wings, with long flight feathers on the legs as well as the arms; glossy black all over, not brightly coloured; feathers as smooth sculpted shapes; mouth closed with lips covering the teeth; palms facing inwards, no pronated wrists; tail held straight out, clear of the ground.
+
+Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur lines. No smile, no humanlike expression, no eyebrows, no clothing or accessories. Plain white background, soft even studio lighting, faint contact shadows. No text, no labels, no grid, no props.
+```
+
+<a id="rhamphorhynchus"></a>
+
+## 21. Rhamphorhynchus
+
+*Rhamphorhynchus muensteri* · `rhamphorhynchus` · Jurassic · Done: the reference exists.
+
+Save as `build/.reference/rhamphorhynchus/model-sheet.jpg`.
+
+```
+Using the attached image as the style reference, create a character model sheet of a rhamphorhynchus (Rhamphorhynchus muensteri) as a vinyl designer-toy figure, in exactly the same style as the animals in the attached image: a smooth, glossy soft-vinyl surface, chibi proportions (an oversized head, a compact body and short limbs), crisp solid colour zones and big glossy black eyes, each with one small white highlight.
+
+Show the same rhamphorhynchus five times in a row, evenly spaced and all the same size: front view, side view facing left, back view, three-quarter view and a top view with the wings fully spread. The front, side and back views are flat orthographic views with no perspective, so they line up like a 3D modelling reference.
+
+Pose: Rests on all fours on the ground: wings folded so each long wing finger tucks up and back along the arm, the arms acting as front legs resting on the three small clawed fingers, hind legs under the hips, body sloping up to the shoulders, neck raised, head level facing straight ahead, the long stiff tail held straight out behind, clear of the ground. This is the real animal's natural stance, not a cartoon character's humanlike pose, and it is the same in every view, except the wings-spread view, which shows the pose it describes.
+
+Colours: sandy yellow body, neck, head and legs; cream throat and belly; burnt sienna wing membranes and arms; black tail vane; dark grey beak tips, feet and claws. Markings are simple painted shapes with crisp edges.
+
+Anatomy, keep it correct: Two arms that are also the wings, each with one hugely long wing finger and three small clawed fingers; each wing is a skin membrane stretched from the wing finger to the hind leg. Two hind legs with four clawed toes each. A long narrow head with long needle-like teeth angled forwards that interlock when the jaws close, and toothless pointed beak tips, the lower one curving upwards. One very long, stiff tail ending in a diamond-shaped vane. No crest. A long narrow head with forward-pointing needle teeth, a short neck, long narrow wings folded into front legs, and a very long thin tail ending in a diamond-shaped vane. The colouring is a reconstruction.
+
+Also: A pterosaur, not a bird or a bat: no bird feathers, each wing held by one long finger; on the ground it walks on all fours with the wings folded, never standing upright; a long tail with a vane at its tip, held clear of the ground; no crest on the head; the teeth point forwards.
+
+Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur lines. No smile, no humanlike expression, no eyebrows, no clothing or accessories. Plain white background, soft even studio lighting, faint contact shadows. No text, no labels, no grid, no props.
+```
+
+<a id="dimorphodon"></a>
+
+## 22. Dimorphodon
+
+*Dimorphodon macronyx* · `dimorphodon` · Jurassic · Done: the reference exists.
+
+Save as `build/.reference/dimorphodon/model-sheet.jpg`.
+
+```
+Using the attached image as the style reference, create a character model sheet of a dimorphodon (Dimorphodon macronyx) as a vinyl designer-toy figure, in exactly the same style as the animals in the attached image: a smooth, glossy soft-vinyl surface, chibi proportions (an oversized head, a compact body and short limbs), crisp solid colour zones and big glossy black eyes, each with one small white highlight.
+
+Show the same dimorphodon five times in a row, evenly spaced and all the same size: front view, side view facing left, back view, three-quarter view and a top view with the wings fully spread. The front, side and back views are flat orthographic views with no perspective, so they line up like a 3D modelling reference.
+
+Pose: Rests on all fours on the ground: wings folded so each long wing finger tucks up and back along the arm, the arms acting as front legs resting on the three clawed fingers, hind legs under the hips, body sloping up to the shoulders, neck raised, the big head level facing straight ahead, the long stiff tail held straight out behind, clear of the ground. This is the real animal's natural stance, not a cartoon character's humanlike pose, and it is the same in every view, except the wings-spread view, which shows the pose it describes.
+
+Colours: deep forest green body, neck, legs and tail; coral red head; slate grey wing membranes and arms; pale grey throat and belly; black feet and claws. Markings are simple painted shapes with crisp edges.
+
+Anatomy, keep it correct: Two arms that are also the wings, each with one long wing finger and three fingers with large curved claws; each wing is a skin membrane stretched from the wing finger to the hind leg. Two hind legs, each foot with four clawed toes and a long clawless fifth toe pointing out to the side. A huge, deep, short head with large openings in the skull and jaws with a few long fang-like teeth at the front and many tiny pointed teeth behind. One long stiff tail. A big, tall, deep head almost like a puffin's, far bigger than the body suggests, on a short strong neck, a small body, short wings folded into front legs, large hand claws and a long thin tail. The colouring is a reconstruction.
+
+Also: A pterosaur, not a bird or a bat: no bird feathers, no beak, each wing held by one long finger; on the ground it walks on all fours with the wings folded, never standing upright; no crest; no vane on the tail tip, since none has been found.
+
+Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur lines. No smile, no humanlike expression, no eyebrows, no clothing or accessories. Plain white background, soft even studio lighting, faint contact shadows. No text, no labels, no grid, no props.
+```
+
+<a id="quetzalcoatlus"></a>
+
+## 23. Quetzalcoatlus
+
+*Quetzalcoatlus northropi* · `quetzalcoatlus` · Cretaceous · Done: the reference exists.
+
+Save as `build/.reference/quetzalcoatlus/model-sheet.jpg`.
+
+```
+Using the attached image as the style reference, create a character model sheet of a quetzalcoatlus (Quetzalcoatlus northropi) as a vinyl designer-toy figure, in exactly the same style as the animals in the attached image: a smooth, glossy soft-vinyl surface, chibi proportions (an oversized head, a compact body and short limbs), crisp solid colour zones and big glossy black eyes, each with one small white highlight.
+
+Show the same quetzalcoatlus five times in a row, evenly spaced and all the same size: front view, side view facing left, back view, three-quarter view and a top view with the wings fully spread. The front, side and back views are flat orthographic views with no perspective, so they line up like a 3D modelling reference.
+
+Pose: Stands tall on all fours like a giraffe: wings folded so each long wing finger tucks up and back along the arm, the long straight arms acting as front legs resting on the three small clawed fingers, hind legs straight under the hips, body sloping up steeply to the shoulders, the long stiff neck raised up and forward, the long head held level facing straight ahead. This is the real animal's natural stance, not a cartoon character's humanlike pose, and it is the same in every view, except the wings-spread view, which shows the pose it describes.
+
+Colours: ash grey body, neck, head and legs; off-white throat and belly; dark chestnut wing membranes and arms; pale bone beak; dark grey feet and claws. Markings are simple painted shapes with crisp edges.
+
+Anatomy, keep it correct: Two arms that are also the wings, each with one hugely long wing finger and three small clawed fingers that touch the ground; each wing is a skin membrane stretched from the wing finger to the hind leg. Two hind legs, each foot flat on the ground with four clawed toes. A very long, straight, stiff neck, a huge long head with a straight, pointed, toothless beak and a low crest on top of the skull, a small body and a tiny tail. Giraffe-tall when standing, with an enormous long, pointed, toothless beak, a very long straight neck, long front limbs made of the folded wings, a small body and short hind legs. The colouring is a reconstruction.
+
+Also: A pterosaur, not a bird or a bat: no bird feathers, no teeth, each wing held by one long finger; on the ground it stands and walks on all fours with the wings folded, never upright on two legs; no tall or backswept crest; a very short tail.
+
+Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur lines. No smile, no humanlike expression, no eyebrows, no clothing or accessories. Plain white background, soft even studio lighting, faint contact shadows. No text, no labels, no grid, no props.
+```
+
+<a id="terror-bird"></a>
+
+## 24. Terror bird
+
+*Phorusrhacos longissimus* · `terror-bird` · Cenozoic · Done: the reference exists.
+
+Save as `build/.reference/terror-bird/model-sheet.jpg`.
+
+```
+Using the attached image as the style reference, create a character model sheet of a terror bird (Phorusrhacos longissimus) as a vinyl designer-toy figure, in exactly the same style as the animals in the attached image: a smooth, glossy soft-vinyl surface, chibi proportions (an oversized head, a compact body and short limbs), crisp solid colour zones and big glossy black eyes, each with one small white highlight.
+
+Show the same terror bird four times in a row, evenly spaced and all the same size: front view, side view facing left, back view and three-quarter view. The front, side and back views are flat orthographic views with no perspective, so they line up like a 3D modelling reference.
+
+Pose: Stands on both long legs with its body level, small wings folded against its sides, the strong neck raised in an S-curve, the huge head held level facing straight ahead, the short tail held clear of the ground. This is the real animal's natural stance, not a cartoon character's humanlike pose, and it is the same in every view.
+
+Colours: dusky grey-brown body, neck, head and wings; cream throat, chest and belly; dark brown bars across the wings and tail; mustard yellow beak, legs and feet; black claws. Markings are simple painted shapes with crisp edges.
+
+Anatomy, keep it correct: Two long slender legs, each foot with four toes: three large forward-pointing toes with big curved claws on the ground and a small first toe at the back held off the ground. Two small folded wings; it could not fly. A huge, tall, narrow head with a deep, sharply hooked beak, a strong neck and one short tail. A giant flightless hunting bird: an enormous axe-shaped head with a tall, narrow, hooked beak, a thick neck, a compact feathered body with small wings and long running legs. The colouring is a reconstruction.
+
+Also: A bird, not a dinosaur: a toothless hooked beak, no teeth; short tail feathers, no long bony tail; feathers as smooth sculpted shapes; head up and facing forward, not striking downwards.
 
 Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur lines. No smile, no humanlike expression, no eyebrows, no clothing or accessories. Plain white background, soft even studio lighting, faint contact shadows. No text, no labels, no grid, no props.
 ```

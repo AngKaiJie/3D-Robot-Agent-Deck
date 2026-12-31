@@ -1,0 +1,35 @@
+{
+  "id": "plateosaurus",
+  "name": "Plateosaurus",
+  "scientific_name": "Plateosaurus trossingensis",
+  "generator": "bird",
+  "options": ["theropod"],
+  "folder": "Triassic",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 7.0,
+    "height_m": 1.6,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 1000.0
+  },
+  "size_notes": "Fully grown adults varied unusually widely in size, about 4.8-10 m long and 600-4,000 kg (estimates), so a typical adult is taken as about 7 m and 1 tonne. No hip height is published; about 1.6 m is an estimate from its leg proportions.",
+  "pose": "Stands on its two strong hind legs with the back level and horizontal, the long tail held straight out behind, clear of the ground, the long neck curving gently up and forward so the small head faces straight ahead, the arms held off the ground with the hands tucked in, palms facing inwards.",
+  "anatomy": "Two strong hind legs, each foot with three long forward-pointing clawed toes and a shorter clawed inner toe. Two fairly long arms, each with a five-fingered grasping hand: a big curved thumb claw, smaller claws on the second and third fingers and two small clawless outer fingers, palms facing inwards; it could not turn its palms down to walk on its hands. A small, narrow head with small leaf-shaped plant-eating teeth hidden by the lips, a long flexible neck, a deep body and one long tail. No wings.",
+  "features": "A two-legged, long-necked plant-eater, an early relative of the giant long-necked dinosaurs rather than a meat-eater: a small narrow head on a long neck, a deep barrel-shaped body, strong hind legs, grasping hands with big thumb claws and a long tapering tail. The colouring is a reconstruction.",
+  "colours": [
+    {"zone": "body, neck, head, legs and tail", "colour": "blue-grey", "hex": "#71859a"},
+    {"zone": "throat, belly and under the tail", "colour": "pale cream", "hex": "#e6e0cc"},
+    {"zone": "broad bands across the back and tail", "colour": "dark slate", "hex": "#48586a"},
+    {"zone": "claws", "colour": "pale horn", "hex": "#e4d8bc"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Current science: walks on two legs, never on all fours, with the hands held off the ground and palms facing inwards, no pronated wrists; body horizontal and tail held straight out, not upright like a kangaroo and not dragging; mouth closed with small blunt teeth hidden by the lips, no fangs; no crest, horns, plates or spikes; scaly skin shown smooth.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Plateosaurus",
+    "https://www.nhm.ac.uk/discover/dino-directory/plateosaurus.html"
+  ]
+}

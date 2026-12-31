@@ -7,17 +7,17 @@ For each animal: in Google Flow, choose **Image**, **Nano Banana 2.1**, **16:9**
 | # | Animal | Folder | Done |
 |---|---|---|---|
 | 1 | [Common bottlenose dolphin](#bottlenose-dolphin) (pilot) | Mammals | yes |
-| 2 | [Orca](#orca) | Mammals |  |
-| 3 | [Blue whale](#blue-whale) | Mammals |  |
-| 4 | [Humpback whale](#humpback-whale) | Mammals |  |
-| 5 | [Sperm whale](#sperm-whale) | Mammals |  |
-| 6 | [Narwhal](#narwhal) | Mammals |  |
-| 7 | [Beluga whale](#beluga) | Mammals |  |
-| 8 | [Harbour seal](#seal) | Mammals |  |
-| 9 | [California sea lion](#sea-lion) | Mammals |  |
-| 10 | [Walrus](#walrus) | Mammals |  |
-| 11 | [West Indian manatee](#manatee) | Mammals |  |
-| 12 | [Sea otter](#sea-otter) | Mammals |  |
+| 2 | [Orca](#orca) | Mammals | yes |
+| 3 | [Blue whale](#blue-whale) | Mammals | yes |
+| 4 | [Humpback whale](#humpback-whale) | Mammals | yes |
+| 5 | [Sperm whale](#sperm-whale) | Mammals | yes |
+| 6 | [Narwhal](#narwhal) | Mammals | yes |
+| 7 | [Beluga whale](#beluga) | Mammals | yes |
+| 8 | [Harbour seal](#seal) | Mammals | yes |
+| 9 | [California sea lion](#sea-lion) | Mammals | yes |
+| 10 | [Walrus](#walrus) | Mammals | yes |
+| 11 | [West Indian manatee](#manatee) | Mammals | yes |
+| 12 | [Sea otter](#sea-otter) | Mammals | yes |
 
 <a id="bottlenose-dolphin"></a>
 
@@ -47,7 +47,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 2. Orca
 
-*Orcinus orca* · `orca` · Mammals · Not made yet.
+*Orcinus orca* · `orca` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/orca/model-sheet.jpg`.
 
@@ -71,7 +71,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 3. Blue whale
 
-*Balaenoptera musculus* · `blue-whale` · Mammals · Not made yet.
+*Balaenoptera musculus* · `blue-whale` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/blue-whale/model-sheet.jpg`.
 
@@ -95,7 +95,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 4. Humpback whale
 
-*Megaptera novaeangliae* · `humpback-whale` · Mammals · Not made yet.
+*Megaptera novaeangliae* · `humpback-whale` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/humpback-whale/model-sheet.jpg`.
 
@@ -119,7 +119,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 5. Sperm whale
 
-*Physeter macrocephalus* · `sperm-whale` · Mammals · Not made yet.
+*Physeter macrocephalus* · `sperm-whale` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/sperm-whale/model-sheet.jpg`.
 
@@ -143,7 +143,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 6. Narwhal
 
-*Monodon monoceros* · `narwhal` · Mammals · Not made yet.
+*Monodon monoceros* · `narwhal` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/narwhal/model-sheet.jpg`.
 
@@ -167,7 +167,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 7. Beluga whale
 
-*Delphinapterus leucas* · `beluga` · Mammals · Not made yet.
+*Delphinapterus leucas* · `beluga` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/beluga/model-sheet.jpg`.
 
@@ -191,7 +191,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 8. Harbour seal
 
-*Phoca vitulina* · `seal` · Mammals · Not made yet.
+*Phoca vitulina* · `seal` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/seal/model-sheet.jpg`.
 
@@ -215,7 +215,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 9. California sea lion
 
-*Zalophus californianus* · `sea-lion` · Mammals · Not made yet.
+*Zalophus californianus* · `sea-lion` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/sea-lion/model-sheet.jpg`.
 
@@ -239,7 +239,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 10. Walrus
 
-*Odobenus rosmarus* · `walrus` · Mammals · Not made yet.
+*Odobenus rosmarus* · `walrus` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/walrus/model-sheet.jpg`.
 
@@ -263,7 +263,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 11. West Indian manatee
 
-*Trichechus manatus* · `manatee` · Mammals · Not made yet.
+*Trichechus manatus* · `manatee` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/manatee/model-sheet.jpg`.
 
@@ -285,7 +285,7 @@ Smooth surfaces everywhere: no fur, feather or scale texture and no sculpted fur
 
 ## 12. Sea otter
 
-*Enhydra lutris* · `sea-otter` · Mammals · Not made yet.
+*Enhydra lutris* · `sea-otter` · Mammals · Done: the reference exists.
 
 Save as `build/.reference/sea-otter/model-sheet.jpg`.
 

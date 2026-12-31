@@ -1,0 +1,35 @@
+{
+  "id": "dimetrodon",
+  "name": "Dimetrodon",
+  "scientific_name": "Dimetrodon limbatus",
+  "generator": "sprawler",
+  "options": [],
+  "folder": "Paleozoic",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 1.45,
+    "height_m": 0.45,
+    "tail_m": 1.4,
+    "span_m": null,
+    "mass_kg": 100.0
+  },
+  "size_notes": "D. limbatus is estimated at about 2.7-3 m in total length and about 100 kg. The tail, with about 50 vertebrae, makes up roughly half the length, so snout-vent (about 1.45 m) and tail (about 1.4 m) are split from a 2.85 m total; the hip height of about 0.45 m, not counting the sail, is an estimate.",
+  "pose": "Stands low on all four legs splayed out to the sides with the elbows and knees bent and the feet flat, the belly just clear of the ground, the head level and facing straight ahead with the jaws closed, the sail upright along the back and the long tail held straight out behind, close to the ground.",
+  "anatomy": "Four short legs splayed out to the sides, with five clawed toes on each front foot and five on each hind foot. One tall sail of skin stretched over long spines along the middle of the back, from the neck to the hips, its outline rising to a rounded peak over the middle of the back. A tall, narrow, deep skull with the jaws closed and lips covering the teeth. One long, tapering tail.",
+  "features": "A tall rounded sail along the back, a big deep head with a strong jaw, a long, low, lizard-like body on sprawling legs and a long tapering tail. It is an early synapsid, a distant relative of mammals, not a dinosaur. The colouring is a reconstruction.",
+  "colours": [
+    {"zone": "body, head, legs and tail", "colour": "dusky plum-brown", "hex": "#6c5052"},
+    {"zone": "sail", "colour": "burnt orange", "hex": "#cc6a2c"},
+    {"zone": "upright stripes on the sail", "colour": "dark brown", "hex": "#45302a"},
+    {"zone": "throat and belly", "colour": "pale buff", "hex": "#e0cca6"},
+    {"zone": "claws", "colour": "black-brown", "hex": "#2c2422"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Not a dinosaur: the legs sprawl out to the sides, never straight under the body, and it never stands on two legs; the sail is one continuous web of skin with no spikes sticking out above it; no horns, crest or frill on the head; jaws closed with no grin.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Dimetrodon"
+  ]
+}

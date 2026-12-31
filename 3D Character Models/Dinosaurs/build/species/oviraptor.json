@@ -1,0 +1,35 @@
+{
+  "id": "oviraptor",
+  "name": "Oviraptor",
+  "scientific_name": "Oviraptor philoceratops",
+  "generator": "bird",
+  "options": ["theropod"],
+  "folder": "Cretaceous",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 1.8,
+    "height_m": 0.65,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 35.0
+  },
+  "size_notes": "Known from one partial skeleton, estimated at about 1.6-2 m long and 33-40 kg (estimates). The hip height of about 0.65 m is an estimate.",
+  "pose": "Stands on its two long legs with the body level and horizontal, the short feathered tail held straight out behind, clear of the ground, the head held up and forward on an S-curved neck, facing straight ahead, the feathered arms folded against the sides like a bird's wings.",
+  "anatomy": "Two long legs, each foot with three forward-pointing toes and a small dewclaw held off the ground. Two arms, each with three long clawed fingers, covered in long feathers that form small folded wings; it could not fly. A short, deep head with a toothless, parrot-like beak, the mouth closed, and a crest on top of the head and snout. A short tail ending in a fan of feathers. A coat of feathers on the body and neck, shown as smooth sculpted shapes.",
+  "features": "A bird-like feathered dinosaur with a short, deep, toothless parrot-like beak, a crest on its head, folded feathered arms, long legs and a short fan-tipped tail. Its only skull is crushed, so the crest's shape is unknown (the skull roof suggests a well-developed one); it is shown as a modest rounded crest, not the tall crest of a specimen now thought to be a related animal. The colouring is a reconstruction.",
+  "colours": [
+    {"zone": "body, neck, wing and tail feathers", "colour": "black", "hex": "#2d2b30"},
+    {"zone": "face around the eyes and lower legs (bare skin)", "colour": "blue-grey", "hex": "#6f8aa3"},
+    {"zone": "crest", "colour": "orange-red", "hex": "#d4502e"},
+    {"zone": "tips of the wing and tail feathers", "colour": "white", "hex": "#f2efe8"},
+    {"zone": "beak and claws", "colour": "pale horn", "hex": "#e2d4b4"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Current science: feathered, not scaly; a toothless beak with no teeth; the crest is modest and rounded, not a tall blade; hands folded with palms facing inwards like a bird's wing, no pronated wrists; feathers as smooth sculpted shapes; no eggs or nest.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Oviraptor"
+  ]
+}

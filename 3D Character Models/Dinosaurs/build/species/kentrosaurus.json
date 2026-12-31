@@ -1,0 +1,34 @@
+{
+  "id": "kentrosaurus",
+  "name": "Kentrosaurus",
+  "scientific_name": "Kentrosaurus aethiopicus",
+  "generator": "quadruped",
+  "options": [],
+  "folder": "Jurassic",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 2.3,
+    "height_m": 0.9,
+    "tail_m": 2.2,
+    "span_m": null,
+    "mass_kg": 1100.0
+  },
+  "size_notes": "Adults were generally about 4-4.5 m long (up to about 5 m) and weighed about 700-1,600 kg. Head-body (about 2.3 m) and tail (about 2.2 m) are split from a 4.5 m total, and the shoulder height of about 0.9 m is an estimate: the front legs are much shorter than the hind legs, so the hips stand higher.",
+  "pose": "Stands on all four legs with the hips high and the shoulders low, the small head held low and facing straight ahead, the tail held straight out behind, clear of the ground, with its spikes pointing up, out and back.",
+  "anatomy": "Four legs: short front legs with five toes on each front foot, longer straight hind legs with three hoof-like toes on each hind foot. Two rows of armour in side-by-side pairs along the back: about six pairs of small, flat, upright plates along the neck and the front half of the back, changing over the middle of the back into about seven pairs of long, narrow, pointed spikes running over the hips and down the tail, the longest near the tail tip. One long spike on each shoulder pointing backwards. A small narrow head with a beak, one long tail.",
+  "features": "Small plates on the neck and front of the back that turn into long sharp spikes from the middle of the back to the tail tip, a long spike on each shoulder, a tiny head held low and short front legs: smaller and spikier than Stegosaurus. The colouring is a reconstruction.",
+  "colours": [
+    {"zone": "body, head, legs and tail", "colour": "mustard yellow", "hex": "#c49e36"},
+    {"zone": "throat, belly and under the tail", "colour": "cream", "hex": "#eee2c0"},
+    {"zone": "plates, back and tail spikes, and shoulder spikes", "colour": "dark chocolate brown", "hex": "#4a3428"},
+    {"zone": "beak and toenails", "colour": "dark grey", "hex": "#3a3632"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Plates only on the neck and front of the back, then spikes to the tail tip, not plates all the way; the long side spike sits on the shoulder, not the hip; plates and spikes in side-by-side pairs; tail held clear of the ground, not dragging.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Kentrosaurus"
+  ]
+}

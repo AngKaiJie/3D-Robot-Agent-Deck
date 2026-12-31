@@ -1,0 +1,34 @@
+{
+  "id": "spinosaurus",
+  "name": "Spinosaurus",
+  "scientific_name": "Spinosaurus aegyptiacus",
+  "generator": "bird",
+  "options": ["theropod"],
+  "folder": "Cretaceous",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 14.0,
+    "height_m": 2.0,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 7400.0
+  },
+  "size_notes": "Recent estimates for large adults are about 12.6-15 m long (older ones up to 18 m); a 2022 study put the largest at about 14 m and 7.4 tonnes, while other mass estimates range from about 7 to 20 tonnes. Its hind legs were short, so the hip height of about 2 m is an estimate. Its proportions, sail shape and posture on land are still debated.",
+  "pose": "Stands on its two short hind legs with the body level and horizontal, the deep tail held straight out behind, clear of the ground, the long low snout held forward on a long neck, facing straight ahead, the strong arms folded in against the chest.",
+  "anatomy": "Two short hind legs, each foot with three long forward-pointing toes and a smaller inner toe set low enough to touch the ground, all with flat-bottomed claws. Two strong arms, each with three fingers, the first with a very large curved claw, palms facing inwards. A long, low, narrow crocodile-like snout with the nostrils set well back, a rounded tip and a small low crest on top of the head in front of the eyes, lips covering the teeth. A tall, roughly rectangular sail along the back, made of long spines covered in skin. One long tail, deep from top to bottom and narrow from side to side, forming a paddle-like fin. No wings.",
+  "features": "A long, low, crocodile-like snout, a tall sail along the back, short hind legs, a big claw on each thumb and a deep paddle-like tail. Its exact proportions, sail outline and posture are still debated; this follows current reconstructions. The colouring is a reconstruction.",
+  "colours": [
+    {"zone": "body, neck, head, legs and tail", "colour": "dark teal", "hex": "#3d6a6e"},
+    {"zone": "throat, belly and under the tail", "colour": "pale grey", "hex": "#d6d8cc"},
+    {"zone": "sail", "colour": "burnt orange", "hex": "#c8662e"},
+    {"zone": "claws", "colour": "dark grey", "hex": "#363434"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Current reconstruction: short hind legs and a long low snout, not long legs and a tall deep head; tail deep and fin-like, not thin; the sail is skin over spines, not a fatty hump or separate spikes; no webbed feet; body horizontal and tail held straight out, not upright like a kangaroo and not dragging; mouth closed with lips covering the teeth; palms facing inwards, no pronated wrists; scaly skin shown smooth, with no feather coat.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Spinosaurus"
+  ]
+}

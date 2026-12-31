@@ -1,0 +1,36 @@
+{
+  "id": "rhamphorhynchus",
+  "name": "Rhamphorhynchus",
+  "scientific_name": "Rhamphorhynchus muensteri",
+  "generator": "bird",
+  "options": ["membrane-wings"],
+  "folder": "Jurassic",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 0.7,
+    "height_m": null,
+    "tail_m": null,
+    "span_m": 1.0,
+    "mass_kg": null
+  },
+  "size_notes": "Adults typically have a wingspan of about 1 m; known specimens range from about 0.29 m (young) to about 1.8 m for the largest. The largest specimen is reported as about 1.26 m long including the tail, so a typical adult is taken as about 0.7 m from beak tip to tail tip (estimate, scaled from it). No reliable mass estimate was found.",
+  "pose": "Rests on all fours on the ground: wings folded so each long wing finger tucks up and back along the arm, the arms acting as front legs resting on the three small clawed fingers, hind legs under the hips, body sloping up to the shoulders, neck raised, head level facing straight ahead, the long stiff tail held straight out behind, clear of the ground.",
+  "anatomy": "Two arms that are also the wings, each with one hugely long wing finger and three small clawed fingers; each wing is a skin membrane stretched from the wing finger to the hind leg. Two hind legs with four clawed toes each. A long narrow head with long needle-like teeth angled forwards that interlock when the jaws close, and toothless pointed beak tips, the lower one curving upwards. One very long, stiff tail ending in a diamond-shaped vane. No crest.",
+  "features": "A long narrow head with forward-pointing needle teeth, a short neck, long narrow wings folded into front legs, and a very long thin tail ending in a diamond-shaped vane. The colouring is a reconstruction.",
+  "colours": [
+    {"zone": "body, neck, head and legs", "colour": "sandy yellow", "hex": "#d6b25a"},
+    {"zone": "throat and belly", "colour": "cream", "hex": "#f1e6c8"},
+    {"zone": "wing membranes and arms", "colour": "burnt sienna", "hex": "#9c4a2c"},
+    {"zone": "tail vane", "colour": "black", "hex": "#24201e"},
+    {"zone": "beak tips, feet and claws", "colour": "dark grey", "hex": "#3e3a38"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "A pterosaur, not a bird or a bat: no bird feathers, each wing held by one long finger; on the ground it walks on all fours with the wings folded, never standing upright; a long tail with a vane at its tip, held clear of the ground; no crest on the head; the teeth point forwards.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Rhamphorhynchus",
+    "https://peerj.com/articles/18587"
+  ]
+}

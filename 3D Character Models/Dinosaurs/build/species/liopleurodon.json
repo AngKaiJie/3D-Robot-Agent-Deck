@@ -1,0 +1,33 @@
+{
+  "id": "liopleurodon",
+  "name": "Liopleurodon",
+  "scientific_name": "Liopleurodon ferox",
+  "generator": "sprawler",
+  "options": ["swimmer"],
+  "folder": "Jurassic",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 4.7,
+    "height_m": null,
+    "tail_m": 1.1,
+    "span_m": null,
+    "mass_kg": 1800.0
+  },
+  "size_notes": "Known individuals measure about 2.5-8.1 m in total length (a 2026 study, including young animals); the type tooth came from an animal about 5.2 m long, and a 5.8 m specimen is estimated at about 1.8 tonnes. The skull is nearly a quarter of the body length. Snout-vent length (about 4.7 m) and tail (about 1.1 m) are split from a typical total length of about 5.8 m (estimates). Older figures of 15-25 m are discredited.",
+  "pose": "Floats level in open water with its four big flippers spread out to the sides, the front pair angled slightly back and the back pair trailing behind, the big head on its short neck level and facing straight ahead, mouth closed, the short tail straight behind.",
+  "anatomy": "Four large paddle-shaped flippers of about equal size, with no separate fingers or claws. One huge long head, nearly a quarter of the body's length, with long jaws and a slightly widened snout tip; one short thick neck, a massive streamlined body and one short tapering tail.",
+  "features": "A huge long-jawed head on a short thick neck, a massive barrel-shaped body, four big flippers and a short tail: a short-necked pliosaur, the opposite build to the long-necked plesiosaurs, and fully marine. The colouring is a reconstruction.",
+  "colours": [
+    {"zone": "back, top of the head, tops of the flippers and tail", "colour": "slate blue", "hex": "#52698a"},
+    {"zone": "throat, belly and undersides of the flippers", "colour": "pale blue-grey", "hex": "#d3dbe2"},
+    {"zone": "irregular bands across the back and tail", "colour": "dark navy", "hex": "#2b3954"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Current science: fully marine, never on land or resting on a beach; four flippers, no legs, feet or claws; a short neck, not a long one; no crests, frills, spikes or ridges along the back; mouth closed, no snarl.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Liopleurodon"
+  ]
+}

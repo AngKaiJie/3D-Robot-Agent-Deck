@@ -1,0 +1,36 @@
+{
+  "id": "gallimimus",
+  "name": "Gallimimus",
+  "scientific_name": "Gallimimus bullatus",
+  "generator": "bird",
+  "options": ["theropod"],
+  "folder": "Cretaceous",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 6.0,
+    "height_m": 1.9,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 440.0
+  },
+  "size_notes": "Adults about 6 m long including the long tail and about 1.9 m tall at the hips, with mass estimated at 400-490 kg (estimates, from the adult holotype; many known specimens are juveniles, one about 2.15 m long and 26-30 kg). Built like a giant ostrich.",
+  "pose": "Stands on its two long legs with the body level and horizontal, the long tail held straight out behind, clear of the ground, the long neck curving up in an S with the small head held forward facing straight ahead, feathered arms folded against the sides like small wings, palms facing inwards.",
+  "anatomy": "Two long slender legs, each foot with three forward-pointing clawed toes and no back toe. Two arms, each with three fingers ending in curved claws, covered in feathers that form small folded wings; it could not fly. A small head with large eyes on the sides and a long, low, toothless beak, a long slender neck and one long stiff tail.",
+  "features": "An ostrich-like dinosaur: a small head with big eyes and a long toothless beak on a long S-curved neck, a feathered body, small feathered wings on the arms, long bare lower legs and a long, stiff, feathered tail. The colouring is a reconstruction.",
+  "colours": [
+    {"zone": "body, neck, head and upper legs", "colour": "slate blue-grey", "hex": "#7a8ca2"},
+    {"zone": "throat, chest and belly", "colour": "white", "hex": "#f4f2ec"},
+    {"zone": "wing feathers and tail tip", "colour": "charcoal", "hex": "#33363c"},
+    {"zone": "lower legs and feet (bare skin)", "colour": "pinkish grey", "hex": "#b89e98"},
+    {"zone": "beak", "colour": "pale horn", "hex": "#e6d2aa"},
+    {"zone": "claws", "colour": "black", "hex": "#262426"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Current science: feathered, not scaly, with bare skin only on the lower legs; a toothless beak, no teeth; hands folded with palms facing inwards like a bird's wing, no pronated wrists; only three toes on each foot; tail held straight out, clear of the ground.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Gallimimus"
+  ]
+}

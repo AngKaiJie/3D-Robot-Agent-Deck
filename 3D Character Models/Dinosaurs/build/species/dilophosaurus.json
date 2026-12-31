@@ -1,0 +1,35 @@
+{
+  "id": "dilophosaurus",
+  "name": "Dilophosaurus",
+  "scientific_name": "Dilophosaurus wetherilli",
+  "generator": "bird",
+  "options": ["theropod"],
+  "folder": "Jurassic",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 6.5,
+    "height_m": 1.45,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 340.0
+  },
+  "size_notes": "Adults about 6-7 m long and about 280-400 kg (estimates): the type specimen is estimated at about 6 m long, 283 kg and 1.36 m tall at the hips, and the largest known specimen at about 7 m and 400 kg. A typical adult is taken in between.",
+  "pose": "Stands on its two legs with the body level and horizontal, the long tail held straight out behind, clear of the ground, the head held forward on a long S-curved neck, facing straight ahead, the two crests standing up along the top of the head, arms tucked in against the chest.",
+  "anatomy": "Two long legs, each foot with three large forward-pointing toes and a small dewclaw held off the ground. Two arms, each with three clawed fingers (a short strong first finger with a large claw and two longer, slimmer fingers) and a tiny fourth finger, palms facing inwards. A long narrow head with a distinct notch in the upper jaw behind the snout tip and lips covering the teeth. Two thin, tall, arched crests standing side by side along the top of the skull, running from above the nostrils to above the eyes and angled slightly outwards. One long tail. No wings, no neck frill.",
+  "features": "A large, slender adult predator with two thin, rounded, plate-like crests running in parallel along the top of the head, a kinked upper jaw near the snout tip, a long neck, long legs and a long tail. The colouring is a reconstruction.",
+  "colours": [
+    {"zone": "body, neck, head, legs and tail", "colour": "sienna brown", "hex": "#a0583a"},
+    {"zone": "throat, belly and under the tail", "colour": "pale cream", "hex": "#eee2c6"},
+    {"zone": "crests", "colour": "ivory", "hex": "#f2ead6"},
+    {"zone": "stripes across the back and tail", "colour": "dark chocolate", "hex": "#4a2e22"},
+    {"zone": "claws", "colour": "dark grey", "hex": "#3a3632"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Current science: a large adult, not a small dog-sized animal; no neck frill and no spitting or venom; exactly two thin parallel crests, not one crest or a fan; body horizontal and tail held straight out, not upright like a kangaroo and not dragging; mouth closed with lips covering the teeth; palms facing inwards, no pronated wrists; scaly skin shown smooth, with no feather coat.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Dilophosaurus"
+  ]
+}

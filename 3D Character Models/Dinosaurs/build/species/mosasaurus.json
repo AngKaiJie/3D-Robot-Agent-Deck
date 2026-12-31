@@ -1,0 +1,34 @@
+{
+  "id": "mosasaurus",
+  "name": "Mosasaurus",
+  "scientific_name": "Mosasaurus hoffmannii",
+  "generator": "sprawler",
+  "options": ["swimmer"],
+  "folder": "Cretaceous",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 5.5,
+    "height_m": null,
+    "tail_m": 4.5,
+    "span_m": null,
+    "mass_kg": 7500.0
+  },
+  "size_notes": "Recent estimates put the largest individuals at about 12 m in total length; older figures of 17-18 m scaled the jaw too generously and are thought too high. A skull over 1.45 m long suggests about 11 m and about 10 tonnes. A typical adult is taken as about 10 m, split into snout-vent length (about 5.5 m) and tail (about 4.5 m), and about 7.5 tonnes scaled from that figure (all estimates).",
+  "pose": "Floats level in open water with its body and tail straight, the four flippers spread out to the sides and angled slightly back, the head level and facing straight ahead with the mouth closed, the tail fin straight behind with its lower lobe bent down.",
+  "anatomy": "Four paddle-shaped flippers with no separate fingers or claws. One long conical head with a short blunt snout and lips covering the teeth, a long streamlined barrel-chested body, and one long tail whose end bends sharply down into the lower lobe of a tall two-lobed crescent tail fin, like a shark's tail fin turned upside down.",
+  "features": "A big long head with a short blunt snout, a streamlined body, four flippers and a long tail ending in a downturned crescent fluke: a giant marine lizard related to monitor lizards and snakes, not a dinosaur, and fully marine. Pigment preserved in related mosasaurs points to a dark back over a pale belly. The colouring is a reconstruction.",
+  "colours": [
+    {"zone": "back, top of the head, tops of the flippers, tail and tail fin", "colour": "dark grey-green", "hex": "#44544a"},
+    {"zone": "throat, belly, lower jaw and undersides of the flippers", "colour": "pale grey", "hex": "#d9dcd3"},
+    {"zone": "edges of the flippers and tail fin", "colour": "near-black", "hex": "#262b29"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Current science: fully marine, never on land or resting on a beach; four flippers, no legs, feet or claws; no crest, frill or fin along the back; the tail fin bends down like an upside-down shark's tail, not a straight lizard tail; mouth closed with lips covering the teeth, no grin.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Mosasaurus",
+    "https://en.wikipedia.org/wiki/Mosasaur"
+  ]
+}

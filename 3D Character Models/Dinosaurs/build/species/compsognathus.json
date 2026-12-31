@@ -1,0 +1,35 @@
+{
+  "id": "compsognathus",
+  "name": "Compsognathus",
+  "scientific_name": "Compsognathus longipes",
+  "generator": "bird",
+  "options": ["theropod"],
+  "folder": "Jurassic",
+  "pilot": false,
+  "sex": "either",
+  "size": {
+    "length_m": 1.25,
+    "height_m": 0.29,
+    "tail_m": null,
+    "span_m": null,
+    "mass_kg": 3.0
+  },
+  "size_notes": "Known from two skeletons. The smaller German one, about 0.7-0.9 m long and under 1 kg, is now thought to be a juvenile; the larger French one, about 1.25-1.4 m long including the long tail, about 29 cm tall at the hips and 2.5-3.5 kg (estimates), is taken as the adult size: a chicken-sized body with a long tail.",
+  "pose": "Stands on its two long slender legs with the body level and horizontal, the long thin tail held straight out behind, clear of the ground, the narrow head held forward on a slender S-curved neck, facing straight ahead, small arms folded against the chest.",
+  "anatomy": "Two long slender legs, each foot with three forward-pointing toes and a small dewclaw held off the ground. Two short arms, each with three clawed fingers, the third much shorter and slimmer than the other two, palms facing inwards. A long, narrow, pointed head with large eyes and lips covering the teeth, a slender neck and one long thin tail. No wings. A short coat of simple fuzzy feathers over the head, body, arms and tail, shown as one smooth sculpted layer; the snout, lower legs and feet bare.",
+  "features": "A small, slender hunter with long legs, a long narrow pointed head with big eyes, short arms with two long fingers and a much shorter third and a long thin tail, with a short coat of simple fuzz like its close relatives (no feathers are preserved with its own fossils). The colouring is a reconstruction.",
+  "colours": [
+    {"zone": "body, neck, head, arms and tail (short feather coat)", "colour": "ginger orange", "hex": "#c8763a"},
+    {"zone": "throat, chest and belly", "colour": "white", "hex": "#f4eee2"},
+    {"zone": "rings around the tail", "colour": "dark brown", "hex": "#4a3224"},
+    {"zone": "snout, lower legs and feet (bare skin)", "colour": "grey", "hex": "#8a8278"},
+    {"zone": "claws", "colour": "dark grey", "hex": "#34302e"}
+  ],
+  "eyes": null,
+  "segmented": null,
+  "extra_views": [],
+  "avoid": "Fuzz as one short smooth sculpted coat, with no long wing feathers or tail fan; three fingers on each hand, the third much shorter; body horizontal and tail held straight out, not upright and not dragging; mouth closed with lips covering the teeth; palms facing inwards, no pronated wrists.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Compsognathus"
+  ]
+}
