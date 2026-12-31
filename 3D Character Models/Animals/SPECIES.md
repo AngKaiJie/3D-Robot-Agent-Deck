@@ -199,7 +199,7 @@ once a session has it in its brief, and "built, approved" once its gate passed a
 
 | # | Species | id | Options | Output file | Status |
 |---|---|---|---|---|---|
-| 167 | Common bottlenose dolphin (*Tursiops truncatus*) | `bottlenose-dolphin` | – | `Mammals/bottlenose-dolphin.glb` | pilot |
+| 167 | Common bottlenose dolphin (*Tursiops truncatus*) | `bottlenose-dolphin` | – | `Mammals/bottlenose-dolphin.glb` | in progress (marine-mammal pilot) |
 | 168 | Beluga whale (*Delphinapterus leucas*) | `beluga` | – | `Mammals/beluga.glb` |  |
 | 169 | Blue whale (*Balaenoptera musculus*) | `blue-whale` | – | `Mammals/blue-whale.glb` |  |
 | 170 | California sea lion (*Zalophus californianus*) | `sea-lion` | – | `Mammals/sea-lion.glb` |  |
