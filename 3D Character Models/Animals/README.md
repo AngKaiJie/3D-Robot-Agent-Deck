@@ -6,8 +6,9 @@ Blender or any other glTF viewer. The build plan is in [PLAN.md](PLAN.md).
 
 **Status (2026-12-31):** the red fox, the first pilot of the `quadruped` generator, is built and passed Gate 1. The
 pigeon, the pilot of the `bird` generator, the clownfish, the first pilot of the `fish` generator, the
-`arthropod` generator's three pilots (honeybee, garden spider, crab) and the `sprawler` generator's two (green
-iguana, green sea turtle) are built and passed their gates. The other 5 pilots are not built yet.
+`arthropod` generator's three pilots (honeybee, garden spider, crab), the `sprawler` generator's two (green
+iguana, green sea turtle) and the bottlenose dolphin, the pilot of the `marine-mammal` generator, are built and
+passed their gates. The other 4 pilots are not built yet.
 
 ## The animals
 
@@ -21,6 +22,7 @@ iguana, green sea turtle) are built and passed their gates. The other 5 pilots a
 | Sally Lightfoot crab (*Grapsus grapsus*) | `Crustaceans/crab.glb` | `arthropod` | 11,876 | 391 KB | carapace 60 mm | Idle, Walk, Pinch | Walk 0.063 m/s, sideways |
 | Green iguana (*Iguana iguana*) | `Reptiles/green-iguana.glb` | `sprawler` | 11,838 | 383 KB | snout-vent 0.36 m, tail 1.05 m | Idle, Walk, Run, Look | Walk 0.22 m/s, Run 0.85 m/s |
 | Green sea turtle (*Chelonia mydas*) | `Reptiles/sea-turtle.glb` | `sprawler` (shell, swimmer) | 11,854 | 332 KB | carapace 0.95 m | Idle, Walk, Look, Swim | Walk (crawl) 0.08 m/s, Swim 0.55 m/s |
+| Common bottlenose dolphin (*Tursiops truncatus*) | `Mammals/bottlenose-dolphin.glb` | `marine-mammal` | 9,716 | 256 KB | length 3.0 m (beak tip to fluke notch) | Swim, Idle, Breach | Swim 2.29 m/s, Breach 5.0 m/s |
 
 ## Scale, axes and pivot
 
@@ -108,6 +110,25 @@ Every piece (each body segment, bead, eye and wing) rides fully on one bone.
   blade and tip.
 - `hips` is the only bone that moves (translates) as well as turns; every other bone only rotates.
 
+### `marine-mammal` (bottlenose dolphin)
+
+- Bones: `root`, `spine.1` to `spine.7` (the body from behind the head to the flukes, front to back; closer together
+  in the tail stock, which does the bending), `head` (forward from the front of `spine.1` to the tip of the beak),
+  `jaw`, `flukes`, `flipper.L/R`. 13 bones.
+- `spine.1` is the only bone that moves (translates) as well as turns; every other bone only rotates. The origin is
+  in the middle of the body.
+- Each flipper is hinged where it leaves the body. Its moves are a sweep about the body's surface normal at the hinge
+  (the root slides round the body, so it swings back along it without passing into it), a lift away from the belly and
+  a feather about its own span, each kept inside limits measured by sweeping the flipper against the body.
+- The model sheet shows the dolphin as a toy resting on a table, its tail drooping onto it; the plan's pose is straight
+  and level, so behind the dorsal fin the body is lifted back onto its axis: deepest just behind the eyes and flippers,
+  the back and belly then run in long, nearly straight lines into a thick tail stock that flows into the flukes.
+- The head is one smooth moulded surface: the beak joins the melon with a crisp crease, and the lower jaw flows into
+  the throat. The mouth is a painted line, nearly straight, curving up gently at its back end.
+- Other marine mammals will use the same names: whales and the manatee the dolphin's set (the manatee's paddle on
+  `flukes`); seals, sea lions, the walrus and the sea otter add neck bones, arm bones above `flipper.L/R` and hind
+  flippers.
+
 ## Animations
 
 Clips at 30 fps. They play in place, with no root motion: move and turn the animal yourself.
@@ -193,6 +214,20 @@ the downstroke clears the floor; in water, place it where you like. `Idle` and `
 `Walk`, `Run` and `Swim` close on themselves. In no frame of any clip does anything go under the floor, a flipper or
 the head into the shell, or the tail into a hind leg.
 
+### `marine-mammal`
+
+| Clip | Length | Loops | Motion |
+|---|---|---|---|
+| `Swim` | 1.0 s | yes | The flukes beat up and down (never side to side): a wave runs down the body, least just behind the head and growing through the tail stock, the flukes tilting most mid-stroke; the front takes the recoil, the flippers hold close and steer; cruising speed 2.29 m/s |
+| `Idle` | 4.0 s | yes | Hovers under the surface: two slow, gentle fluke strokes, a slow look to each side (head turn and a roll that lifts the other eye), the flippers sculling in turn, a small bob |
+| `Breach` | 3.0 s | no | Two hard strokes from a slight dip, a steep climb, a leap (the centre of mass flies a true parabola 1.6 m high while the body turns to follow its path, flippers swept back), re-entry head first, a dive under and a gentle stroke back up |
+
+Move the dolphin forward at the Swim speed (times any scale you apply) while `Swim` plays; the speed comes from the
+fluke beat at a Strouhal number of 0.27, the mean measured for toothed whales. `Breach` rises and falls in the clip
+but plays in place forward: move the dolphin forward at 5 m/s while it plays, and the leap is a true parabola.
+`Idle` and `Breach` start and end in the rest pose; `Swim` closes on itself like a gait. No flipper or fluke passes
+into the body in any frame (checked on the exported file).
+
 ## No toon outline
 
 Gate 1 (2026-12-31) decided that the models carry no toon outline, so the whole triangle budget goes to a smoother
@@ -256,7 +291,9 @@ triangles, file size, embedded files, extensions, origin, facing, size against t
 moving at the ground speed; for birds and sprawlers so far also the floor check: every frame of every clip skinned from
 the file, no point more than 3 mm under the floor and planted feet within 3 mm of it; for sprawlers also that nothing
 passes through the body: no flipper or head vertex into the shell, the tail clear of the hind legs, each hind foot
-clear of its front foot) into `build/.renders/<id>/checks.txt`, saves `build/.blend/<id>.blend`, and renders the
+clear of its front foot; for marine mammals, that no flipper or fluke passes into the body in any frame and that
+Swim beats up and down, not side to side, with a wave that grows toward the tail) into
+`build/.renders/<id>/checks.txt`, saves `build/.blend/<id>.blend`, and renders the
 review sheet `build/.renders/<id>/review.jpg` and the gallery picture `<folder>/screenshots/<id>.jpg`. The fox builds
 in about 6 seconds and renders in about 2 minutes on a CPU. The `arthropod` generator also skins the mesh in every
 frame of every clip (`common/posecheck.py`) and checks that no vertex goes below the floor (3 mm, or 1% of the
