@@ -76,14 +76,14 @@ once a session has it in its brief, and "built, approved" once its gate passed a
 | # | Species | id | Options | Output file | Status |
 |---|---|---|---|---|---|
 | 63 | Rock dove (*Columba livia*) | `pigeon` | – | `Birds/pigeon.glb` | built, approved |
-| 64 | African grey parrot (*Psittacus erithacus*) | `parrot` | – | `Birds/parrot.glb` |  |
+| 64 | African grey parrot (*Psittacus erithacus*) | `parrot` | – | `Birds/parrot.glb` | in progress (bird batch 2) |
 | 65 | American flamingo (*Phoenicopterus ruber*) | `flamingo` | – | `Birds/flamingo.glb` |  |
 | 66 | Atlantic puffin (*Fratercula arctica*) | `puffin` | swimmer | `Birds/puffin.glb` |  |
 | 67 | Bald eagle (*Haliaeetus leucocephalus*) | `bald-eagle` | – | `Birds/bald-eagle.glb` |  |
-| 68 | Blue jay (*Cyanocitta cristata*) | `blue-jay` | – | `Birds/blue-jay.glb` | in progress (bird batch 1) |
+| 68 | Blue jay (*Cyanocitta cristata*) | `blue-jay` | – | `Birds/blue-jay.glb` | built, approved |
 | 69 | Canada goose (*Branta canadensis*) | `goose` | swimmer | `Birds/goose.glb` |  |
-| 70 | Carrion crow (*Corvus corone*) | `crow` | – | `Birds/crow.glb` |  |
-| 71 | Common kingfisher (*Alcedo atthis*) | `kingfisher` | – | `Birds/kingfisher.glb` |  |
+| 70 | Carrion crow (*Corvus corone*) | `crow` | – | `Birds/crow.glb` | in progress (bird batch 2) |
+| 71 | Common kingfisher (*Alcedo atthis*) | `kingfisher` | – | `Birds/kingfisher.glb` | in progress (bird batch 2) |
 | 72 | Common ostrich (*Struthio camelus*) | `ostrich` | flightless | `Birds/ostrich.glb` |  |
 | 73 | Dodo (*Raphus cucullatus*) | `dodo` | flightless | `Birds/dodo.glb` |  |
 | 74 | Domestic hen (*Gallus gallus domesticus (Rhode Island Red)*) | `chicken` | flightless | `Birds/chicken.glb` |  |
@@ -91,17 +91,17 @@ once a session has it in its brief, and "built, approved" once its gate passed a
 | 76 | Emperor penguin (*Aptenodytes forsteri*) | `emperor-penguin` | flightless, swimmer | `Birds/emperor-penguin.glb` |  |
 | 77 | Emu (*Dromaius novaehollandiae*) | `emu` | flightless | `Birds/emu.glb` |  |
 | 78 | European herring gull (*Larus argentatus*) | `seagull` | swimmer | `Birds/seagull.glb` |  |
-| 79 | European robin (*Erithacus rubecula*) | `robin` | – | `Birds/robin.glb` | in progress (bird batch 1) |
-| 80 | Great spotted woodpecker (*Dendrocopos major*) | `woodpecker` | – | `Birds/woodpecker.glb` |  |
+| 79 | European robin (*Erithacus rubecula*) | `robin` | – | `Birds/robin.glb` | built, approved |
+| 80 | Great spotted woodpecker (*Dendrocopos major*) | `woodpecker` | – | `Birds/woodpecker.glb` | in progress (bird batch 2) |
 | 81 | Great white pelican (*Pelecanus onocrotalus*) | `pelican` | swimmer | `Birds/pelican.glb` |  |
 | 82 | Grey heron (*Ardea cinerea*) | `heron` | – | `Birds/heron.glb` |  |
 | 83 | Griffon vulture (*Gyps fulvus*) | `vulture` | – | `Birds/vulture.glb` |  |
-| 84 | House sparrow (*Passer domesticus*) | `sparrow` | – | `Birds/sparrow.glb` | in progress (bird batch 1) |
+| 84 | House sparrow (*Passer domesticus*) | `sparrow` | – | `Birds/sparrow.glb` | built, approved |
 | 85 | Indian peafowl (*Pavo cristatus*) | `peacock` | – | `Birds/peacock.glb` |  |
 | 86 | Mallard (*Anas platyrhynchos*) | `duck` | swimmer | `Birds/duck.glb` |  |
 | 87 | Mute swan (*Cygnus olor*) | `swan` | swimmer | `Birds/swan.glb` |  |
 | 88 | North Island brown kiwi (*Apteryx mantelli*) | `kiwi` | flightless | `Birds/kiwi.glb` |  |
-| 89 | Northern cardinal (*Cardinalis cardinalis*) | `cardinal` | – | `Birds/cardinal.glb` | in progress (bird batch 1) |
+| 89 | Northern cardinal (*Cardinalis cardinalis*) | `cardinal` | – | `Birds/cardinal.glb` | built, approved |
 | 90 | Peregrine falcon (*Falco peregrinus*) | `falcon` | – | `Birds/falcon.glb` |  |
 | 91 | Red-tailed hawk (*Buteo jamaicensis*) | `hawk` | – | `Birds/hawk.glb` |  |
 | 92 | Ruby-throated hummingbird (*Archilochus colubris*) | `hummingbird` | – | `Birds/hummingbird.glb` |  |
@@ -151,22 +151,22 @@ once a session has it in its brief, and "built, approved" once its gate passed a
 |---|---|---|---|---|---|
 | 127 | Ocellaris clownfish (*Amphiprion ocellaris*) | `clownfish` | – | `Fish/clownfish.glb` | built, approved |
 | 128 | Atlantic blue marlin (*Makaira nigricans*) | `marlin` | – | `Fish/marlin.glb` |  |
-| 129 | Atlantic bluefin tuna (*Thunnus thynnus*) | `tuna` | – | `Fish/tuna.glb` |  |
-| 130 | Atlantic salmon (*Salmo salar*) | `salmon` | – | `Fish/salmon.glb` | in progress (fish batch 1) |
-| 131 | Channel catfish (*Ictalurus punctatus*) | `catfish` | – | `Fish/catfish.glb` |  |
-| 132 | Common goldfish (*Carassius auratus (common goldfish)*) | `goldfish` | – | `Fish/goldfish.glb` | in progress (fish batch 1) |
+| 129 | Atlantic bluefin tuna (*Thunnus thynnus*) | `tuna` | – | `Fish/tuna.glb` | in progress (fish batch 2) |
+| 130 | Atlantic salmon (*Salmo salar*) | `salmon` | – | `Fish/salmon.glb` | built, approved |
+| 131 | Channel catfish (*Ictalurus punctatus*) | `catfish` | – | `Fish/catfish.glb` | in progress (fish batch 2) |
+| 132 | Common goldfish (*Carassius auratus (common goldfish)*) | `goldfish` | – | `Fish/goldfish.glb` | built, approved |
 | 133 | Freshwater angelfish (*Pterophyllum scalare*) | `angelfish` | – | `Fish/angelfish.glb` |  |
 | 134 | Giant oceanic manta ray (*Mobula birostris*) | `manta-ray` | flat | `Fish/manta-ray.glb` |  |
-| 135 | Great barracuda (*Sphyraena barracuda*) | `barracuda` | – | `Fish/barracuda.glb` |  |
+| 135 | Great barracuda (*Sphyraena barracuda*) | `barracuda` | – | `Fish/barracuda.glb` | in progress (fish batch 2) |
 | 136 | Great hammerhead (*Sphyrna mokarran*) | `hammerhead-shark` | – | `Fish/hammerhead-shark.glb` |  |
 | 137 | Great white shark (*Carcharodon carcharias*) | `great-white-shark` | – | `Fish/great-white-shark.glb` |  |
 | 138 | Green moray (*Gymnothorax funebris*) | `eel` | – | `Fish/eel.glb` |  |
 | 139 | Humpback anglerfish (*Melanocetus johnsonii*) | `anglerfish` | – | `Fish/anglerfish.glb` |  |
-| 140 | Kohaku koi (*Cyprinus rubrofuscus (Kohaku koi)*) | `koi` | – | `Fish/koi.glb` | in progress (fish batch 1) |
+| 140 | Kohaku koi (*Cyprinus rubrofuscus (Kohaku koi)*) | `koi` | – | `Fish/koi.glb` | built, approved |
 | 141 | Lined seahorse (*Hippocampus erectus*) | `seahorse` | – | `Fish/seahorse.glb` |  |
-| 142 | Rainbow trout (*Oncorhynchus mykiss*) | `trout` | – | `Fish/trout.glb` | in progress (fish batch 1) |
+| 142 | Rainbow trout (*Oncorhynchus mykiss*) | `trout` | – | `Fish/trout.glb` | built, approved |
 | 143 | Red lionfish (*Pterois volitans*) | `lionfish` | – | `Fish/lionfish.glb` |  |
-| 144 | Red-bellied piranha (*Pygocentrus nattereri*) | `piranha` | – | `Fish/piranha.glb` |  |
+| 144 | Red-bellied piranha (*Pygocentrus nattereri*) | `piranha` | – | `Fish/piranha.glb` | in progress (fish batch 2) |
 | 145 | Siamese fighting fish (*Betta splendens*) | `betta` | – | `Fish/betta.glb` |  |
 | 146 | Southern stingray (*Hypanus americanus*) | `stingray` | flat | `Fish/stingray.glb` |  |
 | 147 | Swordfish (*Xiphias gladius*) | `swordfish` | – | `Fish/swordfish.glb` |  |
