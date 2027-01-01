@@ -216,7 +216,7 @@ once a session has it in its brief, and "built, approved" once its gate passed a
 
 | # | Species | id | Options | Output file | Status |
 |---|---|---|---|---|---|
-| 179 | Common chimpanzee (*Pan troglodytes*) | `chimpanzee` | – | `Mammals/chimpanzee.glb` | in progress (upright pilot) |
+| 179 | Common chimpanzee (*Pan troglodytes*) | `chimpanzee` | – | `Mammals/chimpanzee.glb` | built, approved |
 | 180 | Bornean orangutan (*Pongo pygmaeus*) | `orangutan` | – | `Mammals/orangutan.glb` |  |
 | 181 | Brown-throated three-toed sloth (*Bradypus variegatus*) | `sloth` | – | `Mammals/sloth.glb` |  |
 | 182 | Japanese macaque (*Macaca fuscata*) | `macaque` | – | `Mammals/macaque.glb` |  |
@@ -246,7 +246,7 @@ once a session has it in its brief, and "built, approved" once its gate passed a
 
 | # | Species | id | Options | Output file | Status |
 |---|---|---|---|---|---|
-| 199 | King cobra (*Ophiophagus hannah*) | `king-cobra` | hood | `Reptiles/king-cobra.glb` | in progress (limbless pilot) |
+| 199 | King cobra (*Ophiophagus hannah*) | `king-cobra` | hood | `Reptiles/king-cobra.glb` | built, approved |
 | 200 | Monarch butterfly caterpillar (*Danaus plexippus*) | `caterpillar` | – | `Insects and Arachnids/caterpillar.glb` |  |
 | 201 | Common earthworm (*Lumbricus terrestris*) | `earthworm` | – | `Molluscs and Others/earthworm.glb` |  |
 | 202 | Burmese python (*Python bivittatus*) | `python` | – | `Reptiles/python.glb` |  |
