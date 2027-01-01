@@ -10,7 +10,7 @@ once a session has it in its brief, and "built, approved" once its gate passed a
 |---|---|---|---|---|---|
 | 1 | Red fox (*Vulpes vulpes*) | `red-fox` | – | `Mammals/red-fox.glb` | built, approved |
 | 2 | African bush elephant (*Loxodonta africana*) | `african-elephant` | trunk | `Mammals/african-elephant.glb` |  |
-| 3 | African leopard (*Panthera pardus pardus*) | `leopard` | – | `Mammals/leopard.glb` |  |
+| 3 | African leopard (*Panthera pardus pardus*) | `leopard` | – | `Mammals/leopard.glb` | in progress (quadruped batch 3) |
 | 4 | African lion (*Panthera leo*) | `lion` | – | `Mammals/lion.glb` |  |
 | 5 | African lioness (*Panthera leo*) | `lioness` | – | `Mammals/lioness.glb` |  |
 | 6 | American bison (*Bison bison*) | `bison` | – | `Mammals/bison.glb` |  |
@@ -21,16 +21,16 @@ once a session has it in its brief, and "built, approved" once its gate passed a
 | 11 | Brown bear (*Ursus arctos*) | `brown-bear` | – | `Mammals/brown-bear.glb` |  |
 | 12 | Brown rat (*Rattus norvegicus*) | `rat` | – | `Mammals/rat.glb` |  |
 | 13 | Capybara (*Hydrochoerus hydrochaeris*) | `capybara` | swimmer | `Mammals/capybara.glb` |  |
-| 14 | Cheetah (*Acinonyx jubatus*) | `cheetah` | – | `Mammals/cheetah.glb` |  |
+| 14 | Cheetah (*Acinonyx jubatus*) | `cheetah` | – | `Mammals/cheetah.glb` | in progress (quadruped batch 3) |
 | 15 | Common hippopotamus (*Hippopotamus amphibius*) | `hippopotamus` | – | `Mammals/hippopotamus.glb` |  |
 | 16 | Common raccoon (*Procyon lotor*) | `raccoon` | – | `Mammals/raccoon.glb` |  |
 | 17 | Coyote (*Canis latrans*) | `coyote` | – | `Mammals/coyote.glb` | built, approved |
 | 18 | Crested porcupine (*Hystrix cristata*) | `porcupine` | – | `Mammals/porcupine.glb` |  |
-| 19 | Dachshund (*Canis familiaris (smooth-haired Dachshund)*) | `dachshund` | – | `Mammals/dachshund.glb` | in progress (quadruped batch 2) |
-| 20 | Domestic shorthair cat (*Felis catus (grey tabby domestic shorthair)*) | `house-cat` | – | `Mammals/house-cat.glb` |  |
+| 19 | Dachshund (*Canis familiaris (smooth-haired Dachshund)*) | `dachshund` | – | `Mammals/dachshund.glb` | built, approved |
+| 20 | Domestic shorthair cat (*Felis catus (grey tabby domestic shorthair)*) | `house-cat` | – | `Mammals/house-cat.glb` | in progress (quadruped batch 3) |
 | 21 | Donkey (*Equus africanus asinus*) | `donkey` | – | `Mammals/donkey.glb` |  |
 | 22 | Dromedary (*Camelus dromedarius*) | `camel` | – | `Mammals/camel.glb` |  |
-| 23 | Eurasian lynx (*Lynx lynx*) | `lynx` | – | `Mammals/lynx.glb` |  |
+| 23 | Eurasian lynx (*Lynx lynx*) | `lynx` | – | `Mammals/lynx.glb` | in progress (quadruped batch 3) |
 | 24 | Eurasian otter (*Lutra lutra*) | `otter` | swimmer | `Mammals/otter.glb` |  |
 | 25 | Eurasian red squirrel (*Sciurus vulgaris*) | `squirrel` | – | `Mammals/squirrel.glb` |  |
 | 26 | European badger (*Meles meles*) | `badger` | – | `Mammals/badger.glb` |  |
@@ -39,11 +39,11 @@ once a session has it in its brief, and "built, approved" once its gate passed a
 | 29 | European rabbit (*Oryctolagus cuniculus*) | `rabbit` | hop | `Mammals/rabbit.glb` |  |
 | 30 | Fennec fox (*Vulpes zerda*) | `fennec-fox` | – | `Mammals/fennec-fox.glb` | built, approved |
 | 31 | Ferret (*Mustela furo*) | `ferret` | – | `Mammals/ferret.glb` |  |
-| 32 | German shepherd (*Canis familiaris (German Shepherd)*) | `german-shepherd` | – | `Mammals/german-shepherd.glb` | in progress (quadruped batch 2) |
+| 32 | German shepherd (*Canis familiaris (German Shepherd)*) | `german-shepherd` | – | `Mammals/german-shepherd.glb` | built, approved |
 | 33 | Giant anteater (*Myrmecophaga tridactyla*) | `anteater` | – | `Mammals/anteater.glb` |  |
 | 34 | Giant panda (*Ailuropoda melanoleuca*) | `giant-panda` | – | `Mammals/giant-panda.glb` |  |
 | 35 | Golden hamster (*Mesocricetus auratus*) | `hamster` | – | `Mammals/hamster.glb` |  |
-| 36 | Golden retriever (*Canis familiaris (Golden Retriever)*) | `golden-retriever` | – | `Mammals/golden-retriever.glb` | in progress (quadruped batch 2) |
+| 36 | Golden retriever (*Canis familiaris (Golden Retriever)*) | `golden-retriever` | – | `Mammals/golden-retriever.glb` | built, approved |
 | 37 | Grey wolf (*Canis lupus*) | `grey-wolf` | – | `Mammals/grey-wolf.glb` | built, approved |
 | 38 | Hereford bull (*Bos taurus (Hereford)*) | `bull` | – | `Mammals/bull.glb` |  |
 | 39 | Holstein Friesian cow (*Bos taurus (Holstein Friesian)*) | `cow` | – | `Mammals/cow.glb` |  |
@@ -62,7 +62,7 @@ once a session has it in its brief, and "built, approved" once its gate passed a
 | 52 | Red panda (*Ailurus fulgens*) | `red-panda` | – | `Mammals/red-panda.glb` |  |
 | 53 | Reindeer (*Rangifer tarandus*) | `reindeer` | – | `Mammals/reindeer.glb` |  |
 | 54 | Reticulated giraffe (*Giraffa camelopardalis reticulata*) | `giraffe` | – | `Mammals/giraffe.glb` |  |
-| 55 | Siberian husky (*Canis familiaris (Siberian Husky)*) | `siberian-husky` | – | `Mammals/siberian-husky.glb` | in progress (quadruped batch 2) |
+| 55 | Siberian husky (*Canis familiaris (Siberian Husky)*) | `siberian-husky` | – | `Mammals/siberian-husky.glb` | built, approved |
 | 56 | Snow leopard (*Panthera uncia*) | `snow-leopard` | – | `Mammals/snow-leopard.glb` |  |
 | 57 | Southern white rhinoceros (*Ceratotherium simum simum*) | `rhinoceros` | – | `Mammals/rhinoceros.glb` |  |
 | 58 | Spotted hyena (*Crocuta crocuta*) | `hyena` | – | `Mammals/hyena.glb` |  |
