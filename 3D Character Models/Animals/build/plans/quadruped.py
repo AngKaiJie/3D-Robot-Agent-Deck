@@ -65,9 +65,131 @@ SHAPES = {
 }
 
 
+# Shape numbers a preset may leave out: the red fox's. Centres (c) and radii (r) in the preset's metres.
+DEFAULTS = dict(
+    leg_stretch=1.0,                                   # stretch of the legs between LEG_BAND heights (body rides up)
+    torso=((0, 0.30, 0.02), (0.105, 0.12, 0.235)),     # (c, r)
+    chest=((0, 0.315, 0.15), (0.115, 0.13, 0.115)),
+    haunch=((0.07, 0.30, -0.135), (0.085, 0.115, 0.10)),
+    neck_r=(0.09, 0.10, 0.09),
+    skull=((0, 0.595, 0.19), (0.205, 0.172, 0.16)),
+    cheek=((0.10, 0.50, 0.255), (0.115, 0.085, 0.10)),
+    ruff=1.0,                                          # size of the cheek tufts (0: none)
+    muzzle=(1.0, 1.0),                                 # muzzle length (from z = 0.30) and thickness factors
+    muzzle_tip=1.0, muzzle_k=0.04,                     # muzzle tip thickness factor; how softly it joins the head
+    nose_r=1.0,
+    ear_r=(0.088, 0.012), ear_squash=0.52,             # ear radius at the base and tip, flatness
+    ear_turn=0.0,                                      # ear openings turned outward (rad)
+    leg_r=1.0, paw=1.0,                                # leg thickness, paw width and length factors
+    toes=0,                                            # grooves across the front of each paw (3: four toes)
+    sit_tilt=-0.62,                                    # body tilt when sitting (rad); None: fitted to the build
+    sit_flex=-1.0,                                     # how far the hind feet fold down flat when sitting
+    sit_step=0.11,                                     # how far forward the hind paws step to sit (None: auto)
+    sit_tail=1.15,                                     # how far the tail root swings down when sitting (rad)
+    zones=None,                                        # colour zones (make_zones); None: the red fox's own
+    fine_zones=(),                                     # zones thin enough to need finer triangles along them
+    untangle=False,                                    # relax triangles the decimation left folded over in creases
+    ground=False,                                      # lift the rest stance onto the floor; sitting hocks lie on it
+)
+LEG_BAND = (0.07, 0.24)
+
+
 def preset(plan):
-    S = SHAPES[plan["id"]]
+    S = dict(DEFAULTS, **SHAPES[plan["id"]])
     return S, plan["size"]["length_m"] / S["length"]
+
+
+def warp(p, k):
+    """Stretch preset heights between LEG_BAND by k (longer or shorter legs); everything above moves with it."""
+    if k == 1.0:
+        return p
+    y0, y1 = LEG_BAND
+    q = np.array(p, float)
+    y = q[..., 1]
+    q[..., 1] = np.where(y < y0, y, np.where(y < y1, y0 + (y - y0) * k, y + (y1 - y0) * (k - 1)))
+    return q
+
+
+def unwarp_y(y, k):
+    if k == 1.0:
+        return y
+    y0, y1 = LEG_BAND
+    return np.where(y < y0, y, np.where(y < y0 + (y1 - y0) * k, y0 + (y - y0) / k, y - (y1 - y0) * (k - 1)))
+
+
+def bent_tail(scale, droop, length=1.0):
+    """The red fox's tail curve scaled about its base and turned down by `droop` radians; `length` stretches it
+    further along its own length. Returns the tail points."""
+    pts = np.array(SHAPES["red-fox"]["tail"], float)
+    r = (pts - pts[0]) * scale
+    r[:, 2] *= length
+    c, sn = math.cos(droop), math.sin(droop)
+    out = pts[0] + np.stack([r[:, 0], r[:, 1] * c + r[:, 2] * sn, -r[:, 1] * sn + r[:, 2] * c], axis=1)
+    return [tuple(round(float(v), 4) for v in p) for p in out]
+
+
+FOX = SHAPES["red-fox"]
+# close relatives start from the red fox and change only what differs
+SHAPES["arctic-fox"] = dict(
+    FOX, length=0.645, leg_stretch=0.47,
+    torso=((0, 0.295, 0.02), (0.115, 0.108, 0.225)), chest=((0, 0.30, 0.15), (0.12, 0.125, 0.11)),
+    haunch=((0.072, 0.30, -0.13), (0.09, 0.11, 0.10)), neck_r=(0.10, 0.105, 0.095), ruff=0.9,
+    muzzle=(0.7, 1.0), nose_r=0.85, ear=((0.13, 0.69, 0.17), (0.16, 0.775, 0.17)), ear_r=(0.075, 0.045),
+    eye=dict(FOX["eye"], r=0.034, sink=0.5), untangle=True,
+    ear_squash=0.6, leg_r=1.1, paw=1.15, toes=3, sit_tilt=None, sit_flex=-0.8, ground=True,
+    tail=bent_tail(0.77, -0.12), tail_r=[0.05, 0.08, 0.097, 0.097, 0.08, 0.052, 0.01],
+    zones=[("black", ("nose",))],
+)
+SHAPES["fennec-fox"] = dict(
+    FOX, length=0.674, leg_stretch=0.67, body_tris=6900, untangle=True, fine_zones=("rust",),
+    torso=((0, 0.30, 0.02), (0.095, 0.10, 0.225)), chest=((0, 0.31, 0.15), (0.10, 0.115, 0.11)),
+    haunch=((0.068, 0.30, -0.135), (0.078, 0.105, 0.095)), neck_r=(0.08, 0.095, 0.085), ruff=0.8,
+    muzzle=(0.9, 0.9), nose_r=0.8, ear=((0.11, 0.66, 0.17), (0.29, 0.99, 0.15)), ear_r=(0.13, 0.05),
+    ear_turn=0.5,
+    leg_r=0.8, toes=3, sit_tilt=None, sit_flex=-0.9, ground=True,
+    eye=dict(FOX["eye"], r=0.041, sink=0.5),
+    tail=bent_tail(1.08, 0.04), tail_r=[0.04, 0.062, 0.075, 0.075, 0.062, 0.04, 0.008],
+    zones=[("cream", ("or", ("bib", dict(top=0.53, curve=2.0)), ("ear_front", 0.06, 0.35), ("ear_inside", 0.003),
+                      ("y<", 0.2))),
+           ("rust", ("streak", [(0.093, 0.548, 0.40), (0.08, 0.52, 0.425), (0.068, 0.494, 0.44)], 0.0095, 0.002)),
+           ("black", ("or", ("nose",), ("tail_tip", 0.8, 3, 0.04)))],
+)
+SHAPES["coyote"] = dict(
+    FOX, length=0.746, leg_stretch=1.42, body_tris=7400, untangle=True,
+    torso=((0, 0.30, 0.02), (0.098, 0.11, 0.235)), chest=((0, 0.315, 0.15), (0.108, 0.125, 0.115)),
+    haunch=((0.07, 0.30, -0.135), (0.08, 0.11, 0.10)), neck_r=(0.085, 0.10, 0.09),
+    muzzle=(1.35, 1.0), muzzle_tip=1.1, muzzle_k=0.07, ruff=0.6,
+    skull=((0, 0.595, 0.19), (0.20, 0.178, 0.172)), cheek=((0.10, 0.50, 0.255), (0.105, 0.08, 0.095)),
+    ear=((0.14, 0.69, 0.18), (0.215, 0.87, 0.18)), ear_r=(0.09, 0.012),
+    leg_r=0.9, toes=3, sit_tilt=None, sit_step=None, sit_tail=1.75, ground=True,
+    eye=dict(FOX["eye"], r=0.037, sink=0.5),
+    tail=bent_tail(0.61, 0.45), tail_r=[0.04, 0.06, 0.07, 0.07, 0.058, 0.038, 0.008],
+    zones=[("cinnamon", ("or", ("and", ("or", ("part", "muzzle", 0.02),
+                                       ("blob", (0.095, 0.56, 0.41), (0.05, 0.045, 0.065))), ("y<", 0.6)),
+                        ("and", ("ear", 0.1), ("not", ("or", ("ear_front", 0.1, 0.45), ("ear_inside", 0.004)))),
+                        ("and", ("y<", 0.2), ("z>", -0.26)))),
+           ("cream", ("or", ("bib",), ("and", ("y<", 0.205), ("|x|<", 0.075), ("z<", 0.14), ("z>", -0.12)))),
+           ("black", ("or", ("nose",), ("tail_tip", 0.78, 3, 0.04), ("tail_top", -0.88),
+                     ("and", ("|x|<", 0.02), ("y>", 0.37), ("z<", 0.16), ("z>", -0.22))))],
+)
+SHAPES["grey-wolf"] = dict(
+    FOX, length=0.736, leg_stretch=0.9, body_tris=7400, untangle=True,
+    torso=((0, 0.30, 0.02), (0.12, 0.12, 0.24)), chest=((0, 0.31, 0.15), (0.13, 0.14, 0.12)),
+    haunch=((0.075, 0.30, -0.14), (0.095, 0.12, 0.11)), neck_r=(0.11, 0.115, 0.10), ruff=1.4,
+    skull=((0, 0.595, 0.19), (0.215, 0.168, 0.16)), cheek=((0.11, 0.50, 0.25), (0.125, 0.09, 0.10)),
+    muzzle=(1.15, 1.25), muzzle_tip=1.6, muzzle_k=0.06, nose_r=0.9,
+    ear=((0.14, 0.69, 0.17), (0.19, 0.82, 0.17)), ear_r=(0.085, 0.022),
+    leg_r=1.15, paw=1.1, toes=3, sit_tilt=None, sit_step=None, sit_tail=1.75, sit_flex=-0.85, ground=True,
+    eye=dict(FOX["eye"], r=0.036, sink=0.5),
+    tail=bent_tail(0.485, 0.75), tail_r=[0.036, 0.05, 0.058, 0.058, 0.05, 0.034, 0.008],
+    zones=[("charcoal", ("or", ("blob", (0, 0.44, -0.01), (0.2, 0.1, 0.15)), ("tail_top", 0.3),
+                        ("tail_tip", 0.75, 3, 0.03))),
+           ("buff", ("or", ("and", ("y<", 0.16), ("z>", -0.26)), ("ear_back", 0.25), ("ear_front", 0.05, 0.0))),
+           ("cream", ("or", ("and", ("bib", dict(top=0.61, curve=0.3, wchest=0.09)),
+                                ("not", ("and", ("plane", (1, -0.5, 0), (0.02, 0.52, 0)), ("y>", 0.51), ("z>", 0.2)))),
+                     ("and", ("y<", 0.19), ("|x|<", 0.08), ("z<", 0.14), ("z>", -0.13)))),
+           ("black", ("nose",))],
+)
 
 
 # ---------------------------------------------------------------- the design: parts, bones, zones
@@ -76,16 +198,26 @@ class Design:
     pass
 
 
-def design(plan):
+def design(plan, lift=0.0):
+    """lift: metres the whole animal is raised (ground: as far as puts the lowest paw on the floor)."""
     S, s = preset(plan)
-    P = lambda p: np.asarray(p, float) * s                  # noqa: E731  scale a preset point
-    M = lambda p: np.asarray(p, float) * np.array([-1, 1, 1]) * s   # noqa: E731  mirrored to the right side
+    k_leg = S["leg_stretch"]
+    Lm, Tm = S["muzzle"]
+    up = np.array([0.0, lift, 0.0])
+    P = (lambda p: warp(np.asarray(p, float), k_leg) * s + up) if lift else \
+        (lambda p: warp(np.asarray(p, float), k_leg) * s)       # noqa: E731  scale a preset point
+    M = lambda p: P(np.asarray(p, float) * np.array([-1, 1, 1]))   # noqa: E731  mirrored to the right side
+    R = lambda r: np.asarray(r, float) * s                  # noqa: E731  scale preset radii (never warped)
+
+    def mz(p):
+        """Muzzle points: their distance ahead of z = 0.30 scaled by the muzzle length."""
+        return p if Lm == 1.0 or p[2] <= 0.30 else (p[0], p[1], 0.30 + (p[2] - 0.30) * Lm)
     d = Design()
-    d.S, d.s = S, s
+    d.S, d.s, d.P, d.mz, d.lift = S, s, P, mz, lift
     sp = [P(p) for p in S["spine"]]
     nk = [P(p) for p in S["neck"]]
     hd = [P(p) for p in S["head"]]
-    jw = [P(p) for p in S["jaw"]]
+    jw = [P(mz(p)) for p in S["jaw"]]
     tail = [P(p) for p in S["tail"]]
     tr = [r * s for r in S["tail_r"]]
 
@@ -127,51 +259,85 @@ def design(plan):
     tail_chain = Chain([P((0, 0.36, -0.17))] + tj, ["hips"] + [f"tail.{i + 1}" for i in range(TAIL_BONES)],
                        0.035 * s)
     parts = [
-        ellipsoid("torso", P((0, 0.30, 0.02)), P((0.105, 0.12, 0.235)), bind=spine_chain),
-        ellipsoid("chest", P((0, 0.315, 0.15)), P((0.115, 0.13, 0.115)), k=0.06 * s, bind=spine_chain),
+        ellipsoid("torso", P(S["torso"][0]), R(S["torso"][1]), bind=spine_chain),
+        ellipsoid("chest", P(S["chest"][0]), R(S["chest"][1]), k=0.06 * s, bind=spine_chain),
     ]
     for side, m in (("L", P), ("R", M)):
-        parts.append(ellipsoid(f"haunch.{side}", m((0.07, 0.30, -0.135)), P((0.085, 0.115, 0.10)), k=0.05 * s,
+        parts.append(ellipsoid(f"haunch.{side}", m(S["haunch"][0]), R(S["haunch"][1]), k=0.05 * s,
                                bind={f"thigh.{side}": 0.55, "hips": 0.45}))
     parts += [
-        ellipsoid("neck", P((0, 0.43, 0.16)), P((0.09, 0.10, 0.09)), k=0.06 * s, bind=neck_chain),
-        ellipsoid("skull", P((0, 0.595, 0.19)), P((0.205, 0.172, 0.16)), k=0.05 * s, bind={"head": 1}),
+        ellipsoid("neck", P((0, 0.43, 0.16)), R(S["neck_r"]), k=0.06 * s, bind=neck_chain),
+        ellipsoid("skull", P(S["skull"][0]), R(S["skull"][1]), k=0.05 * s, bind={"head": 1}),
     ]
+    rf = S["ruff"]
     for side, m in (("L", P), ("R", M)):
-        parts.append(ellipsoid(f"cheek.{side}", m((0.10, 0.50, 0.255)), P((0.115, 0.085, 0.10)), k=0.05 * s,
+        parts.append(ellipsoid(f"cheek.{side}", m(S["cheek"][0]), R(S["cheek"][1]), k=0.05 * s,
                                bind={"head": 1}))
-        parts.append(round_cone(f"ruff.{side}", m((0.15, 0.48, 0.225)), m((0.2, 0.45, 0.21)), 0.04 * s, 0.018 * s,
-                                k=0.04 * s, bind={"head": 1}))
+        if rf:
+            a = m((0.15, 0.48, 0.225))
+            parts.append(round_cone(f"ruff.{side}", a, a + (m((0.2, 0.45, 0.21)) - a) * rf, 0.04 * s * rf,
+                                    0.018 * s * rf, k=0.04 * s, bind={"head": 1}))
+    mt = S["muzzle_tip"]
     parts += [
-        round_cone("muzzle", P((0, 0.535, 0.30)), P((0, 0.505, 0.445)), 0.075 * s, 0.028 * s, k=0.04 * s,
-                   bind={"head": 1}),
-        ellipsoid("chin", P((0, 0.475, 0.36)), P((0.055, 0.035, 0.07)), k=0.03 * s, bind={"jaw": 1}),
+        round_cone("muzzle", P((0, 0.535, 0.30)), P(mz((0, 0.505, 0.445))), 0.075 * s * Tm, 0.028 * s * Tm * mt,
+                   k=S["muzzle_k"] * s, bind={"head": 1}),
+        ellipsoid("chin", P(mz((0, 0.475, 0.36))), R((0.055 * Tm, 0.035 * Tm, 0.07 * Lm)), k=0.03 * s,
+                  bind={"jaw": 1}),
     ]
-    nose = ellipsoid("nose", P((0, 0.506, 0.458)), P((0.032, 0.024, 0.022)), k=0.006 * s, bind={"head": 1})
+    # the nose keeps the fox's step ahead of the muzzle tip whatever the muzzle's length and tip
+    nose_c = P((0, 0.506, 0.458)) if Lm == Tm * mt == 1.0 else \
+        P(mz((0, 0.506, 0.445))) + R((0, 0, 0.028 * Tm * mt - 0.015))
+    nose = ellipsoid("nose", nose_c, R((0.032, 0.024, 0.022)) * S["nose_r"], k=0.006 * s,
+                     bind={"head": 1})
     parts.append(nose)
-    d.ears = []
+    d.ears, d.hollows, d.ear_refs = [], [], []
+    er0, er1 = S["ear_r"]
+    f = er0 / 0.088
+    et = S["ear_turn"]
     for side, m in (("L", P), ("R", M)):
         base, tip = m(S["ear"][0]), m(S["ear"][1])
-        parts.append(round_cone(f"ear.{side}", base, tip, 0.088 * s, 0.012 * s, squash=(1.0, 0.52), ref=(0, 0, 1),
-                                k=0.03 * s, bind={f"ear.{side}": 1}))
-        hb = base + P((0, 0.0, 0.03)) + (tip - base) * 0.32
-        parts.append(round_cone(f"ear.{side}.hollow", hb, tip + P((0, -0.014, 0.014)), 0.055 * s, 0.004 * s,
-                                squash=(0.85, 0.4), ref=(0, 0, 1), k=0.012 * s, op="subtract"))
+        if et:          # the ear's opening turned outward by et radians
+            ref = ((1 if side == "L" else -1) * math.sin(et), 0.0, math.cos(et))
+            off1 = np.array(ref) * 0.03 * s * f
+            off2 = (np.array(ref) * 0.014 + np.array([0, -0.014, 0])) * s * f
+        else:
+            ref, off1, off2 = (0, 0, 1), R((0, 0.0, 0.03)) * f, R((0, -0.014, 0.014)) * f
+        parts.append(round_cone(f"ear.{side}", base, tip, er0 * s, er1 * s, squash=(1.0, S["ear_squash"]),
+                                ref=ref, k=0.03 * s, bind={f"ear.{side}": 1}))
+        hb = base + off1 + (tip - base) * 0.32
+        hollow = round_cone(f"ear.{side}.hollow", hb, tip + off2, er0 * 0.625 * s,
+                            max(0.004, er1 / 3) * s, squash=(0.85, 0.4), ref=ref, k=0.012 * s, op="subtract")
+        parts.append(hollow)
         d.ears.append((base, tip))
+        d.hollows.append(hollow)
+        d.ear_refs.append(np.array(ref, float))
+    lr, pw = S["leg_r"], np.array([S["paw"], 1.0, S["paw"]])
+    paws = []
+
+    def toe_grooves(name, c, r):
+        n = S["toes"]
+        for i in range(n):
+            g = c + np.array([(i - (n - 1) / 2) * 2 * r[0] / (n + 1), 0.45 * r[1], 0.78 * r[2]])
+            parts.append(ellipsoid(f"{name}.toe{i}", g, r * np.array([0.13, 0.7, 0.42]), k=0.004 * s,
+                                   op="subtract"))
     for side, m in (("L", P), ("R", M)):
         J, nm = legs[side + "F"]
         ch = Chain(J, nm, 0.022 * s)
         parts.append(tube(f"foreleg.{side}", [m((0.075, 0.28, 0.165)), m((0.08, 0.16, 0.17)), m((0.085, 0.06, 0.175))],
-                          [0.05 * s, 0.045 * s, 0.043 * s], k=0.035 * s, bind=ch))
-        parts.append(ellipsoid(f"forepaw.{side}", m((0.086, 0.03, 0.19)), P((0.046, 0.03, 0.056)), k=0.02 * s,
-                               bind=ch))
+                          [0.05 * s * lr, 0.045 * s * lr, 0.043 * s * lr], k=0.035 * s, bind=ch))
+        c, r = m((0.086, 0.03, 0.19)), R((0.046, 0.03, 0.056)) * pw
+        parts.append(ellipsoid(f"forepaw.{side}", c, r, k=0.02 * s, bind=ch))
+        toe_grooves(f"forepaw.{side}", c, r)
+        paws.append((c, r))
         J, nm = legs[side + "H"]
         ch = Chain(J, nm, 0.022 * s)
         parts.append(tube(f"hindleg.{side}", [m((0.085, 0.22, -0.12)), m((0.088, 0.13, -0.18)), m((0.09, 0.10, -0.2)),
                                               m((0.09, 0.05, -0.178))],
-                          [0.055 * s, 0.047 * s, 0.044 * s, 0.042 * s], k=0.04 * s, bind=ch))
-        parts.append(ellipsoid(f"hindpaw.{side}", m((0.09, 0.03, -0.163)), P((0.046, 0.03, 0.056)), k=0.02 * s,
-                               bind=ch))
+                          [0.055 * s * lr, 0.047 * s * lr, 0.044 * s * lr, 0.042 * s * lr], k=0.04 * s, bind=ch))
+        c, r = m((0.09, 0.03, -0.163)), R((0.046, 0.03, 0.056)) * pw
+        parts.append(ellipsoid(f"hindpaw.{side}", c, r, k=0.02 * s, bind=ch))
+        toe_grooves(f"hindpaw.{side}", c, r)
+        paws.append((c, r))
     parts.append(tube("tail", [P((0, 0.36, -0.17))] + tail, [0.035 * s] + tr, squash=(1.12, 1.0), k=0.04 * s,
                       bind=tail_chain))
     d.parts = parts
@@ -222,8 +388,159 @@ def design(plan):
             near = np.linalg.norm(np.cross(p - base, ax), axis=1) / math.sqrt(L2) - 0.12 * s
             out = np.minimum(out, np.maximum(thr - t, near))
         return out
-    d.zones = [("white", white), ("black", black), ("brown", brown)]
+    d.tail = tail
+    d.zones = make_zones(d) if S["zones"] else [("white", white), ("black", black), ("brown", brown)]
+    if S["ground"] and not lift:
+        low = lowest_under(parts, paws, s)
+        if low < 0:
+            log(f"rest stance lifted {-low * 1000:.1f} mm onto the floor")
+            return design(plan, lift=-low)
     return d
+
+
+def lowest_under(parts, paws, s):
+    """The lowest height of the body surface under the paws (m): bisection down columns across each paw's footprint,
+    which takes in the leg tubes' blend into the paws."""
+    g = np.linspace(-1.3, 1.3, 9)
+    X = np.array([(c[0] + a * r[0], c[1], c[2] + b * r[2]) for c, r in paws for a in g for b in g])
+    X = X[shapes.field(parts, X) < 0]
+    hi, lo = X[:, 1].copy(), X[:, 1] - 0.2 * s
+    for _ in range(30):
+        mid = (hi + lo) / 2
+        inside = shapes.field(parts, np.column_stack([X[:, 0], mid, X[:, 2]])) < 0
+        hi, lo = np.where(inside, mid, hi), np.where(inside, lo, mid)
+    return float(hi.min())
+
+
+# the legs' centre lines in the preset (height, z) for the colour zones: front, hind
+LEG_AXES = ((np.array([0.0, 0.03, 0.06, 0.16, 0.28]), np.array([0.19, 0.19, 0.175, 0.17, 0.165])),
+            (np.array([0.0, 0.03, 0.05, 0.10, 0.13, 0.22]), np.array([-0.163, -0.163, -0.178, -0.2, -0.18, -0.12])))
+
+
+def make_zones(d):
+    """Colour zones from the preset's `zones`: [(name, piece), ...]; zone i is painted colours[i + 1], later zones
+    over earlier ones. A piece is (kind, args...): ("or", p, q...) unions, ("and", p, q...) intersects, ("not", p).
+    Kinds, in preset metres with the legs un-stretched, x mirrored (|x|) unless noted, negative inside:
+      ("y<", v), ("y>", v), ("z<", v), ("z>", v), ("|x|<", v), ("|x|>", v)   half-spaces
+      ("plane", n, at)             the side of a plane opposite its normal n (in y, z: n = (0, ny, nz))
+      ("blob", c, r)               an ellipsoid region, one each side
+      ("streak", [a, b, ...], w0, w1)   a band along the points (left side) put onto the surface, half-width w0
+                                   tapering to w1
+      ("part", name, margin)       the surface of one shape part (and `margin` around it)
+      ("bib", {overrides})         the red fox's white face, throat and chest: top, curve, zface, wface, zchest,
+                                   wchest, bottom (see the code for what each moves)
+      ("nose",)                    the nose
+      ("tail_tip", u, teeth, depth)   the tail beyond the fraction u of its length, with a torn edge
+      ("tail_top", w)              the upper side of the tail (w: how far down the sides)
+      ("ear", t0), ("ear_back", t0), ("ear_front", t0, rim)   the ears above the fraction t0 of their length, their
+                                   backs, their fronts (rim 0..1 leaves that much of the edge out)
+      ("ear_inside", margin)       the ear hollows
+      ("leg_front", off)           the fronts of the legs and paws (ahead of the leg centre line + off)"""
+    S, s, kl = d.S, d.s, d.S["leg_stretch"]
+    tail = np.array(d.tail)
+    tail_len = float(np.sum(np.linalg.norm(np.diff(tail, axis=0), axis=1)))
+    tchain = Chain(tail, ["t"] * (len(tail) - 1), 0.01)
+
+    def seg_dist(p, a, b):
+        ab = b - a
+        t = np.clip(((p - a) @ ab) / (ab @ ab), 0, 1)
+        return np.linalg.norm(p - (a + t[:, None] * ab), axis=1), t
+
+    def ev(pc, p, q, qm):
+        kind, a = pc[0], pc[1:]
+        if kind in ("or", "and"):
+            return (np.minimum if kind == "or" else np.maximum).reduce([ev(x, p, q, qm) for x in a])
+        if kind == "not":
+            return -ev(a[0], p, q, qm)
+        if kind in ("y<", "y>", "z<", "z>"):
+            v = q[:, 1 if kind[0] == "y" else 2]
+            return v - a[0] if kind[1] == "<" else a[0] - v
+        if kind == "|x|<":
+            return qm[:, 0] - a[0]
+        if kind == "|x|>":
+            return a[0] - qm[:, 0]
+        if kind == "plane":
+            n = np.asarray(a[0], float)
+            return (qm - np.asarray(a[1], float)) @ (n / np.linalg.norm(n))
+        if kind == "blob":
+            c, r = np.asarray(a[0], float), np.asarray(a[1], float)
+            return (np.linalg.norm((qm - c) / r, axis=1) - 1) * r.min()
+        if kind == "streak":
+            pts = shapes.project(d.parts, np.array([d.P(np.array(x, float)) for x in a[0]]), 8)
+            pm = p * np.array([-1.0, 1, 1])
+            pm = np.where(p[:, :1] < 0, pm, p)
+            w0, w1 = a[1], a[2] if len(a) > 2 else a[1]
+            seg = np.linalg.norm(np.diff(pts, axis=0), axis=1)
+            cum = np.concatenate([[0.0], np.cumsum(seg)])
+            best, u = np.full(len(p), np.inf), np.zeros(len(p))
+            for i in range(len(pts) - 1):
+                dist, t = seg_dist(pm, pts[i], pts[i + 1])
+                better = dist < best
+                best[better], u[better] = dist[better], (cum[i] + t[better] * seg[i]) / cum[-1]
+            return best / s - (w0 + (w1 - w0) * u)
+        if kind == "bib":
+            b = dict(top=0.515, curve=0.25, zface=0.165, wface=0.4, zchest=0.215, wchest=0.06, bottom=0.185)
+            b.update(a[0] if a else {})
+            x, y, z = qm[:, 0], q[:, 1], q[:, 2]
+            face = util.smoothstep(0.40, 0.48, y)          # face above, throat and chest below, blended
+            top = y - (b["top"] + b["curve"] * x * x - 1.0 * np.maximum(0.0, 0.29 - z))
+            back = face * b["zface"] + (1 - face) * (b["zchest"] + 0.06 * util.smoothstep(0.42, 0.25, y)) - z
+            side = x - (face * b["wface"] + (1 - face) * (b["wchest"] + 0.05 * util.smoothstep(0.2, 0.44, y)))
+            return np.maximum.reduce([top, back, side, b["bottom"] - y])
+        if kind == "nose":
+            return d.nose.fn(p) / s - 0.0015
+        if kind == "tail_tip":
+            u, teeth, depth = a
+            ta, tb = tail[-3], tail[-1]
+            axis = (tb - ta) / np.linalg.norm(tb - ta)
+            r = p - ta
+            ang = np.arctan2(r @ np.cross(axis, [1.0, 0, 0]), r[:, 0]) / (2 * np.pi)
+            tip = (u + zigzag(ang + 0.1, teeth, depth)) - tchain.arc(p) / tail_len
+            return np.where(p[:, 2] < tail[0][2], tip, 1.0)
+        if kind == "tail_top":
+            best, up = np.full(len(p), np.inf), np.zeros(len(p))
+            for i in range(len(tail) - 1):
+                dist, t = seg_dist(p, tail[i], tail[i + 1])
+                c = tail[i] + t[:, None] * (tail[i + 1] - tail[i])
+                better = dist < best
+                best[better], up[better] = dist[better], (p[better, 1] - c[better, 1]) / dist[better].clip(1e-9)
+            along = tchain.arc(p) / tail_len
+            return np.maximum(-a[0] - up, np.where((p[:, 2] < tail[0][2]) & (along > 0.02), -1.0, 1.0))
+        if kind in ("ear", "ear_back", "ear_front"):
+            er0, er1 = S["ear_r"]
+            out = np.full(len(p), 1.0)
+            for (base, tip), ref in zip(d.ears, d.ear_refs):
+                ax = tip - base
+                t = ((p - base) @ ax) / (ax @ ax)
+                foot = base + np.clip(t, 0, 1)[:, None] * ax
+                rt = er0 + (er1 - er0) * np.clip(t, 0, 1)
+                f = np.maximum(np.linalg.norm(p - foot, axis=1) / s - rt - 0.01, a[0] - t)
+                n = ref - ax * (ref @ ax) / (ax @ ax)          # the ear's facing, square to its length
+                fwd = ((p - foot) @ (n / np.linalg.norm(n))) / s
+                if kind == "ear_back":
+                    f = np.maximum(f, fwd)
+                elif kind == "ear_front":                      # a[1]: how much of a rim to leave, 0..1
+                    f = np.maximum(f, a[1] * rt * S["ear_squash"] - fwd)
+                out = np.minimum(out, f)
+            return out
+        if kind == "part":
+            return next(x for x in d.parts if x.name == a[0]).fn(p) / s - a[1]
+        if kind == "ear_inside":
+            return np.minimum.reduce([h.fn(p) for h in d.hollows]) / s - a[0]
+        if kind == "leg_front":
+            (hf, zf), (hh, zh) = LEG_AXES
+            return np.where(q[:, 2] > 0, np.interp(q[:, 1], hf, zf), np.interp(q[:, 1], hh, zh)) + a[0] - q[:, 2]
+        raise ValueError(f"unknown zone piece {kind}")
+
+    def field(piece):
+        def fn(p):
+            q = (p - np.array([0.0, d.lift, 0.0])) / s if d.lift else p / s
+            q[:, 1] = unwarp_y(q[:, 1], kl)
+            qm = q * np.array([-1.0, 1, 1])
+            qm = np.where(q[:, :1] < 0, qm, q)
+            return ev(piece, p, q, qm) * s
+        return fn
+    return [(name, field(piece)) for name, piece in S["zones"]]
 
 
 def resample(points, n):
@@ -237,6 +554,68 @@ def resample(points, n):
         u = (t - cum[i]) / seg[i]
         out.append(pts[i] + (pts[i + 1] - pts[i]) * u)
     return out
+
+
+def untangle(V, F, parts, rounds=8):
+    """Decimation can leave triangles folded over in tight creases (a notch or crease in the shading): move the corners
+    of every triangle facing against the surface, and their neighbours, to the middle of their ring and back onto the
+    surface, until none is left."""
+    V = V.copy()
+    E = np.concatenate([F[:, [0, 1]], F[:, [1, 2]], F[:, [2, 0]]])
+    E = np.concatenate([E, E[:, ::-1]])
+    cnt = np.bincount(E[:, 0], minlength=len(V)).astype(float).clip(1)
+    first = None
+    for r in range(rounds):
+        a, b, c = V[F[:, 0]], V[F[:, 1]], V[F[:, 2]]
+        fn = np.cross(b - a, c - a)
+        fn /= np.linalg.norm(fn, axis=1, keepdims=True).clip(1e-12)
+        bad = np.einsum("ij,ij->i", fn, shapes.normals(parts, (a + b + c) / 3)) < -0.3
+        first = int(bad.sum()) if first is None else first
+        if not bad.any():
+            break
+        sel = np.zeros(len(V), bool)
+        sel[F[bad].ravel()] = True
+        late = r >= rounds // 2
+        if not late:
+            sel[E[sel[E[:, 0]], 1]] = True
+        acc = np.zeros_like(V)
+        np.add.at(acc, E[:, 0], V[E[:, 1]])
+        # back onto the surface at first; a fold that keeps coming back sits in a crease too tight to mesh: round it
+        V[sel] = acc[sel] / cnt[sel, None] if late else shapes.project(parts, acc[sel] / cnt[sel, None], 4)
+    log(f"untangled {first} folded triangles, {int(bad.sum())} left")
+    return V
+
+
+def refine(V, F, M, near, project):
+    """Split every edge with an end in `near` (bool per vertex) at its midpoint, moved onto the surface by `project`,
+    and each triangle into 2, 3 or 4 to match (an edge is split once for both its triangles: no cracks)."""
+    nF = len(F)
+    E = np.sort(np.concatenate([F[:, [0, 1]], F[:, [1, 2]], F[:, [2, 0]]]), axis=1)
+    key, inv = np.unique(E[:, 0] * len(V) + E[:, 1], return_inverse=True)
+    split = np.zeros(len(key), bool)
+    split[inv] = near[E[:, 0]] | near[E[:, 1]]
+    mid = np.full(len(key), -1)
+    mid[split] = len(V) + np.arange(split.sum())
+    a, b = key[split] // len(V), key[split] % len(V)
+    V = np.concatenate([V, project((V[a] + V[b]) / 2)])
+    m = mid[inv].reshape(3, nF).T
+    F2, M2 = [], []
+    for f, ms, mat in zip(F, m, M):
+        k = int((ms >= 0).sum())
+        if k == 0:
+            F2.append(f)
+            M2.append(mat)
+            continue
+        # turn the triangle so the split edges come first: (v0 v1) split, then (v1 v2)
+        r = next(r for r in range(3) if ms[r] >= 0 and (k == 1 or ms[(r + 1) % 3] >= 0 or k == 3))
+        v0, v1, v2 = f[r], f[(r + 1) % 3], f[(r + 2) % 3]
+        m0, m1, m2 = ms[r], ms[(r + 1) % 3], ms[(r + 2) % 3]
+        tris = {1: [(v0, m0, v2), (m0, v1, v2)],
+                2: [(m0, v1, m1), (v0, m0, m1), (v0, m1, v2)],
+                3: [(v0, m0, m2), (m0, v1, m1), (m2, m1, v2), (m0, m1, m2)]}[k]
+        F2 += tris
+        M2 += [mat] * len(tris)
+    return V, np.array(F2, dtype=F.dtype), np.array(M2, dtype=M.dtype)
 
 
 # ---------------------------------------------------------------- build
@@ -255,10 +634,15 @@ def build(plan, with_outline=False):
 
     # body surface
     V, F = shapes.body_mesh(d.parts, S["grid"] * s, S["body_tris"])
+    if S["untangle"]:
+        V = untangle(V, F, d.parts)
     Vsurf, Fsurf = V.copy(), F.copy()
     Mi = np.zeros(len(F), dtype=np.int64)
     zone_mats = [z[0] for z in d.zones]
     for i, (name, fn) in enumerate(d.zones):
+        if name in S["fine_zones"]:     # a thin marking: split the triangles along it first so its edge runs clean
+            for near in (0.01, 0.005):
+                V, F, Mi = refine(V, F, Mi, fn(V) < near * s, lambda q: shapes.project(d.parts, q, 2))
         V, F, Mi = patterns.paint(V, F, Mi, fn(V), i + 1, project=lambda q: shapes.project(d.parts, q, 2))
     N = shapes.normals(d.parts, V)
     log(f"zones painted: {len(F)} triangles")
@@ -268,7 +652,7 @@ def build(plan, with_outline=False):
     eyes_V, eyes_F, eyes_N, eyes_M = [], [], [], []
     base = len(zone_mats) + 1
     for side in (1, -1):
-        at = np.array(e["at"]) * np.array([side, 1, 1]) * s
+        at = d.P(np.array(e["at"], float) * np.array([side, 1, 1]))
         surf = shapes.project(d.parts, at[None, :], 8)[0]
         n = shapes.normals(d.parts, surf[None, :])[0]
         c = surf - n * e["r"] * s * e["sink"]
@@ -297,7 +681,7 @@ def build(plan, with_outline=False):
     W = rig.skin(d.parts, V, d.bone_names, S["sigma"] * s)
     We = np.zeros((len(V_all) - len(V), len(d.bone_names)))
     We[:, d.bone_names.index("head")] = 1
-    rig.bind(body, arm, np.concatenate([W, We]), d.bone_names)
+    Wb = rig.bind(body, arm, np.concatenate([W, We]), d.bone_names)
     meshes = [body]
     shell_obj = None
     if with_outline:
@@ -313,6 +697,7 @@ def build(plan, with_outline=False):
     m = Model()
     m.design, m.armature, m.body, m.outline, m.meshes = d, arm, body, shell_obj, meshes
     m.rest_V = V_all
+    m.skin = (V, Wb[:len(V)])      # the body's rest vertices and bound weights, to measure posed points
     m.speeds = {}
     m.actions = {}
     make_clips(m)
@@ -506,7 +891,7 @@ def eat_frames(po, m):
     """Lower the head to the ground, nibble, look up. The neck bend is scaled until the nose reaches the ground."""
     s = m.design.s
     T = CLIPS["Eat"]
-    nose = np.array([0, 0.505, 0.472]) * s
+    nose = m.design.P(m.design.mz((0, 0.505, 0.472)))
 
     # a bow: the body tips forward over planted front paws (the elbows bend), then the short neck and the big head
     # tip down the rest of the way
@@ -560,19 +945,46 @@ def look_frames(po):
     return out
 
 
+def sit_tilt(d):
+    """How far the body tips back to sit (radians): the preset's `sit_tilt`, or if that is None as far as brings the
+    rump (the lowest points of the torso and haunch ellipsoids, turned about the shoulder) as low as the fox's goes."""
+    if d.S["sit_tilt"] is not None:
+        return d.S["sit_tilt"]
+
+    def low(S, th):
+        Q = warp(np.array([0, 0.33, 0.17]), S["leg_stretch"])
+        out = []
+        for key in ("torso", "haunch"):
+            c, r = warp(np.array(S[key][0], float), S["leg_stretch"]), S[key][1]
+            yc = Q[1] - (c[2] - Q[2]) * math.sin(th) + (c[1] - Q[1]) * math.cos(th)
+            out.append(yc - math.hypot(r[1] * math.cos(th), r[2] * math.sin(th)))
+        return min(out)
+    target = low(dict(DEFAULTS, **FOX), -0.62)
+    lo, hi = -1.2, 0.0
+    for _ in range(40):
+        mid = (lo + hi) / 2
+        lo, hi = (lo, mid) if low(d.S, mid) > target else (mid, hi)
+    log(f"sit tilt {lo:.3f} rad")
+    return lo
+
+
 def sit_frames(po, m):
     """Sit down: the body pivots about the shoulders, the hind paws step in and fold flat, the tail curls round."""
     d = m.design
     s = d.s
     sk = po.skel
     T = CLIPS["Sit"]
-    Q = Vector(bl(np.array([0, 0.33, 0.17]) * s))
+    Q = Vector(bl(d.P((0, 0.33, 0.17))))
     H = sk.rest_head("hips")
-    out = []
     n = int(T * FPS)
-    theta_max = -0.62
-    for f in range(n + 1):
-        t = f / FPS
+
+    def hip_shift(th):
+        dy, dz = np.array(d.S["spine"][0][1:]) - np.array([0.33, 0.17])
+        return dz * math.cos(th) + dy * math.sin(th) - dz
+
+    def pose(t, theta_max, fx=1.0):
+        """fx: the share of sit_flex the hind feet fold by (the toes keep their angle)."""
+        c = theta_max / -0.62               # 1 for the fox: the neck and head make up the body's tilt
         down = smooth_pulse(t, 0.0, T, 1.1)
         step = util.ease(min(1.0, max(0.0, (t - 0.15) / 0.8))) if t < 2.0 else \
             util.ease(min(1.0, max(0.0, (3.85 - t) / 0.8)))
@@ -582,22 +994,76 @@ def sit_frames(po, m):
         off = (Q - H) - R @ (Q - H)
         breath = 0.01 * math.sin(2 * math.pi * t / 1.6) * smooth_pulse(t, 1.0, 3.0, 0.3)
         body = po.body(hips=(0, 0, 0), hips_rot=(th, 0, 0),
-                       spine=((0.05 * down, 0, 0), (0.05 * down + breath, 0, 0), (0.08 * down, 0, 0)),
-                       neck=((0.15 * down, 0, 0), (0.2 * down, 0, 0)), head=(0.27 * down, 0, 0),
+                       spine=((0.05 * down * c, 0, 0), (0.05 * down * c + breath, 0, 0), (0.08 * down * c, 0, 0)),
+                       neck=((0.15 * down * c, 0, 0), (0.2 * down * c, 0, 0)), head=(0.27 * down * c, 0, 0),
                        ears=((-0.05 * down, 0, 0), (-0.05 * down, 0, 0)),
-                       tail=[(1.15 * down if i == 0 else 0.02 * down, -0.3 * down if i > 0 else -0.1 * down, 0)
-                             for i in range(TAIL_BONES)])
+                       tail=[(d.S["sit_tail"] * down if i == 0 else 0.02 * down,
+                              -0.3 * down if i > 0 else -0.1 * down, 0) for i in range(TAIL_BONES)])
         rest_rot = sk.rest["hips"].to_3x3()
         body["hips"] = Matrix.Translation(rest_rot.inverted() @ off) @ body["hips"]
         feet = {}
+        step_len = d.S["sit_step"]
+        if step_len is None:     # the paws keep up with the hips, which slide forward as the body tips back
+            step_len = 0.11 + hip_shift(theta_max) - hip_shift(-0.62)
         for leg in ("LH", "RH"):
             r = po.rest[leg]
             D0 = r["D"]
-            D_sit = D0 + Vector(bl((0, 0, 0.11 * s)))
+            D_sit = D0 + Vector(bl((0, 0, step_len * s)))
             D = D0.lerp(D_sit, step) + Vector((0, 0, lift))
-            feet[leg] = dict(at=util.from_bl(D), flex=-1.0 * down, curl=1.0 * down)
-        out.append(po.solve(body, feet)[0])
-    return out
+            if fx == 1.0:
+                feet[leg] = dict(at=util.from_bl(D), flex=d.S["sit_flex"] * down, curl=1.0 * down)
+            else:
+                feet[leg] = dict(at=util.from_bl(D), flex=d.S["sit_flex"] * fx * down,
+                                 curl=(1.0 + d.S["sit_flex"] * (1.0 - fx)) * down)
+        return body, feet
+
+    theta_max = sit_tilt(d)
+    if d.S["sit_tilt"] is None:
+        # tip back less if the folded hind leg would push its knee or hock through the floor
+        r_leg = 0.044 * s * d.S["leg_r"]
+        saved = dict(po.miss)
+
+        def clear(th):
+            P = po.solve(*pose(2.0, th))[1]
+            knee_ahead = sk.frame(P, "thigh.L").translation.y - sk.frame(P, "shin.L").translation.y
+            # the hock may sink as far as the fox's does (about 1.5 cm at the fox's size)
+            low = min(sk.frame(P, "shin.L").translation.z, sk.frame(P, "hindfoot.L").translation.z + 0.015 * s)
+            return min(low - r_leg, knee_ahead)
+        if clear(theta_max) < 0:
+            lo, hi = theta_max, 0.0
+            for _ in range(25):
+                mid = (lo + hi) / 2
+                lo, hi = (mid, hi) if clear(mid) < 0 else (lo, mid)
+            theta_max = hi
+            log(f"sit tilt eased to {hi:.3f} rad to keep the hind legs above the floor")
+        po.miss = saved
+    fx = 1.0
+    if d.S["ground"]:
+        # the hock lies on the floor, not in it: fold the hind feet less flat until the skinned hock clears it
+        saved = dict(po.miss)
+        V, W = m.skin
+        names = np.array(d.bone_names)
+        sel = np.isin(names[W.argmax(1)], ["hindfoot.L"])
+        Vb, Ws = util.bl_np(V[sel]), W[sel]
+        used = np.nonzero(Ws.any(0))[0]
+
+        def low(f):
+            P = po.solve(*pose(2.0, theta_max, f))[1]
+            out = np.zeros_like(Vb)
+            for j in used:
+                X = np.array(P[names[j]] @ sk.rest[names[j]].inverted())
+                out += Ws[:, j:j + 1] * (Vb @ X[:3, :3].T + X[:3, 3])
+            return out[:, 2].min()
+        sink = low(1.0)
+        if sink < 0 and low(0.0) >= 0:
+            lo, hi = 0.0, 1.0
+            for _ in range(20):
+                mid = (lo + hi) / 2
+                lo, hi = (mid, hi) if low(mid) >= 0 else (lo, mid)
+            fx = lo
+            log(f"sit hocks raised {-sink * 1000:.1f} mm onto the floor (feet fold {fx:.2f} of sit_flex)")
+        po.miss = saved
+    return [po.solve(*pose(f / FPS, theta_max, fx))[0] for f in range(n + 1)]
 
 
 # ---------------------------------------------------------------- checks
@@ -630,6 +1096,23 @@ def check_spec(plan, m):
         for leg, (bones, _) in LEGS.items():
             feet.append((bones[3], clip, m.speeds[clip]))
     return dict(clips=CLIPS, gaits=GAITS, measure=measure, feet=feet, facing=("head", "hips"))
+
+
+FLOOR_HZ = 120          # the floor check samples every clip this often, between the keyframes too
+FLOOR_DEPTH = 0.005     # no skinned vertex deeper than this under the floor at any moment (m)
+
+
+def extra_checks(path, m, report):
+    """Every clip sampled at FLOOR_HZ from the exported file, all skinned vertices as an engine draws them: none
+    more than FLOOR_DEPTH under the floor at any moment."""
+    from common.glbcheck import GLB
+    from common.pieces import skinned_positions
+    g = GLB(path)
+    for name, clip in g.clips().items():
+        n = int(round(clip["duration"] * FLOOR_HZ))
+        low, k = min((float(skinned_positions(g, g.pose_at(clip, k / FLOOR_HZ))[:, 1].min()), k) for k in range(n + 1))
+        report.check(f"{name} within {FLOOR_DEPTH * 1000:.0f} mm of the floor at {FLOOR_HZ} Hz", low >= -FLOOR_DEPTH,
+                     f"lowest point {low * 1000:+.1f} mm at {k / FLOOR_HZ:.3f} s over {n + 1} samples")
 
 
 # ---------------------------------------------------------------- pictures
@@ -671,6 +1154,11 @@ def render_all(plan, m, report, args):
     R = float(np.linalg.norm(V - V.mean(0), axis=1).max())
     q = 0.4 if args.quick else 1.0
     studio = render.Studio(m.armature, m.meshes, R, H, samples=int(48 * q))
+    for ob in m.meshes:     # Cycles shades a coarse smooth mesh in facets where light grazes it; this softens that
+        try:
+            ob.shadow_terminator_geometry_offset = 0.6
+        except AttributeError:
+            pass
     if m.outline is not None:
         m.outline.hide_render = True
 

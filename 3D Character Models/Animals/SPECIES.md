@@ -14,7 +14,7 @@ once a session has it in its brief, and "built, approved" once its gate passed a
 | 4 | African lion (*Panthera leo*) | `lion` | – | `Mammals/lion.glb` |  |
 | 5 | African lioness (*Panthera leo*) | `lioness` | – | `Mammals/lioness.glb` |  |
 | 6 | American bison (*Bison bison*) | `bison` | – | `Mammals/bison.glb` |  |
-| 7 | Arctic fox (*Vulpes lagopus*) | `arctic-fox` | – | `Mammals/arctic-fox.glb` | in progress (quadruped batch 1) |
+| 7 | Arctic fox (*Vulpes lagopus*) | `arctic-fox` | – | `Mammals/arctic-fox.glb` | built, approved |
 | 8 | Asian elephant (*Elephas maximus*) | `asian-elephant` | trunk | `Mammals/asian-elephant.glb` |  |
 | 9 | Bengal tiger (*Panthera tigris tigris*) | `tiger` | – | `Mammals/tiger.glb` |  |
 | 10 | Boer goat (*Capra hircus (Boer)*) | `goat` | – | `Mammals/goat.glb` |  |
@@ -24,7 +24,7 @@ once a session has it in its brief, and "built, approved" once its gate passed a
 | 14 | Cheetah (*Acinonyx jubatus*) | `cheetah` | – | `Mammals/cheetah.glb` |  |
 | 15 | Common hippopotamus (*Hippopotamus amphibius*) | `hippopotamus` | – | `Mammals/hippopotamus.glb` |  |
 | 16 | Common raccoon (*Procyon lotor*) | `raccoon` | – | `Mammals/raccoon.glb` |  |
-| 17 | Coyote (*Canis latrans*) | `coyote` | – | `Mammals/coyote.glb` | in progress (quadruped batch 1) |
+| 17 | Coyote (*Canis latrans*) | `coyote` | – | `Mammals/coyote.glb` | built, approved |
 | 18 | Crested porcupine (*Hystrix cristata*) | `porcupine` | – | `Mammals/porcupine.glb` |  |
 | 19 | Dachshund (*Canis familiaris (smooth-haired Dachshund)*) | `dachshund` | – | `Mammals/dachshund.glb` |  |
 | 20 | Domestic shorthair cat (*Felis catus (grey tabby domestic shorthair)*) | `house-cat` | – | `Mammals/house-cat.glb` |  |
@@ -37,14 +37,14 @@ once a session has it in its brief, and "built, approved" once its gate passed a
 | 27 | European hedgehog (*Erinaceus europaeus*) | `hedgehog` | – | `Mammals/hedgehog.glb` |  |
 | 28 | European mole (*Talpa europaea*) | `mole` | – | `Mammals/mole.glb` |  |
 | 29 | European rabbit (*Oryctolagus cuniculus*) | `rabbit` | hop | `Mammals/rabbit.glb` |  |
-| 30 | Fennec fox (*Vulpes zerda*) | `fennec-fox` | – | `Mammals/fennec-fox.glb` | in progress (quadruped batch 1) |
+| 30 | Fennec fox (*Vulpes zerda*) | `fennec-fox` | – | `Mammals/fennec-fox.glb` | built, approved |
 | 31 | Ferret (*Mustela furo*) | `ferret` | – | `Mammals/ferret.glb` |  |
 | 32 | German shepherd (*Canis familiaris (German Shepherd)*) | `german-shepherd` | – | `Mammals/german-shepherd.glb` |  |
 | 33 | Giant anteater (*Myrmecophaga tridactyla*) | `anteater` | – | `Mammals/anteater.glb` |  |
 | 34 | Giant panda (*Ailuropoda melanoleuca*) | `giant-panda` | – | `Mammals/giant-panda.glb` |  |
 | 35 | Golden hamster (*Mesocricetus auratus*) | `hamster` | – | `Mammals/hamster.glb` |  |
 | 36 | Golden retriever (*Canis familiaris (Golden Retriever)*) | `golden-retriever` | – | `Mammals/golden-retriever.glb` |  |
-| 37 | Grey wolf (*Canis lupus*) | `grey-wolf` | – | `Mammals/grey-wolf.glb` | in progress (quadruped batch 1) |
+| 37 | Grey wolf (*Canis lupus*) | `grey-wolf` | – | `Mammals/grey-wolf.glb` | built, approved |
 | 38 | Hereford bull (*Bos taurus (Hereford)*) | `bull` | – | `Mammals/bull.glb` |  |
 | 39 | Holstein Friesian cow (*Bos taurus (Holstein Friesian)*) | `cow` | – | `Mammals/cow.glb` |  |
 | 40 | Horse (*Equus ferus caballus*) | `horse` | – | `Mammals/horse.glb` |  |
@@ -257,7 +257,7 @@ once a session has it in its brief, and "built, approved" once its gate passed a
 
 | # | Species | id | Options | Output file | Status |
 |---|---|---|---|---|---|
-| 205 | Common frog (*Rana temporaria*) | `frog` | – | `Amphibians/frog.glb` | in progress (hopper pilot) |
+| 205 | Common frog (*Rana temporaria*) | `frog` | – | `Amphibians/frog.glb` | built, approved |
 | 206 | American bullfrog (*Lithobates catesbeianus*) | `bullfrog` | – | `Amphibians/bullfrog.glb` |  |
 | 207 | Blue poison dart frog (*Dendrobates tinctorius (azureus)*) | `poison-dart-frog` | – | `Amphibians/poison-dart-frog.glb` |  |
 | 208 | Common toad (*Bufo bufo*) | `toad` | – | `Amphibians/toad.glb` |  |

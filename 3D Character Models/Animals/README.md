@@ -17,6 +17,10 @@ every generator now has a built pilot.
 | Animal | File | Generator | Triangles | Size | Real size | Clips | Ground speed |
 |---|---|---|---|---|---|---|---|
 | Red fox (*Vulpes vulpes*) | `Mammals/red-fox.glb` | `quadruped` | 10,720 | 412 KB | head-body 0.69 m, shoulder 0.44 m, tail 0.43 m | Idle, Walk, Run, Eat, Look, Sit | Walk 0.38 m/s, Run 1.50 m/s |
+| Arctic fox (*Vulpes lagopus*) | `Mammals/arctic-fox.glb` | `quadruped` | 9,200 | 377 KB | head-body 0.54 m, shoulder 0.28 m, tail 0.31 m | Idle, Walk, Run, Eat, Look, Sit | Walk 0.32 m/s, Run 1.26 m/s |
+| Fennec fox (*Vulpes zerda*) | `Mammals/fennec-fox.glb` | `quadruped` | 10,986 | 417 KB | head-body 0.37 m, shoulder 0.20 m, tail 0.24 m | Idle, Walk, Run, Eat, Look, Sit | Walk 0.21 m/s, Run 0.82 m/s |
+| Coyote (*Canis latrans*) | `Mammals/coyote.glb` | `quadruped` | 10,698 | 411 KB | head-body 0.87 m, shoulder 0.58 m, tail 0.36 m | Idle, Walk, Run, Eat, Look, Sit | Walk 0.44 m/s, Run 1.75 m/s |
+| Grey wolf (*Canis lupus*) | `Mammals/grey-wolf.glb` | `quadruped` | 11,110 | 421 KB | head-body 1.30 m, shoulder 0.76 m, tail 0.40 m | Idle, Walk, Run, Eat, Look, Sit | Walk 0.67 m/s, Run 2.65 m/s |
 | Rock dove (*Columba livia*) | `Birds/pigeon.glb` | `bird` | 10,128 | 315 KB | length 0.33 m, wingspan 0.65 m | Idle, Walk, Peck, Fly, Glide | Walk 0.25 m/s |
 | Ocellaris clownfish (*Amphiprion ocellaris*) | `Fish/clownfish.glb` | `fish` | 11,414 | 296 KB | total length 0.08 m | Swim, Idle, Dart | Swim 0.095 m/s |
 | Western honey bee (*Apis mellifera*) | `Insects and Arachnids/honeybee.glb` | `arthropod` | 10,854 | 365 KB | body 12.5 mm, wingspan 18 mm | Idle, Walk, Fly, Sting | Walk 0.0075 m/s |
@@ -53,6 +57,8 @@ are bound fully to one bone each, so they never stretch.
   `tail.1` to `tail.6`; front legs `upperarm`, `forearm`, `frontfoot`, `fronttoe`; hind legs `thigh`, `shin`,
   `hindfoot`, `hindtoe`; each leg `.L` and `.R`. 33 bones.
 - `hips` is the only bone that moves (translates) as well as turns; every other bone only rotates.
+- The arctic fox, fennec fox, coyote and grey wolf are presets of the same generator with the same 33 bones: only
+  the bone positions, the shape and the colours differ.
 
 ### `bird` (pigeon)
 
@@ -215,13 +221,15 @@ Clips at 30 fps. They play in place, with no root motion: move and turn the anim
 | Clip | Length | Loops | Motion |
 |---|---|---|---|
 | `Idle` | 4.0 s | yes | Breathing, a slow tail sway, an ear flick on each side, small head moves |
-| `Walk` | 0.8 s | yes | Lateral-sequence walk (left hind, left fore, right hind, right fore); planted paws move back at 0.38 m/s |
-| `Run` | 0.4 s | yes | Gallop with the spine flexing and a flight phase; planted paws move back at 1.50 m/s |
+| `Walk` | 0.8 s | yes | Lateral-sequence walk (left hind, left fore, right hind, right fore); planted paws move back at the animal's Walk speed (table above; red fox 0.38 m/s) |
+| `Run` | 0.4 s | yes | Gallop with the spine flexing and a flight phase; planted paws move back at the animal's Run speed (red fox 1.50 m/s) |
 | `Eat` | 3.2 s | no | Bows down until the nose reaches the ground, nibbles, looks up again |
 | `Look` | 3.0 s | no | Turns its head to its left, then to its right, then back |
-| `Sit` | 4.0 s | no | Sits down (hind paws step in and fold flat, the tail curls round), holds, stands up |
+| `Sit` | 4.0 s | no | Sits down (the body tips back as far as the animal's legs allow, the hind paws step in and fold down, the tail curls round), holds, stands up |
 
 Move the animal at a gait's ground speed (times any scale you apply) and its planted feet won't slide.
+No vertex goes more than 5 mm under the floor at any moment of any clip (checked at 120 Hz), except in the red
+fox's `Sit`, whose hocks still sink 12 mm.
 
 Every clip except the two gaits starts and ends exactly in the rest pose, the animal's natural standing stance. A
 walk or run cycle can't have all four feet on their rest spots at once, so `Walk` and `Run` instead start and end on
