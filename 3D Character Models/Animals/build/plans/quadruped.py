@@ -61,6 +61,7 @@ SHAPES = {
         socks=(0.115, 0.105),          # top of the black socks, front and hind (m)
         ear_tip=(0.68, 0.62),          # fraction up the ear where the dark tip starts, front and back face
         tail_tip=0.72,                 # fraction along the tail where the white tip starts
+        ground=True,
     ),
 }
 
@@ -90,8 +91,14 @@ DEFAULTS = dict(
     fine_zones=(),                                     # zones thin enough to need finer triangles along them
     untangle=False,                                    # relax triangles the decimation left folded over in creases
     ground=False,                                      # lift the rest stance onto the floor; sitting hocks lie on it
+    body_stretch=1.0,                                  # trunk length between the legs (Z_BAND) factor
+    ear_drop=False,                                    # ears hang down beside the cheeks, flat against them, no hollow
+    sit_ease_hock=True,                                # the fitted sit tilt also eases to keep the hocks up
+    eat_mesh=False,                                    # the Eat bow stops before the body or head nears the floor
+    eat_bow=1.0,                                       # how far the body tips forward in Eat (the neck bends the rest)
 )
 LEG_BAND = (0.07, 0.24)
+Z_BAND = (-0.08, 0.11)         # the trunk between the hind and fore legs, which body_stretch lengthens
 
 
 def preset(plan):
@@ -99,14 +106,22 @@ def preset(plan):
     return S, plan["size"]["length_m"] / S["length"]
 
 
-def warp(p, k):
-    """Stretch preset heights between LEG_BAND by k (longer or shorter legs); everything above moves with it."""
-    if k == 1.0:
+def warp(p, k, kz=1.0):
+    """Stretch preset heights between LEG_BAND by k (longer or shorter legs); everything above moves with it. kz
+    stretches the trunk between Z_BAND (between the fore and hind legs) about its middle: the legs, the head and the
+    tail move out with it."""
+    if k == 1.0 and kz == 1.0:
         return p
-    y0, y1 = LEG_BAND
     q = np.array(p, float)
-    y = q[..., 1]
-    q[..., 1] = np.where(y < y0, y, np.where(y < y1, y0 + (y - y0) * k, y + (y1 - y0) * (k - 1)))
+    if k != 1.0:
+        y0, y1 = LEG_BAND
+        y = q[..., 1]
+        q[..., 1] = np.where(y < y0, y, np.where(y < y1, y0 + (y - y0) * k, y + (y1 - y0) * (k - 1)))
+    if kz != 1.0:
+        z0, z1 = Z_BAND
+        zc, h = (z0 + z1) / 2, (z1 - z0) / 2
+        z = q[..., 2] - zc
+        q[..., 2] = zc + np.where(np.abs(z) < h, z * kz, z + np.sign(z) * h * (kz - 1))
     return q
 
 
@@ -115,6 +130,15 @@ def unwarp_y(y, k):
         return y
     y0, y1 = LEG_BAND
     return np.where(y < y0, y, np.where(y < y0 + (y1 - y0) * k, y0 + (y - y0) / k, y - (y1 - y0) * (k - 1)))
+
+
+def unwarp_z(z, kz):
+    if kz == 1.0:
+        return z
+    z0, z1 = Z_BAND
+    zc, h = (z0 + z1) / 2, (z1 - z0) / 2
+    z = z - zc
+    return zc + np.where(np.abs(z) < h * kz, z / kz, z - np.sign(z) * h * (kz - 1))
 
 
 def bent_tail(scale, droop, length=1.0):
@@ -190,6 +214,55 @@ SHAPES["grey-wolf"] = dict(
                      ("and", ("y<", 0.19), ("|x|<", 0.08), ("z<", 0.14), ("z>", -0.13)))),
            ("black", ("nose",))],
 )
+WOLF = SHAPES["grey-wolf"]
+DOG = dict(sit_ease_hock=False, eat_mesh=True)     # ground lays the sitting hocks on the floor instead
+TAIL_UNDER = ("and", ("part", "tail", 0.004), ("not", ("tail_top", 0.15)), ("z<", -0.23))   # the tail's underside
+# dogs: the shepherd and the husky start from the wolf; the retriever and the dachshund have drop ears
+GSD_MUZZLE = ("and", ("or", ("part", "muzzle", 0.008), ("part", "chin", 0.01)),      # the black muzzle, not the eyes
+              ("not", ("blob", (0.105, 0.565, 0.40), (0.07, 0.06, 0.07))))
+SHAPES["german-shepherd"] = dict(
+    WOLF, **DOG, length=0.753, leg_stretch=1.05, ruff=0.9,
+    skull=((0, 0.595, 0.19), (0.205, 0.17, 0.165)), cheek=((0.105, 0.50, 0.255), (0.11, 0.085, 0.10)),
+    muzzle=(1.35, 1.1), muzzle_tip=1.3, muzzle_k=0.07,
+    ear=((0.14, 0.69, 0.17), (0.225, 0.905, 0.17)), ear_r=(0.10, 0.014),
+    tail=bent_tail(0.655, 0.75), tail_r=[0.04, 0.055, 0.066, 0.066, 0.056, 0.036, 0.008],
+    zones=[("saddle", ("or", ("blob", (0, 0.52, -0.04), (0.22, 0.27, 0.22)), ("tail_top", 0.2))),
+           ("mask", ("or", ("nose",), ("ear", 0.22), GSD_MUZZLE)),
+           ("pale", ("or", ("and", ("bib", dict(top=0.50, curve=0.5, wchest=0.07)), ("not", GSD_MUZZLE)), TAIL_UNDER,
+                     ("y<", 0.1), ("and", ("ear_inside", 0.004), ("not", ("ear", 0.78)))))],
+)
+SHAPES["siberian-husky"] = dict(
+    WOLF, **DOG, length=0.70, leg_stretch=1.15, ruff=1.2,
+    muzzle=(1.0, 1.1), muzzle_tip=1.3,
+    ear=((0.12, 0.70, 0.17), (0.165, 0.86, 0.17)), ear_r=(0.085, 0.016),
+    tail=bent_tail(0.53, 0.6), tail_r=[0.045, 0.065, 0.078, 0.078, 0.065, 0.042, 0.01],
+    zones=[("white", ("or", ("bib", dict(top=0.61, curve=0.6, wchest=0.10)), ("y<", 0.2), ("ear_front", 0.08, 0.35),
+                      TAIL_UNDER)),
+           ("charcoal", ("or", ("and", ("|x|<", 0.016), ("y>", 0.55), ("z>", 0.22), ("z<", 0.40)),
+                         ("and", ("|x|<", 0.02), ("y>", 0.37), ("z<", 0.12), ("z>", -0.2)))),
+           ("black", ("nose",))],
+)
+SHAPES["golden-retriever"] = dict(
+    WOLF, **DOG, length=0.74, leg_stretch=0.9, ruff=0,
+    torso=((0, 0.30, 0.02), (0.12, 0.125, 0.24)),
+    skull=((0, 0.595, 0.19), (0.225, 0.175, 0.165)), muzzle=(1.05, 1.3), muzzle_tip=1.7, muzzle_k=0.07, nose_r=1.0,
+    ear_drop=True, ear=((0.20, 0.67, 0.17), (0.245, 0.47, 0.19)), ear_r=(0.042, 0.066), ear_squash=0.35,
+    tail=bent_tail(0.6, -0.55), tail_r=[0.04, 0.06, 0.075, 0.08, 0.07, 0.045, 0.01],
+    zones=[("cream", ("or", ("bib", dict(top=0.46, curve=0.0, wchest=0.08)), TAIL_UNDER,
+                      ("and", ("y<", 0.2), ("|x|<", 0.075), ("z<", 0.14), ("z>", -0.12)))),
+           ("black", ("nose",))],
+)
+SHAPES["dachshund"] = dict(
+    WOLF, **DOG, length=0.753, leg_stretch=0.3, body_stretch=1.15, eat_bow=0.25, sit_tail=0.7,
+    ruff=0, paw=1.0, leg_r=1.0, sit_flex=-1.0,
+    torso=((0, 0.29, 0.02), (0.10, 0.105, 0.26)), chest=((0, 0.28, 0.17), (0.11, 0.13, 0.12)),
+    haunch=((0.065, 0.29, -0.135), (0.075, 0.10, 0.09)), neck_r=(0.085, 0.10, 0.09),
+    skull=((0, 0.595, 0.19), (0.19, 0.165, 0.17)), cheek=((0.095, 0.50, 0.255), (0.10, 0.08, 0.10)),
+    muzzle=(1.25, 0.9), muzzle_tip=1.2, muzzle_k=0.07, nose_r=1.0,
+    ear_drop=True, ear=((0.17, 0.66, 0.16), (0.215, 0.43, 0.19)), ear_r=(0.048, 0.08), ear_squash=0.32,
+    tail=bent_tail(0.6, -0.7), tail_r=[0.03, 0.035, 0.033, 0.028, 0.022, 0.015, 0.006],
+    zones=[("ears", ("part", "ear", 0.002)), ("black", ("nose",))],
+)
 
 
 # ---------------------------------------------------------------- the design: parts, bones, zones
@@ -201,11 +274,11 @@ class Design:
 def design(plan, lift=0.0):
     """lift: metres the whole animal is raised (ground: as far as puts the lowest paw on the floor)."""
     S, s = preset(plan)
-    k_leg = S["leg_stretch"]
+    k_leg, kz = S["leg_stretch"], S["body_stretch"]
     Lm, Tm = S["muzzle"]
     up = np.array([0.0, lift, 0.0])
-    P = (lambda p: warp(np.asarray(p, float), k_leg) * s + up) if lift else \
-        (lambda p: warp(np.asarray(p, float), k_leg) * s)       # noqa: E731  scale a preset point
+    P = (lambda p: warp(np.asarray(p, float), k_leg, kz) * s + up) if lift else \
+        (lambda p: warp(np.asarray(p, float), k_leg, kz) * s)       # noqa: E731  scale a preset point
     M = lambda p: P(np.asarray(p, float) * np.array([-1, 1, 1]))   # noqa: E731  mirrored to the right side
     R = lambda r: np.asarray(r, float) * s                  # noqa: E731  scale preset radii (never warped)
 
@@ -302,6 +375,13 @@ def design(plan, lift=0.0):
             off2 = (np.array(ref) * 0.014 + np.array([0, -0.014, 0])) * s * f
         else:
             ref, off1, off2 = (0, 0, 1), R((0, 0.0, 0.03)) * f, R((0, -0.014, 0.014)) * f
+        if S["ear_drop"]:       # a flap hanging from the skull, flat against the cheek: its facing points outward
+            ref = (1.0 if side == "L" else -1.0, 0.0, 0.0)
+            parts.append(round_cone(f"ear.{side}", base, tip, er0 * s, er1 * s, squash=(1.0, S["ear_squash"]),
+                                    ref=ref, k=0.008 * s, bind={f"ear.{side}": 1}))
+            d.ears.append((base, tip))
+            d.ear_refs.append(np.array(ref, float))
+            continue
         parts.append(round_cone(f"ear.{side}", base, tip, er0 * s, er1 * s, squash=(1.0, S["ear_squash"]),
                                 ref=ref, k=0.03 * s, bind={f"ear.{side}": 1}))
         hb = base + off1 + (tip - base) * 0.32
@@ -524,7 +604,9 @@ def make_zones(d):
                 out = np.minimum(out, f)
             return out
         if kind == "part":
-            return next(x for x in d.parts if x.name == a[0]).fn(p) / s - a[1]
+            # a part, or both sides' ("ear": ear.L and ear.R)
+            return np.minimum.reduce([x.fn(p) for x in d.parts if x.name in (a[0], a[0] + ".L", a[0] + ".R")]) \
+                / s - a[1]
         if kind == "ear_inside":
             return np.minimum.reduce([h.fn(p) for h in d.hollows]) / s - a[0]
         if kind == "leg_front":
@@ -536,6 +618,7 @@ def make_zones(d):
         def fn(p):
             q = (p - np.array([0.0, d.lift, 0.0])) / s if d.lift else p / s
             q[:, 1] = unwarp_y(q[:, 1], kl)
+            q[:, 2] = unwarp_z(q[:, 2], S["body_stretch"])
             qm = q * np.array([-1.0, 1, 1])
             qm = np.where(q[:, :1] < 0, qm, q)
             return ev(piece, p, q, qm) * s
@@ -892,18 +975,33 @@ def eat_frames(po, m):
     s = m.design.s
     T = CLIPS["Eat"]
     nose = m.design.P(m.design.mz((0, 0.505, 0.472)))
+    eb = m.design.S["eat_bow"]
 
     # a bow: the body tips forward over planted front paws (the elbows bend), then the short neck and the big head
     # tip down the rest of the way
     def down_body(k, t_nib=0.0, jaw=0.0):
-        return po.body(hips_rot=(0.22 * k, 0, 0),
-                       spine=((0.03 * k, 0, 0), (0.04 * k, 0, 0), (0.05 * k, 0, 0)),
+        b = k * eb
+        if m.design.S["ear_drop"]:      # hanging ears turn back against the bow and keep hanging
+            e = -0.85 * (0.34 * b + 0.95 * k)
+            return po.body(hips_rot=(0.22 * b, 0, 0),
+                           spine=((0.03 * b, 0, 0), (0.04 * b, 0, 0), (0.05 * b, 0, 0)),
+                           neck=((0.35 * k, 0, 0), (0.3 * k + t_nib, 0, 0)), head=(0.3 * k, 0, 0), jaw=jaw,
+                           ears=((e, 0, 0), (e, 0, 0)), tail=tail_wave(0, 1, 0, 0, bias=(-0.05 * k, 0)))
+        return po.body(hips_rot=(0.22 * b, 0, 0),
+                       spine=((0.03 * b, 0, 0), (0.04 * b, 0, 0), (0.05 * b, 0, 0)),
                        neck=((0.35 * k, 0, 0), (0.3 * k + t_nib, 0, 0)), head=(0.3 * k, 0, 0), jaw=jaw,
                        ears=((0.15 * k, 0, 0), (0.15 * k, 0, 0)), tail=tail_wave(0, 1, 0, 0, bias=(-0.05 * k, 0)))
 
+    if m.design.S["eat_mesh"]:      # the body, head, ears and tail (not the legs) as skinned: none may reach the floor
+        legs = [b for bones, _ in LEGS.values() for b in bones]
+        body = skin_subset(m, lambda names: ~np.isin(names, legs))
+
     def nose_y(k):
         _, P = po.solve(down_body(k), {})
-        return po.point(P, "head", nose).z         # Blender z = up
+        y = po.point(P, "head", nose).z         # Blender z = up
+        if m.design.S["eat_mesh"]:      # at the nibble's lowest bob with the jaw open
+            y = min(y, lowest_skinned(po, po.solve(down_body(k, 0.04, 0.10), {})[1], body) + 0.038 * s)
+        return y
     lo, hi = 0.2, 1.6
     target = 0.04 * s
     for _ in range(30):
@@ -952,10 +1050,10 @@ def sit_tilt(d):
         return d.S["sit_tilt"]
 
     def low(S, th):
-        Q = warp(np.array([0, 0.33, 0.17]), S["leg_stretch"])
+        Q = warp(np.array([0, 0.33, 0.17]), S["leg_stretch"], S["body_stretch"])
         out = []
         for key in ("torso", "haunch"):
-            c, r = warp(np.array(S[key][0], float), S["leg_stretch"]), S[key][1]
+            c, r = warp(np.array(S[key][0], float), S["leg_stretch"], S["body_stretch"]), S[key][1]
             yc = Q[1] - (c[2] - Q[2]) * math.sin(th) + (c[1] - Q[1]) * math.cos(th)
             out.append(yc - math.hypot(r[1] * math.cos(th), r[2] * math.sin(th)))
         return min(out)
@@ -1027,7 +1125,9 @@ def sit_frames(po, m):
             P = po.solve(*pose(2.0, th))[1]
             knee_ahead = sk.frame(P, "thigh.L").translation.y - sk.frame(P, "shin.L").translation.y
             # the hock may sink as far as the fox's does (about 1.5 cm at the fox's size)
-            low = min(sk.frame(P, "shin.L").translation.z, sk.frame(P, "hindfoot.L").translation.z + 0.015 * s)
+            low = sk.frame(P, "shin.L").translation.z
+            if d.S["sit_ease_hock"]:
+                low = min(low, sk.frame(P, "hindfoot.L").translation.z + 0.015 * s)
             return min(low - r_leg, knee_ahead)
         if clear(theta_max) < 0:
             lo, hi = theta_max, 0.0
@@ -1041,19 +1141,10 @@ def sit_frames(po, m):
     if d.S["ground"]:
         # the hock lies on the floor, not in it: fold the hind feet less flat until the skinned hock clears it
         saved = dict(po.miss)
-        V, W = m.skin
-        names = np.array(d.bone_names)
-        sel = np.isin(names[W.argmax(1)], ["hindfoot.L"])
-        Vb, Ws = util.bl_np(V[sel]), W[sel]
-        used = np.nonzero(Ws.any(0))[0]
+        hock = skin_subset(m, lambda names: np.isin(names, ["hindfoot.L"]))
 
         def low(f):
-            P = po.solve(*pose(2.0, theta_max, f))[1]
-            out = np.zeros_like(Vb)
-            for j in used:
-                X = np.array(P[names[j]] @ sk.rest[names[j]].inverted())
-                out += Ws[:, j:j + 1] * (Vb @ X[:3, :3].T + X[:3, 3])
-            return out[:, 2].min()
+            return lowest_skinned(po, po.solve(*pose(2.0, theta_max, f))[1], hock)
         sink = low(1.0)
         if sink < 0 and low(0.0) >= 0:
             lo, hi = 0.0, 1.0
@@ -1064,6 +1155,26 @@ def sit_frames(po, m):
             log(f"sit hocks raised {-sink * 1000:.1f} mm onto the floor (feet fold {fx:.2f} of sit_flex)")
         po.miss = saved
     return [po.solve(*pose(f / FPS, theta_max, fx))[0] for f in range(n + 1)]
+
+
+def skin_subset(m, pick):
+    """The body's rest vertices whose strongest bone pick(names) keeps, in Blender space, with their bound weights,
+    the bone names and the bones that move them: for lowest_skinned."""
+    V, W = m.skin
+    names = np.array(m.design.bone_names)
+    sel = pick(names[W.argmax(1)])
+    Ws = W[sel]
+    return util.bl_np(V[sel]), Ws, names, np.nonzero(Ws.any(0))[0]
+
+
+def lowest_skinned(po, P, sub):
+    """The lowest point (Blender z) of a skin_subset in pose P, skinned as the exported file draws it."""
+    Vb, Ws, names, used = sub
+    out = np.zeros_like(Vb)
+    for j in used:
+        X = np.array(P[names[j]] @ po.skel.rest[names[j]].inverted())
+        out += Ws[:, j:j + 1] * (Vb @ X[:3, :3].T + X[:3, 3])
+    return out[:, 2].min()
 
 
 # ---------------------------------------------------------------- checks
