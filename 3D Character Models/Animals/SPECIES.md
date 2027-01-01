@@ -26,7 +26,7 @@ once a session has it in its brief, and "built, approved" once its gate passed a
 | 16 | Common raccoon (*Procyon lotor*) | `raccoon` | – | `Mammals/raccoon.glb` |  |
 | 17 | Coyote (*Canis latrans*) | `coyote` | – | `Mammals/coyote.glb` | built, approved |
 | 18 | Crested porcupine (*Hystrix cristata*) | `porcupine` | – | `Mammals/porcupine.glb` |  |
-| 19 | Dachshund (*Canis familiaris (smooth-haired Dachshund)*) | `dachshund` | – | `Mammals/dachshund.glb` |  |
+| 19 | Dachshund (*Canis familiaris (smooth-haired Dachshund)*) | `dachshund` | – | `Mammals/dachshund.glb` | in progress (quadruped batch 2) |
 | 20 | Domestic shorthair cat (*Felis catus (grey tabby domestic shorthair)*) | `house-cat` | – | `Mammals/house-cat.glb` |  |
 | 21 | Donkey (*Equus africanus asinus*) | `donkey` | – | `Mammals/donkey.glb` |  |
 | 22 | Dromedary (*Camelus dromedarius*) | `camel` | – | `Mammals/camel.glb` |  |
@@ -39,11 +39,11 @@ once a session has it in its brief, and "built, approved" once its gate passed a
 | 29 | European rabbit (*Oryctolagus cuniculus*) | `rabbit` | hop | `Mammals/rabbit.glb` |  |
 | 30 | Fennec fox (*Vulpes zerda*) | `fennec-fox` | – | `Mammals/fennec-fox.glb` | built, approved |
 | 31 | Ferret (*Mustela furo*) | `ferret` | – | `Mammals/ferret.glb` |  |
-| 32 | German shepherd (*Canis familiaris (German Shepherd)*) | `german-shepherd` | – | `Mammals/german-shepherd.glb` |  |
+| 32 | German shepherd (*Canis familiaris (German Shepherd)*) | `german-shepherd` | – | `Mammals/german-shepherd.glb` | in progress (quadruped batch 2) |
 | 33 | Giant anteater (*Myrmecophaga tridactyla*) | `anteater` | – | `Mammals/anteater.glb` |  |
 | 34 | Giant panda (*Ailuropoda melanoleuca*) | `giant-panda` | – | `Mammals/giant-panda.glb` |  |
 | 35 | Golden hamster (*Mesocricetus auratus*) | `hamster` | – | `Mammals/hamster.glb` |  |
-| 36 | Golden retriever (*Canis familiaris (Golden Retriever)*) | `golden-retriever` | – | `Mammals/golden-retriever.glb` |  |
+| 36 | Golden retriever (*Canis familiaris (Golden Retriever)*) | `golden-retriever` | – | `Mammals/golden-retriever.glb` | in progress (quadruped batch 2) |
 | 37 | Grey wolf (*Canis lupus*) | `grey-wolf` | – | `Mammals/grey-wolf.glb` | built, approved |
 | 38 | Hereford bull (*Bos taurus (Hereford)*) | `bull` | – | `Mammals/bull.glb` |  |
 | 39 | Holstein Friesian cow (*Bos taurus (Holstein Friesian)*) | `cow` | – | `Mammals/cow.glb` |  |
@@ -62,7 +62,7 @@ once a session has it in its brief, and "built, approved" once its gate passed a
 | 52 | Red panda (*Ailurus fulgens*) | `red-panda` | – | `Mammals/red-panda.glb` |  |
 | 53 | Reindeer (*Rangifer tarandus*) | `reindeer` | – | `Mammals/reindeer.glb` |  |
 | 54 | Reticulated giraffe (*Giraffa camelopardalis reticulata*) | `giraffe` | – | `Mammals/giraffe.glb` |  |
-| 55 | Siberian husky (*Canis familiaris (Siberian Husky)*) | `siberian-husky` | – | `Mammals/siberian-husky.glb` |  |
+| 55 | Siberian husky (*Canis familiaris (Siberian Husky)*) | `siberian-husky` | – | `Mammals/siberian-husky.glb` | in progress (quadruped batch 2) |
 | 56 | Snow leopard (*Panthera uncia*) | `snow-leopard` | – | `Mammals/snow-leopard.glb` |  |
 | 57 | Southern white rhinoceros (*Ceratotherium simum simum*) | `rhinoceros` | – | `Mammals/rhinoceros.glb` |  |
 | 58 | Spotted hyena (*Crocuta crocuta*) | `hyena` | – | `Mammals/hyena.glb` |  |
@@ -152,9 +152,9 @@ once a session has it in its brief, and "built, approved" once its gate passed a
 | 127 | Ocellaris clownfish (*Amphiprion ocellaris*) | `clownfish` | – | `Fish/clownfish.glb` | built, approved |
 | 128 | Atlantic blue marlin (*Makaira nigricans*) | `marlin` | – | `Fish/marlin.glb` |  |
 | 129 | Atlantic bluefin tuna (*Thunnus thynnus*) | `tuna` | – | `Fish/tuna.glb` |  |
-| 130 | Atlantic salmon (*Salmo salar*) | `salmon` | – | `Fish/salmon.glb` |  |
+| 130 | Atlantic salmon (*Salmo salar*) | `salmon` | – | `Fish/salmon.glb` | in progress (fish batch 1) |
 | 131 | Channel catfish (*Ictalurus punctatus*) | `catfish` | – | `Fish/catfish.glb` |  |
-| 132 | Common goldfish (*Carassius auratus (common goldfish)*) | `goldfish` | – | `Fish/goldfish.glb` |  |
+| 132 | Common goldfish (*Carassius auratus (common goldfish)*) | `goldfish` | – | `Fish/goldfish.glb` | in progress (fish batch 1) |
 | 133 | Freshwater angelfish (*Pterophyllum scalare*) | `angelfish` | – | `Fish/angelfish.glb` |  |
 | 134 | Giant oceanic manta ray (*Mobula birostris*) | `manta-ray` | flat | `Fish/manta-ray.glb` |  |
 | 135 | Great barracuda (*Sphyraena barracuda*) | `barracuda` | – | `Fish/barracuda.glb` |  |
@@ -162,9 +162,9 @@ once a session has it in its brief, and "built, approved" once its gate passed a
 | 137 | Great white shark (*Carcharodon carcharias*) | `great-white-shark` | – | `Fish/great-white-shark.glb` |  |
 | 138 | Green moray (*Gymnothorax funebris*) | `eel` | – | `Fish/eel.glb` |  |
 | 139 | Humpback anglerfish (*Melanocetus johnsonii*) | `anglerfish` | – | `Fish/anglerfish.glb` |  |
-| 140 | Kohaku koi (*Cyprinus rubrofuscus (Kohaku koi)*) | `koi` | – | `Fish/koi.glb` |  |
+| 140 | Kohaku koi (*Cyprinus rubrofuscus (Kohaku koi)*) | `koi` | – | `Fish/koi.glb` | in progress (fish batch 1) |
 | 141 | Lined seahorse (*Hippocampus erectus*) | `seahorse` | – | `Fish/seahorse.glb` |  |
-| 142 | Rainbow trout (*Oncorhynchus mykiss*) | `trout` | – | `Fish/trout.glb` |  |
+| 142 | Rainbow trout (*Oncorhynchus mykiss*) | `trout` | – | `Fish/trout.glb` | in progress (fish batch 1) |
 | 143 | Red lionfish (*Pterois volitans*) | `lionfish` | – | `Fish/lionfish.glb` |  |
 | 144 | Red-bellied piranha (*Pygocentrus nattereri*) | `piranha` | – | `Fish/piranha.glb` |  |
 | 145 | Siamese fighting fish (*Betta splendens*) | `betta` | – | `Fish/betta.glb` |  |
