@@ -16,11 +16,15 @@ every generator now has a built pilot.
 
 | Animal | File | Generator | Triangles | Size | Real size | Clips | Ground speed |
 |---|---|---|---|---|---|---|---|
-| Red fox (*Vulpes vulpes*) | `Mammals/red-fox.glb` | `quadruped` | 10,720 | 412 KB | head-body 0.69 m, shoulder 0.44 m, tail 0.43 m | Idle, Walk, Run, Eat, Look, Sit | Walk 0.38 m/s, Run 1.50 m/s |
+| Red fox (*Vulpes vulpes*) | `Mammals/red-fox.glb` | `quadruped` | 10,710 | 411 KB | head-body 0.69 m, shoulder 0.44 m, tail 0.43 m | Idle, Walk, Run, Eat, Look, Sit | Walk 0.38 m/s, Run 1.50 m/s |
 | Arctic fox (*Vulpes lagopus*) | `Mammals/arctic-fox.glb` | `quadruped` | 9,200 | 377 KB | head-body 0.54 m, shoulder 0.28 m, tail 0.31 m | Idle, Walk, Run, Eat, Look, Sit | Walk 0.32 m/s, Run 1.26 m/s |
 | Fennec fox (*Vulpes zerda*) | `Mammals/fennec-fox.glb` | `quadruped` | 10,986 | 417 KB | head-body 0.37 m, shoulder 0.20 m, tail 0.24 m | Idle, Walk, Run, Eat, Look, Sit | Walk 0.21 m/s, Run 0.82 m/s |
 | Coyote (*Canis latrans*) | `Mammals/coyote.glb` | `quadruped` | 10,698 | 411 KB | head-body 0.87 m, shoulder 0.58 m, tail 0.36 m | Idle, Walk, Run, Eat, Look, Sit | Walk 0.44 m/s, Run 1.75 m/s |
 | Grey wolf (*Canis lupus*) | `Mammals/grey-wolf.glb` | `quadruped` | 11,110 | 421 KB | head-body 1.30 m, shoulder 0.76 m, tail 0.40 m | Idle, Walk, Run, Eat, Look, Sit | Walk 0.67 m/s, Run 2.65 m/s |
+| German shepherd (*Canis familiaris*) | `Mammals/german-shepherd.glb` | `quadruped` | 10,924 | 416 KB | head-body 1.00 m, shoulder 0.60 m, tail 0.40 m | Idle, Walk, Run, Eat, Look, Sit | Walk 0.50 m/s, Run 1.99 m/s |
+| Siberian husky (*Canis familiaris*) | `Mammals/siberian-husky.glb` | `quadruped` | 10,300 | 402 KB | head-body 0.82 m, shoulder 0.55 m, tail 0.33 m | Idle, Walk, Run, Eat, Look, Sit | Walk 0.45 m/s, Run 1.76 m/s |
+| Golden retriever (*Canis familiaris*) | `Mammals/golden-retriever.glb` | `quadruped` | 9,308 | 380 KB | head-body 0.98 m, shoulder 0.57 m, tail 0.38 m | Idle, Walk, Run, Eat, Look, Sit | Walk 0.50 m/s, Run 1.99 m/s |
+| Dachshund (*Canis familiaris*) | `Mammals/dachshund.glb` | `quadruped` | 8,958 | 372 KB | head-body 0.60 m, shoulder 0.22 m, tail 0.20 m | Idle, Walk, Run, Eat, Look, Sit | Walk 0.30 m/s, Run 1.20 m/s |
 | Rock dove (*Columba livia*) | `Birds/pigeon.glb` | `bird` | 10,128 | 315 KB | length 0.33 m, wingspan 0.65 m | Idle, Walk, Peck, Fly, Glide | Walk 0.25 m/s |
 | Ocellaris clownfish (*Amphiprion ocellaris*) | `Fish/clownfish.glb` | `fish` | 11,414 | 296 KB | total length 0.08 m | Swim, Idle, Dart | Swim 0.095 m/s |
 | Western honey bee (*Apis mellifera*) | `Insects and Arachnids/honeybee.glb` | `arthropod` | 10,854 | 365 KB | body 12.5 mm, wingspan 18 mm | Idle, Walk, Fly, Sting | Walk 0.0075 m/s |
@@ -57,8 +61,11 @@ are bound fully to one bone each, so they never stretch.
   `tail.1` to `tail.6`; front legs `upperarm`, `forearm`, `frontfoot`, `fronttoe`; hind legs `thigh`, `shin`,
   `hindfoot`, `hindtoe`; each leg `.L` and `.R`. 33 bones.
 - `hips` is the only bone that moves (translates) as well as turns; every other bone only rotates.
-- The arctic fox, fennec fox, coyote and grey wolf are presets of the same generator with the same 33 bones: only
+- The arctic fox, fennec fox, coyote, grey wolf, German shepherd, Siberian husky, golden retriever and dachshund
+  are presets of the same generator with the same 33 bones: only
   the bone positions, the shape and the colours differ.
+- The golden retriever and dachshund have drop ears: `ear.L/R` point down and the ears hang flat against the
+  cheeks. The dachshund's trunk is stretched between its legs, which stay short.
 
 ### `bird` (pigeon)
 
@@ -228,8 +235,9 @@ Clips at 30 fps. They play in place, with no root motion: move and turn the anim
 | `Sit` | 4.0 s | no | Sits down (the body tips back as far as the animal's legs allow, the hind paws step in and fold down, the tail curls round), holds, stands up |
 
 Move the animal at a gait's ground speed (times any scale you apply) and its planted feet won't slide.
-No vertex goes more than 5 mm under the floor at any moment of any clip (checked at 120 Hz), except in the red
-fox's `Sit`, whose hocks still sink 12 mm.
+No vertex goes more than 5 mm under the floor at any moment of any clip (checked at 120 Hz).
+In the dogs' `Eat` the bow stops before the chest or chin would reach the floor; the dachshund bows only a
+little and lowers its head on its neck. The dogs' sitting hocks lie on the floor.
 
 Every clip except the two gaits starts and ends exactly in the rest pose, the animal's natural standing stance. A
 walk or run cycle can't have all four feet on their rest spots at once, so `Walk` and `Run` instead start and end on
