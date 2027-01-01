@@ -25,7 +25,7 @@ from common import anim, export, materials, render, rig, util  # noqa: E402
 from common.util import FPS, log  # noqa: E402
 
 # generators written so far; the others join as each gate is passed
-GENERATORS = {"quadruped", "bird", "fish", "arthropod", "sprawler", "marine-mammal"}
+GENERATORS = {"quadruped", "bird", "fish", "arthropod", "sprawler", "marine-mammal", "limbless"}
 
 
 def reset_scene():
