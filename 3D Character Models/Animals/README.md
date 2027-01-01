@@ -26,6 +26,10 @@ every generator now has a built pilot.
 | Golden retriever (*Canis familiaris*) | `Mammals/golden-retriever.glb` | `quadruped` | 9,308 | 380 KB | head-body 0.98 m, shoulder 0.57 m, tail 0.38 m | Idle, Walk, Run, Eat, Look, Sit | Walk 0.50 m/s, Run 1.99 m/s |
 | Dachshund (*Canis familiaris*) | `Mammals/dachshund.glb` | `quadruped` | 8,958 | 372 KB | head-body 0.60 m, shoulder 0.22 m, tail 0.20 m | Idle, Walk, Run, Eat, Look, Sit | Walk 0.30 m/s, Run 1.20 m/s |
 | Rock dove (*Columba livia*) | `Birds/pigeon.glb` | `bird` | 10,128 | 315 KB | length 0.33 m, wingspan 0.65 m | Idle, Walk, Peck, Fly, Glide | Walk 0.25 m/s |
+| European robin (*Erithacus rubecula*) | `Birds/robin.glb` | `bird` | 8,936 | 291 KB | length 0.135 m, wingspan 0.21 m | Idle, Hop, Peck, Fly, Glide | Hop 0.11 m/s |
+| House sparrow (*Passer domesticus*) | `Birds/sparrow.glb` | `bird` | 10,709 | 343 KB | length 0.16 m, wingspan 0.22 m | Idle, Hop, Peck, Fly, Glide | Hop 0.12 m/s |
+| Blue jay (*Cyanocitta cristata*) | `Birds/blue-jay.glb` | `bird` | 10,846 | 349 KB | length 0.26 m, wingspan 0.39 m | Idle, Hop, Peck, Fly, Glide | Hop 0.20 m/s |
+| Northern cardinal (*Cardinalis cardinalis*) | `Birds/cardinal.glb` | `bird` | 7,946 | 268 KB | length 0.22 m, wingspan 0.28 m | Idle, Hop, Peck, Fly, Glide | Hop 0.17 m/s |
 | Ocellaris clownfish (*Amphiprion ocellaris*) | `Fish/clownfish.glb` | `fish` | 11,414 | 296 KB | total length 0.08 m | Swim, Idle, Dart | Swim 0.095 m/s |
 | Western honey bee (*Apis mellifera*) | `Insects and Arachnids/honeybee.glb` | `arthropod` | 10,854 | 365 KB | body 12.5 mm, wingspan 18 mm | Idle, Walk, Fly, Sting | Walk 0.0075 m/s |
 | European garden spider (*Araneus diadematus*) | `Insects and Arachnids/garden-spider.glb` | `arthropod` | 11,588 | 348 KB | body 13 mm, leg span 35 mm | Idle, Walk, Bite | Walk 0.010 m/s |
@@ -67,7 +71,7 @@ are bound fully to one bone each, so they never stretch.
 - The golden retriever and dachshund have drop ears: `ear.L/R` point down and the ears hang flat against the
   cheeks. The dachshund's trunk is stretched between its legs, which stay short.
 
-### `bird` (pigeon)
+### `bird`
 
 - Bones: `root`, `hips`, `chest`, `neck.1` to `neck.3` (3 to 8 by species), `head`, `beak.upper`, `beak.lower`,
   `tail.1` (base), `tail.2` (centre feathers), `tail.L/R` (side feathers); wings `upperarm`, `forearm`, `hand`,
@@ -82,6 +86,9 @@ are bound fully to one bone each, so they never stretch.
 - The wing folds like a real one: in the rest pose the upper arm points back, the forearm forward and the hand back,
   with the closed primaries under the inner wing. Spread (as in `Glide`), the same bones lay the wing out flat at the
   real wingspan.
+- Songbirds (robin, sparrow, blue jay, cardinal) fold differently: the inner wing is shaped to the flank, and the
+  primaries go inside the body, except the first, which lies on the flank as the wing's back tip. Spread, they join into
+  the same kind of wing as above. The sparrow's tail is one notched fan, skinned across `tail.2` and `tail.L/R`.
 - `hips` is the only bone that moves (translates) as well as turns; every other bone only rotates.
 
 ### `fish` (clownfish)
@@ -249,11 +256,12 @@ the same frame of the cycle and loop seamlessly. Cross-fade into and out of them
 |---|---|---|---|
 | `Idle` | 4.0 s | yes | Breathing, quick looks to each side with the head tilted, a tail flick and a wing shuffle |
 | `Walk` | 0.6 s | yes | Walk with the pigeon head-bob (the head holds still while the body walks under it, then thrusts forward, once per step); planted feet move back at 0.25 m/s |
+| `Hop` | 0.4 s | yes | Songbirds, in place of `Walk`: a hop on both feet with a small wing lift; planted feet move back at the ground speed in the table above |
 | `Peck` | 2.4 s | no | Leans forward over its planted feet, pecks the ground three times (the bill touches it), stands up again |
 | `Fly` | 0.3 s | yes | Flapping flight with the feet tucked: a full downstroke, then an upstroke with the wrist flexed and the primaries swept back |
 | `Glide` | 2.0 s | yes | Wings spread to the full wingspan, tail fanned, banking gently one way and the other, feet tucked |
 
-`Idle` and `Peck` start and end exactly in the rest pose. `Walk`, `Fly` and `Glide` loop on themselves instead (a
+`Idle` and `Peck` start and end exactly in the rest pose. `Walk`, `Hop`, `Fly` and `Glide` loop on themselves instead (a
 bird in the air can't start from its standing pose); cross-fade into and out of them. `Fly` and `Glide` keep the
 bird at its standing height: lift it into the air yourself.
 
