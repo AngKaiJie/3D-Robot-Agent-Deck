@@ -231,7 +231,7 @@ once a session has it in its brief, and "built, approved" once its gate passed a
 
 | # | Species | id | Options | Output file | Status |
 |---|---|---|---|---|---|
-| 189 | Common octopus (*Octopus vulgaris*) | `octopus` | – | `Molluscs and Others/octopus.glb` | in progress (soft-body pilot) |
+| 189 | Common octopus (*Octopus vulgaris*) | `octopus` | – | `Molluscs and Others/octopus.glb` | built, approved |
 | 190 | Beadlet anemone (*Actinia equina*) | `sea-anemone` | – | `Molluscs and Others/sea-anemone.glb` |  |
 | 191 | Chambered nautilus (*Nautilus pompilius*) | `nautilus` | shell | `Molluscs and Others/nautilus.glb` |  |
 | 192 | Common cuttlefish (*Sepia officinalis*) | `cuttlefish` | – | `Molluscs and Others/cuttlefish.glb` |  |
@@ -257,7 +257,7 @@ once a session has it in its brief, and "built, approved" once its gate passed a
 
 | # | Species | id | Options | Output file | Status |
 |---|---|---|---|---|---|
-| 205 | Common frog (*Rana temporaria*) | `frog` | – | `Amphibians/frog.glb` | pilot |
+| 205 | Common frog (*Rana temporaria*) | `frog` | – | `Amphibians/frog.glb` | in progress (hopper pilot) |
 | 206 | American bullfrog (*Lithobates catesbeianus*) | `bullfrog` | – | `Amphibians/bullfrog.glb` |  |
 | 207 | Blue poison dart frog (*Dendrobates tinctorius (azureus)*) | `poison-dart-frog` | – | `Amphibians/poison-dart-frog.glb` |  |
 | 208 | Common toad (*Bufo bufo*) | `toad` | – | `Amphibians/toad.glb` |  |
