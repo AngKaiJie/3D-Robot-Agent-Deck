@@ -7,10 +7,10 @@ Blender or any other glTF viewer. The build plan is in [PLAN.md](PLAN.md).
 **Status (2027-01-01):** the red fox, the first pilot of the `quadruped` generator, is built and passed Gate 1. The
 pigeon, the pilot of the `bird` generator, the clownfish, the first pilot of the `fish` generator, the
 `arthropod` generator's three pilots (honeybee, garden spider, crab), the `sprawler` generator's two (green
-iguana, green sea turtle), the bottlenose dolphin, the pilot of the `marine-mammal` generator, the common
-octopus, the pilot of the `soft-body` generator, the king cobra, the pilot of the `limbless` generator, and the
-chimpanzee, the pilot of the `upright` generator, are built and passed their gates. The other pilot, the frog, is not
-built yet.
+iguana, green sea turtle), the bottlenose dolphin, the pilot of the `marine-mammal` generator, the common octopus, the
+pilot of the `soft-body` generator, the king cobra, the pilot of the `limbless` generator, the chimpanzee, the pilot of
+the `upright` generator, and the common frog, the pilot of the `hopper` generator, are built and passed their gates:
+every generator now has a built pilot.
 
 ## The animals
 
@@ -28,6 +28,7 @@ built yet.
 | Common octopus (*Octopus vulgaris*) | `Molluscs and Others/octopus.glb` | `soft-body` | 11,596 | 449 KB | length 0.60 m (mantle plus arms), arm span 0.90 m | Idle, Swim, Crawl | Crawl 0.05 m/s, Swim (jet) 0.40 m/s |
 | King cobra (*Ophiophagus hannah*) | `Reptiles/king-cobra.glb` | `limbless` (hood) | 11,444 | 409 KB | length 3.6 m along the body | Slither, Idle, Strike | Slither 0.80 m/s |
 | Common chimpanzee (*Pan troglodytes*) | `Mammals/chimpanzee.glb` | `upright` | 11,772 | 361 KB | head-body 0.78 m (lips to rump) | Idle, Walk, Sit, Look | Walk (knuckle-walk) 0.24 m/s |
+| Common frog (*Rana temporaria*) | `Amphibians/frog.glb` | `hopper` | 11,790 | 317 KB | snout-vent 0.08 m | Idle, Hop, Croak, Swim | Hop 0.43 m/s (0.26 m a hop), Swim 0.09 m/s |
 
 ## Scale, axes and pivot
 
@@ -187,6 +188,24 @@ Every piece (each body segment, bead, eye and wing) rides fully on one bone.
 - Other upright animals will use the same names: apes and monkeys the chimpanzee's set, with `tail.1` to `tail.K`
   for the monkeys and the lemur; the kangaroo, meerkat, koala and sloth the same limbs with their own hands and feet.
 
+### `hopper` (common frog)
+
+- Bones: `root`, `hips`, `spine.1`, `chest`, `head`, `jaw`, `throat` (under the chin, a child of `jaw`), and four
+  bones a leg: `upperarm`, `forearm`, `frontfoot`, `fronttoe` in front and `thigh`, `shin`, `hindfoot`, `hindtoe`
+  behind, each `.L/.R`. 23 bones.
+- `hips` is the only bone that moves (translates) as well as turns; `throat` also scales, to blow up the pouch. Every
+  other bone only rotates. The origin is on the floor under the body.
+- The rest pose is the model sheet's compact crouch: the trunk tilted 40 degrees nose up with the back rising over the
+  hips, the head level, the front legs propped straight under the chest, and the back legs folded in a Z (the thick
+  thigh along the flank, the shin folded back over it, the long webbed foot forward beside the body).
+- The trunk, head, jaw, eye sockets and the two ridges along the back are one moulded surface. Each leg is separate
+  pieces that meet at ball joints (hip, knee and ankle behind; shoulder, elbow and wrist in front); the thigh and shin
+  are plain ring tubes whose dark bars fall between rings, so they cost no triangles.
+- The glossy black eyes sit in sockets: the lower half sunk into the head, a lid over the top. A round eardrum sits in
+  the dark mask behind each eye. The lip line is the edge of the cream along the jaw, with no dark mouth line. The skin
+  is satin, not the glossy vinyl of the other animals, so no white patch of light sits on the back.
+- The other hoppers (toad, tree frog, poison dart frog, bullfrog) will use the same names.
+
 ## Animations
 
 Clips at 30 fps. They play in place, with no root motion: move and turn the animal yourself.
@@ -325,6 +344,21 @@ Move the chimpanzee forward at the Walk speed (times any scale you apply) while 
 feet won't slide. `Idle`, `Sit` and `Look` start and end in the rest pose; `Walk` closes on itself. In no frame of any
 clip does anything go under the floor or one part pass into another (checked on the exported file).
 
+### `hopper`
+
+| Clip | Length | Loops | Motion |
+|---|---|---|---|
+| `Idle` | 4.0 s | yes | The crouch held with every foot planted: slow breathing, a quick flutter of the throat, a small tilt and turn of the head |
+| `Hop` | 0.6 s | yes | One hop, in place: the back legs unfold fast (in 0.13 s) into a straight line behind as the feet roll over their toe tips, the body flies forward and up in an arc, the front feet reach forward and land first (0.37 s), then the back legs fold in again (0.43 s) as it settles into the crouch; 0.26 m a hop, speed 0.43 m/s |
+| `Croak` | 2.4 s | no | Two croaks: the throat under the chin swells into a round pale pouch about twice its size and goes down again; the mouth stays shut and the body keeps still apart from a small lift of the chest |
+| `Swim` | 1.0 s | yes | A frog kick with the body level and raised 12 mm off the floor: both back legs fold (the feet drawn up by the rump, turned out), spread wide, then drive back straight together and glide; the front legs stay tucked back along the body; speed 0.09 m/s |
+
+Move the frog forward at the Hop speed (times any scale you apply) while `Hop` plays: each planted foot then stays
+fixed on the ground. During `Swim` move it at the Swim speed. `Idle`, `Hop` and `Croak` start and end in the rest
+crouch; `Swim` closes on itself like a gait. No leg goes into the body in any frame, and no point sinks more than 3 mm
+under the floor at any moment, sampled 120 times a second between the 30 fps keys as engines blend them (checked on
+the exported file).
+
 ## No toon outline
 
 Gate 1 (2026-12-31) decided that the models carry no toon outline, so the whole triangle budget goes to a smoother
@@ -394,7 +428,9 @@ planted stretch stays on the floor and that no arm passes through another arm or
 for the `limbless` generator, that every bead lying on the ground stays on it, that the beads slide along their own
 length in `Slither`, that no part of the body passes through another and, for hooded snakes, that the folded hood keeps
 the neck no wider than the head, that the spread hood is at least 1.35 times as wide as the head and that head, neck and
-hood are one watertight surface) into
+hood are one watertight surface; for hoppers, the floor check sampled 120 times a second as well, since engines blend
+between the 30 fps keys, that no leg goes into the body, and that the back legs unfold fast, the front feet land first
+and the body lies level in Swim) into
 `build/.renders/<id>/checks.txt`, saves `build/.blend/<id>.blend`, and renders the
 review sheet `build/.renders/<id>/review.jpg` and the gallery picture `<folder>/screenshots/<id>.jpg`. The fox builds
 in about 6 seconds and renders in about 2 minutes on a CPU. The `arthropod` generator also skins the mesh in every
