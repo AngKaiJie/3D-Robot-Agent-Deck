@@ -7,9 +7,9 @@ Blender or any other glTF viewer. The build plan is in [PLAN.md](PLAN.md).
 **Status (2026-12-31):** the red fox, the first pilot of the `quadruped` generator, is built and passed Gate 1. The
 pigeon, the pilot of the `bird` generator, the clownfish, the first pilot of the `fish` generator, the
 `arthropod` generator's three pilots (honeybee, garden spider, crab), the `sprawler` generator's two (green
-iguana, green sea turtle), the bottlenose dolphin, the pilot of the `marine-mammal` generator, and the common
-octopus, the pilot of the `soft-body` generator, are built and passed their gates. The other 3 pilots are not built
-yet.
+iguana, green sea turtle), the bottlenose dolphin, the pilot of the `marine-mammal` generator, the common
+octopus, the pilot of the `soft-body` generator, and the king cobra, the pilot of the `limbless` generator, are
+built and passed their gates. The other 2 pilots are not built yet.
 
 ## The animals
 
@@ -25,6 +25,7 @@ yet.
 | Green sea turtle (*Chelonia mydas*) | `Reptiles/sea-turtle.glb` | `sprawler` (shell, swimmer) | 11,854 | 332 KB | carapace 0.95 m | Idle, Walk, Look, Swim | Walk (crawl) 0.08 m/s, Swim 0.55 m/s |
 | Common bottlenose dolphin (*Tursiops truncatus*) | `Mammals/bottlenose-dolphin.glb` | `marine-mammal` | 9,716 | 256 KB | length 3.0 m (beak tip to fluke notch) | Swim, Idle, Breach | Swim 2.29 m/s, Breach 5.0 m/s |
 | Common octopus (*Octopus vulgaris*) | `Molluscs and Others/octopus.glb` | `soft-body` | 11,596 | 449 KB | length 0.60 m (mantle plus arms), arm span 0.90 m | Idle, Swim, Crawl | Crawl 0.05 m/s, Swim (jet) 0.40 m/s |
+| King cobra (*Ophiophagus hannah*) | `Reptiles/king-cobra.glb` | `limbless` (hood) | 11,444 | 409 KB | length 3.6 m along the body | Slither, Idle, Strike | Slither 0.80 m/s |
 
 ## Scale, axes and pivot
 
@@ -152,6 +153,21 @@ Every piece (each body segment, bead, eye and wing) rides fully on one bone.
   or on a column, and the snail and slug a `foot.1` to `foot.N` chain under the `mantle` (the snail's `shell` rigid on
   it).
 
+### `limbless` (king cobra)
+
+- Bones: `root`, then one long chain: `spine.1` to `spine.23` and `tail.1` to `tail.12` (behind the vent), front to
+  back, and `neck.1` (at `spine.1`) to `neck.4` (behind the head), `head`, `jaw`, `tongue`. Hooded snakes add
+  `hood.up.1-3` and `hood.low.1-3`, `.L` and `.R`, each riding on the neck bone it lies along. 55 bones.
+- The body behind the neck is a string of rigid beads, one per bone, like the segments of an articulated toy, each
+  with its pale belly and chevron band. Bead lengths follow the body's width, so the tail's beads are short.
+- The head and neck are one smooth, closed surface, a tube of rings from the tip of the snout to a rounded end
+  inside the first bead. The head plates are outlined in black and the neck's chevrons painted on.
+- The hood is the neck itself: folded, a plain round neck no wider than the head. Opening it, each side's upper hood
+  bone turns the top of the neck up and out and the lower one the bottom down and out, so each ring flattens into a
+  wide, thin shield with the neck inside it, widest a third of the way down; pale in front, olive with chevrons
+  behind.
+- `spine.1` is the only bone that moves (translates) as well as turns; every other bone only rotates.
+
 ## Animations
 
 Clips at 30 fps. They play in place, with no root motion: move and turn the animal yourself.
@@ -265,6 +281,18 @@ measured figures were found. `Idle` starts and ends in the rest pose; `Swim` and
 gaits. No arm sinks into the floor, passes through another arm or goes into the head or mantle in any frame (checked
 on the exported file).
 
+### `limbless`
+
+| Clip | Length | Loops | Motion |
+|---|---|---|---|
+| `Slither` | 2.0 s | yes | Serpentine: the body follows one fixed wavy track, the head leading, every bead sliding along its own length with no sideways slip; 0.80 m/s |
+| `Idle` | 5.0 s | yes | Lies in its S: the head lifts a little and looks round, two tongue flicks, two slow breaths that flare the hood a little |
+| `Strike` | 3.6 s | no | Hooded snakes: rears the front third up off the ground in a smooth curve, spreads the hood, sways, lunges forward with the mouth closed (a bluff strike) and back, then lowers itself and folds the hood |
+
+Move the snake forward at 0.80 m/s (times any scale you apply) while `Slither` plays and its beads won't slide
+sideways. `Idle` and `Strike` start and end in the rest pose; `Slither` closes on itself. In no frame of any clip
+does a bead lying on the ground leave it, the body pass through itself or the hood into the body.
+
 ## No toon outline
 
 Gate 1 (2026-12-31) decided that the models carry no toon outline, so the whole triangle budget goes to a smoother
@@ -330,8 +358,11 @@ the file, no point more than 3 mm under the floor and planted feet within 3 mm o
 passes through the body: no flipper or head vertex into the shell, the tail clear of the hind legs, each hind foot
 clear of its front foot; for marine mammals, that no flipper or fluke passes into the body in any frame and that
 Swim beats up and down, not side to side, with a wave that grows toward the tail; for soft bodies, that each arm's
-planted stretch stays on the floor and that no arm passes through another arm or into the head and mantle in any
-frame) into
+planted stretch stays on the floor and that no arm passes through another arm or into the head and mantle in any frame;
+for the `limbless` generator, that every bead lying on the ground stays on it, that the beads slide along their own
+length in `Slither`, that no part of the body passes through another and, for hooded snakes, that the folded hood keeps
+the neck no wider than the head, that the spread hood is at least 1.35 times as wide as the head and that head, neck and
+hood are one watertight surface) into
 `build/.renders/<id>/checks.txt`, saves `build/.blend/<id>.blend`, and renders the
 review sheet `build/.renders/<id>/review.jpg` and the gallery picture `<folder>/screenshots/<id>.jpg`. The fox builds
 in about 6 seconds and renders in about 2 minutes on a CPU. The `arthropod` generator also skins the mesh in every
@@ -349,7 +380,8 @@ body segment it clears at rest.
   fins, skinned positions of a posed `.glb`), `floorcheck.py` (nothing goes through the floor in any frame, planted
   feet stay on it), `beads.py` (flexi segments: closed lathes for legs, antennae and wings, chained along joints,
   with small raised decals for spots), `posecheck.py` (the `arthropod` floor and planted-feet checks on the skinned
-  mesh in every frame).
+  mesh in every frame), `lines.py` (lines narrower than the triangles, both edges cut exactly into the mesh: along
+  the walls between hand-placed cells, such as a snake's head plates, or along a smooth field's zero line).
 - A generator can add its own checks on the exported file with `extra_checks(path, model, report)`, which
   `build.py` calls after the standard checks.
 - `build/plans/<generator>.py`: one generator per body plan, with a shape preset per species read off its model sheet.
