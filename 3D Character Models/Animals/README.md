@@ -4,11 +4,11 @@ Glossy vinyl designer-toy animals, modelled, rigged and animated in Blender enti
 self-contained `.glb` (glTF 2.0 binary) that drops into three.js, React Three Fiber, Babylon.js, Unity, Godot,
 Blender or any other glTF viewer. The build plan is in [PLAN.md](PLAN.md).
 
-**Status (2026-12-31):** the red fox, the first pilot of the `quadruped` generator, is built and passed Gate 1. The
+**Status (2027-01-01):** the red fox, the first pilot of the `quadruped` generator, is built and passed Gate 1. The
 pigeon, the pilot of the `bird` generator, the clownfish, the first pilot of the `fish` generator, the
 `arthropod` generator's three pilots (honeybee, garden spider, crab), the `sprawler` generator's two (green
-iguana, green sea turtle) and the bottlenose dolphin, the pilot of the `marine-mammal` generator, are built and
-passed their gates. The other 4 pilots are not built yet.
+iguana, green sea turtle), the bottlenose dolphin, the pilot of the `marine-mammal` generator, and the chimpanzee,
+the pilot of the `upright` generator, are built and passed their gates. The other 3 pilots are not built yet.
 
 ## The animals
 
@@ -23,6 +23,7 @@ passed their gates. The other 4 pilots are not built yet.
 | Green iguana (*Iguana iguana*) | `Reptiles/green-iguana.glb` | `sprawler` | 11,838 | 383 KB | snout-vent 0.36 m, tail 1.05 m | Idle, Walk, Run, Look | Walk 0.22 m/s, Run 0.85 m/s |
 | Green sea turtle (*Chelonia mydas*) | `Reptiles/sea-turtle.glb` | `sprawler` (shell, swimmer) | 11,854 | 332 KB | carapace 0.95 m | Idle, Walk, Look, Swim | Walk (crawl) 0.08 m/s, Swim 0.55 m/s |
 | Common bottlenose dolphin (*Tursiops truncatus*) | `Mammals/bottlenose-dolphin.glb` | `marine-mammal` | 9,716 | 256 KB | length 3.0 m (beak tip to fluke notch) | Swim, Idle, Breach | Swim 2.29 m/s, Breach 5.0 m/s |
+| Common chimpanzee (*Pan troglodytes*) | `Mammals/chimpanzee.glb` | `upright` | 11,772 | 361 KB | head-body 0.78 m (lips to rump) | Idle, Walk, Sit, Look | Walk (knuckle-walk) 0.24 m/s |
 
 ## Scale, axes and pivot
 
@@ -129,6 +130,23 @@ Every piece (each body segment, bead, eye and wing) rides fully on one bone.
   `flukes`); seals, sea lions, the walrus and the sea otter add neck bones, arm bones above `flipper.L/R` and hind
   flippers.
 
+### `upright` (chimpanzee)
+
+- Bones: `root`, `hips`, `spine.1`, `spine.2`, `chest`, `neck.1`, `neck.2`, `head`, `jaw`, `ear.L/R`, `tail.1` to
+  `tail.K` (none for the chimpanzee); arms `shoulder` (the clavicle), `upperarm`, `forearm`, `hand`, `fingers.1`,
+  `fingers.2`, `thumb`; legs `thigh`, `shin`, `foot`, `toes`, `bigtoe`; each limb bone `.L` and `.R`. 35 bones.
+- On all fours the chimpanzee stands on the knuckles of its curled fingers (`fingers.2` is the planted bone) and
+  on flat feet (`toes`), the shoulders above the hips and the back sloping down to the rump. Planted hands and feet
+  keep their own orientation.
+- `hips` and `neck.1` are the only bones that move (translate) as well as turn: `neck.1` lifts in `Sit`, so the neck
+  lengthens and the big head clears the shoulders. Every other bone only rotates.
+- The body, head and face are one smooth skin with the face's skin colour painted on: its edge is one smooth curve,
+  two arches over the brows, down the cheeks and under the jaw. The ears, hands and feet are meshed on their own;
+  each hand and foot wears a short skin-coloured cuff over the end of the black limb, so the line between hair and
+  skin is crisp. The skin above each shoulder joint follows the shoulder bone, not the upper arm.
+- Other upright animals will use the same names: apes and monkeys the chimpanzee's set, with `tail.1` to `tail.K`
+  for the monkeys and the lemur; the kangaroo, meerkat, koala and sloth the same limbs with their own hands and feet.
+
 ## Animations
 
 Clips at 30 fps. They play in place, with no root motion: move and turn the animal yourself.
@@ -227,6 +245,19 @@ fluke beat at a Strouhal number of 0.27, the mean measured for toothed whales. `
 but plays in place forward: move the dolphin forward at 5 m/s while it plays, and the leap is a true parabola.
 `Idle` and `Breach` start and end in the rest pose; `Swim` closes on itself like a gait. No flipper or fluke passes
 into the body in any frame (checked on the exported file).
+
+### `upright`
+
+| Clip | Length | Loops | Motion |
+|---|---|---|---|
+| `Idle` | 4.0 s | yes | Stands on its knuckles: two slow breaths, a small sway, a glance to one side, and the right hand lifts and sets down again |
+| `Walk` | 0.93 s | yes | A knuckle-walk, the diagonal sequence of apes (left foot, right hand, right foot, left hand): hands land on their knuckles, feet flat with the heel peeling up at the end of the stance; the shoulders and hips ride over the planted limbs and the shoulders reach forward with each arm; planted knuckles and feet move back at 0.24 m/s |
+| `Sit` | 4.5 s | no | Sits back on its rump: the hips drop and roll under, the back rises and rounds, the neck lifts the head so the face looks forward, the feet step forward with the knees up, and the hands walk in to rest on their knuckles just ahead of the feet; it holds, breathing, then stands up the same way |
+| `Look` | 3.0 s | no | Turns its head, with its shoulders a little, to its left, then to its right, then back |
+
+Move the chimpanzee forward at the Walk speed (times any scale you apply) while `Walk` plays and its planted hands and
+feet won't slide. `Idle`, `Sit` and `Look` start and end in the rest pose; `Walk` closes on itself. In no frame of any
+clip does anything go under the floor or one part pass into another (checked on the exported file).
 
 ## No toon outline
 
