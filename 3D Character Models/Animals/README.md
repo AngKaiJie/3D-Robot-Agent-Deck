@@ -31,6 +31,10 @@ every generator now has a built pilot.
 | Blue jay (*Cyanocitta cristata*) | `Birds/blue-jay.glb` | `bird` | 10,846 | 349 KB | length 0.26 m, wingspan 0.39 m | Idle, Hop, Peck, Fly, Glide | Hop 0.20 m/s |
 | Northern cardinal (*Cardinalis cardinalis*) | `Birds/cardinal.glb` | `bird` | 7,946 | 268 KB | length 0.22 m, wingspan 0.28 m | Idle, Hop, Peck, Fly, Glide | Hop 0.17 m/s |
 | Ocellaris clownfish (*Amphiprion ocellaris*) | `Fish/clownfish.glb` | `fish` | 11,414 | 296 KB | total length 0.08 m | Swim, Idle, Dart | Swim 0.095 m/s |
+| Common goldfish (*Carassius auratus*) | `Fish/goldfish.glb` | `fish` | 8,818 | 237 KB | total length 0.17 m | Swim, Idle, Dart | Swim 0.228 m/s |
+| Kohaku koi (*Cyprinus rubrofuscus*) | `Fish/koi.glb` | `fish` | 9,478 | 251 KB | total length 0.60 m | Swim, Idle, Dart | Swim 0.669 m/s |
+| Atlantic salmon (*Salmo salar*) | `Fish/salmon.glb` | `fish` | 7,662 | 218 KB | total length 0.74 m | Swim, Idle, Dart | Swim 1.015 m/s |
+| Rainbow trout (*Oncorhynchus mykiss*) | `Fish/trout.glb` | `fish` | 11,124 | 294 KB | total length 0.50 m | Swim, Idle, Dart | Swim 0.716 m/s |
 | Western honey bee (*Apis mellifera*) | `Insects and Arachnids/honeybee.glb` | `arthropod` | 10,854 | 365 KB | body 12.5 mm, wingspan 18 mm | Idle, Walk, Fly, Sting | Walk 0.0075 m/s |
 | European garden spider (*Araneus diadematus*) | `Insects and Arachnids/garden-spider.glb` | `arthropod` | 11,588 | 348 KB | body 13 mm, leg span 35 mm | Idle, Walk, Bite | Walk 0.010 m/s |
 | Sally Lightfoot crab (*Grapsus grapsus*) | `Crustaceans/crab.glb` | `arthropod` | 11,876 | 391 KB | carapace 60 mm | Idle, Walk, Pinch | Walk 0.063 m/s, sideways |
@@ -102,6 +106,8 @@ are bound fully to one bone each, so they never stretch.
   upper part of the fin.
 - Other fish will use the same names: more spine bones for longer bodies (up to `spine.12` for an eel), and only
   the fins a species has.
+- Goldfish and koi have one dorsal fin (`dorsal.1`, no `dorsal.2`). Salmon and trout have `spine.1` to `spine.8`,
+  one dorsal fin, and an adipose fin with no bone of its own: it rides the spine. The koi's barbels ride `head`.
 
 ### `arthropod` (honeybee, garden spider, crab)
 

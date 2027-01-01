@@ -24,11 +24,11 @@ from mathutils import Matrix, Vector
 
 from common import anim, materials, patterns, render, rig, shapes, util
 from common import outline as outline_kit
-from common.loft import fin, loft
+from common.loft import closed_spline, fin, loft, polygon_sdf
 from common.refine import refine
 from common.rig import Chain
 from common.sheets import find_views
-from common.shapes import ellipsoid, tube
+from common.shapes import ellipsoid, round_cone, tube
 from common.util import FPS, bl, log
 
 OUTLINE_DEFAULT = False          # decided at Gate 1 (2026-12-31): no toon outline on any model
@@ -111,6 +111,196 @@ SHAPES = {
     ),
 }
 
+# Shared by the later presets: eyes like the clownfish's, a little lighter; a paddle-shaped paired fin; the clownfish's
+# swimming numbers and fin limits, which later species re-measure as needed
+EYE = dict(sink=0.5, tilt=(0, 0.15, 0.75), push=0.35, highlight=(0.35, 0.6, 0.7), cap=0.2, rings=10, segments=24)
+PADDLE = [(-10, -9), (10, -17), (30, -20), (46, -15), (54, -5), (54, 5), (47, 15), (30, 19), (10, 16), (-10, 9)]
+SMALL_PADDLE = [(-10, -8), (8, -14), (25, -16), (38, -11), (44, -2), (41, 8), (28, 13), (10, 12), (-10, 8)]
+CARP_SWIM = dict(amp=(0.04, 0.30), tail=0.46, head=0.04, lag=0.13, pectoral=(0.25, 0.1))
+SALMONID_SWIM = dict(amp=(0.03, 0.25), tail=0.26, head=0.03, lag=0.10, pectoral=(0.25, 0.1))
+FIN_LIMITS = {"pectoral": dict(yaw=(-0.4, 0.15), roll=(-0.05, 0.25)), "pelvic": dict(pitch=(-0.3, 0.4)),
+              "dorsal": dict(pitch=(-0.25, 0.2)), "anal": dict(pitch=(-0.2, 0.18))}
+LOW_PELVIC = dict(FIN_LIMITS, pelvic=dict(pitch=(-0.3, 0.2)))   # pelvic fins set close under the belly
+FIN = dict(core=7.0, edge=4.3, depth=12)         # a little thicker than the clownfish's: thin fins fold when decimated
+PAIRED = dict(core=6.0, edge=3.9, depth=9)
+TAIL = dict(core=9.0, edge=4.5, depth=22)
+
+SHAPES["goldfish"] = dict(
+    length=374.0, centre=(231.0, 397.5),
+    grid=1.8, body_tris=6000, sigma=2.5, blend=14.0,
+    body=[(45, 410, 424, 5), (50, 388, 440, 30), (58, 372, 450, 48), (68, 358, 458, 62), (80, 345, 466, 72),
+          (95, 335, 474, 80), (115, 325, 483, 87), (140, 318, 490, 91), (165, 315, 494, 92), (190, 315, 495, 90),
+          (215, 318, 493, 86), (240, 324, 486, 78), (265, 334, 474, 66), (288, 346, 456, 52), (305, 354, 436, 40),
+          (318, 358, 418, 30), (328, 362, 410, 24), (340, 366, 404, 16)],
+    egg=0.02,
+    spine=((135, 404), (322, 385)), spine_bones=6, snout=(45, 416), head_tip=(50, 414), tail_tip=(415, 392),
+    jaw=((62, 426), (46, 424)), chin=dict(at=(54, 430), r=(10, 5, 7)),
+    mouth=dict(y=421, half=9, r=2.2, depth=0.6),
+    eye=dict(EYE, at=(90, 385), r=22),
+    fins=[
+        dict(name="dorsal.1", parent="spine.3", bone=((222, 318), (222, 266)), follow=True, height=55,
+             outline=[(150, 332), (153, 318), (160, 298), (172, 281), (190, 267), (213, 261), (240, 263), (265, 270),
+                      (285, 281), (297, 297), (300, 318), (298, 342), (292, 360), (250, 345), (200, 335)],
+             rim=5.0, **FIN),
+        dict(name="anal", parent="spine.5", bone=((292, 455), (310, 482)), follow=True, height=30,
+             outline=[(262, 445), (272, 462), (288, 478), (304, 487), (316, 483), (320, 468), (316, 448), (308, 432),
+                      (290, 440)], rim=5.0, **FIN),
+        dict(name="tailfin", outline=[(315, 360), (330, 345), (348, 330), (370, 320), (392, 313), (412, 311),
+                                      (417, 322), (405, 342), (385, 367), (365, 393), (385, 420), (405, 448),
+                                      (414, 468), (408, 477), (388, 473), (368, 460), (348, 445), (332, 428),
+                                      (315, 412), (308, 386)], rim=5.0, **TAIL),
+        dict(name="pectoral", parent="spine.1", base=(148, 448), out=75, dir=(30, -32, -37), face=(0.8, 0.1, 0.55),
+             outline=[(-10, -8), (8, -15), (28, -19), (44, -15), (52, -5), (53, 4), (46, 14), (28, 18), (8, 14),
+                      (-10, 8)], rim=5.0, **PAIRED),
+        dict(name="pelvic", parent="spine.3", base=(195, 482), out=30, dir=(8, -45, -40), face=(0.8, 0, 0.6),
+             outline=[(-10, -10), (12, -18), (35, -20), (52, -14), (60, -2), (57, 10), (42, 18), (20, 17),
+                      (-10, 10)], rim=5.0, **PAIRED),
+    ],
+    # colours by order: throat and belly, then the pale outer edges of the fins
+    zones=[dict(kind="below", name="belly", curve=[(40, 420), (60, 430), (90, 444), (140, 462), (190, 470),
+                                                   (240, 468), (280, 455), (310, 436), (335, 418)]),
+           dict(kind="rim", name="finedge")],
+    swim=CARP_SWIM, fin_limits=LOW_PELVIC,
+)
+
+SHAPES["koi"] = dict(
+    length=415.0, centre=(235.5, 401.5),
+    grid=1.8, body_tris=7600, sigma=2.5, blend=14.0,
+    body=[(30, 452, 470, 5), (36, 430, 482, 30), (45, 410, 492, 48), (58, 390, 500, 64), (75, 370, 506, 76),
+          (95, 355, 510, 86), (120, 342, 513, 92), (150, 331, 515, 95), (180, 324, 515, 95), (210, 322, 513, 93),
+          (240, 324, 508, 88), (270, 330, 500, 80), (300, 340, 488, 68), (325, 352, 474, 55), (345, 366, 462, 42),
+          (360, 378, 452, 32), (372, 385, 446, 24), (385, 390, 442, 16)],
+    egg=0.04,
+    spine=((140, 418), (365, 415)), spine_bones=6, snout=(30, 461), head_tip=(36, 455), tail_tip=(440, 400),
+    jaw=((62, 480), (36, 472)), chin=dict(at=(48, 478), r=(12, 5, 8)),
+    mouth=dict(y=470, half=12, r=2.2, depth=0.6),
+    eye=dict(EYE, at=(100, 425), r=29),
+    # two pairs of short barbels: at the corners of the mouth, and smaller ones on the upper lip
+    barbels=[dict(base=(58, 470), out=40, tip=(70, 490), tip_out=60, r=(3.6, 2.2), bone="head"),
+             dict(base=(36, 462), out=14, tip=(26, 466), tip_out=26, r=(2.6, 1.8), bone="head")],
+    fins=[
+        dict(name="dorsal.1", parent="spine.3", bone=((230, 330), (230, 282)), follow=True, height=50,
+             outline=[(160, 340), (168, 318), (182, 298), (200, 284), (218, 279), (238, 284), (262, 296), (290, 310),
+                      (315, 322), (335, 334), (342, 350), (300, 346), (220, 338)], **FIN),
+        dict(name="anal", parent="spine.6", bone=((338, 468), (352, 485)), follow=True, height=22,
+             outline=[(322, 462), (328, 476), (340, 486), (352, 488), (360, 480), (360, 465), (350, 455), (335, 458)],
+             **FIN),
+        dict(name="tailfin", outline=[(360, 392), (372, 378), (390, 360), (410, 340), (428, 322), (440, 318),
+                                      (442, 330), (432, 352), (418, 378), (406, 400), (418, 425), (430, 450),
+                                      (436, 472), (428, 480), (412, 470), (392, 450), (375, 435), (362, 425),
+                                      (352, 405)], **TAIL),
+        dict(name="pectoral", parent="spine.1", base=(185, 490), out=55, dir=(55, -12, -40), face=(0.15, 1, 0.1),
+             outline=[(-12, -10), (10, -20), (35, -25), (55, -20), (66, -8), (68, 4), (60, 16), (40, 23), (15, 20),
+                      (-12, 10)], **PAIRED),
+        dict(name="pelvic", parent="spine.5", base=(300, 478), out=30, dir=(30, -20, -40), face=(0.3, 1, 0.2),
+             outline=SMALL_PADDLE, **PAIRED),
+    ],
+    # red patches along the top: a cap on the crown, then two big ones either side of the dorsal fin
+    zones=[dict(kind="patches", name="patches", patches=[
+        dict(points=[(72, 360), (80, 340), (100, 330), (130, 326), (150, 334), (154, 350), (140, 362), (108, 364)],
+             top=[(76, 0), (84, 30), (104, 46), (130, 47), (150, 34), (158, 0), (150, -34), (130, -47), (104, -46),
+                  (84, -30)]),
+        dict(points=[(170, 332), (215, 322), (262, 330), (272, 350), (262, 372), (240, 380), (232, 400), (215, 412),
+                     (200, 400), (195, 375), (175, 360)], gap=12),
+        dict(points=[(288, 352), (318, 348), (348, 362), (352, 380), (338, 395), (318, 402), (300, 395), (290, 375)],
+             gap=12)])],
+    views=[(28, 275, 443, 528), (445, 273, 706, 520), (712, 262, 1068, 500), (1075, 275, 1350, 528)],
+    swim=CARP_SWIM, fin_limits=FIN_LIMITS,
+)
+
+SHAPES["salmon"] = dict(
+    length=440.0, centre=(248.0, 403.5),
+    grid=1.8, body_tris=3500, sigma=2.5, blend=12.0,
+    body=[(30, 420, 432, 4), (36, 405, 445, 20), (45, 392, 455, 31), (60, 378, 466, 41), (80, 366, 476, 50),
+          (105, 355, 485, 56), (135, 346, 492, 61), (170, 339, 497, 64), (205, 336, 499, 64), (240, 338, 498, 62),
+          (275, 344, 492, 57), (310, 353, 481, 48), (340, 364, 468, 38), (365, 375, 456, 30), (385, 385, 446, 22),
+          (400, 391, 441, 17), (412, 394, 438, 12)],
+    egg=0.05,
+    spine=((150, 418), (398, 416)), spine_bones=8, snout=(30, 426), head_tip=(36, 425), tail_tip=(466, 402),
+    jaw=((62, 442), (34, 436)), chin=dict(at=(45, 442), r=(10, 4, 7)),
+    mouth=dict(y=437, half=11, r=2.2, depth=0.6),
+    eye=dict(EYE, at=(97, 418), r=22),
+    fins=[
+        dict(name="dorsal.1", parent="spine.4", bone=((245, 342), (252, 292)), follow=True, height=45,
+             outline=[(200, 345), (205, 325), (222, 306), (245, 292), (262, 289), (274, 300), (284, 318), (290, 338),
+                      (282, 350), (240, 348)], **FIN),
+        dict(name="adipose", ride="chain",
+             outline=[(336, 370), (341, 360), (351, 355), (362, 357), (368, 365), (366, 374), (350, 375)],
+             core=4.5, edge=3.0, depth=6),
+        dict(name="anal", parent="spine.7", bone=((348, 466), (362, 484)), follow=True, height=25,
+             outline=[(328, 460), (334, 473), (346, 484), (360, 487), (370, 480), (368, 463), (355, 452), (340, 454)],
+             **FIN),
+        dict(name="tailfin", outline=[(398, 392), (410, 378), (425, 360), (445, 342), (462, 334), (466, 345),
+                                      (458, 372), (450, 400), (458, 430), (466, 458), (462, 470), (444, 462),
+                                      (425, 445), (410, 430), (398, 420), (392, 405)], **TAIL),
+        dict(name="pectoral", parent="spine.1", base=(170, 478), out=36, dir=(35, -30, -40), face=(0.6, 0.6, 0.3),
+             outline=PADDLE, **PAIRED),
+        dict(name="pelvic", parent="spine.4", base=(265, 478), out=24, dir=(20, -25, -40), face=(0.6, 0.6, 0.3),
+             outline=SMALL_PADDLE, **PAIRED),
+    ],
+    # colours by order: dark back and crown, white belly and throat, X-shaped spots above the lateral line, grey fins
+    zones=[dict(kind="above", name="back", curve=[(28, 412), (60, 386), (120, 372), (200, 368), (280, 372),
+                                                  (350, 388), (420, 404)]),
+           dict(kind="below", name="belly", curve=[(28, 440), (80, 462), (150, 470), (250, 471), (330, 460),
+                                                   (410, 440)]),
+           # ten round spots in two staggered rows along the upper flank, and two on the gill cover
+           dict(kind="spots", name="spots", fine=(1.1, 0.35), regions=[
+               dict(at=[(190, 384), (240, 386), (290, 389), (336, 398), (215, 401), (265, 403), (312, 408),
+                        (358, 412), (138, 398), (157, 413)], r=5)]),
+           dict(kind="fins", name="fins")],
+    views=[(28, 287, 468, 520), (466, 287, 668, 515), (668, 318, 1072, 500), (1072, 287, 1346, 520)],
+    swim=SALMONID_SWIM, fin_limits=LOW_PELVIC,
+)
+
+SHAPES["trout"] = dict(
+    length=417.0, centre=(251.5, 401.0),
+    grid=1.8, body_tris=3600, sigma=2.5, blend=12.0,
+    body=[(43, 400, 412, 5), (48, 385, 428, 24), (56, 375, 440, 34), (67, 365, 448, 42), (85, 352, 456, 52),
+          (110, 342, 463, 58), (140, 334, 469, 62), (170, 329, 473, 65), (200, 326, 475, 66), (230, 327, 475, 66),
+          (260, 331, 472, 65), (290, 338, 466, 60), (315, 346, 456, 52), (337, 356, 444, 44), (357, 366, 434, 36),
+          (377, 374, 426, 29), (390, 378, 423, 23), (402, 380, 421, 16)],
+    egg=0.03,
+    spine=((140, 402), (392, 400)), spine_bones=8, snout=(43, 406), head_tip=(48, 406), tail_tip=(457, 398),
+    jaw=((68, 422), (46, 418)), chin=dict(at=(54, 422), r=(10, 4, 7)),
+    mouth=dict(y=418, half=11, r=2.2, depth=0.6),
+    eye=dict(EYE, at=(87, 398), r=20),
+    fins=[
+        dict(name="dorsal.1", parent="spine.4", bone=((245, 334), (250, 290)), follow=True, height=45,
+             outline=[(198, 332), (206, 312), (220, 296), (240, 287), (255, 286), (270, 294), (284, 306), (290, 322),
+                      (286, 340), (250, 338), (215, 336)], **FIN),
+        dict(name="adipose", ride="chain",
+             outline=[(323, 356), (328, 347), (339, 343), (352, 345), (360, 353), (358, 362), (340, 362)],
+             core=4.5, edge=3.0, depth=6),
+        dict(name="anal", parent="spine.7", bone=((330, 455), (350, 478)), follow=True, height=28,
+             outline=[(305, 445), (312, 460), (326, 474), (342, 482), (358, 480), (364, 468), (358, 452), (345, 440),
+                      (325, 440)], **FIN),
+        dict(name="tailfin", outline=[(388, 382), (400, 368), (418, 352), (438, 340), (452, 334), (457, 345),
+                                      (452, 372), (440, 398), (452, 425), (458, 452), (452, 460), (436, 455),
+                                      (418, 442), (400, 430), (388, 420), (382, 400)], **TAIL),
+        dict(name="pectoral", parent="spine.1", base=(150, 448), out=36, dir=(30, -35, -40), face=(0.7, 0.4, 0.5),
+             outline=PADDLE, **PAIRED),
+        dict(name="pelvic", parent="spine.4", base=(238, 462), out=22, dir=(15, -35, -40), face=(0.7, 0.4, 0.5),
+             outline=SMALL_PADDLE, **PAIRED),
+    ],
+    # colours by order: the pink side band (with the cheek), white belly, black spots, olive-grey fins; the fins are
+    # painted before the spots so the spots on the dorsal and tail fins show
+    zones=[dict(kind="band", name="band", x=(100, 392),
+                top=[(95, 370), (150, 374), (250, 377), (350, 384), (395, 388)],
+                bottom=[(95, 425), (150, 419), (250, 416), (350, 411), (395, 408)],
+                patches=[dict(points=[(102, 362), (140, 356), (158, 376), (156, 425), (142, 450), (112, 452),
+                                      (100, 422)])]),
+           dict(kind="below", name="belly", curve=[(43, 418), (70, 428), (95, 427), (150, 421), (250, 418),
+                                                   (350, 413), (400, 410)]),
+           dict(kind="spots", name="spots", seed=5, fine=(1.1, 0.35), regions=[
+               dict(points=[(135, 342), (260, 332), (385, 365), (385, 371), (135, 368)], n=13, r=4.2),
+               dict(points=[(160, 424), (370, 416), (370, 428), (160, 440)], n=7, r=4.2),
+               dict(on="dorsal.1", points=[(214, 304), (278, 300), (284, 326), (210, 328)], n=5, r=4.2),
+               dict(on="tailfin", points=[(404, 356), (448, 344), (450, 452), (404, 426)], n=8, r=4.2)]),
+           dict(kind="fins", name="fins")],
+    paint_order=[0, 1, 3, 2],
+    swim=SALMONID_SWIM, fin_limits=LOW_PELVIC,
+)
+
 
 def preset(plan):
     S = SHAPES[plan["id"]]
@@ -164,16 +354,21 @@ def design(plan):
             # a midline fin: the side view's plane, u forward, v up
             outline = [((CX - x) * s, (CY - y) * s) for x, y in f["outline"]]
             bone = f["name"]
-            if f["bone"] is not None:
+            if f.get("bone") is not None:
                 bones.append(dict(name=bone, head=P(*f["bone"][0]), tail=P(*f["bone"][1]), parent=f["parent"],
                                   up=F))
-            fn = fin(f["name"], (0, 0, 0), (0, 0, 1), (0, 1, 0), outline, bind={bone: 1}, **kw)
+            if f.get("ride") == "chain":            # a small fin with no bone of its own (adipose): rides the spine
+                bone, bind = None, body.bind
+            else:
+                bind = {bone: 1}
+            fn = fin(f["name"], (0, 0, 0), (0, 0, 1), (0, 1, 0), outline, bind=bind, **kw)
             cut = None
             if "rim_beyond" in f:
                 lim = (CX - f["rim_beyond"]) * s
                 cut = lambda u, lim=lim: u - lim                       # noqa: E731  rim only behind x = rim_beyond
-            d.fins.append(dict(fin=fn, bone=bone, rim=f["rim"] * s, cut=cut, follow=f.get("follow", False),
-                               height=f.get("height", 0) * s, thick=(f["core"] + 2) * s))
+            d.fins.append(dict(fin=fn, bone=bone, rim=f["rim"] * s if f.get("rim") else None, cut=cut,
+                               follow=f.get("follow", False), height=f.get("height", 0) * s,
+                               thick=(f["core"] + 2) * s))
             parts.append(fn.part)
             continue
         # a pair of fins: the left one from the preset, the right one mirrored
@@ -191,10 +386,16 @@ def design(plan):
             bone = f"{f['name']}.{side}"
             bones.append(dict(name=bone, head=o, tail=o + u * M * length, parent=f["parent"]))
             fn = fin(bone, o, u * M, v * M, outline, bind={bone: 1}, **kw)
-            lim = f["rim_beyond"] * s
-            d.fins.append(dict(fin=fn, bone=bone, rim=f["rim"] * s, cut=lambda q, lim=lim: lim - q, follow=False,
-                               height=0, thick=(f["core"] + 2) * s))
+            lim = f.get("rim_beyond", 0) * s
+            d.fins.append(dict(fin=fn, bone=bone, rim=f["rim"] * s if f.get("rim") else None,
+                               cut=lambda q, lim=lim: lim - q, follow=False, height=0, thick=(f["core"] + 2) * s))
             parts.append(fn.part)
+    # barbels: thin paired feelers at the mouth, on the head or the jaw
+    for b in S.get("barbels", []):
+        for m in (1.0, -1.0):
+            M = np.array([m, 1, 1])
+            parts.append(round_cone("barbel", P(*b["base"], b["out"]) * M, P(*b["tip"], b["tip_out"]) * M,
+                                    b["r"][0] * s, b["r"][1] * s, k=2 * s, bind={b["bone"]: 1}))
     # mouth: a groove across the front of the snout, following its curve
     mo = S["mouth"]
     xs = np.linspace(-mo["half"], mo["half"], 7)
@@ -210,7 +411,7 @@ def design(plan):
 
     # colour zones (negative inside), in the plan's colour order -------------------
     bands = []
-    for b in S["bands"]:
+    for b in S.get("bands", []):
         edges = []
         for key in ("front", "rear"):
             pts = sorted(((CY - y) * s, (CX - x) * s) for x, y in b[key])
@@ -248,7 +449,139 @@ def design(plan):
 
     d.zones = [("white", white), ("black", black)]      # by colour: zone i is colours[i]
     d.paint_order = ["black", "white"]
+    if "zones" in S:
+        general_zones(d, S, s, P, CX, CY, on_body)
     return d
+
+
+def general_zones(d, S, s, P, CX, CY, on_body):
+    """Colour zones from the preset's `zones` list, by ORDER: zone i is the plan's colours[i + 1]. Kinds, all in
+    side-view pixels: `below` / `above` a curve [(x, y) ...]; `band` between curves `top` and `bottom` (optionally
+    only between x = `x` range, plus `patches`); `patches`, closed outlines seen from the side (`gap`: leave a strip
+    that wide along the top midline; `top`: its outline seen from above, (x, out) with out + on the left); `spots`, regions each sampled with n round (`dot`) or X-shaped (`x`) spots,
+    on the body's flanks or on a midline fin (or placed by hand with `at`); `fins`, every fin; `rim`, each fin's `rim` along its outer edge.
+    `where`: body, fins or all. paint_order (indices) can paint a later colour first, e.g. fins under fin spots."""
+    def curve(pts):
+        q = sorted(((CX - x) * s, (CY - y) * s) for x, y in pts)
+        zs, ys = np.array([a for a, _ in q]), np.array([b for _, b in q])
+        return lambda z: np.interp(z, zs, ys)
+
+    def outline(pts):
+        return closed_spline([((CX - x) * s, (CY - y) * s) for x, y in pts], 48)
+
+    def patches(items):
+        polys = [(outline(it["points"]), it.get("gap", 0) * s,
+                  closed_spline([((CX - x) * s, w * s) for x, w in it["top"]], 48) if "top" in it else None)
+                 for it in items]
+
+        def fn(p):
+            out = np.full(len(p), np.inf)
+            for poly, gap, top in polys:
+                f = polygon_sdf(p[:, [2, 1]], poly)
+                if gap:
+                    f = patterns.soft_intersect(f, gap - np.abs(p[:, 0]), 8 * s)
+                if top is not None:                 # bounded from above too, so a crown patch stays a rounded cap
+                    f = patterns.soft_intersect(f, polygon_sdf(p[:, [2, 0]], top), 10 * s)
+                out = np.minimum(out, f)
+            return out
+        return fn
+
+    def spots(z, seed):
+        body, fin_spots = [], []
+        rng = np.random.default_rng(seed)
+        for reg in z["regions"]:
+            r = reg["r"] * s
+            if "at" in reg:                         # spots placed by hand: (x, y) on the side view
+                pts = [np.array([(CX - x) * s, (CY - y) * s]) for x, y in reg["at"]]
+                reg = dict(reg, n=0)
+            else:
+                poly = outline(reg["points"])
+                pts = []
+                lo, hi = poly.min(0), poly.max(0)
+            for _ in range(4000 if reg["n"] else 0):
+                if len(pts) >= reg["n"]:
+                    break
+                q = lo + rng.random(2) * (hi - lo)
+                if polygon_sdf(q[None, :], poly)[0] > -r or any(np.hypot(*(q - o)) < 2.8 * r for o in pts):
+                    continue
+                pts.append(q)
+            for zq, yq in pts:
+                if reg.get("on", "body") == "body":
+                    c = side_surface(d, np.array([0.0, yq, zq]))
+                    for m in (1.0, -1.0):
+                        body.append((c * np.array([m, 1, 1]), r, reg.get("shape", "dot"), m))
+                else:
+                    fin_spots.append((np.array([zq, yq]), r))
+
+        def fn(p):
+            out = np.full(len(p), np.inf)
+            for c, r, shape, m in body:
+                if shape == "x":                    # two crossed bars in the side view's plane, on this flank only
+                    dz, dy = p[:, 2] - c[2], p[:, 1] - c[1]
+                    a, b = (dz + dy) / np.sqrt(2), (dz - dy) / np.sqrt(2)
+                    arm = np.minimum(np.hypot(np.maximum(np.abs(a) - r, 0), b),
+                                     np.hypot(np.maximum(np.abs(b) - r, 0), a))
+                    f = np.maximum(arm - 0.38 * r, -p[:, 0] * m)
+                else:
+                    f = np.linalg.norm(p - c, axis=1) - r
+                out = np.minimum(out, np.maximum(f, on_body(p)))
+            for c, r in fin_spots:
+                f = np.hypot(p[:, 2] - c[0], p[:, 1] - c[1]) - r
+                out = np.minimum(out, np.maximum(f, -on_body(p)))
+            return out
+        return fn
+
+    def rims(p):
+        out = np.full(len(p), np.inf)
+        body_d = shapes.field(d.body_parts, p)
+        for f in d.fins:
+            if f["rim"] is None:
+                continue
+            dd, t, u = f["fin"].plane(p)
+            rim = np.maximum.reduce([-dd - f["rim"], dd - s, 2 * s - body_d, t - f["thick"]])
+            if f["cut"] is not None:
+                rim = np.maximum(rim, f["cut"](u))
+            out = np.minimum(out, rim)
+        return out
+
+    zones = []
+    for i, z in enumerate(S["zones"]):
+        kind = z["kind"]
+        where = z.get("where", "fins" if kind in ("fins", "rim") else "body")
+        if kind == "below":
+            c = curve(z["curve"])
+            fn = lambda p, c=c: p[:, 1] - c(p[:, 2])                     # noqa: E731
+        elif kind == "above":
+            c = curve(z["curve"])
+            fn = lambda p, c=c: c(p[:, 2]) - p[:, 1]                     # noqa: E731
+        elif kind == "band":
+            top, bot = curve(z["top"]), curve(z["bottom"])
+            xr = [(CX - x) * s for x in z.get("x", (-1e9, 1e9))]
+            extra = patches(z["patches"]) if z.get("patches") else None
+
+            def fn(p, top=top, bot=bot, xr=xr, extra=extra):
+                f = np.maximum.reduce([p[:, 1] - top(p[:, 2]), bot(p[:, 2]) - p[:, 1], p[:, 2] - xr[0],
+                                       xr[1] - p[:, 2]])
+                return np.minimum(f, extra(p)) if extra else f
+        elif kind == "patches":
+            fn = patches(z["patches"])
+        elif kind == "spots":
+            fn, where = spots(z, z.get("seed", 1)), "all"
+        elif kind == "fins":
+            fn = lambda p: np.zeros(len(p)) - s                         # noqa: E731
+        elif kind == "rim":
+            fn = rims
+        else:
+            raise NotImplementedError(f"fish colour zone kind {kind!r}")
+        if where == "body":
+            fn = (lambda p, g=fn: np.maximum(g(p), on_body(p)))
+        elif where == "fins":
+            fn = (lambda p, g=fn: np.maximum(g(p), -on_body(p)))
+        zones.append((z.get("name", f"{kind}{i + 1}"), fn))
+        if "fine" in z:                             # small spots need a finer cut to come out round
+            d.fine = dict(getattr(d, "fine", {}), **{zones[-1][0]: z["fine"]})
+    d.zones = zones
+    d.paint_order = [zones[i][0] for i in S.get("paint_order", range(len(zones)))]
 
 
 # ---------------------------------------------------------------- build
@@ -275,7 +608,8 @@ def build(plan, with_outline=False):
         i = zone_mats.index(name)
         fn = d.zones[i][1]
         # fin rims are narrower than the fin's triangles, and a band's field has a ridge down its middle
-        V, F, Mi = refine(V, F, Mi, fn, onto, min_len=1.5 * s, tol=0.5 * s)
+        fine = getattr(d, "fine", {}).get(name, (1.5, 0.5))          # (shortest edge, crossing tolerance), px
+        V, F, Mi = refine(V, F, Mi, fn, onto, min_len=fine[0] * s, tol=fine[1] * s)
         V, F, Mi = patterns.paint(V, F, Mi, fn(V), i + 1, project=onto)
         log(f"painted {name}: {len(F)} triangles")
     N = shapes.normals(d.parts, V)
@@ -292,7 +626,8 @@ def build(plan, with_outline=False):
         c = surf - ns * e["r"] * s * e["sink"] + (n - ns) * e["r"] * s * e.get("push", 0.0)
         hl = np.array(e["highlight"], float) * np.array([side, 1, 1])
         hl /= np.linalg.norm(hl)
-        Ve, Fe, Ne = shapes.dome(c, e["r"] * s, n, rings=12, segments=30, extent=2.5)
+        Ve, Fe, Ne = shapes.dome(c, e["r"] * s, n, rings=e.get("rings", 12), segments=e.get("segments", 30),
+                                 extent=2.5)
         Me = np.full(len(Fe), base)
         Ve, Fe, Me = patterns.paint(Ve, Fe, Me, math.cos(e["cap"]) - ((Ve - c) / (e["r"] * s)) @ hl, base + 1)
         Ne = np.concatenate([Ne, (Ve[len(Ne):] - c) / (e["r"] * s)])
@@ -572,6 +907,7 @@ def project_view(Vb, ang, elev):
 def render_all(plan, m, report, args):
     t0 = time.time()
     sid = plan["id"]
+    S = m.design.S
     out = util.ensure_dir(os.path.join(util.RENDERS, sid))
     only = set(args.only.split(",")) if args.only else {"review", "gallery"}
     V = m.rest_V
@@ -589,7 +925,7 @@ def render_all(plan, m, report, args):
     if "review" in only:
         sheet = render.load(os.path.join(util.REFERENCE, sid, "model-sheet.jpg"))
         sh, sw = sheet.shape[:2]
-        boxes = find_views(sheet, len(VIEWS))
+        boxes = S.get("views") or find_views(sheet, len(VIEWS))      # pale fish can need their boxes given
         if boxes is None:
             log(f"could not split the sheet into {len(VIEWS)} views: spacing them evenly")
             boxes = [(int(sw * i / len(VIEWS)), int(sh * 0.3), int(sw * (i + 1) / len(VIEWS)), int(sh * 0.75))
@@ -652,8 +988,9 @@ def render_all(plan, m, report, args):
         sil[..., :3] = sil[..., :3] * (1 - a) + (fill * 0.55 + img[..., :3] * 0.45) * a
         snout = float(V[:, 2].max())
         axis = float(d_axis(m)) + lift
-        pts = [(ox - (snout + z) * ppm2, sil_h - 20 - (y + axis) * ppm2) for z, y in real_outline(plan)]
-        render.line(sil, pts, (0.1, 0.25, 0.6), 3)
+        if plan["id"] == "clownfish":
+            pts = [(ox - (snout + z) * ppm2, sil_h - 20 - (y + axis) * ppm2) for z, y in real_outline(plan)]
+            render.line(sil, pts, (0.1, 0.25, 0.6), 3)
         render.line(sil, [(20, sil_h - 20), (sw - 20, sil_h - 20)], (0.6, 0.6, 0.6), 1)
         render.text(sil, "SIDE SILHOUETTE (FILLED) OVER A REAL CLOWNFISH OUTLINE FROM ITS MEASUREMENTS (BLUE)", 16, 10, 2)
         sz = plan["size"]
