@@ -8,8 +8,8 @@ Blender or any other glTF viewer. The build plan is in [PLAN.md](PLAN.md).
 pigeon, the pilot of the `bird` generator, the clownfish, the first pilot of the `fish` generator, the
 `arthropod` generator's three pilots (honeybee, garden spider, crab), the `sprawler` generator's two (green
 iguana, green sea turtle), the bottlenose dolphin, the pilot of the `marine-mammal` generator, and the common
-octopus, the pilot of the `soft-body` generator, are built and passed their gates. The other 3 pilots are not built
-yet.
+octopus, the pilot of the `soft-body` generator, and the common frog, the pilot of the `hopper` generator, are built
+and passed their gates. The other 2 pilots are not built yet.
 
 ## The animals
 
@@ -25,6 +25,7 @@ yet.
 | Green sea turtle (*Chelonia mydas*) | `Reptiles/sea-turtle.glb` | `sprawler` (shell, swimmer) | 11,854 | 332 KB | carapace 0.95 m | Idle, Walk, Look, Swim | Walk (crawl) 0.08 m/s, Swim 0.55 m/s |
 | Common bottlenose dolphin (*Tursiops truncatus*) | `Mammals/bottlenose-dolphin.glb` | `marine-mammal` | 9,716 | 256 KB | length 3.0 m (beak tip to fluke notch) | Swim, Idle, Breach | Swim 2.29 m/s, Breach 5.0 m/s |
 | Common octopus (*Octopus vulgaris*) | `Molluscs and Others/octopus.glb` | `soft-body` | 11,596 | 449 KB | length 0.60 m (mantle plus arms), arm span 0.90 m | Idle, Swim, Crawl | Crawl 0.05 m/s, Swim (jet) 0.40 m/s |
+| Common frog (*Rana temporaria*) | `Amphibians/frog.glb` | `hopper` | 11,790 | 317 KB | snout-vent 0.08 m | Idle, Hop, Croak, Swim | Hop 0.43 m/s (0.26 m a hop), Swim 0.09 m/s |
 
 ## Scale, axes and pivot
 
@@ -152,6 +153,24 @@ Every piece (each body segment, bead, eye and wing) rides fully on one bone.
   or on a column, and the snail and slug a `foot.1` to `foot.N` chain under the `mantle` (the snail's `shell` rigid on
   it).
 
+### `hopper` (common frog)
+
+- Bones: `root`, `hips`, `spine.1`, `chest`, `head`, `jaw`, `throat` (under the chin, a child of `jaw`), and four
+  bones a leg: `upperarm`, `forearm`, `frontfoot`, `fronttoe` in front and `thigh`, `shin`, `hindfoot`, `hindtoe`
+  behind, each `.L/.R`. 23 bones.
+- `hips` is the only bone that moves (translates) as well as turns; `throat` also scales, to blow up the pouch. Every
+  other bone only rotates. The origin is on the floor under the body.
+- The rest pose is the model sheet's compact crouch: the trunk tilted 40 degrees nose up with the back rising over the
+  hips, the head level, the front legs propped straight under the chest, and the back legs folded in a Z (the thick
+  thigh along the flank, the shin folded back over it, the long webbed foot forward beside the body).
+- The trunk, head, jaw, eye sockets and the two ridges along the back are one moulded surface. Each leg is separate
+  pieces that meet at ball joints (hip, knee and ankle behind; shoulder, elbow and wrist in front); the thigh and shin
+  are plain ring tubes whose dark bars fall between rings, so they cost no triangles.
+- The glossy black eyes sit in sockets: the lower half sunk into the head, a lid over the top. A round eardrum sits in
+  the dark mask behind each eye. The lip line is the edge of the cream along the jaw, with no dark mouth line. The skin
+  is satin, not the glossy vinyl of the other animals, so no white patch of light sits on the back.
+- The other hoppers (toad, tree frog, poison dart frog, bullfrog) will use the same names.
+
 ## Animations
 
 Clips at 30 fps. They play in place, with no root motion: move and turn the animal yourself.
@@ -265,6 +284,21 @@ measured figures were found. `Idle` starts and ends in the rest pose; `Swim` and
 gaits. No arm sinks into the floor, passes through another arm or goes into the head or mantle in any frame (checked
 on the exported file).
 
+### `hopper`
+
+| Clip | Length | Loops | Motion |
+|---|---|---|---|
+| `Idle` | 4.0 s | yes | The crouch held with every foot planted: slow breathing, a quick flutter of the throat, a small tilt and turn of the head |
+| `Hop` | 0.6 s | yes | One hop, in place: the back legs unfold fast (in 0.13 s) into a straight line behind as the feet roll over their toe tips, the body flies forward and up in an arc, the front feet reach forward and land first (0.37 s), then the back legs fold in again (0.43 s) as it settles into the crouch; 0.26 m a hop, speed 0.43 m/s |
+| `Croak` | 2.4 s | no | Two croaks: the throat under the chin swells into a round pale pouch about twice its size and goes down again; the mouth stays shut and the body keeps still apart from a small lift of the chest |
+| `Swim` | 1.0 s | yes | A frog kick with the body level and raised 12 mm off the floor: both back legs fold (the feet drawn up by the rump, turned out), spread wide, then drive back straight together and glide; the front legs stay tucked back along the body; speed 0.09 m/s |
+
+Move the frog forward at the Hop speed (times any scale you apply) while `Hop` plays: each planted foot then stays
+fixed on the ground. During `Swim` move it at the Swim speed. `Idle`, `Hop` and `Croak` start and end in the rest
+crouch; `Swim` closes on itself like a gait. No leg goes into the body in any frame, and no point sinks more than 3 mm
+under the floor at any moment, sampled 120 times a second between the 30 fps keys as engines blend them (checked on
+the exported file).
+
 ## No toon outline
 
 Gate 1 (2026-12-31) decided that the models carry no toon outline, so the whole triangle budget goes to a smoother
@@ -331,7 +365,9 @@ passes through the body: no flipper or head vertex into the shell, the tail clea
 clear of its front foot; for marine mammals, that no flipper or fluke passes into the body in any frame and that
 Swim beats up and down, not side to side, with a wave that grows toward the tail; for soft bodies, that each arm's
 planted stretch stays on the floor and that no arm passes through another arm or into the head and mantle in any
-frame) into
+frame; for hoppers, the floor check sampled 120 times a second as well, since engines blend between the 30 fps keys,
+that no leg goes into the body, and that the back legs unfold fast, the front feet land first and the body lies level
+in Swim) into
 `build/.renders/<id>/checks.txt`, saves `build/.blend/<id>.blend`, and renders the
 review sheet `build/.renders/<id>/review.jpg` and the gallery picture `<folder>/screenshots/<id>.jpg`. The fox builds
 in about 6 seconds and renders in about 2 minutes on a CPU. The `arthropod` generator also skins the mesh in every
