@@ -7,8 +7,9 @@ Blender or any other glTF viewer. The build plan is in [PLAN.md](PLAN.md).
 **Status (2026-12-31):** the red fox, the first pilot of the `quadruped` generator, is built and passed Gate 1. The
 pigeon, the pilot of the `bird` generator, the clownfish, the first pilot of the `fish` generator, the
 `arthropod` generator's three pilots (honeybee, garden spider, crab), the `sprawler` generator's two (green
-iguana, green sea turtle) and the bottlenose dolphin, the pilot of the `marine-mammal` generator, are built and
-passed their gates. The other 4 pilots are not built yet.
+iguana, green sea turtle), the bottlenose dolphin, the pilot of the `marine-mammal` generator, and the common
+octopus, the pilot of the `soft-body` generator, are built and passed their gates. The other 3 pilots are not built
+yet.
 
 ## The animals
 
@@ -23,6 +24,7 @@ passed their gates. The other 4 pilots are not built yet.
 | Green iguana (*Iguana iguana*) | `Reptiles/green-iguana.glb` | `sprawler` | 11,838 | 383 KB | snout-vent 0.36 m, tail 1.05 m | Idle, Walk, Run, Look | Walk 0.22 m/s, Run 0.85 m/s |
 | Green sea turtle (*Chelonia mydas*) | `Reptiles/sea-turtle.glb` | `sprawler` (shell, swimmer) | 11,854 | 332 KB | carapace 0.95 m | Idle, Walk, Look, Swim | Walk (crawl) 0.08 m/s, Swim 0.55 m/s |
 | Common bottlenose dolphin (*Tursiops truncatus*) | `Mammals/bottlenose-dolphin.glb` | `marine-mammal` | 9,716 | 256 KB | length 3.0 m (beak tip to fluke notch) | Swim, Idle, Breach | Swim 2.29 m/s, Breach 5.0 m/s |
+| Common octopus (*Octopus vulgaris*) | `Molluscs and Others/octopus.glb` | `soft-body` | 11,596 | 449 KB | length 0.60 m (mantle plus arms), arm span 0.90 m | Idle, Swim, Crawl | Crawl 0.05 m/s, Swim (jet) 0.40 m/s |
 
 ## Scale, axes and pivot
 
@@ -129,6 +131,27 @@ Every piece (each body segment, bead, eye and wing) rides fully on one bone.
   `flukes`); seals, sea lions, the walrus and the sea otter add neck bones, arm bones above `flipper.L/R` and hind
   flippers.
 
+### `soft-body` (common octopus)
+
+- Bones: `root`, `body` (the hub: the crown under the head, where the arms leave it), `head` (eyes and the base of the
+  siphon), `mantle`, `siphon`, and `arm.<n>.<k>.L/.R` for the eight arms, numbered 1 to 4 from the front on each side
+  as cephalopod biologists do, with 9 bones each from the base (`k` = 1) to the tip (`k` = 9). 77 bones.
+- `body` is the only bone that moves (translates) as well as turns. `mantle` also scales: it breathes, and squeezes
+  for the jet, so it has no children. Every other bone only rotates. The origin is on the floor under the crown.
+- Each arm's bones are chained base to tip and lie along the arm's rest curve: flat on the floor with a gentle sideways
+  S, the tip curling up and back. Bend an arm by turning its bones; the skin blends smoothly across every joint.
+- The head, mantle, siphon, the web between the arm bases and the first 9.5 cm of each arm are one moulded surface, so
+  the arms grow out of the body. Past that, each arm is its own smooth tapered tube stitched on without a seam; its
+  pale underside is painted along the tube, and two staggered rows of round suckers ride on it.
+- One short siphon sits under the left eye. Round light spots lie on the mantle only, as the model sheet draws them.
+  There is no mouth or face on the head.
+- The arms are smooth, not the bead-like flexi segments of the model sheet, and long, as the plan's measurements set
+  them (about 2.4 times the mantle), not the sheet's short toy arms.
+- The other soft bodies will use the same names: the squid and cuttlefish add two `tentacle` chains, the starfish has
+  five `arm.<n>` chains without `.L/.R`, the jellyfish and sea anemone a ring of tentacle chains under a `mantle` bell
+  or on a column, and the snail and slug a `foot.1` to `foot.N` chain under the `mantle` (the snail's `shell` rigid on
+  it).
+
 ## Animations
 
 Clips at 30 fps. They play in place, with no root motion: move and turn the animal yourself.
@@ -228,6 +251,20 @@ but plays in place forward: move the dolphin forward at 5 m/s while it plays, an
 `Idle` and `Breach` start and end in the rest pose; `Swim` closes on itself like a gait. No flipper or fluke passes
 into the body in any frame (checked on the exported file).
 
+### `soft-body`
+
+| Clip | Length | Loops | Motion |
+|---|---|---|---|
+| `Idle` | 4.0 s | yes | Rests on the seabed breathing: the mantle swells and eases twice, the body lifts a hair with each breath, the siphon puffs, every arm tip curls and uncurls slowly in its own time, and one front arm lifts its tip to feel about |
+| `Swim` | 1.2 s | yes | A jet, mantle first, held 0.22 m above the floor: each cycle the mantle squeezes and the arms sweep back together into a bundle trailing behind the head (the push, with a small surge forward), then the mantle refills as the arms open out again; one push per cycle; speed 0.40 m/s |
+| `Crawl` | 1.6 s | yes | The arms step in two alternating groups of four round the crown, so a lifted arm's neighbours are down: each lifts with its tip curling, reaches, sets a stretch of itself on the floor and grips there without sliding while the body glides on over it, the front arms drawing in and the rear arms pushing out as they straighten (the part between the grip and the body arches and curves sideways to take up the length); speed 0.05 m/s |
+
+Move the octopus forward at the Crawl speed (times any scale you apply) while `Crawl` plays: each arm's planted stretch
+then stays fixed on the ground. During `Swim` move it mantle first at the Swim speed. Both speeds are estimates: no
+measured figures were found. `Idle` starts and ends in the rest pose; `Swim` and `Crawl` close on themselves like
+gaits. No arm sinks into the floor, passes through another arm or goes into the head or mantle in any frame (checked
+on the exported file).
+
 ## No toon outline
 
 Gate 1 (2026-12-31) decided that the models carry no toon outline, so the whole triangle budget goes to a smoother
@@ -292,7 +329,9 @@ moving at the ground speed; for birds and sprawlers so far also the floor check:
 the file, no point more than 3 mm under the floor and planted feet within 3 mm of it; for sprawlers also that nothing
 passes through the body: no flipper or head vertex into the shell, the tail clear of the hind legs, each hind foot
 clear of its front foot; for marine mammals, that no flipper or fluke passes into the body in any frame and that
-Swim beats up and down, not side to side, with a wave that grows toward the tail) into
+Swim beats up and down, not side to side, with a wave that grows toward the tail; for soft bodies, that each arm's
+planted stretch stays on the floor and that no arm passes through another arm or into the head and mantle in any
+frame) into
 `build/.renders/<id>/checks.txt`, saves `build/.blend/<id>.blend`, and renders the
 review sheet `build/.renders/<id>/review.jpg` and the gallery picture `<folder>/screenshots/<id>.jpg`. The fox builds
 in about 6 seconds and renders in about 2 minutes on a CPU. The `arthropod` generator also skins the mesh in every
