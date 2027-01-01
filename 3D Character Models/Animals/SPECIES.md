@@ -14,7 +14,7 @@ once a session has it in its brief, and "built, approved" once its gate passed a
 | 4 | African lion (*Panthera leo*) | `lion` | – | `Mammals/lion.glb` |  |
 | 5 | African lioness (*Panthera leo*) | `lioness` | – | `Mammals/lioness.glb` |  |
 | 6 | American bison (*Bison bison*) | `bison` | – | `Mammals/bison.glb` |  |
-| 7 | Arctic fox (*Vulpes lagopus*) | `arctic-fox` | – | `Mammals/arctic-fox.glb` |  |
+| 7 | Arctic fox (*Vulpes lagopus*) | `arctic-fox` | – | `Mammals/arctic-fox.glb` | in progress (quadruped batch 1) |
 | 8 | Asian elephant (*Elephas maximus*) | `asian-elephant` | trunk | `Mammals/asian-elephant.glb` |  |
 | 9 | Bengal tiger (*Panthera tigris tigris*) | `tiger` | – | `Mammals/tiger.glb` |  |
 | 10 | Boer goat (*Capra hircus (Boer)*) | `goat` | – | `Mammals/goat.glb` |  |
@@ -24,7 +24,7 @@ once a session has it in its brief, and "built, approved" once its gate passed a
 | 14 | Cheetah (*Acinonyx jubatus*) | `cheetah` | – | `Mammals/cheetah.glb` |  |
 | 15 | Common hippopotamus (*Hippopotamus amphibius*) | `hippopotamus` | – | `Mammals/hippopotamus.glb` |  |
 | 16 | Common raccoon (*Procyon lotor*) | `raccoon` | – | `Mammals/raccoon.glb` |  |
-| 17 | Coyote (*Canis latrans*) | `coyote` | – | `Mammals/coyote.glb` |  |
+| 17 | Coyote (*Canis latrans*) | `coyote` | – | `Mammals/coyote.glb` | in progress (quadruped batch 1) |
 | 18 | Crested porcupine (*Hystrix cristata*) | `porcupine` | – | `Mammals/porcupine.glb` |  |
 | 19 | Dachshund (*Canis familiaris (smooth-haired Dachshund)*) | `dachshund` | – | `Mammals/dachshund.glb` |  |
 | 20 | Domestic shorthair cat (*Felis catus (grey tabby domestic shorthair)*) | `house-cat` | – | `Mammals/house-cat.glb` |  |
@@ -37,14 +37,14 @@ once a session has it in its brief, and "built, approved" once its gate passed a
 | 27 | European hedgehog (*Erinaceus europaeus*) | `hedgehog` | – | `Mammals/hedgehog.glb` |  |
 | 28 | European mole (*Talpa europaea*) | `mole` | – | `Mammals/mole.glb` |  |
 | 29 | European rabbit (*Oryctolagus cuniculus*) | `rabbit` | hop | `Mammals/rabbit.glb` |  |
-| 30 | Fennec fox (*Vulpes zerda*) | `fennec-fox` | – | `Mammals/fennec-fox.glb` |  |
+| 30 | Fennec fox (*Vulpes zerda*) | `fennec-fox` | – | `Mammals/fennec-fox.glb` | in progress (quadruped batch 1) |
 | 31 | Ferret (*Mustela furo*) | `ferret` | – | `Mammals/ferret.glb` |  |
 | 32 | German shepherd (*Canis familiaris (German Shepherd)*) | `german-shepherd` | – | `Mammals/german-shepherd.glb` |  |
 | 33 | Giant anteater (*Myrmecophaga tridactyla*) | `anteater` | – | `Mammals/anteater.glb` |  |
 | 34 | Giant panda (*Ailuropoda melanoleuca*) | `giant-panda` | – | `Mammals/giant-panda.glb` |  |
 | 35 | Golden hamster (*Mesocricetus auratus*) | `hamster` | – | `Mammals/hamster.glb` |  |
 | 36 | Golden retriever (*Canis familiaris (Golden Retriever)*) | `golden-retriever` | – | `Mammals/golden-retriever.glb` |  |
-| 37 | Grey wolf (*Canis lupus*) | `grey-wolf` | – | `Mammals/grey-wolf.glb` |  |
+| 37 | Grey wolf (*Canis lupus*) | `grey-wolf` | – | `Mammals/grey-wolf.glb` | in progress (quadruped batch 1) |
 | 38 | Hereford bull (*Bos taurus (Hereford)*) | `bull` | – | `Mammals/bull.glb` |  |
 | 39 | Holstein Friesian cow (*Bos taurus (Holstein Friesian)*) | `cow` | – | `Mammals/cow.glb` |  |
 | 40 | Horse (*Equus ferus caballus*) | `horse` | – | `Mammals/horse.glb` |  |
@@ -80,7 +80,7 @@ once a session has it in its brief, and "built, approved" once its gate passed a
 | 65 | American flamingo (*Phoenicopterus ruber*) | `flamingo` | – | `Birds/flamingo.glb` |  |
 | 66 | Atlantic puffin (*Fratercula arctica*) | `puffin` | swimmer | `Birds/puffin.glb` |  |
 | 67 | Bald eagle (*Haliaeetus leucocephalus*) | `bald-eagle` | – | `Birds/bald-eagle.glb` |  |
-| 68 | Blue jay (*Cyanocitta cristata*) | `blue-jay` | – | `Birds/blue-jay.glb` |  |
+| 68 | Blue jay (*Cyanocitta cristata*) | `blue-jay` | – | `Birds/blue-jay.glb` | in progress (bird batch 1) |
 | 69 | Canada goose (*Branta canadensis*) | `goose` | swimmer | `Birds/goose.glb` |  |
 | 70 | Carrion crow (*Corvus corone*) | `crow` | – | `Birds/crow.glb` |  |
 | 71 | Common kingfisher (*Alcedo atthis*) | `kingfisher` | – | `Birds/kingfisher.glb` |  |
@@ -91,17 +91,17 @@ once a session has it in its brief, and "built, approved" once its gate passed a
 | 76 | Emperor penguin (*Aptenodytes forsteri*) | `emperor-penguin` | flightless, swimmer | `Birds/emperor-penguin.glb` |  |
 | 77 | Emu (*Dromaius novaehollandiae*) | `emu` | flightless | `Birds/emu.glb` |  |
 | 78 | European herring gull (*Larus argentatus*) | `seagull` | swimmer | `Birds/seagull.glb` |  |
-| 79 | European robin (*Erithacus rubecula*) | `robin` | – | `Birds/robin.glb` |  |
+| 79 | European robin (*Erithacus rubecula*) | `robin` | – | `Birds/robin.glb` | in progress (bird batch 1) |
 | 80 | Great spotted woodpecker (*Dendrocopos major*) | `woodpecker` | – | `Birds/woodpecker.glb` |  |
 | 81 | Great white pelican (*Pelecanus onocrotalus*) | `pelican` | swimmer | `Birds/pelican.glb` |  |
 | 82 | Grey heron (*Ardea cinerea*) | `heron` | – | `Birds/heron.glb` |  |
 | 83 | Griffon vulture (*Gyps fulvus*) | `vulture` | – | `Birds/vulture.glb` |  |
-| 84 | House sparrow (*Passer domesticus*) | `sparrow` | – | `Birds/sparrow.glb` |  |
+| 84 | House sparrow (*Passer domesticus*) | `sparrow` | – | `Birds/sparrow.glb` | in progress (bird batch 1) |
 | 85 | Indian peafowl (*Pavo cristatus*) | `peacock` | – | `Birds/peacock.glb` |  |
 | 86 | Mallard (*Anas platyrhynchos*) | `duck` | swimmer | `Birds/duck.glb` |  |
 | 87 | Mute swan (*Cygnus olor*) | `swan` | swimmer | `Birds/swan.glb` |  |
 | 88 | North Island brown kiwi (*Apteryx mantelli*) | `kiwi` | flightless | `Birds/kiwi.glb` |  |
-| 89 | Northern cardinal (*Cardinalis cardinalis*) | `cardinal` | – | `Birds/cardinal.glb` |  |
+| 89 | Northern cardinal (*Cardinalis cardinalis*) | `cardinal` | – | `Birds/cardinal.glb` | in progress (bird batch 1) |
 | 90 | Peregrine falcon (*Falco peregrinus*) | `falcon` | – | `Birds/falcon.glb` |  |
 | 91 | Red-tailed hawk (*Buteo jamaicensis*) | `hawk` | – | `Birds/hawk.glb` |  |
 | 92 | Ruby-throated hummingbird (*Archilochus colubris*) | `hummingbird` | – | `Birds/hummingbird.glb` |  |
