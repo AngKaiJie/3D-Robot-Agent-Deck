@@ -462,6 +462,143 @@ SHAPES["parrot"] = songbird(
     flight=("flight", ((0.06, -0.014), (0.24, -0.018))),
     marks=[])
 
+SHAPES["macaw"] = songbird(
+    shoulder=(0.070, 0.137, 0.0), body=(1.0, 0.122, -0.004), head=(1.1, 0.236, 0.028),
+    palette=dict(body=0, yellow=1, blue=2, white=3, cream=4, legs=5), body_pitch=0.75, body_length=0.9,
+    toes="2+2", foot=1.18, flat_toes=True, ground="Walk", chord=1.3, slide_in=True, hide_tip=True, length=0.418,
+    body_tris=2900, fly_lift=0.022, flick=0.3, bill_colour="cream",
+    # a big hooked bill: cream above, charcoal below
+    bill=dict(upper=([(0, 0.246, 0.086), (0, 0.253, 0.122), (0, 0.233, 0.146), (0, 0.196, 0.138)],
+                     [0.035, 0.029, 0.019, 0.0045]),
+              lower=([(0, 0.231, 0.086), (0, 0.221, 0.115), (0, 0.214, 0.138)], [0.029, 0.023, 0.009]),
+              lower_colour="legs", grid=0.0011, tris=(960, 260), smooth=True, squash=(0.86, 1.0), lower_squash=(0.82, 0.9)),
+    eye=dict(at=(0.056, 0.258, 0.080), r=0.019, sink=0.7, highlight=(0.6, 0.5, 0.6), cap=0.22, crisp=True),
+    # a very long pointed tail with a blue tip
+    tail=dict(base=((0, 0.090, -0.058), (0, 0.080, -0.084)),
+              centre=((0, 0.084, -0.076), (0, 0.040, -0.240), 0.027, 0.012),
+              side=((0.017, 0.084, -0.074), (0.024, 0.046, -0.188), 0.021, 0.011),
+              squash=(1.25, 0.55), grid=0.0016, tris=(360, 380), web=0.012, tip=("blue", -0.185)),
+    tail_mat="body",
+    zones=[
+        # the bare white face patch round each eye
+        dict(c="white", side=[(0.15, 0.292), (0.095, 0.300), (0.062, 0.298), (0.040, 0.280), (0.034, 0.254),
+                              (0.044, 0.226), (0.070, 0.207), (0.100, 0.205), (0.15, 0.215)],
+             front=[(0.007, 0.286), (0.030, 0.302), (0.068, 0.298), (0.092, 0.265), (0.092, 0.170),
+                    (0.028, 0.170), (0.022, 0.234), (0.008, 0.262)]),
+        # blue rump above the tail
+        dict(c="blue", front=[(-0.012, 0.156), (0.012, 0.150), (0.032, 0.126), (0.046, 0.096), (0.040, 0.050),
+                              (-0.012, 0.050)],
+             side=[(-0.030, 0.22), (-0.19, 0.22), (-0.19, 0.040), (-0.045, 0.060)]),
+    ],
+    # red coverts, a yellow band, blue flight feathers
+    flight=[("yellow", ((0.06, 0.012), (0.24, 0.004))), ("blue", ((0.06, -0.022), (0.24, -0.022)))],
+    marks=[])
+
+
+SHAPES["cockatoo"] = songbird(
+    shoulder=(0.070, 0.139, 0.0), body=(1.0, 0.124, -0.002), head=(1.14, 0.236, 0.028),
+    palette=dict(body=0, yellow=1, pale=2, black=3, ring=4, legs=5), body_pitch=0.72, body_length=0.9,
+    toes="2+2", foot=1.18, flat_toes=True, ground="Walk", chord=1.25, slide_in=True, hide_tip=True, length=0.322,
+    body_tris=2800, fly_lift=0.022, flick=0.3, under="pale",
+    bill=dict(upper=([(0, 0.236, 0.090), (0, 0.241, 0.119), (0, 0.222, 0.136), (0, 0.194, 0.129)],
+                     [0.030, 0.024, 0.015, 0.0045]),
+              lower=([(0, 0.218, 0.090), (0, 0.211, 0.111), (0, 0.208, 0.125)], [0.021, 0.0145, 0.006]),
+              grid=0.0011, tris=(460, 200), squash=(0.76, 1.0), lower_squash=(0.78, 0.9)),
+    eye=dict(at=(0.058, 0.254, 0.074), r=0.027, sink=0.74, highlight=(0.6, 0.5, 0.6), cap=0.22, crisp=True),
+    # a short rounded tail
+    tail=dict(base=((0, 0.086, -0.058), (0, 0.076, -0.078)),
+              centre=((0, 0.079, -0.072), (0, 0.032, -0.150), 0.026, 0.022),
+              side=((0.019, 0.078, -0.072), (0.030, 0.035, -0.142), 0.022, 0.020),
+              squash=(1.35, 0.55), grid=0.0016, tris=(240, 380), web=0.012),
+    tail_mat="body",
+    # three narrow feathers lying back over the head, their tips curving up
+    plumes=("yellow",
+            [([(0, 0.296, 0.056), (0, 0.322, 0.030), (0, 0.334, -0.006), (0, 0.340, -0.040), (0, 0.356, -0.064),
+               (0, 0.378, -0.074)], [0.016, 0.022, 0.021, 0.017, 0.012, 0.0055]),
+             ([(0, 0.294, 0.038), (0, 0.309, 0.006), (0, 0.314, -0.032), (0, 0.317, -0.066), (0, 0.328, -0.090),
+               (0, 0.346, -0.104)], [0.016, 0.022, 0.020, 0.016, 0.011, 0.0052]),
+             ([(0, 0.288, 0.014), (0, 0.292, -0.022), (0, 0.290, -0.056), (0, 0.292, -0.084), (0, 0.302, -0.104),
+               (0, 0.315, -0.116)], [0.014, 0.018, 0.016, 0.013, 0.009, 0.0048])],
+            (1.35, 0.9)),
+    zones=[dict(c="ring", eye=1.28, paint=(0.0024, 0.0006))],
+    flight=("pale", ((0.06, -0.028), (0.24, -0.026))), flight_trailing=True,
+    marks=[])
+
+
+SHAPES["toucan"] = songbird(
+    shoulder=(0.070, 0.137, -0.006), body=(1.02, 0.122, -0.012), head=(1.05, 0.235, 0.014),
+    palette=dict(body=0, white=1, orange=2, blue=3, red=4), body_pitch=0.75, body_length=0.9,
+    toes="2+2", foot=1.25, flat_toes=True, chord=1.2, length=0.391, body_tris=2900, fly_lift=0.022, flick=0.3,
+    bill_colour="orange", leg_mat="blue",
+    # a huge deep, narrow bill: black at the base, an oval black spot on the tip
+    bill=dict(upper=([(0, 0.250, 0.052), (0, 0.261, 0.112), (0, 0.256, 0.160), (0, 0.237, 0.193),
+                      (0, 0.210, 0.203)], [0.040, 0.038, 0.031, 0.021, 0.0065]),
+              lower=([(0, 0.232, 0.054), (0, 0.231, 0.108), (0, 0.229, 0.152), (0, 0.217, 0.184)],
+                     [0.030, 0.027, 0.020, 0.0075]),
+              grid=0.0011, tris=(1100, 440), squash=(0.74, 1.0), lower_squash=(0.70, 0.95), smooth=True,
+              zones=[dict(c="body", smooth=False, side=[(0.0, 0.15), (0.093, 0.15), (0.093, 0.33), (0.0, 0.33)],
+                          paint=(0.003, 0.0008)),
+                     dict(c="body", side=[(0.164, 0.254), (0.182, 0.264), (0.206, 0.254), (0.240, 0.240),
+                                          (0.240, 0.170), (0.182, 0.190), (0.166, 0.228)], paint=(0.0026, 0.0007))]),
+    eye=dict(at=(0.052, 0.258, 0.046), r=0.018, sink=0.7, highlight=(0.6, 0.5, 0.6), cap=0.22, crisp=True),
+    # a short square black tail
+    tail=dict(base=((0, 0.086, -0.066), (0, 0.076, -0.086)),
+              centre=((0, 0.079, -0.080), (0, 0.040, -0.150), 0.024, 0.024),
+              side=((0.018, 0.078, -0.080), (0.028, 0.040, -0.148), 0.022, 0.022),
+              squash=(1.3, 0.45), grid=0.0016, tris=(240, 380), web=0.012),
+    tail_mat="body",
+    zones=[
+        # bare orange skin round the eye with a blue ring inside it
+        dict(c="orange", eye=2.15, paint=(0.003, 0.0008)),
+        dict(c="blue", eye=1.32, paint=(0.0022, 0.0006)),
+        # white throat and bib
+        dict(c="white", front=[(-0.012, 0.222), (0.030, 0.228), (0.062, 0.212), (0.070, 0.180), (0.052, 0.142),
+                               (0.028, 0.122), (-0.012, 0.116)],
+             side=[(0.16, 0.250), (0.060, 0.236), (0.030, 0.205), (0.022, 0.150), (0.030, 0.095), (0.16, 0.095)]),
+        # white above the tail, red below it
+        dict(c="white", front=[(-0.012, 0.140), (0.018, 0.138), (0.038, 0.124), (0.046, 0.102), (0.040, 0.078),
+                               (-0.012, 0.072)],
+             side=[(-0.030, 0.22), (-0.19, 0.22), (-0.19, 0.040), (-0.045, 0.060)]),
+        dict(c="red", side=[(-0.040, 0.076), (-0.085, 0.086), (-0.18, 0.076), (-0.18, 0.0), (-0.030, 0.035)]),
+    ],
+    marks=[])
+
+
+# the owl stands almost upright: a heart-shaped face with a moulded rim, small eyes on the front, feathered legs
+OWL_FACE = [(0.0, 0.296), (0.014, 0.314), (0.036, 0.320), (0.055, 0.308), (0.065, 0.283), (0.062, 0.252),
+            (0.047, 0.224), (0.026, 0.204), (0.0, 0.192)]
+SHAPES["owl"] = songbird(
+    shoulder=(0.072, 0.168, -0.004), body=(1.0, 0.146, -0.004), head=(1.15, 0.264, 0.014),
+    palette=dict(body=0, grey=1, white=2, rim=3, horn=4, legs=5), body_pitch=1.25, foot=1.15, flat_toes=True,
+    ground="Walk", chord=1.35, body_grid=0.00217, wing_droop=0.55, hide_tip=True, slide_in=True, length=0.2854, flick=0.3, straight_length=True, body_tris=2900,
+    fly_pitch=1.0, fly_lift=0.012, peck=(1.0, 0.45), peck_crouch=(0.03, 0.012), peck_time=(0.7, 0.26), bill_colour="horn", trousers=("white", 0.017, 0.0125, 0.82),
+    bill=dict(upper=([(0, 0.256, 0.080), (0, 0.250, 0.100), (0, 0.231, 0.103)], [0.0115, 0.0095, 0.0032]),
+              lower=([(0, 0.243, 0.082), (0, 0.239, 0.097)], [0.0075, 0.0032]),
+              grid=0.0009, tris=(260, 100), squash=(0.75, 1.0)),
+    eye=dict(at=(0.029, 0.271, 0.086), r=0.0172, sink=0.78, highlight=(0.6, 0.5, 0.6), cap=0.22, crisp=True),
+    tail=dict(base=((0, 0.095, -0.048), (0, 0.080, -0.062)),
+              centre=((0, 0.083, -0.057), (0, 0.026, -0.100), 0.022, 0.018),
+              side=((0.016, 0.083, -0.056), (0.024, 0.030, -0.096), 0.019, 0.015),
+              squash=(1.3, 0.5), grid=0.0016, tris=(240, 320), web=0.012, tip=("grey", -0.086)),
+    tail_mat="body",
+    rim=("rim", OWL_FACE, 0.0040),
+    zones=[
+        # white underparts and face
+        dict(c="white", side=[(0.17, 0.214), (0.075, 0.214), (0.048, 0.204), (0.034, 0.176), (0.014, 0.125),
+                              (-0.010, 0.078), (-0.030, 0.035), (-0.030, 0.0), (0.17, 0.0)], paint=(0.0028, 0.0007)),
+        dict(c="white", front=[(-0.014, OWL_FACE[0][1])] + OWL_FACE[1:-1] + [(-0.014, OWL_FACE[-1][1])],
+             side=[(0.030, 0.150), (0.20, 0.150), (0.20, 0.37), (0.030, 0.37)]),
+        # a soft grey patch down the back
+        dict(c="grey", front=[(-0.012, 0.118), (0.012, 0.126), (0.046, 0.186), (0.030, 0.198), (-0.012, 0.200)],
+             side=[(-0.20, 0.08), (-0.040, 0.08), (-0.028, 0.22), (-0.20, 0.22)]),
+    ],
+    back_marks=("white", 0.0036, [((0.0, 0.162), (0.001, 0.162)), ((0.018, 0.179), (0.019, 0.179))]),
+    flight=("grey", ((0.06, -0.040), (0.24, -0.034))), flight_trailing=True,
+    marks=[dict(c="grey", w=0.022, cap=13, lines=[[(0.096, 0.012), (0.126, 0.011)]]),
+           dict(c="white", w=0.0036, cap=9, lines=[[(0.097, 0.020), (0.0978, 0.020)], [(0.114, 0.004), (0.1148, 0.004)],
+                                                   [(0.124, 0.018), (0.1248, 0.018)]])])
+
+
 class Design:
     pass
 
@@ -602,6 +739,7 @@ def zone_field(spec, s):
         view, pts, w = lines
         lines = (view, [np.asarray(line, float) * s for line in pts], w * s)
     grow = spec.get("grow", 0.0) * s
+    ball = spec.get("ball")
 
     def fn(p):
         f = np.full(len(p), -np.inf)
@@ -609,8 +747,21 @@ def zone_field(spec, s):
             f = np.maximum(f, pieces.polygon_distance(flat(p, view), pts) - grow)
         if lines:
             f = np.maximum(f, line_distance(flat(p, lines[0]), lines[1]) - lines[2])
+        if ball:                                            # a round patch, the same on both sides
+            q = np.c_[np.abs(p[:, 0]), p[:, 1], p[:, 2]] - np.asarray(ball[0], float) * s
+            f = np.maximum(f, np.linalg.norm(q, axis=1) - ball[1] * s)
         return f
     return fn
+
+
+def flow(a, n=4):
+    """A smooth curve through the points (Catmull-Rom)."""
+    a = np.asarray(a, float)
+    e = np.vstack([2 * a[0] - a[1], a, 2 * a[-1] - a[-2]])
+    out = [0.5 * (2 * q1 + (q2 - q0) * t + (2 * q0 - 5 * q1 + 4 * q2 - q3) * t * t
+                  + (3 * q1 - q0 - 3 * q2 + q3) * t ** 3)
+           for q0, q1, q2, q3 in zip(e, e[1:], e[2:], e[3:]) for t in np.arange(n) / n]
+    return np.array(out + [a[-1]])
 
 
 def design(plan):
@@ -621,6 +772,11 @@ def design(plan):
         raise KeyError(f"{plan['id']}: no shape preset in plans/bird.py yet")
     S = SHAPES[plan["id"]]
     s = plan["size"]["length_m"] / S["length"]
+    lg = S["leg"]                                  # a big bird's soles must not float: lower its toes to the floor
+    gap = min(tip[1] - r * 0.92 for tip, r in lg["toes"]) * s
+    if gap > 0.003:
+        drop = np.array((0, (gap - 0.001) / s, 0))
+        S = dict(S, leg=dict(lg, foot=tuple(lg["foot"] - drop), toes=[(tuple(tip - drop), r) for tip, r in lg["toes"]]))
     span = plan["size"].get("span_m") or S["span"] * s
     ws = span / (S["span"] * s)                    # extra span-wise stretch of the wings for this species
     if "tip" in S:                                 # exact: only the wing beyond the shoulder stretches
@@ -655,6 +811,8 @@ def design(plan):
     def bill_part(name, spec, **kw):
         if len(spec) == 2:                          # (points, radii): a curved or hooked bill
             points, radii = spec
+            if bk.get("smooth"):                    # a long or deep bill: no lumps at the joints of its path
+                points, radii = flow(points), flow(np.c_[radii])[:, 0]
             return shapes.tube(name, [P(p) for p in points], [r * s for r in radii], k_inner=0.004 * s, **kw)
         a, b, r1, r2 = spec                         # (base, tip, base radius, tip radius): a straight one
         return round_cone(name, P(a), P(b), r1 * s, r2 * s, **kw)
@@ -680,6 +838,8 @@ def design(plan):
     Lu, Lf, Lh = np.array(wg["bones"]) * s * ws
     Js = dict(upperarm=sh, forearm=sh + X * Lu, hand=sh + X * (Lu + Lf), end=sh + X * (Lu + Lf + Lh))
     fold = {b: pieces.turn_between(X, Y, *wg["fold"][b]) for b in ("upperarm", "forearm", "hand")}
+    if "wing_droop" in S:       # on an upright body the folded wing slopes down with it
+        fold = {b: rx(-S["wing_droop"]) @ R for b, R in fold.items()}
     Jr = dict(upperarm=sh)
     Jr["forearm"] = sh + fold["upperarm"] @ X * Lu
     Jr["hand"] = Jr["forearm"] + fold["forearm"] @ X * Lf
@@ -763,7 +923,13 @@ def design(plan):
 
     def painted(specs):
         size, tol = S.get("paint", (0.004, 0.0012))         # how finely the zones' curved edges are cut
-        return [(pal[z["c"]], zone_field(z, s), *(np.array(z.get("paint", (size, tol))) * s)) for z in specs]
+        def around_eye(z):                                  # eye=k: a ball k eye-radii round the eye
+            if "eye" not in z:
+                return z
+            at = shapes.project([d.head_part], np.asarray(S["eye"]["at"], float)[None, :] * s, 8)[0] / s
+            return dict(z, ball=(at, z["eye"] * S["eye"]["r"]))
+        return [(pal[z["c"]], zone_field(around_eye(z), s), *(np.array(z.get("paint", (size, tol))) * s))
+                for z in specs]
     back = None
     if "back_marks" in S:
         colour, w, strokes = S["back_marks"]
@@ -888,7 +1054,7 @@ def design(plan):
         clo, slo, chi, shi = math.cos(lo), math.sin(lo), math.cos(hi), math.sin(hi)
         return lambda x, z: np.maximum(clo * (z - pivot[1]) + slo * (x - pivot[0]),
                                        -(chi * (z - pivot[1]) + shi * (x - pivot[0])))
-    hidden = []
+    hidden, top = [], 1e9
     for i, fe in enumerate(feathers):
         if conform:
             # folded, the sector lies inside the body: turn it (down from straight back) to where least shows
@@ -899,7 +1065,7 @@ def design(plan):
             pts = np.array(pts)
             local = np.c_[pts[:, 0], sh[1] + lift_at(pts[:, 0], pts[:, 1]), pts[:, 1]] - pivot3
             u = (math.cos(fe["mid"]), 0, -math.sin(fe["mid"]))
-        if conform and i == 0:
+        if conform and i == 0 and not S.get("hide_tip"):
             # the first sector is the folded wing's back tip: on the flank, reaching past the inner wing toward the
             # tail. Its bone head may move (delta): the rest pose is then q = R (p - pivot) + head, with the spread
             # point `pivot` that the hand's fold carries to that head, so the spread wing does not change
@@ -982,7 +1148,7 @@ def design(plan):
                     log(f"feather {i + 1} slid {np.linalg.norm(delta) / s * 1000:.0f} preset mm in, now "
                         f"{worst / s * 1000:.0f} mm outside")
         region = wedge(fe["lo"], fe["hi"])
-        if i == 0 and wg.get("slide_in"):
+        if i == 0 and wg.get("slide_in") and not S.get("hide_tip"):
             # the inner wing covers the pivot; trim the folded tip's root there, which would poke through the paddle
             region = lambda x, z, w=region: np.maximum(w(x, z), wg["tip_trim"] * s * ws - np.hypot(x - pivot[0], z - pivot[1]))
         part = cambered(pieces.blade(f"wing.primary.{i + 1}", outline, fe["height"], half_t, cut_round=0.004 * s,
@@ -1033,10 +1199,13 @@ def design(plan):
         zones = [(pal["black"], on_bar, cuts)] if name == "wing.inner" and wg["bars"] else []
         mat = pal[S.get("wing_mat", "body")]
         if "flight" in S:               # the primaries, and the inner wing behind a line, in the flight feathers' colour
-            colour, line = S["flight"]
-            if name != "wing.inner":
-                mat = pal[colour]
-            else:
+            # a list of (colour, line) gives bands: each paints behind its own line, over the ones before
+            bands = S["flight"] if isinstance(S["flight"], list) else [S["flight"]]
+            # flight_trailing: the primaries are cut along the lines too, rather than coloured whole
+            cut_here = name == "wing.inner" or S.get("flight_trailing")
+            if not cut_here:
+                mat = pal[bands[-1][0]]
+            for colour, line in bands if cut_here else []:
                 a, b = (np.array([shx + (x - shx) * ws, shz + z]) * s for x, z in line)
                 n = np.array([a[1] - b[1], b[0] - a[0]]) / np.linalg.norm(b - a)
                 n = n if n[1] >= 0 else -n                                   # toward the leading side
@@ -1045,7 +1214,8 @@ def design(plan):
                     return (((p - t) @ R)[:, [0, 2]] - a) @ n
                 zones.append((pal[colour], lambda p, ahead=ahead: ahead(p) < 0, [ahead]))
         groups.append(dict(name=name, parts=parts, grid=wg["grid"] * s, tris=tris, mat=mat,
-                           zones=zones, sigma=S["sigma"] * s, decals=None))
+                           zones=zones, sigma=S["sigma"] * s, decals=None,
+                           under=(pal[S["under"]], R) if "under" in S else None))
         if conform:
             # the folded halves overlap inside the body, so mesh and skin the left one and mirror it
             groups[-1].update(parts=parts[:1], tris=tris // 2, mirror=True)
@@ -1081,7 +1251,8 @@ def design(plan):
         tail_groups = (("tail", centre + sides, sum(tl["tris"])),)
     for name, parts, tris in tail_groups:
         groups.append(dict(name=name, parts=parts, grid=tl["grid"] * s, tris=tris, mat=pal[S.get("tail_mat", "dark")],
-                           zones=tail_zones, sigma=S["sigma"] * s, decals=tail_decals))
+                           zones=tail_zones, sigma=S["sigma"] * s, decals=tail_decals,
+                           under=(pal[S["under"]], np.eye(3)) if "under" in S else None))
 
     # legs: the tarsus and the four toes (three forward, one back) -----------------------------------------------
     legs = []
@@ -1092,6 +1263,15 @@ def design(plan):
         for i, (tip, r) in enumerate(lg["toes"]):
             legs.append(round_cone(f"toe.{i + 1}.{side}", P(lg["foot"]) * m, P(tip) * m, r * s, r * 0.92 * s,
                                    k=0.006 * s, bind={f"toe.{side}": 1}))
+    if "trousers" in S:                 # (colour, radius at the ankle, radius below, how far down the tarsus)
+        colour, r1, r2, h = S["trousers"]
+        cuffs = []
+        for side, sg in SIDES:
+            m = np.array([sg, 1, 1])
+            a, f = P(lg["ankle"]) * m, P(lg["foot"]) * m
+            cuffs.append(round_cone(f"trouser.{side}", a, a + (f - a) * h, r1 * s, r2 * s, bind={f"foot.{side}": 1}))
+        groups.append(dict(name="trousers", parts=cuffs, grid=lg["grid"] * s, tris=300, mat=pal[colour], zones=[],
+                           sigma=0.004 * s))
     leg_mat = pal[S.get("leg_mat", "legs")]
     groups.append(dict(name="legs", parts=legs, grid=lg["grid"] * s, tris=lg["tris"], mat=leg_mat, zones=[],
                        sigma=0.004 * s))
@@ -1105,10 +1285,33 @@ def design(plan):
         upper_zones.append((pal["cere"], lambda p: cere.fn(p) - 0.0015 * s))
     lower = [bill_part("bill.lower", bk["lower"], squash=bk.get("lower_squash", (0.85, 0.75)),
                        bind={"beak.lower": 1})]
+    marked = painted(bk["zones"]) if "zones" in bk else []
+    lower_mat = pal[bk["lower_colour"]] if "lower_colour" in bk else d.mat["bill"]
     groups.append(dict(name="bill.upper", parts=upper, grid=bk["grid"] * s, tris=bk["tris"][0], mat=d.mat["bill"],
-                       zones=upper_zones, sigma=0.003 * s))
-    groups.append(dict(name="bill.lower", parts=lower, grid=bk["grid"] * s, tris=bk["tris"][1], mat=d.mat["bill"],
-                       zones=[], sigma=0.003 * s))
+                       zones=upper_zones + marked, sigma=0.003 * s))
+    groups.append(dict(name="bill.lower", parts=lower, grid=bk["grid"] * s, tris=bk["tris"][1], mat=lower_mat,
+                       zones=marked, sigma=0.003 * s))
+    if "plumes" in S:                   # (colour, [(points, radii), ...], squash): separate feathers on the head
+        colour, quills, squash = S["plumes"]
+        parts = [shapes.tube(f"plume.{i + 1}", [P(p) for p in flow(points)],
+                             [r * s for r in flow(np.c_[radii])[:, 0]], squash=squash,
+                             k_inner=0.006 * s, k=0.0015 * s, bind={"head": 1}) for i, (points, radii) in enumerate(quills)]
+        groups.append(dict(name="plumes", parts=parts, grid=0.0011 * s, tris=1500, mat=pal[colour], zones=[],
+                           sigma=0.003 * s))
+    if "rim" in S:                      # (colour, [(x, y) down one side of the face], radius): a moulded ridge
+        colour, half, r = S["rim"]
+        loop = np.array(half + [(-x, y) for x, y in half[-2:0:-1]], float)
+        loop = pieces.smooth_loop(loop, 5) * s
+        lo = np.full(len(loop), S["head"][2] * s - 0.046 * s)
+        hi = lo + 0.2 * s
+        for _ in range(30):             # the foremost point of the body behind each point of the outline
+            mid = (lo + hi) / 2
+            inside = shapes.field(body, np.c_[loop, mid]) < 0
+            lo, hi = np.where(inside, mid, lo), np.where(inside, hi, mid)
+        pts = list(np.c_[loop, lo])
+        ridge = shapes.tube("rim", pts + pts[:1], [r * s] * (len(pts) + 1), bind={"head": 1})
+        groups.append(dict(name="rim", parts=[ridge], grid=0.0012 * s, tris=1100, mat=pal[colour], zones=[],
+                           sigma=0.003 * s))
     d.groups = groups
     d.paw_y = P(lg["foot"])[1]
     d.toe_tips = [(P(tip) - P(lg["foot"]), r * 0.92 * s) for tip, r in lg["toes"]]
@@ -1157,6 +1360,10 @@ def build(plan, with_outline=False):
                     V, F, M = refine(V, F, M, fn, proj, min_len=zone[2], tol=zone[3])
                     V, F, M = crisp(V, F, M, fn, proj, 1.6 * zone[2])
                 V, F, M = patterns.paint(V, F, M, fn(V), mat, project=proj)
+        if g.get("under"):              # faces looking down in the spread wing
+            mat, R = g["under"]
+            fn = np.cross(V[F[:, 1]] - V[F[:, 0]], V[F[:, 2]] - V[F[:, 0]])
+            M[(fn @ R)[:, 1] < -0.35 * np.linalg.norm(fn, axis=1)] = mat
         if g.get("decals"):
             V, F, M = lay_decals(V, F, M, *g["decals"])
         N = shapes.normals(parts, V)
@@ -1554,8 +1761,11 @@ def peck_frames(po, m):
     lean, bend = d.S.get("peck", (0.55, 1.0))
     nb = np.linspace(0.65, 0.35, d.n_neck) * bend
 
+    down, forth = d.S.get("peck_crouch", (0.0, 0.0))      # an upright bird also sinks on its legs, or it can't reach
+
     def pose(k, beak=0.0):
-        return po.body(hips_rot=(0.75 * lean * k, 0, 0), chest=(0.25 * lean * k, 0, 0),
+        return po.body(hips=(0, -down * k * s, forth * k * s),
+                       hips_rot=(0.75 * lean * k, 0, 0), chest=(0.25 * lean * k, 0, 0),
                        neck=[(float(w * k), 0, 0) for w in nb], head=(-0.5 * k, 0, 0), beak=beak,
                        tail=(-0.3 * k, 0, 0), fan=0.1 * k)
 
@@ -1579,8 +1789,9 @@ def peck_frames(po, m):
     m.planted["Peck"] = None
     for f in range(int(T * FPS) + 1):
         t = f / FPS
-        k = k_hold * smooth_pulse(t, 0.0, T, 0.5)
-        jab = sum(bump(t, c, 0.2) for c in (0.62, 0.92, 1.22))
+        rise, width = d.S.get("peck_time", (0.5, 0.2))       # a deep bow takes longer, or the feet slip under the floor
+        k = k_hold * smooth_pulse(t, 0.0, T, rise)
+        jab = sum(bump(t, c, width) for c in (0.62, 0.92, 1.22))
         out.append(po.solve_clear(pose(k + (k_peck - k_hold) * jab, 0.25 * jab), {})[0])
     return out
 
@@ -1635,7 +1846,10 @@ def check_spec(plan, m):
     sz = plan["size"]
 
     def measure(g, world, allp):
-        out = {"length_m": (float(allp[:, 2].max() - allp[:, 2].min()), sz["length_m"])}
+        ends = allp[:, 2].argmax(), allp[:, 2].argmin()
+        length = np.linalg.norm(allp[ends[0]] - allp[ends[1]]) if m.design.S.get("straight_length") \
+            else allp[:, 2].max() - allp[:, 2].min()
+        out = {"length_m": (float(length), sz["length_m"])}
         if sz.get("height_m"):
             out["height_m"] = (float(allp[:, 1].max()), sz["height_m"])
         if sz.get("span_m"):

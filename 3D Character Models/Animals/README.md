@@ -34,6 +34,10 @@ every generator now has a built pilot.
 | Common kingfisher (*Alcedo atthis*) | `Birds/kingfisher.glb` | `bird` | 9,466 | 302 KB | length 0.16 m, wingspan 0.25 m | Idle, Hop, Peck, Fly, Glide | Hop 0.14 m/s |
 | Great spotted woodpecker (*Dendrocopos major*) | `Birds/woodpecker.glb` | `bird` | 11,834 | 365 KB | length 0.22 m, wingspan 0.37 m | Idle, Hop, Peck, Fly, Glide | Hop 0.17 m/s |
 | African grey parrot (*Psittacus erithacus*) | `Birds/parrot.glb` | `bird` | 8,230 | 275 KB | length 0.33 m, wingspan 0.49 m | Idle, Walk, Peck, Fly, Glide | Walk 0.26 m/s |
+| Scarlet macaw (*Ara macao*) | `Birds/macaw.glb` | `bird` | 9,794 | 311 KB | length 0.86 m, wingspan 1.03 m | Idle, Walk, Peck, Fly, Glide | Walk 0.51 m/s |
+| Sulphur-crested cockatoo (*Cacatua galerita*) | `Birds/cockatoo.glb` | `bird` | 9,592 | 306 KB | length 0.50 m, wingspan 1.03 m | Idle, Walk, Peck, Fly, Glide | Walk 0.39 m/s |
+| Toco toucan (*Ramphastos toco*) | `Birds/toucan.glb` | `bird` | 11,854 | 355 KB | length 0.58 m, wingspan 0.74 m | Idle, Hop, Peck, Fly, Glide | Hop 0.39 m/s |
+| Barn owl (*Tyto alba*) | `Birds/owl.glb` | `bird` | 10,678 | 335 KB | length 0.34 m, wingspan 0.88 m | Idle, Walk, Peck, Fly, Glide | Walk 0.30 m/s |
 | Ocellaris clownfish (*Amphiprion ocellaris*) | `Fish/clownfish.glb` | `fish` | 11,414 | 296 KB | total length 0.08 m | Swim, Idle, Dart | Swim 0.095 m/s |
 | Common goldfish (*Carassius auratus*) | `Fish/goldfish.glb` | `fish` | 8,818 | 237 KB | total length 0.17 m | Swim, Idle, Dart | Swim 0.228 m/s |
 | Kohaku koi (*Cyprinus rubrofuscus*) | `Fish/koi.glb` | `fish` | 9,478 | 251 KB | total length 0.60 m | Swim, Idle, Dart | Swim 0.669 m/s |
@@ -94,11 +98,14 @@ are bound fully to one bone each, so they never stretch.
 - The wing folds like a real one: in the rest pose the upper arm points back, the forearm forward and the hand back,
   with the closed primaries under the inner wing. Spread (as in `Glide`), the same bones lay the wing out flat at the
   real wingspan.
-- The other birds (robin, sparrow, blue jay, cardinal, crow, kingfisher, woodpecker, parrot) fold differently: the inner wing is shaped to the flank, and the
+- The other birds (robin, sparrow, blue jay, cardinal, crow, kingfisher, woodpecker, parrot, macaw, cockatoo, toucan, owl) fold differently: the inner wing is shaped to the flank, and the
   primaries go inside the body, except the first, which lies on the flank as the wing's back tip. Spread, they join into
   the same kind of wing as above. The sparrow's tail is one notched fan, skinned across `tail.2` and `tail.L/R`.
-- The woodpecker and parrot have two toes forward and two back, on the same single `toe` bone. The parrot's hooked
-  bill and the crow's curved one are bent tubes; the halves still ride on `beak.upper` and `beak.lower`.
+- The woodpecker, parrot, macaw, cockatoo and toucan have two toes forward and two back, on the same single `toe`
+  bone. Hooked and curved bills (parrot, crow, macaw, cockatoo, toucan, owl) are bent tubes; the halves still ride
+  on `beak.upper` and `beak.lower`, also where a bill has two colours or painted marks (macaw, toucan).
+- In the macaw, cockatoo and owl all five primaries go inside the folded body, with no back tip. The cockatoo's
+  crest (three moulded feathers) and the owl's face rim ride on the head; the owl's feathered legs on its leg bones.
 - `hips` is the only bone that moves (translates) as well as turns; every other bone only rotates.
 
 ### `fish` (clownfish)
@@ -267,7 +274,7 @@ the same frame of the cycle and loop seamlessly. Cross-fade into and out of them
 | Clip | Length | Loops | Motion |
 |---|---|---|---|
 | `Idle` | 4.0 s | yes | Breathing, quick looks to each side with the head tilted, a tail flick and a wing shuffle |
-| `Walk` | 0.6 s | yes | Pigeon, crow and parrot: walk with the head-bob (the head holds still while the body walks under it, then thrusts forward, once per step); planted feet move back at the ground speed in the table above |
+| `Walk` | 0.6 s | yes | Pigeon, crow, parrot, macaw, cockatoo and owl: walk with the head-bob (the head holds still while the body walks under it, then thrusts forward, once per step); planted feet move back at the ground speed in the table above |
 | `Hop` | 0.4 s | yes | The other birds, in place of `Walk`: a hop on both feet with a small wing lift; planted feet move back at the ground speed in the table above |
 | `Peck` | 2.4 s | no | Leans forward over its planted feet, pecks the ground three times (the bill touches it), stands up again |
 | `Fly` | 0.3 s | yes | Flapping flight with the feet tucked: a full downstroke, then an upstroke with the wrist flexed and the primaries swept back |
