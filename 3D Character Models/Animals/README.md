@@ -29,6 +29,10 @@ every generator now has a built pilot.
 | Eurasian lynx (*Lynx lynx*) | `Mammals/lynx.glb` | `quadruped` | 11,182 | 449 KB | head-body 0.90 m, shoulder 0.65 m, tail 0.18 m | Idle, Walk, Run, Eat, Look, Sit | Walk 0.55 m/s, Run 2.18 m/s |
 | Cheetah (*Acinonyx jubatus*) | `Mammals/cheetah.glb` | `quadruped` | 11,404 | 476 KB | head-body 1.30 m, shoulder 0.80 m, tail 0.70 m | Idle, Walk, Run, Eat, Look, Sit | Walk 0.77 m/s, Run 2.57 m/s |
 | African leopard (*Panthera pardus pardus*) | `Mammals/leopard.glb` | `quadruped` | 10,988 | 476 KB | head-body 1.37 m, shoulder 0.63 m, tail 0.84 m | Idle, Walk, Run, Eat, Look, Sit | Walk 0.78 m/s, Run 2.61 m/s |
+| African lion (*Panthera leo*) | `Mammals/lion.glb` | `quadruped` | 11,578 | 431 KB | head-body 1.95 m, shoulder 1.20 m, tail 0.88 m | Idle, Walk, Run, Eat, Look, Sit | Walk 1.09 m/s, Run 3.44 m/s |
+| African lioness (*Panthera leo*) | `Mammals/lioness.glb` | `quadruped` | 10,816 | 415 KB | head-body 1.72 m, shoulder 1.10 m, tail 0.80 m | Idle, Walk, Run, Eat, Look, Sit | Walk 0.98 m/s, Run 3.27 m/s |
+| Bengal tiger (*Panthera tigris tigris*) | `Mammals/tiger.glb` | `quadruped` | 11,882 | 480 KB | head-body 1.85 m, shoulder 1.00 m, tail 0.95 m | Idle, Walk, Run, Eat, Look, Sit | Walk 1.02 m/s, Run 3.42 m/s |
+| Jaguar (*Panthera onca*) | `Mammals/jaguar.glb` | `quadruped` | 10,956 | 496 KB | head-body 1.50 m, shoulder 0.69 m, tail 0.60 m | Idle, Walk, Run, Eat, Look, Sit | Walk 0.83 m/s, Run 2.77 m/s |
 | Rock dove (*Columba livia*) | `Birds/pigeon.glb` | `bird` | 10,128 | 315 KB | length 0.33 m, wingspan 0.65 m | Idle, Walk, Peck, Fly, Glide | Walk 0.25 m/s |
 | Ocellaris clownfish (*Amphiprion ocellaris*) | `Fish/clownfish.glb` | `fish` | 11,414 | 296 KB | total length 0.08 m | Swim, Idle, Dart | Swim 0.095 m/s |
 | Western honey bee (*Apis mellifera*) | `Insects and Arachnids/honeybee.glb` | `arthropod` | 10,854 | 365 KB | body 12.5 mm, wingspan 18 mm | Idle, Walk, Fly, Sting | Walk 0.0075 m/s |
@@ -66,8 +70,8 @@ are bound fully to one bone each, so they never stretch.
   `hindfoot`, `hindtoe`; each leg `.L` and `.R`. 33 bones.
 - `hips` is the only bone that moves (translates) as well as turns; every other bone only rotates.
 - The arctic fox, fennec fox, coyote, grey wolf, German shepherd, Siberian husky, golden retriever, dachshund,
-  house cat, Eurasian lynx, cheetah and African leopard are presets of the same generator with the same 33 bones: only
-  the bone positions, the shape and the colours differ.
+  house cat, Eurasian lynx, cheetah, African leopard, African lion, African lioness, Bengal tiger and jaguar are
+  presets of the same generator with the same 33 bones: only the bone positions, the shape and the colours differ.
 - The golden retriever and dachshund have drop ears: `ear.L/R` point down and the ears hang flat against the
   cheeks. The dachshund's trunk is stretched between its legs, which stay short.
 - The cats' spots, rosettes, tabby stripes and tail rings are inlays: thin pieces laid just off the body in the
@@ -75,6 +79,14 @@ are bound fully to one bone each, so they never stretch.
   too. The lynx has ear tufts on `ear.L/R` and a ruff down each side of the jaw. The cheetah and leopard run with a
   shorter stride (`run_stride` 0.85), so their Run is slower than the others' for their size.
 - The Siberian husky's eyes have an ice-blue iris round a black pupil (`iris`).
+- The big cats (lion, lioness, tiger, jaguar) have short round ears (`ear_round`) and run with a shorter stride
+  (`run_stride` 0.85, the lion 0.8). The lion's mane (`mane`, `mane_ring`, `mane_bib`) is one smooth shape: a ring
+  round the face, a mass over the neck to the shoulders and a bib down the chest, skinned along `chest`, `neck.1`,
+  `neck.2` and `head`. The lion and lioness have a dark tuft on the tail tip (`tail_tuft`). The lion bows deeper
+  in `Eat` (its front legs fold further) so its face stays in front of the mane.
+- The tiger's stripes are inlaid bands that swell in the middle and taper to points, some paired or forked. The
+  jaguar's rosettes are broken rings of three to five black arcs round a darker tan middle with one to three
+  dots; its head, legs, shoulders and haunches have solid spots.
 
 ### `bird` (pigeon)
 
