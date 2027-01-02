@@ -20,6 +20,7 @@ from mathutils import Matrix, Vector
 from common import anim, materials, patterns, render, rig, shapes, util
 from common import outline as outline_kit
 from common.patterns import zigzag
+from common.refine import refine as refine_edge
 from common.rig import Chain
 from common.shapes import ellipsoid, round_cone, tube
 from common.util import FPS, bl, log
@@ -96,9 +97,21 @@ DEFAULTS = dict(
     sit_ease_hock=True,                                # the fitted sit tilt also eases to keep the hocks up
     eat_mesh=False,                                    # the Eat bow stops before the body or head nears the floor
     eat_bow=1.0,                                       # how far the body tips forward in Eat (the neck bends the rest)
+    run_stride=1.0,                                    # Run speed (and stride) factor
+    ear_tuft=None,                                     # (length, radius): a tuft of fur standing up from each ear tip
+    muzzle_pads=0.0,                                   # size of the whisker pads either side of the muzzle (0: none)
+    sharp_zones={},                                    # zone: shortest edge (m), or (that, tol), to split along its
+                                                       # edge so spots, rings and stripes come out clean
+    nose_pad=None,      # {r: (half-width, half-height, depth), zone or hex, y, taper}: a rounded nose pad laid on the
+                        # front of the muzzle at the height y, in a zone's colour or its own
+    iris=None,          # (hex, iris, pupil): a coloured iris round a black pupil, their radii in radians of the eye
+    jaw_ruff=0.0,       # size of a cat's ruff: a soft roll down each side of the jaw to the throat (0: none)
 )
 LEG_BAND = (0.07, 0.24)
 Z_BAND = (-0.08, 0.11)         # the trunk between the hind and fore legs, which body_stretch lengthens
+# the legs' centre lines in the preset (height, z) for the colour zones: front, hind
+LEG_AXES = ((np.array([0.0, 0.03, 0.06, 0.16, 0.28]), np.array([0.19, 0.19, 0.175, 0.17, 0.165])),
+            (np.array([0.0, 0.03, 0.05, 0.10, 0.13, 0.22]), np.array([-0.163, -0.163, -0.178, -0.2, -0.18, -0.12])))
 
 
 def preset(plan):
@@ -232,7 +245,7 @@ SHAPES["german-shepherd"] = dict(
                      ("y<", 0.1), ("and", ("ear_inside", 0.004), ("not", ("ear", 0.78)))))],
 )
 SHAPES["siberian-husky"] = dict(
-    WOLF, **DOG, length=0.70, leg_stretch=1.15, ruff=1.2,
+    WOLF, **DOG, length=0.70, leg_stretch=1.15, ruff=1.2, iris=("#a9d3ea", 0.85, 0.5),
     muzzle=(1.0, 1.1), muzzle_tip=1.3,
     ear=((0.12, 0.70, 0.17), (0.165, 0.86, 0.17)), ear_r=(0.085, 0.016),
     tail=bent_tail(0.53, 0.6), tail_r=[0.045, 0.065, 0.078, 0.078, 0.065, 0.042, 0.01],
@@ -262,6 +275,129 @@ SHAPES["dachshund"] = dict(
     ear_drop=True, ear=((0.17, 0.66, 0.16), (0.215, 0.43, 0.19)), ear_r=(0.048, 0.08), ear_squash=0.32,
     tail=bent_tail(0.6, -0.7), tail_r=[0.03, 0.035, 0.033, 0.028, 0.022, 0.015, 0.006],
     zones=[("ears", ("part", "ear", 0.002)), ("black", ("nose",))],
+)
+
+
+# cats: a round head, a short muzzle with whisker pads, a thin tail; markings are streaks, rings and spread spots
+def flank_stripes(zs, top=0.40, bottom=0.22, lean=0.02, w=0.015):
+    """Tabby stripes down each flank, one per z, from the spine (width 2w) tapering to a point at `bottom`."""
+    return [("stripe", [(0.0, top, z), (0.085, (top + bottom) / 2 + 0.03, z + lean / 2), (0.115, bottom, z + lean)],
+             w, 0.006) for z in zs]
+
+
+def inlaid(stripes):
+    """Stripe pieces as one inlay piece: ribbons laid on, not painted."""
+    return ("inlay", *[dict(line=st[1], w=(st[2], st[3])) for st in stripes])
+
+
+def leg_bars(heights, w=0.009, legs=(0, 1)):
+    """Bars round the outer half of the legs at these preset heights (front legs 0, hind legs 1)."""
+    out = []
+    for leg in legs:
+        hs, zs = LEG_AXES[leg]
+        x = (0.08, 0.09)[leg]
+        for y in heights:
+            zc = float(np.interp(y, hs, zs))
+            out.append(("stripe", [(x + 0.005, y, zc + 0.04), (x + 0.05, y, zc), (x + 0.005, y, zc - 0.04)], w, w))
+    return out
+
+
+CAT = dict(
+    FOX, untangle=True, toes=3, sit_tilt=None, sit_step=None, sit_flex=-0.9, ground=True, ruff=0,
+    sit_ease_hock=False, eat_mesh=True, eat_bow=2.2, muzzle_pads=1.0,
+    skull=((0, 0.60, 0.19), (0.205, 0.19, 0.18)), cheek=((0.095, 0.51, 0.25), (0.105, 0.085, 0.09)),
+    muzzle=(0.45, 0.9), muzzle_tip=1.4, muzzle_k=0.06, nose_r=0.6,
+    ear=((0.12, 0.72, 0.17), (0.16, 0.86, 0.17)), ear_r=(0.08, 0.016), ear_squash=0.5,
+    eye=dict(FOX["eye"], at=(0.09, 0.585, 0.37), r=0.045, sink=0.5),
+)
+SHAPES["house-cat"] = dict(
+    CAT, length=0.63, leg_stretch=0.6, body_stretch=1.1, leg_r=0.85, body_tris=7000,
+    nose_pad=dict(r=(0.02, 0.014, 0.009), zone="pink"),
+    torso=((0, 0.29, 0.02), (0.095, 0.10, 0.245)), chest=((0, 0.30, 0.15), (0.10, 0.115, 0.11)),
+    haunch=((0.065, 0.29, -0.135), (0.075, 0.105, 0.095)), neck_r=(0.08, 0.095, 0.085),
+    tail=[(0, 0.3435, -0.2127), (0, 0.372, -0.273), (0, 0.42, -0.32), (0, 0.484, -0.352), (0, 0.553, -0.368),
+          (0, 0.617, -0.363), (0, 0.664, -0.342)],
+    tail_r=[0.03, 0.03, 0.029, 0.028, 0.027, 0.025, 0.02],
+    sharp_zones={"charcoal": (0.006, 0.003), "pale": (0.005, 0.002)},
+    zones=[("charcoal", ("or", ("tail_tip", 0.82, 0, 0),
+                         ("inlay", *[dict(band=(u, u + 0.07)) for u in (0.12, 0.29, 0.46, 0.63)]),
+                         inlaid([*flank_stripes((-0.16, -0.09, -0.02, 0.05, 0.12)), *leg_bars((0.11, 0.17), w=0.01),
+                         ("stripe", [(0.0, 0.66, 0.35), (0.0, 0.75, 0.28), (0.0, 0.79, 0.19)], 0.011, 0.006),
+                         ("stripe", [(0.045, 0.645, 0.35), (0.055, 0.73, 0.29), (0.06, 0.775, 0.21)], 0.01, 0.006),
+                         ("stripe", [(0.135, 0.57, 0.33), (0.17, 0.555, 0.28), (0.195, 0.535, 0.23)], 0.011, 0.007)]))),
+           ("pale", ("or", ("bib", dict(top=0.49, curve=0.3, wchest=0.07)),
+                     ("and", ("y<", 0.2), ("|x|<", 0.07), ("z<", 0.14), ("z>", -0.12)))),
+           ("pink", ("ear_inside", 0.003))],
+)
+BELLY = ("and", ("y<", 0.21), ("|x|<", 0.075), ("z<", 0.14), ("z>", -0.12))
+CAT_MUZZLE = ("blob", (0, 0.475, 0.41), (0.09, 0.05, 0.08))        # the whole lower muzzle, one smooth patch
+LYNX_CREAM = ("or", ("bib", dict(top=0.46, curve=0.3, wchest=0.08)), CAT_MUZZLE,
+              ("blob", (0, 0.44, 0.27), (0.25, 0.09, 0.16)), BELLY)
+SHAPES["lynx"] = dict(
+    CAT, length=0.62, leg_stretch=1.05, leg_r=1.12, paw=1.2, body_tris=7000, jaw_ruff=1.0, ear_tuft=(0.05, 0.0065),
+    nose_pad=dict(r=(0.02, 0.014, 0.009), hex="#b3796b"),
+    torso=((0, 0.30, 0.02), (0.105, 0.115, 0.235)), chest=((0, 0.31, 0.15), (0.11, 0.125, 0.115)),
+    haunch=((0.07, 0.30, -0.135), (0.08, 0.115, 0.10)), neck_r=(0.09, 0.10, 0.09),
+    ear=((0.125, 0.71, 0.16), (0.17, 0.875, 0.16)), ear_r=(0.078, 0.012),
+    tail=bent_tail(0.18, 0.85), tail_r=[0.035, 0.045, 0.048, 0.046, 0.042, 0.034, 0.016],
+    sharp_zones={"cream": (0.004, 0.0015), "black": 0.005},
+    zones=[("cream", LYNX_CREAM),
+           ("spots", ("inlay", dict(seed=3, gap=0.05, r=(0.008, 0.011),
+                                    region=("and", ("y<", 0.46), ("y>", 0.05), ("not", ("grow", LYNX_CREAM, 0.016)),
+                                            ("not", ("part", "tail", 0.02)))))),
+           ("black", ("or", ("part", "tuft", 0.003), ("ear", 0.7), ("tail_tip", 0.6, 0, 0)))],
+)
+CHEETAH_WHITE = ("or", ("bib", dict(top=0.47, curve=0.3, wchest=0.075)), CAT_MUZZLE,
+                 BELLY, ("and", ("y<", 0.22), ("y>", 0.04), ("|x|<", 0.08), ("z>", -0.24), ("z<", -0.05)),
+                 ("tail_tip", 0.91, 0, 0))
+SHAPES["cheetah"] = dict(
+    CAT, length=0.645, leg_stretch=1.1, body_stretch=1.15, leg_r=0.85, paw=0.95, body_tris=5800, run_stride=0.85,
+    nose_pad=dict(r=(0.02, 0.014, 0.009), zone="marks"),
+    torso=((0, 0.30, 0.02), (0.085, 0.09, 0.25)), chest=((0, 0.30, 0.15), (0.095, 0.13, 0.11)),
+    haunch=((0.06, 0.30, -0.135), (0.07, 0.10, 0.09)), neck_r=(0.075, 0.09, 0.085),
+    skull=((0, 0.60, 0.19), (0.19, 0.17, 0.165)), cheek=((0.09, 0.51, 0.25), (0.095, 0.08, 0.085)),
+    ear=((0.12, 0.70, 0.15), (0.14, 0.77, 0.15)), ear_r=(0.06, 0.035), ear_squash=0.55,
+    eye=dict(CAT["eye"], r=0.042),
+    tail=bent_tail(0.71, 0.12, 1.15), tail_r=[0.028, 0.03, 0.028, 0.026, 0.024, 0.022, 0.018],
+    sharp_zones={"white": (0.004, 0.0015), "marks": (0.005, 0.003)},
+    zones=[("white", CHEETAH_WHITE),
+           ("spots", ("inlay",
+                      dict(seed=5, gap=0.046, r=(0.0075, 0.0095),
+                           region=("and", ("y<", 0.5), ("y>", 0.045), ("not", ("grow", CHEETAH_WHITE, 0.013)),
+                                   ("not", ("tail_band", 0.6, 1.0)))),
+                      dict(seed=6, gap=0.036, r=(0.005, 0.006),
+                           region=("and", ("part", "skull", 0.01), ("y>", 0.655),
+                                   ("not", ("grow", ("ear", 0.0), 0.012)))))),
+           ("marks", ("or", ("ear_back", 0.0),
+                      inlaid([("stripe", [(0.06, 0.575, 0.39), (0.052, 0.535, 0.40), (0.045, 0.495, 0.395)],
+                               0.006, 0.005)]),
+                      ("inlay", *[dict(band=(u, u + 0.045)) for u in (0.64, 0.71, 0.78, 0.85)])))],
+)
+LEOPARD_CREAM = ("or", ("bib", dict(top=0.46, curve=0.3, wchest=0.075)), CAT_MUZZLE,
+                 BELLY, ("and", ("y<", 0.2), ("y>", 0.04), ("|x|<", 0.08), ("z>", -0.24), ("z<", -0.05)))
+SHAPES["leopard"] = dict(
+    CAT, length=0.67, leg_stretch=0.6, body_stretch=1.25, leg_r=1.15, paw=1.1, body_tris=4800, run_stride=0.85,
+    nose_pad=dict(r=(0.02, 0.014, 0.009), zone="pink"),
+    torso=((0, 0.29, 0.02), (0.10, 0.09, 0.26)), chest=((0, 0.30, 0.15), (0.105, 0.11, 0.115)),
+    haunch=((0.07, 0.29, -0.135), (0.075, 0.10, 0.095)), neck_r=(0.09, 0.10, 0.09),
+    skull=((0, 0.60, 0.19), (0.225, 0.19, 0.18)), cheek=((0.10, 0.51, 0.25), (0.11, 0.09, 0.095)),
+    muzzle=(0.5, 1.0), muzzle_tip=1.5,
+    ear=((0.135, 0.71, 0.15), (0.155, 0.78, 0.15)), ear_r=(0.065, 0.04), ear_squash=0.55,
+    tail=bent_tail(0.85, 0.15, 1.2), tail_r=[0.032, 0.034, 0.032, 0.03, 0.028, 0.026, 0.022],
+    sharp_zones={"cream": (0.004, 0.0015)},
+    zones=[("cream", LEOPARD_CREAM),
+           ("black", ("inlay",
+                      dict(seed=7, gap=0.068, r=(0.016, 0.021), ring=dict(w=0.0045, gaps=(1, 2), gap=0.55),
+                           region=("and", ("y>", 0.16), ("y<", 0.5), ("z>", -0.21), ("z<", 0.23),
+                                   ("not", ("grow", LEOPARD_CREAM, 0.03)))),
+                      dict(seed=8, gap=0.06, r=(0.005, 0.0065),
+                           region=("or", ("and", ("part", "skull", 0.01), ("y>", 0.65),
+                                          ("not", ("grow", ("ear", 0.0), 0.012))),
+                                   ("and", ("y<", 0.13), ("y>", 0.045)),
+                                   ("and", BELLY, ("y<", 0.19)))),
+                      dict(seed=9, gap=0.04, r=(0.006, 0.0075),
+                           region=("and", ("part", "tail", 0.004), ("z<", -0.26))))),
+           ("pink", ("inlay",))],
 )
 
 
@@ -350,6 +486,10 @@ def design(plan, lift=0.0):
             a = m((0.15, 0.48, 0.225))
             parts.append(round_cone(f"ruff.{side}", a, a + (m((0.2, 0.45, 0.21)) - a) * rf, 0.04 * s * rf,
                                     0.018 * s * rf, k=0.04 * s, bind={"head": 1}))
+        if S["jaw_ruff"]:
+            jr = S["jaw_ruff"]
+            parts.append(round_cone(f"ruff.{side}", m((0.165, 0.48, 0.23)), m((0.07, 0.40, 0.21)), 0.045 * s * jr,
+                                    0.028 * s * jr, k=0.05 * s, bind={"head": 1}))
     mt = S["muzzle_tip"]
     parts += [
         round_cone("muzzle", P((0, 0.535, 0.30)), P(mz((0, 0.505, 0.445))), 0.075 * s * Tm, 0.028 * s * Tm * mt,
@@ -363,6 +503,10 @@ def design(plan, lift=0.0):
     nose = ellipsoid("nose", nose_c, R((0.032, 0.024, 0.022)) * S["nose_r"], k=0.006 * s,
                      bind={"head": 1})
     parts.append(nose)
+    if S["muzzle_pads"]:        # a cat's whisker pads: two rounded cushions under the nose
+        for side, m in (("L", P), ("R", M)):
+            parts.append(ellipsoid(f"pad.{side}", m(mz((0.03, 0.492, 0.43))), R((0.034, 0.03, 0.03)) * S["muzzle_pads"],
+                                   k=0.02 * s, bind={"head": 1}))
     d.ears, d.hollows, d.ear_refs = [], [], []
     er0, er1 = S["ear_r"]
     f = er0 / 0.088
@@ -388,6 +532,11 @@ def design(plan, lift=0.0):
         hollow = round_cone(f"ear.{side}.hollow", hb, tip + off2, er0 * 0.625 * s,
                             max(0.004, er1 / 3) * s, squash=(0.85, 0.4), ref=ref, k=0.012 * s, op="subtract")
         parts.append(hollow)
+        if S["ear_tuft"]:       # a thin cone carrying on from the ear tip
+            tl, tw = S["ear_tuft"]
+            ax = (tip - base) / np.linalg.norm(tip - base)
+            parts.append(round_cone(f"tuft.{side}", tip - ax * er1 * s, tip + ax * tl * s, tw * s, 0.0025 * s,
+                                    k=0.004 * s, bind={f"ear.{side}": 1}))
         d.ears.append((base, tip))
         d.hollows.append(hollow)
         d.ear_refs.append(np.array(ref, float))
@@ -492,11 +641,6 @@ def lowest_under(parts, paws, s):
     return float(hi.min())
 
 
-# the legs' centre lines in the preset (height, z) for the colour zones: front, hind
-LEG_AXES = ((np.array([0.0, 0.03, 0.06, 0.16, 0.28]), np.array([0.19, 0.19, 0.175, 0.17, 0.165])),
-            (np.array([0.0, 0.03, 0.05, 0.10, 0.13, 0.22]), np.array([-0.163, -0.163, -0.178, -0.2, -0.18, -0.12])))
-
-
 def make_zones(d):
     """Colour zones from the preset's `zones`: [(name, piece), ...]; zone i is painted colours[i + 1], later zones
     over earlier ones. A piece is (kind, args...): ("or", p, q...) unions, ("and", p, q...) intersects, ("not", p).
@@ -506,6 +650,8 @@ def make_zones(d):
       ("blob", c, r)               an ellipsoid region, one each side
       ("streak", [a, b, ...], w0, w1)   a band along the points (left side) put onto the surface, half-width w0
                                    tapering to w1
+      ("stripe", [a, b, ...], w0, w1)   the same, with the line laid onto the surface every 4 mm: a narrow band
+                                   over a curve stays whole
       ("part", name, margin)       the surface of one shape part (and `margin` around it)
       ("bib", {overrides})         the red fox's white face, throat and chest: top, curve, zface, wface, zchest,
                                    wchest, bottom (see the code for what each moves)
@@ -515,7 +661,14 @@ def make_zones(d):
       ("ear", t0), ("ear_back", t0), ("ear_front", t0, rim)   the ears above the fraction t0 of their length, their
                                    backs, their fronts (rim 0..1 leaves that much of the edge out)
       ("ear_inside", margin)       the ear hollows
-      ("leg_front", off)           the fronts of the legs and paws (ahead of the leg centre line + off)"""
+      ("leg_front", off)           the fronts of the legs and paws (ahead of the leg centre line + off)
+      ("grow", piece, m)           a piece grown by m (shrunk if m < 0)
+      ("tail_band", u0, u1)        a ring round the tail from the fraction u0 of its length to u1
+      ("spots", {seed, gap, r, region, ring})   round spots spread evenly over `region` (a piece), `gap` apart
+                                   centre to centre, radii drawn from r = (r0, r1); ring = {w, gaps, gap}: open rings
+                                   (rosettes) of half-width w instead, broken by gaps = (g0, g1) gaps of half-angle gap
+    ("inlay", {spots} or {line, w}, ...) is not painted: its spots, or stripes along `line` of half-width w = (w0, w1),
+    are laid on as thin pieces (inlay_meshes)."""
     S, s, kl = d.S, d.s, d.S["leg_stretch"]
     tail = np.array(d.tail)
     tail_len = float(np.sum(np.linalg.norm(np.diff(tail, axis=0), axis=1)))
@@ -545,8 +698,13 @@ def make_zones(d):
         if kind == "blob":
             c, r = np.asarray(a[0], float), np.asarray(a[1], float)
             return (np.linalg.norm((qm - c) / r, axis=1) - 1) * r.min()
-        if kind == "streak":
-            pts = shapes.project(d.parts, np.array([d.P(np.array(x, float)) for x in a[0]]), 8)
+        if kind in ("streak", "stripe"):
+            if kind == "stripe":        # a point every 4 mm (preset) along the line, so the band hugs the surface
+                line = np.array(a[0], float)
+                line = resample(line, max(4, int(np.sum(np.linalg.norm(np.diff(line, axis=0), axis=1)) / 0.004)))
+                pts = shapes.project(d.parts, np.array([d.P(x) for x in line]), 8)
+            else:
+                pts = shapes.project(d.parts, np.array([d.P(np.array(x, float)) for x in a[0]]), 8)
             pm = p * np.array([-1.0, 1, 1])
             pm = np.where(p[:, :1] < 0, pm, p)
             w0, w1 = a[1], a[2] if len(a) > 2 else a[1]
@@ -612,17 +770,93 @@ def make_zones(d):
         if kind == "leg_front":
             (hf, zf), (hh, zh) = LEG_AXES
             return np.where(q[:, 2] > 0, np.interp(q[:, 1], hf, zf), np.interp(q[:, 1], hh, zh)) + a[0] - q[:, 2]
+        if kind == "grow":
+            return ev(a[0], p, q, qm) - a[1]
+        if kind == "inlay":             # laid on as separate pieces (inlay_meshes), not painted
+            return np.ones(len(p))
+        if kind == "tail_band":
+            u = tchain.arc(p) / tail_len
+            return np.where(p[:, 2] < tail[0][2], np.maximum(a[0] - u, u - a[1]) * tail_len / s, 1.0)
+        if kind == "spots":
+            C, U, W, rad, w, gaps = spot_set(a[0])
+            out = np.full(len(p), np.inf)
+            for i in range(len(C)):
+                r = p - C[i]
+                dist = np.linalg.norm(r, axis=1)
+                if w is None:
+                    out = np.minimum(out, dist - rad[i])
+                    continue
+                f = np.abs(dist - rad[i]) - w
+                th = np.arctan2(r @ W[i], r @ U[i])
+                for g, h in gaps[i]:          # a gap: the ring ends there in round caps
+                    gap = np.abs((th - g + np.pi) % (2 * np.pi) - np.pi) < h
+                    ends = [np.linalg.norm(p - (C[i] + rad[i] * (np.cos(g + e) * U[i] + np.sin(g + e) * W[i])),
+                                           axis=1) for e in (-h, h)]
+                    f = np.where(gap, np.minimum(*ends) - w, f)
+                out = np.minimum(out, f)
+            return out / s
         raise ValueError(f"unknown zone piece {kind}")
+
+    def frames(p):
+        q = (p - np.array([0.0, d.lift, 0.0])) / s if d.lift else p / s
+        q[:, 1] = unwarp_y(q[:, 1], kl)
+        q[:, 2] = unwarp_z(q[:, 2], S["body_stretch"])
+        qm = q * np.array([-1.0, 1, 1])
+        qm = np.where(q[:, :1] < 0, qm, q)
+        return q, qm
+
+    cache = {}
+
+    def spot_set(o):
+        """Centres spread evenly over the region (a Poisson-disc draw on the body mesh, d.surface, which build() sets
+        before painting), each with its radius, surface frame and, for rings, its gaps. Drawn once per piece."""
+        key = id(o)
+        if key in cache:
+            return cache[key]
+        o = dict(dict(seed=1, gap=0.05, r=(0.01, 0.01), region=None, ring=None), **o)
+        rng = np.random.default_rng(o["seed"])
+        V, F = d.surface
+        e1, e2 = V[F[:, 1]] - V[F[:, 0]], V[F[:, 2]] - V[F[:, 0]]
+        A = np.linalg.norm(np.cross(e1, e2), axis=1)
+        D = o["gap"] * s
+        n = int(10 * A.sum() / 2 / (D * D))
+        t = rng.choice(len(F), n, p=A / A.sum())
+        u, v = rng.random(n), rng.random(n)
+        flip = u + v > 1
+        u[flip], v[flip] = 1 - u[flip], 1 - v[flip]
+        X = V[F[t, 0]] + u[:, None] * e1[t] + v[:, None] * e2[t]
+        if o["region"] is not None:
+            X = X[ev(o["region"], X, *frames(X)) < 0]
+        keep = np.empty((0, 3))
+        for x in X:
+            if not len(keep) or np.min(np.sum((keep - x) ** 2, axis=1)) > D * D:
+                keep = np.vstack([keep, x])
+        C = shapes.project(d.parts, keep, 8)
+        N = shapes.normals(d.parts, C)
+        U = np.cross(N, np.where(np.abs(N[:, :1]) < 0.9, [[1.0, 0, 0]], [[0, 1.0, 0]]))
+        U /= np.linalg.norm(U, axis=1, keepdims=True)
+        rad = rng.uniform(*o["r"], len(C)) * s
+        gaps = []
+        if o["ring"]:
+            w, (g0, g1), half = o["ring"]["w"] * s, o["ring"]["gaps"], o["ring"]["gap"]
+            for _ in range(len(C)):
+                k = int(rng.integers(g0, g1 + 1))
+                g = rng.uniform(0, 2 * np.pi) + np.arange(k) * 2 * np.pi / max(k, 1) + rng.uniform(-0.4, 0.4, k)
+                gaps.append([(a, half * rng.uniform(0.7, 1.3)) for a in g])
+        log(f"spots: {len(C)} (seed {o['seed']})")
+        cache[key] = (C, U, np.cross(N, U), rad, o["ring"]["w"] * s if o["ring"] else None, gaps)
+        return cache[key]
 
     def field(piece):
         def fn(p):
-            q = (p - np.array([0.0, d.lift, 0.0])) / s if d.lift else p / s
-            q[:, 1] = unwarp_y(q[:, 1], kl)
-            q[:, 2] = unwarp_z(q[:, 2], S["body_stretch"])
-            qm = q * np.array([-1.0, 1, 1])
-            qm = np.where(q[:, :1] < 0, qm, q)
-            return ev(piece, p, q, qm) * s
+            return ev(piece, p, *frames(p)) * s
         return fn
+    d.spot_set = spot_set
+
+    def inlays_of(pc):
+        return list(pc[1:]) if pc[0] == "inlay" else \
+            [o for x in pc[1:] for o in inlays_of(x)] if pc[0] == "or" else []
+    d.inlays = [(i + 1, o) for i, (name, piece) in enumerate(S["zones"]) for o in inlays_of(piece)]
     return [(name, field(piece)) for name, piece in S["zones"]]
 
 
@@ -701,6 +935,221 @@ def refine(V, F, M, near, project):
     return V, np.array(F2, dtype=F.dtype), np.array(M2, dtype=M.dtype)
 
 
+INLAY_LIFT = 0.0004     # how far inlaid spots stand off the body mesh (preset m)
+
+
+def inlay_meshes(d, V, F, W, sets):
+    """The inlay zones' spots, rings and stripes as thin pieces laid just off the painted body (V, F), so their edges
+    stay round and clean whatever triangles lie under them. Spots and rings are drawn in their spot's tangent plane,
+    stripes as ribbons along their line; every vertex is cast onto the body mesh along the surface normal and lifted
+    INLAY_LIFT, and takes the skin weights of the body triangle under it, so it moves with the surface.
+    Each piece is raised further where the body's triangles would poke through its own. A set {pad: {...}} is the
+    nose pad (see nose_pad), raised into a cushion whose rim lies on the surface.
+    sets: [(material, set)]. Returns [(V, F, N, M, W)], one per set."""
+    from mathutils.bvhtree import BVHTree
+    s = d.s
+    tree = BVHTree.FromPolygons([tuple(v) for v in V.tolist()], F.tolist())
+    step = 0.006 * s
+    bary = np.array([[1, 1, 1], [3, 3, 0], [0, 3, 3], [3, 0, 3], [4, 1, 1], [1, 4, 1], [1, 1, 4]]) / 6.0
+
+    def clearance(Vs, Fi, Ns):
+        """How far each vertex must rise for no body triangle to poke through the pieces' triangles."""
+        P = np.einsum("kj,fjd->fkd", bary, Vs[Fi]).reshape(-1, 3)
+        Nn = np.einsum("kj,fjd->fkd", bary, Ns[Fi]).reshape(-1, 3)
+        Nn /= np.linalg.norm(Nn, axis=1, keepdims=True)
+        up, hits = np.zeros(len(P)), []
+        for i, (p, n) in enumerate(zip(P, Nn)):         # a sample under the body leaves it going out
+            hit, _, _, dist = tree.ray_cast(Vector(p), Vector(n), 0.004 * s)
+            if hit is not None:
+                hits.append((i, hit, dist))
+        if hits:
+            idx = np.array([h[0] for h in hits])
+            out_ = np.einsum("ij,ij->i", shapes.normals(d.parts, np.array([h[1] for h in hits])), Nn[idx]) > 0
+            up[idx[out_]] = np.array([h[2] for h in hits])[out_]
+        need = np.zeros(len(Vs))
+        np.maximum.at(need, Fi.ravel(), np.repeat(up.reshape(len(Fi), -1).max(1), 3))
+        return need
+
+    def cast(P, Nc):
+        """Points onto the body mesh along -Nc; their skin weights from the triangle hit."""
+        Q, Wq = [], []
+        for p, n_c in zip(P, Nc):
+            hit, _, f, _ = tree.ray_cast(Vector(p + n_c * 0.02 * s), Vector(-n_c), 0.06 * s)
+            if hit is None:             # the nearest point of the body mesh to the shape's surface
+                hit, _, f, _ = tree.find_nearest(Vector(shapes.project(d.parts, p[None, :], 8)[0]))
+                q = np.array(hit)
+            else:
+                q = np.array(hit)
+            a, b, c = V[F[f]]
+            uv = np.linalg.lstsq(np.stack([b - a, c - a], 1), q - a, rcond=None)[0]
+            bw = np.array([1 - uv.sum(), uv[0], uv[1]]).clip(0, 1)
+            Q.append(q)
+            Wq.append(bw / bw.sum() @ W[F[f]])
+        return np.array(Q), np.array(Wq)
+
+    def half_disc(c, r, e_out, e_back, i_out, i_in, pts, tris):
+        """A round cap: a fan from c over the half disc of radius r between the points i_out (c + r e_out) and i_in
+        (c - r e_out), bulging toward e_back."""
+        c0 = len(pts)
+        pts.append(c)
+        fan = [i_out]
+        for ph in np.linspace(0, np.pi, 6)[1:-1]:
+            pts.append(c + r * (np.cos(ph) * e_out + np.sin(ph) * e_back))
+            fan.append(len(pts) - 1)
+        fan.append(i_in)
+        tris += [(c0, fan[q], fan[q + 1]) for q in range(len(fan) - 1)]
+
+    out = []
+    for mat, o in sets:
+        pieces = []             # (3D points in the plane or along the line, their cast normals, triangles)
+        if "pad" in o:          # the nose: a rounded-triangle pad, drawn in the tangent plane at the muzzle tip
+            pd = o["pad"]
+            hit = tree.ray_cast(Vector(d.P(np.array([0, pd.get("y", 0.515), 1.0]))), Vector((0, 0, -1)))[0]
+            c = np.array(hit)
+            n_c = shapes.normals(d.parts, c[None, :])[0]
+            uy = np.array([0, 1.0, 0]) - n_c * n_c[1]
+            uy /= np.linalg.norm(uy)
+            ux = np.cross(uy, n_c)
+            w, h, dp = np.array(pd["r"], float) * s
+            rho, m = np.array([0, 0.25, 0.45, 0.62, 0.76, 0.87, 0.95, 1.0]), 20
+            pts, H = [c], [dp]
+            for r_ in rho[1:]:
+                for j in range(m):
+                    x, y = r_ * np.cos(2 * np.pi * j / m), r_ * np.sin(2 * np.pi * j / m)
+                    pts.append(c + w * x * (1 + pd.get("taper", 0.25) * y) * ux + h * y * uy)
+                    H.append(dp * np.sqrt(max(0.0, 1 - r_ * r_)))
+            tris = [(0, 1 + j, 1 + (j + 1) % m) for j in range(m)]
+            for k in range(len(rho) - 2):
+                for j in range(m):
+                    a, b = 1 + k * m + j, 1 + k * m + (j + 1) % m
+                    tris += [(a, a + m, b + m), (a, b + m, b)]
+            pieces.append((np.array(pts), np.tile(n_c, (len(pts), 1)), tris, np.array(H)))
+        elif "band" in o:       # a ring round the tail between the fractions band = (u0, u1) of its length
+            tl = np.array(d.tail)
+            seg = np.linalg.norm(np.diff(tl, axis=0), axis=1)
+            cum = np.concatenate([[0.0], np.cumsum(seg)])
+            n, rows = 24, max(3, int((o["band"][1] - o["band"][0]) * cum[-1] / (0.006 * s)) + 1)
+            pts, nrm = [], []
+            def at(u):
+                return np.array([np.interp(np.clip(u, 0, 1) * cum[-1], cum, tl[:, k]) for k in range(3)])
+
+            for u in np.linspace(*o["band"], rows):     # rows square to the tail's smoothed line, so none splay
+                c = at(u)
+                t = at(u + 0.04) - at(u - 0.04)
+                t /= np.linalg.norm(t)
+                e1 = np.cross(t, [1.0, 0, 0])
+                e1 /= np.linalg.norm(e1)
+                for th in np.linspace(0, 2 * np.pi, n, endpoint=False):
+                    dd = np.cos(th) * e1 + np.sin(th) * np.cross(t, e1)
+                    pts.append(c + dd * 0.045 * s)
+                    nrm.append(dd)
+            tris = []
+            for r in range(rows - 1):
+                for j in range(n):
+                    a, b = r * n + j, r * n + (j + 1) % n
+                    tris += [(a, b, b + n), (a, b + n, a + n)]
+            pieces.append((np.array(pts), np.array(nrm), tris))
+        elif "line" in o:         # a stripe: a ribbon, mirrored to the right side (joined across the middle)
+            w0, w1 = o["w"]
+            line = np.array(o["line"], float)
+            sides = [line]
+            if abs(line[0][0]) < 1e-9 and np.abs(line[:, 0]).max() > 1e-9:
+                sides = [np.concatenate([line[::-1] * [-1, 1, 1], line[1:]])]
+            elif np.abs(line[:, 0]).max() > 1e-9:
+                sides = [line, line * [-1, 1, 1]]
+            for L in sides:
+                seg = np.linalg.norm(np.diff(L, axis=0), axis=1)
+                C = shapes.project(d.parts, np.array([d.P(x) for x in resample(L, max(4, int(seg.sum() / 0.005)))]), 8)
+                arc = np.concatenate([[0.0], np.cumsum(np.linalg.norm(np.diff(C, axis=0), axis=1))])
+                u = arc / arc[-1]
+                if len(sides) == 1 and L is not line:       # joined: widest in the middle
+                    u = np.abs(2 * u - 1)
+                wd = (w0 + (w1 - w0) * u) * s
+                N = shapes.normals(d.parts, C)
+                t = np.gradient(C, axis=0)
+                b = np.cross(N, t)
+                b /= np.linalg.norm(b, axis=1, keepdims=True)
+                k = len(C)
+                pts = list(C + b * wd[:, None]) + list(C - b * wd[:, None])
+                nrm = list(N) + list(N)
+                tris = []
+                for j in range(k - 1):
+                    tris += [(j, j + 1, k + j + 1), (j, k + j + 1, k + j)]
+                for j, sign in ((0, -1.0), (k - 1, 1.0)):
+                    n0 = len(pts)
+                    tn = t[j] / np.linalg.norm(t[j])
+                    half_disc(C[j], wd[j], b[j], sign * tn, j, k + j, pts, tris)
+                    nrm += [N[j]] * (len(pts) - n0)
+                pieces.append((np.array(pts), np.array(nrm), tris))
+        else:
+            C, U, Wt, rad, w, gaps = d.spot_set(o)
+            for i in range(len(C)):
+                r, n_c = rad[i], np.cross(U[i], Wt[i])
+                to3 = lambda q: C[i] + q[0] * U[i] + q[1] * Wt[i]       # noqa: E731
+                if w is None:       # a disc: a fan from its centre
+                    m = max(12, int(2 * np.pi * r / step))
+                    th = np.linspace(0, 2 * np.pi, m, endpoint=False)
+                    pts = [C[i]] + [to3(r * np.array([np.cos(a), np.sin(a)])) for a in th]
+                    pieces.append((np.array(pts), np.tile(n_c, (len(pts), 1)),
+                                   [(0, 1 + j, 1 + (j + 1) % m) for j in range(m)]))
+                    continue
+                # a ring: arcs between its gaps, each a strip R - w .. R + w with round caps
+                g = sorted(gaps[i])
+                arcs = [(0.0, 2 * np.pi, False)] if not g else \
+                    [(g[k][0] + g[k][1], g[(k + 1) % len(g)][0] - g[(k + 1) % len(g)][1]
+                      + (2 * np.pi if k + 1 == len(g) else 0.0), True) for k in range(len(g))]
+                for a0, a1, capped in arcs:
+                    if a1 - a0 < 0.2:
+                        continue
+                    n = max(4, int((a1 - a0) * r / step))
+                    th = np.linspace(a0, a1, n + 1) if capped else np.linspace(a0, a1, n, endpoint=False)
+                    er = [np.array([np.cos(a), np.sin(a)]) for a in th]
+                    k = len(th)
+                    # three rows (inner edge, middle, outer edge), every one cast: the stroke never sinks
+                    pts = [to3(e * (r - w)) for e in er] + [to3(e * r) for e in er] + [to3(e * (r + w)) for e in er]
+                    tris = []
+                    for row in (0, k):
+                        for j in range(k if not capped else k - 1):
+                            a, b = row + j, row + (j + 1) % k
+                            tris += [(a, k + a, k + b), (a, k + b, b)]
+                    if capped:
+                        for j, sign in ((0, -1.0), (k - 1, 1.0)):
+                            tdir = sign * np.array([-np.sin(th[j]), np.cos(th[j])])
+                            half_disc(to3(er[j] * r), w, to3(er[j]) - C[i], to3(tdir) - C[i], 2 * k + j, j, pts,
+                                      tris)
+                    pieces.append((np.array(pts), np.tile(n_c, (len(pts), 1)), tris))
+        Vs, Ws, Ns, T, top, dropped = [], [], [], [], 0.0, 0
+        for P, Nc, tris, *H in pieces:
+            q, wq = cast(P, Nc)
+            nq = shapes.normals(d.parts, q)
+            f = np.array(tris, dtype=np.int64)
+            fn = np.cross(q[f[:, 1]] - q[f[:, 0]], q[f[:, 2]] - q[f[:, 0]])     # every triangle facing out
+            flip = np.einsum("ij,ij->i", fn, nq[f].mean(1)) < 0
+            f[flip] = f[flip][:, ::-1]
+            if H:
+                q = q + nq * H[0][:, None]
+            up = clearance(q, f, nq)
+            if not ({"line", "band", "pad"} & set(o)) and up.max() > 0.0015 * s:
+                dropped += 1            # a spot across a crease: left out rather than raised off the body
+                continue
+            top = max(top, up.max())
+            T.append(f + sum(len(x) for x in Vs))
+            Vs.append(q + nq * (INLAY_LIFT * s + 1.25 * up)[:, None])
+            Ws.append(wq)
+            Ns.append(nq)
+        Vs, Ws, Ns, Fi = np.concatenate(Vs), np.concatenate(Ws), np.concatenate(Ns), np.concatenate(T)
+        if "pad" in o:          # shaded as a cushion, not as the body under it
+            fn = np.cross(Vs[Fi[:, 1]] - Vs[Fi[:, 0]], Vs[Fi[:, 2]] - Vs[Fi[:, 0]])
+            Ns = np.zeros_like(Vs)
+            for k in range(3):
+                np.add.at(Ns, Fi[:, k], fn)
+            Ns /= np.linalg.norm(Ns, axis=1, keepdims=True)
+        log(f"inlay: {len(pieces) - dropped} pieces ({dropped} left out), {len(Fi)} triangles, raised up to "
+            f"{top * 1000:.1f} mm")
+        out.append((Vs, Fi, Ns, np.full(len(Fi), mat), Ws))
+    return out
+
+
 # ---------------------------------------------------------------- build
 
 class Model:
@@ -720,12 +1169,17 @@ def build(plan, with_outline=False):
     if S["untangle"]:
         V = untangle(V, F, d.parts)
     Vsurf, Fsurf = V.copy(), F.copy()
+    d.surface = (Vsurf, Fsurf)          # spots are spread over this
     Mi = np.zeros(len(F), dtype=np.int64)
     zone_mats = [z[0] for z in d.zones]
     for i, (name, fn) in enumerate(d.zones):
         if name in S["fine_zones"]:     # a thin marking: split the triangles along it first so its edge runs clean
             for near in (0.01, 0.005):
                 V, F, Mi = refine(V, F, Mi, fn(V) < near * s, lambda q: shapes.project(d.parts, q, 2))
+        if name in S["sharp_zones"]:    # split only the edges the zone's edge crosses, down to that length
+            ml, tol = (S["sharp_zones"][name], None) if np.isscalar(S["sharp_zones"][name]) else S["sharp_zones"][name]
+            V, F, Mi = refine_edge(V, F, Mi, fn, lambda q: shapes.project(d.parts, q, 2), min_len=ml * s,
+                                   tol=tol and tol * s)
         V, F, Mi = patterns.paint(V, F, Mi, fn(V), i + 1, project=lambda q: shapes.project(d.parts, q, 2))
     N = shapes.normals(d.parts, V)
     log(f"zones painted: {len(F)} triangles")
@@ -744,27 +1198,42 @@ def build(plan, with_outline=False):
         # a dome facing out of the head (its back half would be buried), the highlight painted on as a zone
         Ve, Fe, Ne = shapes.dome(c, e["r"] * s, n, rings=11, segments=24, extent=2.0)
         Me = np.full(len(Fe), base)
+        if S["iris"]:           # an iris round a pupil, both centred on the eye's axis
+            for a, mat in ((S["iris"][1], base + 2), (S["iris"][2], base)):
+                Ve, Fe, Me = patterns.paint(Ve, Fe, Me, math.cos(a) - ((Ve - c) / (e["r"] * s)) @ n, mat)
         Ve, Fe, Me = patterns.paint(Ve, Fe, Me, math.cos(e["cap"]) - ((Ve - c) / (e["r"] * s)) @ hl, base + 1)
         Ne = np.concatenate([Ne, (Ve[len(Ne):] - c) / (e["r"] * s)])
         eyes_F.append(Fe + len(V) + sum(len(v) for v in eyes_V))
         eyes_V.append(Ve)
         eyes_N.append(Ne / np.linalg.norm(Ne, axis=1, keepdims=True))
         eyes_M.append(Me)
-    V_all = np.concatenate([V] + eyes_V)
+    W = rig.skin(d.parts, V, d.bone_names, S["sigma"] * s)
+    n_eyes = sum(len(v) for v in eyes_V)
+    extra = [("iris", S["iris"][0])] if S["iris"] else []      # materials after the eye's: (name, hex)
+    sets = list(getattr(d, "inlays", []))
+    if S["nose_pad"]:
+        pd = S["nose_pad"]
+        sets.append((zone_mats.index(pd["zone"]) + 1 if "zone" in pd else base + 2 + len(extra), {"pad": pd}))
+        if "zone" not in pd:
+            extra.append(("nose", pd["hex"]))
+    inl = inlay_meshes(d, V, F, W, sets) if sets else []
+    for k, (Vi, Fi, Ni, Mk, Wi) in enumerate(inl):
+        eyes_F.append(Fi + len(V) + n_eyes + sum(len(x[0]) for x in inl[:k]))
+    V_all = np.concatenate([V] + eyes_V + [x[0] for x in inl])
     F_all = np.concatenate([F] + eyes_F)
-    M_all = np.concatenate([Mi] + eyes_M)
-    N_all = np.concatenate([N] + eyes_N)
+    M_all = np.concatenate([Mi] + eyes_M + [x[3] for x in inl])
+    N_all = np.concatenate([N] + eyes_N + [x[2] for x in inl])
     hexes = [c["hex"] for c in plan["colours"]]
     mats = [materials.vinyl(f"{sid}.{name}", h) for name, h in zip(["body"] + zone_mats, hexes)]
     mats += [materials.eye(f"{sid}.eye"), materials.vinyl(f"{sid}.eye.highlight", "#ffffff")]
+    mats += [materials.vinyl(f"{sid}.{name}", h) for name, h in extra]
     body = shapes.mesh_object(f"{sid}.body", V_all, F_all, M_all, N_all, mats, coll)
 
     # rig and skin
     arm = rig.make_armature(sid, d.bones, coll)
-    W = rig.skin(d.parts, V, d.bone_names, S["sigma"] * s)
-    We = np.zeros((len(V_all) - len(V), len(d.bone_names)))
+    We = np.zeros((n_eyes, len(d.bone_names)))
     We[:, d.bone_names.index("head")] = 1
-    Wb = rig.bind(body, arm, np.concatenate([W, We]), d.bone_names)
+    Wb = rig.bind(body, arm, np.concatenate([W, We] + [x[4] for x in inl]), d.bone_names)
     meshes = [body]
     shell_obj = None
     if with_outline:
@@ -916,7 +1385,8 @@ def make_clips(m):
 
     # Run: transverse gallop with spine flex and a flight phase
     T = CLIPS["Run"]
-    gait = anim.Gait(T, 1.50 * s, 0.28, {"LH": 0.0, "RH": 0.92, "LF": 0.6, "RF": 0.52}, 0.07 * s)
+    gait = anim.Gait(T, 1.50 * s * m.design.S["run_stride"], 0.28, {"LH": 0.0, "RH": 0.92, "LF": 0.6, "RF": 0.52},
+                     0.07 * s)
     m.speeds["Run"] = gait.speed
     po.clip = "Run"
     clips["Run"] = gait_frames(po, gait, lambda t: run_body(po, t, T, s), flex=(1.3, 1.0), curl=0.6)

@@ -22,9 +22,13 @@ every generator now has a built pilot.
 | Coyote (*Canis latrans*) | `Mammals/coyote.glb` | `quadruped` | 10,698 | 411 KB | head-body 0.87 m, shoulder 0.58 m, tail 0.36 m | Idle, Walk, Run, Eat, Look, Sit | Walk 0.44 m/s, Run 1.75 m/s |
 | Grey wolf (*Canis lupus*) | `Mammals/grey-wolf.glb` | `quadruped` | 11,110 | 421 KB | head-body 1.30 m, shoulder 0.76 m, tail 0.40 m | Idle, Walk, Run, Eat, Look, Sit | Walk 0.67 m/s, Run 2.65 m/s |
 | German shepherd (*Canis familiaris*) | `Mammals/german-shepherd.glb` | `quadruped` | 10,924 | 416 KB | head-body 1.00 m, shoulder 0.60 m, tail 0.40 m | Idle, Walk, Run, Eat, Look, Sit | Walk 0.50 m/s, Run 1.99 m/s |
-| Siberian husky (*Canis familiaris*) | `Mammals/siberian-husky.glb` | `quadruped` | 10,300 | 402 KB | head-body 0.82 m, shoulder 0.55 m, tail 0.33 m | Idle, Walk, Run, Eat, Look, Sit | Walk 0.45 m/s, Run 1.76 m/s |
+| Siberian husky (*Canis familiaris*) | `Mammals/siberian-husky.glb` | `quadruped` | 10,704 | 412 KB | head-body 0.82 m, shoulder 0.55 m, tail 0.33 m | Idle, Walk, Run, Eat, Look, Sit | Walk 0.45 m/s, Run 1.76 m/s |
 | Golden retriever (*Canis familiaris*) | `Mammals/golden-retriever.glb` | `quadruped` | 9,308 | 380 KB | head-body 0.98 m, shoulder 0.57 m, tail 0.38 m | Idle, Walk, Run, Eat, Look, Sit | Walk 0.50 m/s, Run 1.99 m/s |
 | Dachshund (*Canis familiaris*) | `Mammals/dachshund.glb` | `quadruped` | 8,958 | 372 KB | head-body 0.60 m, shoulder 0.22 m, tail 0.20 m | Idle, Walk, Run, Eat, Look, Sit | Walk 0.30 m/s, Run 1.20 m/s |
+| Domestic shorthair cat (*Felis catus*) | `Mammals/house-cat.glb` | `quadruped` | 11,874 | 471 KB | head-body 0.46 m, shoulder 0.24 m, tail 0.30 m | Idle, Walk, Run, Eat, Look, Sit | Walk 0.28 m/s, Run 1.10 m/s |
+| Eurasian lynx (*Lynx lynx*) | `Mammals/lynx.glb` | `quadruped` | 11,182 | 449 KB | head-body 0.90 m, shoulder 0.65 m, tail 0.18 m | Idle, Walk, Run, Eat, Look, Sit | Walk 0.55 m/s, Run 2.18 m/s |
+| Cheetah (*Acinonyx jubatus*) | `Mammals/cheetah.glb` | `quadruped` | 11,404 | 476 KB | head-body 1.30 m, shoulder 0.80 m, tail 0.70 m | Idle, Walk, Run, Eat, Look, Sit | Walk 0.77 m/s, Run 2.57 m/s |
+| African leopard (*Panthera pardus pardus*) | `Mammals/leopard.glb` | `quadruped` | 10,988 | 476 KB | head-body 1.37 m, shoulder 0.63 m, tail 0.84 m | Idle, Walk, Run, Eat, Look, Sit | Walk 0.78 m/s, Run 2.61 m/s |
 | Rock dove (*Columba livia*) | `Birds/pigeon.glb` | `bird` | 10,128 | 315 KB | length 0.33 m, wingspan 0.65 m | Idle, Walk, Peck, Fly, Glide | Walk 0.25 m/s |
 | Ocellaris clownfish (*Amphiprion ocellaris*) | `Fish/clownfish.glb` | `fish` | 11,414 | 296 KB | total length 0.08 m | Swim, Idle, Dart | Swim 0.095 m/s |
 | Western honey bee (*Apis mellifera*) | `Insects and Arachnids/honeybee.glb` | `arthropod` | 10,854 | 365 KB | body 12.5 mm, wingspan 18 mm | Idle, Walk, Fly, Sting | Walk 0.0075 m/s |
@@ -61,11 +65,16 @@ are bound fully to one bone each, so they never stretch.
   `tail.1` to `tail.6`; front legs `upperarm`, `forearm`, `frontfoot`, `fronttoe`; hind legs `thigh`, `shin`,
   `hindfoot`, `hindtoe`; each leg `.L` and `.R`. 33 bones.
 - `hips` is the only bone that moves (translates) as well as turns; every other bone only rotates.
-- The arctic fox, fennec fox, coyote, grey wolf, German shepherd, Siberian husky, golden retriever and dachshund
-  are presets of the same generator with the same 33 bones: only
+- The arctic fox, fennec fox, coyote, grey wolf, German shepherd, Siberian husky, golden retriever, dachshund,
+  house cat, Eurasian lynx, cheetah and African leopard are presets of the same generator with the same 33 bones: only
   the bone positions, the shape and the colours differ.
 - The golden retriever and dachshund have drop ears: `ear.L/R` point down and the ears hang flat against the
   cheeks. The dachshund's trunk is stretched between its legs, which stay short.
+- The cats' spots, rosettes, tabby stripes and tail rings are inlays: thin pieces laid just off the body in the
+  same mesh, skinned like the surface under them, so their edges stay round and clean. Their noses are inlaid pads
+  too. The lynx has ear tufts on `ear.L/R` and a ruff down each side of the jaw. The cheetah and leopard run with a
+  shorter stride (`run_stride` 0.85), so their Run is slower than the others' for their size.
+- The Siberian husky's eyes have an ice-blue iris round a black pupil (`iris`).
 
 ### `bird` (pigeon)
 
