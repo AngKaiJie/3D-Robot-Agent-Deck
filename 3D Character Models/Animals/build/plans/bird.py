@@ -136,6 +136,10 @@ def songbird(shoulder, body, head, bill, eye, tail, palette, zones, marks=(), cr
     bx, by, bz = body
     hx, hy, hz = head
     lz = kw.pop("body_length", 1.0)         # < 1 for the long-tailed birds: a shorter body leaves the tail showing
+    pitch = kw.pop("body_pitch", 0.55)      # how upright the body stands (radians, + raises the front)
+    toes, fs = kw.pop("toes", "3+1"), kw.pop("foot", 1.0)      # toe layout (three forward, one back, or two and two) and foot size
+    chord, back = kw.pop("chord", 1.0), kw.pop("wing_back", 0.042)  # a broader wing, and how far back its folded tip reaches
+    slide = kw.pop("slide_in", False)       # long wings: let hidden feathers slide inward when no turn hides them
     d = dict(
         length=0.33, span=0.5, tip=0.256, palette=palette, zones=zones, marks=list(marks), crest=crest,
         ground="Hop", hop_speed=0.26, tuck=(0.034, 0.06, -0.045),
@@ -143,7 +147,7 @@ def songbird(shoulder, body, head, bill, eye, tail, palette, zones, marks=(), cr
         upstroke=(-0.35, 0.65, -0.12),   # elbow, wrist, fan: a short wing flexes less and closes its fan a little
         fly_pitch=0.36,                 # the upright body leans forward to fly, the wings staying level
         sigma=0.007, body_grid=0.0022, body_tris=2600,
-        body=[("body", (0, by, bz), (0.080 * bx, 0.088 * bx, 0.100 * lz), 0.55, 0.0),
+        body=[("body", (0, by, bz), (0.080 * bx, 0.088 * bx, 0.100 * lz), pitch, 0.0),
               ("breast", (0, by + 0.006, bz + 0.036), (0.074 * bx, 0.072 * bx, 0.066), 0.0, 0.035),
               ("belly", (0, by - 0.038, bz + 0.002), (0.068 * bx, 0.052 * bx, 0.072), 0.0, 0.03),
               ("neck", (0, (by + hy) / 2 + 0.008, (bz + hz) / 2), (0.068 * hx, 0.060, 0.064), 0.0, 0.04),
@@ -166,13 +170,23 @@ def songbird(shoulder, body, head, bill, eye, tail, palette, zones, marks=(), cr
                       forearm=((0.05, 0.3, 1.0), (1, 0.05, 0)),
                       hand=((0.0, 0.0, -1.0), (0.25, -1.0, 0.0))),
             # folded, the inner wing lies on the flank (conform) and the outer wing goes inside the body
-            conform=dict(embed=0.0045, k=0.92),
+            conform=dict(embed=0.0045, k=0.92, back=back),
+            inner_chord=chord, slide_in=slide, tip_trim=kw.pop("tip_trim", 0.016),
             outline=[(x, sz + 0.93 * z) for x, z in outline],
             thickness=(0.009, 0.006, 0.0045), inner_cut=(0.014, 0.1, -0.01),
             fan=dict(pivot_back=0.008, angles=(-0.15, 0.46, 0.75, 1.04, 1.33, 1.62), overlap=0.03, drop=0.0018,
                      layer=0.0011),
             notches=(0.075, 0.11), notch_r=0.01, bars=[], grid=0.0017, tris=(700, 165)),
     )
+    lg = d["leg"]
+    if toes == "2+2":                       # parrots, woodpeckers: two toes forward, two back
+        lg["toes"] = [((0.027, 0.0092, bz + 0.043), 0.0082), ((0.057, 0.0092, bz + 0.042), 0.0082),
+                      ((0.024, 0.0092, bz - 0.041), 0.0078), ((0.062, 0.0092, bz - 0.036), 0.0078)]
+    if fs != 1.0:                           # a bigger or smaller foot, still standing on the floor
+        x, y, z = lg["foot"]
+        lg["foot"] = (x, y * fs, z)
+        lg["toes"] = [((x + (tx - x) * fs, ty * fs, z + (tz - z) * fs), r * fs) for (tx, ty, tz), r in lg["toes"]]
+        lg["r"] = (lg["r"][0] * fs, lg["r"][1] * fs)
     d.update(kw)
     return d
 
@@ -313,6 +327,141 @@ SHAPES["cardinal"] = songbird(
     ])
 
 
+# ---------------------------------------------------------------- four more perching birds
+
+SHAPES["crow"] = songbird(
+    shoulder=(0.062, 0.138, 0.012), body=(0.96, 0.124, 0.004), head=(1.0, 0.232, 0.048),
+    palette=dict(body=0, wing=1, black=2), leg_mat="black", wing_mat="wing", body_pitch=0.35, body_length=0.92,
+    ground="Walk", foot=1.15, flat_toes=True, body_tris=3000, length=0.373, fly_lift=0.016, chord=1.22, wing_back=0.046, slide_in=True,
+    # a stout bill about as long as the head, the culmen curving down to the tip
+    bill=dict(upper=([(0, 0.234, 0.096), (0, 0.240, 0.142), (0, 0.222, 0.184)], [0.033, 0.024, 0.005]),
+              lower=([(0, 0.212, 0.096), (0, 0.212, 0.136), (0, 0.216, 0.172)], [0.020, 0.0145, 0.0042]),
+              grid=0.0009, tris=(360, 180), squash=(0.82, 1.0)),
+    eye=dict(at=(0.050, 0.256, 0.090), r=0.022, sink=0.7, highlight=(0.6, 0.5, 0.6), cap=0.22, crisp=True),
+    # a square-ended tail: one fan with a straight end
+    tail=dict(base=((0, 0.100, -0.058), (0, 0.094, -0.080)),
+              centre=((0, 0.096, -0.074), (0, 0.058, -0.160), 0.024, 0.021),
+              side=((0.017, 0.095, -0.074), (0.029, 0.058, -0.160), 0.019, 0.019),
+              squash=(1.3, 0.45), grid=0.0016, tris=(240, 380), web=0.012),
+    tail_mat="wing", zones=[])
+
+SHAPES["kingfisher"] = songbird(
+    shoulder=(0.063, 0.122, 0.006), body=(0.92, 0.112, 0.0), head=(1.06, 0.205, 0.026),
+    palette=dict(body=0, blue=1, orange=2, white=3, black=4, legs=5), body_pitch=0.75, body_length=0.82, foot=0.85,
+    length=0.306, flat_toes=True, slide_in=True, wing_back=0.012, tip_trim=0.026, body_tris=2700, fly_lift=0.028, flick=0.3,
+    # a long straight dagger
+    bill=dict(upper=((0, 0.1955, 0.084), (0, 0.193, 0.200), 0.0165, 0.0016),
+              lower=((0, 0.186, 0.084), (0, 0.1905, 0.184), 0.0115, 0.0013), grid=0.0009, tris=(340, 180),
+              squash=(0.82, 1.0)),
+    eye=dict(at=(0.052, 0.218, 0.074), r=0.018, sink=0.7, highlight=(0.6, 0.5, 0.6), cap=0.22, crisp=True),
+    # a stub pointing down behind
+    tail=dict(base=((0, 0.072, -0.046), (0, 0.062, -0.060)),
+              centre=((0, 0.064, -0.054), (0, 0.018, -0.102), 0.025, 0.016),
+              side=((0.012, 0.064, -0.054), (0.017, 0.020, -0.100), 0.021, 0.014),
+              squash=(1.3, 0.45), grid=0.0016, tris=(220, 320), web=0.012),
+    tail_mat="blue",
+    zones=[
+        # orange breast, belly and vent
+        dict(c="orange", side=[(0.22, 0.162), (0.06, 0.156), (0.01, 0.142), (-0.018, 0.112), (-0.045, 0.076),
+                               (-0.07, 0.052), (-0.11, 0.03), (-0.10, -0.03), (0.22, -0.03)]),
+        # the orange cheek patch, through the eye
+        dict(c="orange", side=[(0.13, 0.208), (0.10, 0.222), (0.072, 0.228), (0.048, 0.224), (0.024, 0.220),
+                               (0.012, 0.208), (0.024, 0.195), (0.055, 0.190), (0.095, 0.189), (0.13, 0.192)],
+             front=[(0.026, 0.210), (0.034, 0.224), (0.052, 0.234), (0.12, 0.245), (0.12, 0.17), (0.030, 0.17),
+                    (0.025, 0.194)]),
+        # white throat, and the white patch on the side of the neck
+        dict(c="white", side=[(0.14, 0.182), (0.08, 0.183), (0.052, 0.176), (0.040, 0.162), (0.05, 0.145),
+                              (0.09, 0.136), (0.14, 0.135)],
+             front=[(-0.03, 0.188), (0.022, 0.186), (0.046, 0.176), (0.050, 0.160), (0.038, 0.143), (0.018, 0.133),
+                    (-0.03, 0.130)]),
+        dict(c="white", side=[(0.024, 0.194), (0.002, 0.202), (-0.022, 0.194), (-0.03, 0.174), (-0.016, 0.160),
+                              (0.008, 0.164), (0.022, 0.178)],
+             front=[(0.028, 0.23), (0.12, 0.23), (0.12, 0.13), (0.032, 0.13)]),
+        # the electric stripe down the back to the tail
+        dict(c="blue", side=[(-0.006, 0.196), (-0.028, 0.140), (-0.052, 0.092), (-0.072, 0.062), (-0.10, 0.03),
+                             (-0.22, 0.03), (-0.22, 0.24), (-0.03, 0.24)],
+             top=[(-0.03, 0.022), (0.009, 0.012), (0.017, -0.018), (0.031, -0.055), (0.024, -0.095), (0.018, -0.125),
+                  (-0.03, -0.132)]),
+    ])
+
+SHAPES["woodpecker"] = songbird(
+    shoulder=(0.065, 0.133, 0.004), body=(0.94, 0.121, -0.002), head=(0.97, 0.231, 0.022),
+    palette=dict(body=0, white=1, buff=2, red=3, slate=4, legs=5), bill_colour="slate", body_pitch=0.72,
+    body_length=0.86, toes="2+2", flat_toes=True, slide_in=True, wing_back=0.022, length=0.329, prop=True, flick=0.3, body_tris=1600, paint=(0.0054, 0.0018), body_grid=0.00212,
+    # a straight bill with a blunt chisel tip
+    bill=dict(upper=((0, 0.228, 0.076), (0, 0.2245, 0.150), 0.0165, 0.0045),
+              lower=((0, 0.217, 0.076), (0, 0.2195, 0.140), 0.0115, 0.0036), grid=0.0009, tris=(340, 180),
+              squash=(0.85, 1.0)),
+    eye=dict(at=(0.048, 0.250, 0.070), r=0.019, sink=0.7, highlight=(0.6, 0.5, 0.6), cap=0.22, crisp=True),
+    # a stiff pointed tail, its tip on the floor as a prop
+    tail=dict(base=((0, 0.082, -0.050), (0, 0.070, -0.068)),
+              centre=((0, 0.072, -0.060), (0, 0.020, -0.148), 0.023, 0.012),
+              side=((0.012, 0.070, -0.060), (0.021, 0.0100, -0.166), 0.019, 0.0092),
+              squash=(1.35, 0.5), grid=0.0015, tris=(240, 380), web=0.008),
+    tail_mat="body",
+    zones=[
+        dict(c="buff", side=[(0.22, 0.232), (0.094, 0.226), (0.072, 0.202), (0.048, 0.176), (0.030, 0.150),
+                             (0.012, 0.132), (-0.004, 0.11),
+                             (-0.026, 0.075), (-0.05, 0.05), (-0.04, -0.03), (0.22, -0.03)]),
+        # buff forehead over the bill
+        dict(c="buff", side=[(0.20, 0.272), (0.072, 0.275), (0.058, 0.23), (0.20, 0.22)],
+             front=[(-0.03, 0.270), (0.010, 0.268), (0.022, 0.250), (0.022, 0.20), (-0.03, 0.20)]),
+        # the white cheek round the eye, and the white spot on the neck behind it
+        dict(c="white", side=[(0.090, 0.252), (0.072, 0.272), (0.046, 0.278), (0.016, 0.268), (-0.006, 0.250),
+                              (-0.010, 0.228), (0.004, 0.210), (0.034, 0.202), (0.066, 0.207), (0.090, 0.228)],
+             front=[(0.020, 0.250), (0.030, 0.276), (0.055, 0.30), (0.12, 0.30), (0.12, 0.19), (0.040, 0.196),
+                    (0.024, 0.224)]),
+        dict(c="white", side=[(-0.012, 0.210), (-0.030, 0.216), (-0.050, 0.203), (-0.042, 0.187), (-0.018, 0.190)],
+             front=[(0.028, 0.25), (0.12, 0.25), (0.12, 0.15), (0.032, 0.15)]),
+        # the black stripe under the cheek up to the nape, and down the side of the breast
+        dict(c="body", paint=(0.0031, 0.0008),
+             # down from the corner of the bill to the side of the breast, and a branch back to the nape
+             lines=("side", [[(0.10, 0.229), (0.086, 0.217), (0.072, 0.202), (0.058, 0.187), (0.044, 0.171),
+                               (0.032, 0.153)],
+                              [(0.066, 0.196), (0.046, 0.190), (0.024, 0.192), (0.002, 0.202), (-0.022, 0.221),
+                               (-0.05, 0.248)]], 0.0068),
+             front=[(0.012, 0.32), (0.2, 0.32), (0.2, 0.0), (0.012, 0.0)], smooth=False),
+        # red nape patch and red under the tail
+        dict(c="red", side=[(-0.014, 0.292), (-0.09, 0.31), (-0.09, 0.246), (-0.040, 0.250), (-0.022, 0.270)],
+             front=[(-0.03, 0.33), (0.030, 0.33), (0.034, 0.235), (-0.03, 0.235)]),
+        dict(c="red", side=[(-0.020, 0.0), (-0.026, 0.064), (-0.052, 0.080), (-0.095, 0.078), (-0.14, 0.0)]),
+    ],
+    marks=[
+        # the white shoulder patch, and white bars across the flight feathers
+        dict(c="white", w=0.026, cap=13, lines=[[(0.092, 0.014), (0.118, 0.014)]]),
+        dict(c="white", w=0.0050, all=True, lines=[[(0.070, -0.020), (0.15, -0.024), (0.20, -0.018),
+                                                    (0.238, -0.006)]]),
+        dict(c="white", w=0.0050, all=True, lines=[[(0.074, -0.042), (0.14, -0.046), (0.19, -0.040),
+                                                    (0.224, -0.028)]]),
+    ])
+
+SHAPES["parrot"] = songbird(
+    shoulder=(0.070, 0.137, 0.0), body=(1.04, 0.122, -0.004), head=(1.12, 0.236, 0.028),
+    palette=dict(body=0, flight=1, white=2, red=3, black=4, legs=5), body_pitch=0.75, body_length=0.9,
+    toes="2+2", foot=1.18, flat_toes=True, ground="Walk", chord=1.3, wing_back=0.046, length=0.318, body_tris=2900, fly_lift=0.022, flick=0.3,
+    # a big hooked bill: the upper half curves down over the small lower one
+    bill=dict(upper=([(0, 0.240, 0.088), (0, 0.244, 0.121), (0, 0.228, 0.139), (0, 0.199, 0.134)],
+                     [0.031, 0.025, 0.016, 0.0045]),
+              lower=([(0, 0.219, 0.088), (0, 0.211, 0.106), (0, 0.210, 0.117)], [0.018, 0.0115, 0.0045]),
+              grid=0.0011, tris=(460, 200), squash=(0.74, 1.0), lower_squash=(0.78, 0.9)),
+    eye=dict(at=(0.056, 0.258, 0.080), r=0.019, sink=0.7, highlight=(0.6, 0.5, 0.6), cap=0.22, crisp=True),
+    # a short square red tail, angled down
+    tail=dict(base=((0, 0.086, -0.058), (0, 0.076, -0.078)),
+              centre=((0, 0.079, -0.072), (0, 0.034, -0.140), 0.025, 0.023),
+              side=((0.019, 0.078, -0.072), (0.031, 0.034, -0.140), 0.022, 0.021),
+              squash=(1.35, 0.55), grid=0.0016, tris=(240, 380), web=0.012),
+    tail_mat="red",
+    zones=[
+        # the bare white patch round each eye
+        dict(c="white", side=[(0.15, 0.290), (0.095, 0.302), (0.060, 0.300), (0.038, 0.282), (0.034, 0.255),
+                              (0.046, 0.230), (0.070, 0.213), (0.100, 0.207), (0.15, 0.215)],
+             front=[(0.007, 0.286), (0.030, 0.303), (0.068, 0.298), (0.092, 0.265), (0.086, 0.228),
+                    (0.058, 0.204), (0.034, 0.208), (0.026, 0.236), (0.008, 0.262)]),
+    ],
+    # darker flight feathers behind a straight edge of coverts
+    flight=("flight", ((0.06, -0.014), (0.24, -0.018))),
+    marks=[])
+
 class Design:
     pass
 
@@ -330,7 +479,7 @@ def crisp(V, F, M, field, project, max_len, rounds=1):
     return V, F, M
 
 
-def stroke(line, w, scallop=0.0):
+def stroke(line, w, scallop=0.0, cap=5):
     """A mark of half width w along a 2D polyline (x, z), as convex pieces: a quad per span and a round cap at each end.
     With scallop, rounded lobes of that length hang from its back edge (toward -z)."""
     seg = np.linalg.norm(np.diff(line, axis=0), axis=1)
@@ -343,7 +492,7 @@ def stroke(line, w, scallop=0.0):
     parts = [np.array([back[i], back[i + 1], front[i + 1], front[i]]) for i in range(len(line) - 1)]
     for i, out in ((0, -d[0]), (len(line) - 1, d[-1])):             # round ends
         parts.append(np.array([line[i] + w * (math.cos(a) * n[i] + math.sin(a) * out)
-                               for a in np.linspace(0, math.pi, 5)]))
+                               for a in np.linspace(0, math.pi, cap)]))
     if scallop:
         waves = max(1, round(at[-1] / scallop))
         half = at[-1] / waves / 2
@@ -499,9 +648,19 @@ def design(plan):
         bones.append(dict(name=f"neck.{i + 1}", head=nk[i + 1], tail=nk[i + 2],
                           parent="chest" if i == 0 else f"neck.{i}", connect=True, up=F))
     bk = S["beak"]
+
+    def ends(spec):                                 # a bill half's base point, tip point and tip radius
+        return (spec[0][0], spec[0][-1], spec[1][-1]) if len(spec) == 2 else (spec[0], spec[1], spec[3])
+
+    def bill_part(name, spec, **kw):
+        if len(spec) == 2:                          # (points, radii): a curved or hooked bill
+            points, radii = spec
+            return shapes.tube(name, [P(p) for p in points], [r * s for r in radii], k_inner=0.004 * s, **kw)
+        a, b, r1, r2 = spec                         # (base, tip, base radius, tip radius): a straight one
+        return round_cone(name, P(a), P(b), r1 * s, r2 * s, **kw)
     bones += [dict(name="head", head=nk[-1], tail=P(S["head"]), parent=f"neck.{d.n_neck}", connect=True),
-              dict(name="beak.upper", head=P(bk["upper"][0]), tail=P(bk["upper"][1]), parent="head"),
-              dict(name="beak.lower", head=P(bk["lower"][0]), tail=P(bk["lower"][1]), parent="head")]
+              dict(name="beak.upper", head=P(ends(bk["upper"])[0]), tail=P(ends(bk["upper"])[1]), parent="head"),
+              dict(name="beak.lower", head=P(ends(bk["lower"])[0]), tail=P(ends(bk["lower"])[1]), parent="head")]
     tl = S["tail"]
     tb = [P(p) for p in tl["base"]]
     bones += [dict(name="tail.1", head=tb[0], tail=tb[1], parent="hips"),
@@ -603,7 +762,8 @@ def design(plan):
         return (np.abs(y - (c0 + c1 * z)) - h) * s
 
     def painted(specs):
-        return [(pal[z["c"]], zone_field(z, s), 0.004 * s, 0.0012 * s) for z in specs]
+        size, tol = S.get("paint", (0.004, 0.0012))         # how finely the zones' curved edges are cut
+        return [(pal[z["c"]], zone_field(z, s), *(np.array(z.get("paint", (size, tol))) * s)) for z in specs]
     back = None
     if "back_marks" in S:
         colour, w, strokes = S["back_marks"]
@@ -655,9 +815,16 @@ def design(plan):
     off, rad, zc = wg["inner_cut"]
     cut_c = np.array([Js["hand"][0] + (off - rad) * s, zc * s])
     conform = wg.get("conform")
+    # the inner wing may reach further back than the outer one (inner_chord), easing off toward the wrist: the outer
+    # feathers, which must hide inside the body when folded, stay as they are
+    inner_outline = outline
+    if wg.get("inner_chord", 1.0) != 1.0:
+        k = 1.0 + (wg["inner_chord"] - 1.0) * np.clip((Js["hand"][0] + 0.02 * s - outline[:, 0]) / (0.04 * s), 0, 1)
+        inner_outline = np.c_[outline[:, 0], sh[2] + (outline[:, 1] - sh[2]) * np.where(outline[:, 1] < sh[2], k, 1.0)]
     if conform:
         # how far to lift each point of the spread wing off its plane so that the folded inner wing lies on the flank
-        lo2, hi2 = outline.min(0) - 0.02 * s, outline.max(0) + 0.02 * s
+        both = np.concatenate([outline, inner_outline])
+        lo2, hi2 = both.min(0) - 0.02 * s, both.max(0) + 0.02 * s
         gx, gz = np.linspace(lo2[0], hi2[0], 90), np.linspace(lo2[1], hi2[1], 90)
         GX, GZ = np.meshgrid(gx, gz, indexing="ij")
         flat = np.c_[GX.ravel(), np.full(GX.size, sh[1]), GZ.ravel()]
@@ -710,7 +877,7 @@ def design(plan):
         part.fn = lambda p: fn0(p + np.c_[np.zeros(len(p)), k * (p[:, 2] - mid) ** 2, np.zeros(len(p))])
         part.bbox = (np.array([lo[0], lo[1] - drop, lo[2]]), np.array(hi))
         return part
-    inner = cambered(pieces.blade("wing.inner", outline, sh[1], half_t, cut_round=0.009 * s,
+    inner = cambered(pieces.blade("wing.inner", inner_outline, sh[1], half_t, cut_round=0.009 * s,
                                   region=cut(lambda x, z: np.hypot(x - cut_c[0], z - cut_c[1]) - rad * s,
                                              [] if conform else notches)))
     t_inner = Jr["forearm"] - fold["forearm"] @ Js["forearm"]
@@ -738,7 +905,7 @@ def design(plan):
             # point `pivot` that the hand's fold carries to that head, so the spread wing does not change
             back_z = ((np.c_[outline[:, 0], np.full(len(outline), sh[1]), outline[:, 1]] - Js["forearm"])
                       @ fold["forearm"].T + Jr["forearm"])[outline[:, 0] < Js["hand"][0], 2].min()
-            ty, tz = (S["body"][0][1][1] - 0.012) * s, back_z - 0.042 * s
+            ty, tz = (S["body"][0][1][1] - 0.012) * s, back_z - conform.get("back", 0.042) * s
             lo_, hi_ = 0.0, 0.2 * s
             for _ in range(24):
                 m_ = (lo_ + hi_) / 2
@@ -748,6 +915,11 @@ def design(plan):
             far, tip = radius > 0.55 * radius.max(), int(np.argmax(radius))
             want = half_t(pts[:, 0], pts[:, 1]) - conform["embed"] * s
             best = None
+            top = 1e9                   # with long wings the tip must also stay under the folded inner wing's top
+            if wg.get("slide_in"):
+                rim = np.c_[inner_outline[:, 0], np.full(len(inner_outline), sh[1]), inner_outline[:, 1]]
+                rim = rim[rim[:, 0] < Js["hand"][0]]
+                top = ((rim - Js["forearm"]) @ fold["forearm"].T + Jr["forearm"])[:, 1].max() - 0.01 * s
             for yaw in np.linspace(-0.1, 0.9, 11):
                 for pitch in np.linspace(-0.3, 0.7, 11):
                     dr = (-math.sin(yaw) * math.cos(pitch), -math.sin(pitch), -math.cos(yaw) * math.cos(pitch))
@@ -758,7 +930,7 @@ def design(plan):
                         q = (local - fold["hand"].T @ delta) @ R.T + fe["head"] + delta
                         off = shapes.field(body, q) - want
                         score = (np.abs(off[far]).mean() + np.maximum(off, 0).max() + np.maximum(off, 0).mean()
-                                 + 0.5 * np.linalg.norm(q[tip] - target))
+                                 + 0.5 * np.linalg.norm(q[tip] - target) + max(q[:, 1].max() - top, 0.0))
                         if best is None or score < best[0]:
                             best = (score, R, delta)
             score, R, delta = best
@@ -781,8 +953,40 @@ def design(plan):
             fe["R"] = turns[int(np.argmin(out))]
             d.unfold[f"primaries.{i + 1}"] = fe["R"].T
             hidden.append(min(out) / s * 1000)
+            if wg.get("slide_in") and min(out) > -0.008 * s:
+                # a long wing: a feather that no turn hides may also slide toward the middle of the body (its bone head
+                # moves, and the spread point it turns about with it, so the spread wing does not change)
+                back_hand, middle = fold["hand"].T, np.array(S["body"][0][1]) * s
+                best = None
+                more = [pieces.turn_between(u, Y, (lean, -math.sin(a), -math.cos(a)), (math.cos(roll), math.sin(roll), 0))
+                        for a in np.linspace(-0.8, 2.4, 17) for lean in (0.25, 0.5) for roll in (0.0, 0.7, -0.7, 2.1, -2.1)]
+                aims = [middle + np.array([0, dy, dz]) * s for dy in (0.0, 0.02, -0.015) for dz in (0.0, 0.025, -0.02)]
+                for R, aim in ((R, aim) for R in turns + more for aim in aims):
+                    delta = np.linalg.pinv(np.eye(3) - R @ back_hand, rcond=1e-2) @ (aim - R @ local.mean(0)
+                                                                                     - fe["head"])
+                    q = (local - back_hand @ delta) @ R.T + fe["head"] + delta
+                    worst = shapes.field(body, q).max()
+                    score = max(worst + 0.008 * s, 0.0) + 0.05 * np.linalg.norm(delta) + max(q[:, 1].max() - top, 0.0)
+                    if best is None or score < best[0]:
+                        best = (score, worst, R, delta)
+                _, worst, R, delta = best
+                if worst < min(out):
+                    fe["R"], fe["pivot"], fe["head"] = R, pivot3 + back_hand @ delta, fe["head"] + delta
+                    d.unfold[f"primaries.{i + 1}"] = R.T
+                    for side, sg in SIDES:
+                        bone = next(x for x in bones if x["name"] == f"primaries.{i + 1}.{side}")
+                        m_ = np.array([sg, 1, 1])
+                        bone["head"] = fe["head"] * m_
+                        bone["tail"] = (fe["head"] + R @ np.array(u) * 0.1 * s) * m_
+                    d.wing_rest[f"primaries.{i + 1}"] = (fe["head"], fe["head"] + R @ np.array(u) * 0.1 * s)
+                    log(f"feather {i + 1} slid {np.linalg.norm(delta) / s * 1000:.0f} preset mm in, now "
+                        f"{worst / s * 1000:.0f} mm outside")
+        region = wedge(fe["lo"], fe["hi"])
+        if i == 0 and wg.get("slide_in"):
+            # the inner wing covers the pivot; trim the folded tip's root there, which would poke through the paddle
+            region = lambda x, z, w=region: np.maximum(w(x, z), wg["tip_trim"] * s * ws - np.hypot(x - pivot[0], z - pivot[1]))
         part = cambered(pieces.blade(f"wing.primary.{i + 1}", outline, fe["height"], half_t, cut_round=0.004 * s,
-                                     region=cut(wedge(fe["lo"], fe["hi"]))))
+                                     region=cut(region)))
         t_fe = fe["head"] - fe["R"] @ fe.get("pivot", pivot3)
         wing_groups.append((f"wing.primary.{i + 1}", both_sides([part], fe["R"], t_fe, f"primaries.{i + 1}"),
                             wg["tris"][1], fe["R"], t_fe))
@@ -823,17 +1027,31 @@ def design(plan):
         for line in mk["lines"]:
             line = np.asarray(line, float)
             line = np.c_[shx + (line[:, 0] - shx) * ws, shz + line[:, 1]] * s
-            parts += stroke(line, mk["w"] * s, mk.get("scallop", 0.0) * s)
+            parts += stroke(line, mk["w"] * s, mk.get("scallop", 0.0) * s, mk.get("cap", 5))
         marks.append((pal[mk["c"]], parts, k))
     for name, parts, tris, R, t in wing_groups:
         zones = [(pal["black"], on_bar, cuts)] if name == "wing.inner" and wg["bars"] else []
-        groups.append(dict(name=name, parts=parts, grid=wg["grid"] * s, tris=tris, mat=pal[S.get("wing_mat", "body")],
+        mat = pal[S.get("wing_mat", "body")]
+        if "flight" in S:               # the primaries, and the inner wing behind a line, in the flight feathers' colour
+            colour, line = S["flight"]
+            if name != "wing.inner":
+                mat = pal[colour]
+            else:
+                a, b = (np.array([shx + (x - shx) * ws, shz + z]) * s for x, z in line)
+                n = np.array([a[1] - b[1], b[0] - a[0]]) / np.linalg.norm(b - a)
+                n = n if n[1] >= 0 else -n                                   # toward the leading side
+
+                def ahead(p, R=R, t=t, a=a, n=n):   # linear in the rest pose, so the mesh is cut exactly along it
+                    return (((p - t) @ R)[:, [0, 2]] - a) @ n
+                zones.append((pal[colour], lambda p, ahead=ahead: ahead(p) < 0, [ahead]))
+        groups.append(dict(name=name, parts=parts, grid=wg["grid"] * s, tris=tris, mat=mat,
                            zones=zones, sigma=S["sigma"] * s, decals=None))
         if conform:
             # the folded halves overlap inside the body, so mesh and skin the left one and mirror it
             groups[-1].update(parts=parts[:1], tris=tris // 2, mirror=True)
-            if marks and name == "wing.inner":
-                groups[-1]["decals"] = (R, t, marks, 0.0006 * s, (1.0,))
+            here = [mk for mk, spec in zip(marks, S.get("marks", [])) if name == "wing.inner" or spec.get("all")]
+            if here:
+                groups[-1]["decals"] = (R, t, here, 0.0006 * s, (1.0,))
 
     # tail feather groups ----------------------------------------------------------------------------------
     a, b, r1, r2 = tl["centre"]
@@ -879,16 +1097,14 @@ def design(plan):
                        sigma=0.004 * s))
 
     # bill: upper with the cere, lower ----------------------------------------------------------------------------
-    a, b, r1, r2 = bk["upper"]
-    upper = [round_cone("bill.upper", P(a), P(b), r1 * s, r2 * s, squash=bk.get("squash", (0.9, 1.0)),
-                        bind={"beak.upper": 1})]
+    upper = [bill_part("bill.upper", bk["upper"], squash=bk.get("squash", (0.9, 1.0)), bind={"beak.upper": 1})]
     upper_zones = []
     if "cere" in bk:
         cere = ellipsoid("cere", P(bk["cere"][0]), np.asarray(bk["cere"][1]) * s, k=0.004 * s, bind={"beak.upper": 1})
         upper.append(cere)
         upper_zones.append((pal["cere"], lambda p: cere.fn(p) - 0.0015 * s))
-    a, b, r1, r2 = bk["lower"]
-    lower = [round_cone("bill.lower", P(a), P(b), r1 * s, r2 * s, squash=(0.85, 0.75), bind={"beak.lower": 1})]
+    lower = [bill_part("bill.lower", bk["lower"], squash=bk.get("lower_squash", (0.85, 0.75)),
+                       bind={"beak.lower": 1})]
     groups.append(dict(name="bill.upper", parts=upper, grid=bk["grid"] * s, tris=bk["tris"][0], mat=d.mat["bill"],
                        zones=upper_zones, sigma=0.003 * s))
     groups.append(dict(name="bill.lower", parts=lower, grid=bk["grid"] * s, tris=bk["tris"][1], mat=d.mat["bill"],
@@ -896,7 +1112,8 @@ def design(plan):
     d.groups = groups
     d.paw_y = P(lg["foot"])[1]
     d.toe_tips = [(P(tip) - P(lg["foot"]), r * 0.92 * s) for tip, r in lg["toes"]]
-    d.bill_tip = P(bk["upper"][1]) + np.array([0, 0, bk["upper"][3] * s])
+    d.bill_tip = P(ends(bk["upper"])[1]) + np.array([0, 0, ends(bk["upper"])[2] * s])
+    d.bill_probe = [(P(p), r * s) for p, r in zip(*bk["upper"])] if len(bk["upper"]) == 2 else [(d.bill_tip, 0.0)]
     d.head_centre = P(S["body"][-1][1])
     return d
 
@@ -1144,6 +1361,13 @@ class Poser:
             if "tuck" in f:                     # tucked feet turn with the body
                 foot, toe = Q @ foot, Q @ toe
             err = anim.solve_leg(sk, P, basis, bones, targets[side], foot, toe, Q @ r["pole"])
+            if self.d.S.get("flat_toes") and "tuck" not in f:
+                # the leg solve leaves the toes the leg's twist, which rolls a wide foot into the floor: set them
+                # from their rest orientation instead, pitched only
+                F = sk.frame(P, bones[3])
+                want = Matrix.Rotation(flex + f.get("curl", 0.0), 3, Vector((1, 0, 0))) @ sk.rest[bones[3]].to_3x3()
+                basis[bones[3]] = (F.to_3x3().inverted() @ want).to_4x4()
+                P[bones[3]] = F @ basis[bones[3]]
             key = f"{self.clip} {side}"
             self.miss[key] = max(self.miss.get(key, 0.0), err)
         return basis, P
@@ -1214,9 +1438,10 @@ def idle_frames(po, m):
         neck, head = po.neck(0.04 * smooth_pulse(t, 0.0, T, 0.5) * math.sin(2 * math.pi * t / 4.0))
         neck = [(a[0], yaw * 0.25, 0) for a in neck]
         body = po.body(hips=(0, 0.0015 * s * br, 0), chest=(-0.02 * br, 0, 0), neck=neck,
-                       head=(head[0] + 0.05 * (left + right), yaw * 0.6, roll), tail=(-0.3 * flick, 0, 0),
+                       head=(head[0] + 0.05 * (left + right), yaw * 0.6, roll), tail=(m.design.S.get("flick", -0.3) * flick, 0, 0),
                        fan=0.15 * flick)
-        out.append(po.solve(body, {}, dict(kind="folded", lift=0.1 * shuffle))[0])
+        solve = po.solve_clear if m.design.S.get("prop") else po.solve
+        out.append(solve(body, {}, dict(kind="folded", lift=0.1 * shuffle))[0])
     return out
 
 
@@ -1336,7 +1561,7 @@ def peck_frames(po, m):
 
     def tip_y(body):
         _, P = po.solve_clear(body, {})
-        return po.point(P, "beak.upper", d.bill_tip).z
+        return min(po.point(P, "beak.upper", p).z - r for p, r in d.bill_probe)
 
     def bisect(fn, target, lo, hi):
         for _ in range(26):
@@ -1365,7 +1590,8 @@ def flight_body(po, t, bob=0.0, roll=0.0, fan=0.25):
     s = po.d.s
     lean = po.d.S.get("fly_pitch", 0.0)
     neck, head = po.neck(0.35 - 0.8 * lean)          # a big head with no neck would crease at the nape
-    return po.body(hips=(0, bob * s, 0), hips_rot=(0.2 + lean, 0, roll), neck=neck,
+    lift = po.d.S.get("fly_lift", 0.0)              # a low, short-legged body flies higher than it stands
+    return po.body(hips=(0, (bob + lift) * s, 0), hips_rot=(0.2 + lean, 0, roll), neck=neck,
                    head=(head[0] - 0.15 - 0.5 * lean, 0, -roll * 0.8), tail=(-0.15 - 0.6 * lean, 0, 0), fan=fan)
 
 
