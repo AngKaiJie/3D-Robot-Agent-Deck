@@ -76,14 +76,14 @@ once a session has it in its brief, and "built, approved" once its gate passed a
 | # | Species | id | Options | Output file | Status |
 |---|---|---|---|---|---|
 | 63 | Rock dove (*Columba livia*) | `pigeon` | – | `Birds/pigeon.glb` | built, approved |
-| 64 | African grey parrot (*Psittacus erithacus*) | `parrot` | – | `Birds/parrot.glb` | in progress (bird batch 2) |
+| 64 | African grey parrot (*Psittacus erithacus*) | `parrot` | – | `Birds/parrot.glb` | built, approved |
 | 65 | American flamingo (*Phoenicopterus ruber*) | `flamingo` | – | `Birds/flamingo.glb` |  |
 | 66 | Atlantic puffin (*Fratercula arctica*) | `puffin` | swimmer | `Birds/puffin.glb` |  |
 | 67 | Bald eagle (*Haliaeetus leucocephalus*) | `bald-eagle` | – | `Birds/bald-eagle.glb` |  |
 | 68 | Blue jay (*Cyanocitta cristata*) | `blue-jay` | – | `Birds/blue-jay.glb` | built, approved |
 | 69 | Canada goose (*Branta canadensis*) | `goose` | swimmer | `Birds/goose.glb` |  |
-| 70 | Carrion crow (*Corvus corone*) | `crow` | – | `Birds/crow.glb` | in progress (bird batch 2) |
-| 71 | Common kingfisher (*Alcedo atthis*) | `kingfisher` | – | `Birds/kingfisher.glb` | in progress (bird batch 2) |
+| 70 | Carrion crow (*Corvus corone*) | `crow` | – | `Birds/crow.glb` | built, approved |
+| 71 | Common kingfisher (*Alcedo atthis*) | `kingfisher` | – | `Birds/kingfisher.glb` | built, approved |
 | 72 | Common ostrich (*Struthio camelus*) | `ostrich` | flightless | `Birds/ostrich.glb` |  |
 | 73 | Dodo (*Raphus cucullatus*) | `dodo` | flightless | `Birds/dodo.glb` |  |
 | 74 | Domestic hen (*Gallus gallus domesticus (Rhode Island Red)*) | `chicken` | flightless | `Birds/chicken.glb` |  |
@@ -92,7 +92,7 @@ once a session has it in its brief, and "built, approved" once its gate passed a
 | 77 | Emu (*Dromaius novaehollandiae*) | `emu` | flightless | `Birds/emu.glb` |  |
 | 78 | European herring gull (*Larus argentatus*) | `seagull` | swimmer | `Birds/seagull.glb` |  |
 | 79 | European robin (*Erithacus rubecula*) | `robin` | – | `Birds/robin.glb` | built, approved |
-| 80 | Great spotted woodpecker (*Dendrocopos major*) | `woodpecker` | – | `Birds/woodpecker.glb` | in progress (bird batch 2) |
+| 80 | Great spotted woodpecker (*Dendrocopos major*) | `woodpecker` | – | `Birds/woodpecker.glb` | built, approved |
 | 81 | Great white pelican (*Pelecanus onocrotalus*) | `pelican` | swimmer | `Birds/pelican.glb` |  |
 | 82 | Grey heron (*Ardea cinerea*) | `heron` | – | `Birds/heron.glb` |  |
 | 83 | Griffon vulture (*Gyps fulvus*) | `vulture` | – | `Birds/vulture.glb` |  |
@@ -105,11 +105,11 @@ once a session has it in its brief, and "built, approved" once its gate passed a
 | 90 | Peregrine falcon (*Falco peregrinus*) | `falcon` | – | `Birds/falcon.glb` |  |
 | 91 | Red-tailed hawk (*Buteo jamaicensis*) | `hawk` | – | `Birds/hawk.glb` |  |
 | 92 | Ruby-throated hummingbird (*Archilochus colubris*) | `hummingbird` | – | `Birds/hummingbird.glb` |  |
-| 93 | Scarlet macaw (*Ara macao*) | `macaw` | – | `Birds/macaw.glb` |  |
-| 94 | Sulphur-crested cockatoo (*Cacatua galerita*) | `cockatoo` | – | `Birds/cockatoo.glb` |  |
-| 95 | Toco toucan (*Ramphastos toco*) | `toucan` | – | `Birds/toucan.glb` |  |
+| 93 | Scarlet macaw (*Ara macao*) | `macaw` | – | `Birds/macaw.glb` | in progress (bird batch 3) |
+| 94 | Sulphur-crested cockatoo (*Cacatua galerita*) | `cockatoo` | – | `Birds/cockatoo.glb` | in progress (bird batch 3) |
+| 95 | Toco toucan (*Ramphastos toco*) | `toucan` | – | `Birds/toucan.glb` | in progress (bird batch 3) |
 | 96 | Wandering albatross (*Diomedea exulans*) | `albatross` | swimmer | `Birds/albatross.glb` |  |
-| 97 | Western barn owl (*Tyto alba*) | `owl` | – | `Birds/owl.glb` |  |
+| 97 | Western barn owl (*Tyto alba*) | `owl` | – | `Birds/owl.glb` | in progress (bird batch 3) |
 | 98 | White stork (*Ciconia ciconia*) | `stork` | – | `Birds/stork.glb` |  |
 | 99 | Wild turkey (*Meleagris gallopavo*) | `turkey` | – | `Birds/turkey.glb` |  |
 | 100 | Common vampire bat (*Desmodus rotundus*) | `vampire-bat` | membrane-wings | `Mammals/vampire-bat.glb` |  |
