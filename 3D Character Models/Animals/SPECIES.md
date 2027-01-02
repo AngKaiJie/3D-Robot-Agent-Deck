@@ -10,7 +10,7 @@ once a session has it in its brief, and "built, approved" once its gate passed a
 |---|---|---|---|---|---|
 | 1 | Red fox (*Vulpes vulpes*) | `red-fox` | – | `Mammals/red-fox.glb` | built, approved |
 | 2 | African bush elephant (*Loxodonta africana*) | `african-elephant` | trunk | `Mammals/african-elephant.glb` |  |
-| 3 | African leopard (*Panthera pardus pardus*) | `leopard` | – | `Mammals/leopard.glb` | in progress (quadruped batch 3) |
+| 3 | African leopard (*Panthera pardus pardus*) | `leopard` | – | `Mammals/leopard.glb` | built, approved |
 | 4 | African lion (*Panthera leo*) | `lion` | – | `Mammals/lion.glb` | in progress (quadruped batch 4) |
 | 5 | African lioness (*Panthera leo*) | `lioness` | – | `Mammals/lioness.glb` | in progress (quadruped batch 4) |
 | 6 | American bison (*Bison bison*) | `bison` | – | `Mammals/bison.glb` |  |
@@ -21,16 +21,16 @@ once a session has it in its brief, and "built, approved" once its gate passed a
 | 11 | Brown bear (*Ursus arctos*) | `brown-bear` | – | `Mammals/brown-bear.glb` |  |
 | 12 | Brown rat (*Rattus norvegicus*) | `rat` | – | `Mammals/rat.glb` |  |
 | 13 | Capybara (*Hydrochoerus hydrochaeris*) | `capybara` | swimmer | `Mammals/capybara.glb` |  |
-| 14 | Cheetah (*Acinonyx jubatus*) | `cheetah` | – | `Mammals/cheetah.glb` | in progress (quadruped batch 3) |
+| 14 | Cheetah (*Acinonyx jubatus*) | `cheetah` | – | `Mammals/cheetah.glb` | built, approved |
 | 15 | Common hippopotamus (*Hippopotamus amphibius*) | `hippopotamus` | – | `Mammals/hippopotamus.glb` |  |
 | 16 | Common raccoon (*Procyon lotor*) | `raccoon` | – | `Mammals/raccoon.glb` |  |
 | 17 | Coyote (*Canis latrans*) | `coyote` | – | `Mammals/coyote.glb` | built, approved |
 | 18 | Crested porcupine (*Hystrix cristata*) | `porcupine` | – | `Mammals/porcupine.glb` |  |
 | 19 | Dachshund (*Canis familiaris (smooth-haired Dachshund)*) | `dachshund` | – | `Mammals/dachshund.glb` | built, approved |
-| 20 | Domestic shorthair cat (*Felis catus (grey tabby domestic shorthair)*) | `house-cat` | – | `Mammals/house-cat.glb` | in progress (quadruped batch 3) |
+| 20 | Domestic shorthair cat (*Felis catus (grey tabby domestic shorthair)*) | `house-cat` | – | `Mammals/house-cat.glb` | built, approved |
 | 21 | Donkey (*Equus africanus asinus*) | `donkey` | – | `Mammals/donkey.glb` |  |
 | 22 | Dromedary (*Camelus dromedarius*) | `camel` | – | `Mammals/camel.glb` |  |
-| 23 | Eurasian lynx (*Lynx lynx*) | `lynx` | – | `Mammals/lynx.glb` | in progress (quadruped batch 3) |
+| 23 | Eurasian lynx (*Lynx lynx*) | `lynx` | – | `Mammals/lynx.glb` | built, approved |
 | 24 | Eurasian otter (*Lutra lutra*) | `otter` | swimmer | `Mammals/otter.glb` |  |
 | 25 | Eurasian red squirrel (*Sciurus vulgaris*) | `squirrel` | – | `Mammals/squirrel.glb` |  |
 | 26 | European badger (*Meles meles*) | `badger` | – | `Mammals/badger.glb` |  |
