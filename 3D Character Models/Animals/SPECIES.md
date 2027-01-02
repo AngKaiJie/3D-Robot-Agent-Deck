@@ -151,13 +151,13 @@ once a session has it in its brief, and "built, approved" once its gate passed a
 |---|---|---|---|---|---|
 | 127 | Ocellaris clownfish (*Amphiprion ocellaris*) | `clownfish` | – | `Fish/clownfish.glb` | built, approved |
 | 128 | Atlantic blue marlin (*Makaira nigricans*) | `marlin` | – | `Fish/marlin.glb` | in progress (fish batch 3) |
-| 129 | Atlantic bluefin tuna (*Thunnus thynnus*) | `tuna` | – | `Fish/tuna.glb` | in progress (fish batch 2) |
+| 129 | Atlantic bluefin tuna (*Thunnus thynnus*) | `tuna` | – | `Fish/tuna.glb` | built, approved |
 | 130 | Atlantic salmon (*Salmo salar*) | `salmon` | – | `Fish/salmon.glb` | built, approved |
-| 131 | Channel catfish (*Ictalurus punctatus*) | `catfish` | – | `Fish/catfish.glb` | in progress (fish batch 2) |
+| 131 | Channel catfish (*Ictalurus punctatus*) | `catfish` | – | `Fish/catfish.glb` | built, approved |
 | 132 | Common goldfish (*Carassius auratus (common goldfish)*) | `goldfish` | – | `Fish/goldfish.glb` | built, approved |
 | 133 | Freshwater angelfish (*Pterophyllum scalare*) | `angelfish` | – | `Fish/angelfish.glb` |  |
 | 134 | Giant oceanic manta ray (*Mobula birostris*) | `manta-ray` | flat | `Fish/manta-ray.glb` |  |
-| 135 | Great barracuda (*Sphyraena barracuda*) | `barracuda` | – | `Fish/barracuda.glb` | in progress (fish batch 2) |
+| 135 | Great barracuda (*Sphyraena barracuda*) | `barracuda` | – | `Fish/barracuda.glb` | built, approved |
 | 136 | Great hammerhead (*Sphyrna mokarran*) | `hammerhead-shark` | – | `Fish/hammerhead-shark.glb` | in progress (fish batch 3) |
 | 137 | Great white shark (*Carcharodon carcharias*) | `great-white-shark` | – | `Fish/great-white-shark.glb` | in progress (fish batch 3) |
 | 138 | Green moray (*Gymnothorax funebris*) | `eel` | – | `Fish/eel.glb` |  |
@@ -166,7 +166,7 @@ once a session has it in its brief, and "built, approved" once its gate passed a
 | 141 | Lined seahorse (*Hippocampus erectus*) | `seahorse` | – | `Fish/seahorse.glb` |  |
 | 142 | Rainbow trout (*Oncorhynchus mykiss*) | `trout` | – | `Fish/trout.glb` | built, approved |
 | 143 | Red lionfish (*Pterois volitans*) | `lionfish` | – | `Fish/lionfish.glb` |  |
-| 144 | Red-bellied piranha (*Pygocentrus nattereri*) | `piranha` | – | `Fish/piranha.glb` | in progress (fish batch 2) |
+| 144 | Red-bellied piranha (*Pygocentrus nattereri*) | `piranha` | – | `Fish/piranha.glb` | built, approved |
 | 145 | Siamese fighting fish (*Betta splendens*) | `betta` | – | `Fish/betta.glb` |  |
 | 146 | Southern stingray (*Hypanus americanus*) | `stingray` | flat | `Fish/stingray.glb` |  |
 | 147 | Swordfish (*Xiphias gladius*) | `swordfish` | – | `Fish/swordfish.glb` |  |
