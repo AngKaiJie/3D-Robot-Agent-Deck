@@ -34,6 +34,10 @@ every generator now has a built pilot.
 | House sparrow (*Passer domesticus*) | `Birds/sparrow.glb` | `bird` | 10,709 | 343 KB | length 0.16 m, wingspan 0.22 m | Idle, Hop, Peck, Fly, Glide | Hop 0.12 m/s |
 | Blue jay (*Cyanocitta cristata*) | `Birds/blue-jay.glb` | `bird` | 10,846 | 349 KB | length 0.26 m, wingspan 0.39 m | Idle, Hop, Peck, Fly, Glide | Hop 0.20 m/s |
 | Northern cardinal (*Cardinalis cardinalis*) | `Birds/cardinal.glb` | `bird` | 7,946 | 268 KB | length 0.22 m, wingspan 0.28 m | Idle, Hop, Peck, Fly, Glide | Hop 0.17 m/s |
+| Carrion crow (*Corvus corone*) | `Birds/crow.glb` | `bird` | 7,330 | 256 KB | length 0.50 m, wingspan 0.92 m | Idle, Walk, Peck, Fly, Glide | Walk 0.34 m/s |
+| Common kingfisher (*Alcedo atthis*) | `Birds/kingfisher.glb` | `bird` | 9,466 | 302 KB | length 0.16 m, wingspan 0.25 m | Idle, Hop, Peck, Fly, Glide | Hop 0.14 m/s |
+| Great spotted woodpecker (*Dendrocopos major*) | `Birds/woodpecker.glb` | `bird` | 11,834 | 365 KB | length 0.22 m, wingspan 0.37 m | Idle, Hop, Peck, Fly, Glide | Hop 0.17 m/s |
+| African grey parrot (*Psittacus erithacus*) | `Birds/parrot.glb` | `bird` | 8,230 | 275 KB | length 0.33 m, wingspan 0.49 m | Idle, Walk, Peck, Fly, Glide | Walk 0.26 m/s |
 | Ocellaris clownfish (*Amphiprion ocellaris*) | `Fish/clownfish.glb` | `fish` | 11,414 | 296 KB | total length 0.08 m | Swim, Idle, Dart | Swim 0.095 m/s |
 | Common goldfish (*Carassius auratus*) | `Fish/goldfish.glb` | `fish` | 8,818 | 237 KB | total length 0.17 m | Swim, Idle, Dart | Swim 0.228 m/s |
 | Kohaku koi (*Cyprinus rubrofuscus*) | `Fish/koi.glb` | `fish` | 9,478 | 251 KB | total length 0.60 m | Swim, Idle, Dart | Swim 0.669 m/s |
@@ -99,9 +103,11 @@ are bound fully to one bone each, so they never stretch.
 - The wing folds like a real one: in the rest pose the upper arm points back, the forearm forward and the hand back,
   with the closed primaries under the inner wing. Spread (as in `Glide`), the same bones lay the wing out flat at the
   real wingspan.
-- Songbirds (robin, sparrow, blue jay, cardinal) fold differently: the inner wing is shaped to the flank, and the
+- The other birds (robin, sparrow, blue jay, cardinal, crow, kingfisher, woodpecker, parrot) fold differently: the inner wing is shaped to the flank, and the
   primaries go inside the body, except the first, which lies on the flank as the wing's back tip. Spread, they join into
   the same kind of wing as above. The sparrow's tail is one notched fan, skinned across `tail.2` and `tail.L/R`.
+- The woodpecker and parrot have two toes forward and two back, on the same single `toe` bone. The parrot's hooked
+  bill and the crow's curved one are bent tubes; the halves still ride on `beak.upper` and `beak.lower`.
 - `hips` is the only bone that moves (translates) as well as turns; every other bone only rotates.
 
 ### `fish` (clownfish)
@@ -270,8 +276,8 @@ the same frame of the cycle and loop seamlessly. Cross-fade into and out of them
 | Clip | Length | Loops | Motion |
 |---|---|---|---|
 | `Idle` | 4.0 s | yes | Breathing, quick looks to each side with the head tilted, a tail flick and a wing shuffle |
-| `Walk` | 0.6 s | yes | Walk with the pigeon head-bob (the head holds still while the body walks under it, then thrusts forward, once per step); planted feet move back at 0.25 m/s |
-| `Hop` | 0.4 s | yes | Songbirds, in place of `Walk`: a hop on both feet with a small wing lift; planted feet move back at the ground speed in the table above |
+| `Walk` | 0.6 s | yes | Pigeon, crow and parrot: walk with the head-bob (the head holds still while the body walks under it, then thrusts forward, once per step); planted feet move back at the ground speed in the table above |
+| `Hop` | 0.4 s | yes | The other birds, in place of `Walk`: a hop on both feet with a small wing lift; planted feet move back at the ground speed in the table above |
 | `Peck` | 2.4 s | no | Leans forward over its planted feet, pecks the ground three times (the bill touches it), stands up again |
 | `Fly` | 0.3 s | yes | Flapping flight with the feet tucked: a full downstroke, then an upstroke with the wrist flexed and the primaries swept back |
 | `Glide` | 2.0 s | yes | Wings spread to the full wingspan, tail fanned, banking gently one way and the other, feet tucked |
