@@ -9,6 +9,7 @@ Bones: root, hips, spine.1, spine.2, chest, neck.1, neck.2, head, jaw, ear.L/R, 
 upperarm, forearm, frontfoot, fronttoe (front) and thigh, shin, hindfoot, hindtoe (hind), .L and .R.
 Clips: Idle, Walk, Run, Eat, Look, Sit (Hop for rabbits, later).
 """
+import functools
 import math
 import os
 import time
@@ -106,6 +107,14 @@ DEFAULTS = dict(
                         # front of the muzzle at the height y, in a zone's colour or its own
     iris=None,          # (hex, iris, pupil): a coloured iris round a black pupil, their radii in radians of the eye
     jaw_ruff=0.0,       # size of a cat's ruff: a soft roll down each side of the jaw to the throat (0: none)
+    mane=None,          # (centre, radii): a lion's mane, one full rounded shape round the head, neck and chest
+    mane_ring=None,     # (centre, (rx, ry), radius): a thick ring of mane round the face, melted into it
+    mane_bib=None,      # (top, bottom, r0, r1): the mane tapering into a bib down the chest
+    ear_round=False,    # short round-topped ears (the big cats') instead of pointed ones
+    tail_tuft=None,     # (radius, length): a tuft of fur at the end of the tail
+    inlay_faces=False,  # stricter inlays: a sample counts as under the body only if the mesh face above it faces out
+                        # too (else the shape's normal alone decides, which creases fool), and a point cast past an
+                        # outline onto the body behind is put on the nearest surface instead
 )
 LEG_BAND = (0.07, 0.24)
 Z_BAND = (-0.08, 0.11)         # the trunk between the hind and fore legs, which body_stretch lengthens
@@ -401,6 +410,125 @@ SHAPES["leopard"] = dict(
 )
 
 
+# the big cats: broad heads, small round ears, heavy legs, and a shorter Run stride so their feet keep to the floor
+BIG_CAT = dict(
+    CAT, run_stride=0.85, nose_pad=dict(r=(0.022, 0.015, 0.009), zone="nose"), inlay_faces=True,
+    skull=((0, 0.60, 0.19), (0.22, 0.19, 0.18)), cheek=((0.10, 0.51, 0.25), (0.115, 0.09, 0.095)),
+    muzzle=(0.55, 1.05), muzzle_tip=1.5,
+    ear=((0.13, 0.715, 0.15), (0.145, 0.77, 0.15)), ear_r=(0.055, 0.0), ear_round=True, ear_squash=0.55,
+    torso=((0, 0.31, 0.02), (0.11, 0.11, 0.26)), chest=((0, 0.32, 0.15), (0.115, 0.13, 0.115)),
+    haunch=((0.07, 0.30, -0.135), (0.08, 0.11, 0.10)), neck_r=(0.10, 0.11, 0.10),
+    tail_r=[0.03, 0.028, 0.026, 0.024, 0.022, 0.02, 0.018],
+)
+INNER_HIND = ("and", ("y<", 0.2), ("y>", 0.04), ("|x|<", 0.08), ("z>", -0.24), ("z<", -0.05))
+BIG_CREAM = ("or", CAT_MUZZLE, BELLY, INNER_HIND)
+SHAPES["lion"] = dict(
+    BIG_CAT, length=0.68, leg_stretch=0.85, body_stretch=1.1, leg_r=1.25, paw=1.1, body_tris=8200, run_stride=0.8,
+    eat_bow=4.5,        # a deeper bow, so the head tips less and the face stays in front of the mane
+    # the mane: behind the cheeks, over the neck to the shoulders, and a bib down the chest
+    # a face a little smaller than the other cats', so the mane can frame it
+    skull=((0, 0.60, 0.21), (0.175, 0.16, 0.16)), cheek=((0.085, 0.51, 0.27), (0.095, 0.08, 0.085)),
+    mane=((0, 0.56, 0.11), (0.21, 0.23, 0.15)), mane_ring=((0, 0.585, 0.19), (0.18, 0.18), 0.065),
+    mane_bib=((0, 0.40, 0.23), (0, 0.24, 0.27), 0.085, 0.04),
+    ear=((0.125, 0.74, 0.20), (0.135, 0.785, 0.20)), ear_r=(0.05, 0.0),
+    tail=bent_tail(0.49, 0.35, 1.2), tail_tuft=(0.034, 0.08),
+    sharp_zones={"cream": (0.004, 0.0015), "dark": (0.004, 0.0015)},
+    # the mane; round each ear (off the face) all of it but the ear itself, cut cleanly across where it comes out
+    zones=[("mane", ("and", ("or", ("part", "mane", 0.004), ("and", ("grow", ("ear", -0.3), 0.025),
+                                                                    ("not", ("part", "skull", 0.012)))),
+                     ("not", ("ear", 0.75)))),
+           ("cream", BIG_CREAM),
+           ("dark", ("or", ("part", "tail_tuft", 0.003), ("ear_back", 0.0))), ("nose", ("inlay",))],
+)
+SHAPES["lioness"] = dict(
+    BIG_CAT, length=0.67, leg_stretch=1.05, body_stretch=1.1, leg_r=1.15, paw=1.1, body_tris=7400,
+    torso=((0, 0.30, 0.02), (0.10, 0.10, 0.25)), chest=((0, 0.31, 0.15), (0.105, 0.12, 0.11)),
+    haunch=((0.07, 0.30, -0.135), (0.075, 0.105, 0.095)), neck_r=(0.09, 0.10, 0.09),
+    tail=bent_tail(0.51, 0.35, 1.2), tail_tuft=(0.03, 0.07),
+    sharp_zones={"cream": (0.004, 0.0015), "dark": (0.004, 0.0015)},
+    zones=[("cream", ("or", ("bib", dict(top=0.46, curve=0.3, wchest=0.075)), BIG_CREAM)),
+           ("dark", ("or", ("part", "tail_tuft", 0.003), ("ear_back", 0.0),
+                     inlaid([("stripe", [(0.06, 0.464, 0.40), (0.066, 0.462, 0.392)], 0.003, 0.003)]))),
+           ("nose", ("inlay",))],
+)
+
+
+def tapered(bands):
+    """Bands [(line, w), ...] as one inlay piece: ribbons swelling to half-width w, pointed at both ends."""
+    return ("inlay", *[dict(line=ln, w=(w, w), taper=True) for ln, w in bands])
+
+
+def tiger_band(z, bottom, w, lean=0.03):
+    """A band down the flank from beside the spine at z, to `bottom`, leaning back by `lean`."""
+    return [(0.02, 0.405, z), (0.065, 0.375, z + lean * 0.3), (0.095, 0.325, z + lean * 0.65),
+            (0.108, bottom, z + lean)], w
+
+
+TIGER_WHITE = ("or", ("bib", dict(top=0.47, curve=0.3, wchest=0.075)), ("blob", (0, 0.46, 0.27), (0.27, 0.10, 0.17)),
+               BIG_CREAM)
+TIGER_BANDS = [
+    tiger_band(-0.215, 0.22, 0.018), tiger_band(-0.17, 0.27, 0.013),             # a pair over the haunch
+    tiger_band(-0.11, 0.22, 0.02), ([(0.065, 0.375, -0.101), (0.095, 0.30, -0.14), (0.105, 0.25, -0.155)], 0.012),
+    tiger_band(-0.05, 0.23, 0.018),                                               # (that one forked)
+    tiger_band(0.005, 0.25, 0.016), tiger_band(0.045, 0.28, 0.012),               # a pair
+    tiger_band(0.10, 0.24, 0.016),
+    ([(0.13, 0.33, -0.10), (0.15, 0.27, -0.13), (0.14, 0.21, -0.16)], 0.014),    # on the thigh
+    *[(st[1], 0.013) for st in leg_bars((0.10, 0.16, 0.22))],
+    ([(0.0, 0.70, 0.345), (0.0, 0.755, 0.30), (0.0, 0.785, 0.23)], 0.014),       # the forehead
+    ([(0.055, 0.69, 0.345), (0.065, 0.745, 0.30), (0.07, 0.775, 0.23)], 0.012),
+    ([(0.10, 0.675, 0.335), (0.115, 0.72, 0.30), (0.12, 0.75, 0.25)], 0.01),
+    ([(0.15, 0.53, 0.31), (0.19, 0.515, 0.27), (0.225, 0.50, 0.22)], 0.013),     # the cheeks, one forked
+    ([(0.19, 0.515, 0.27), (0.215, 0.47, 0.24)], 0.009),
+    ([(0.14, 0.495, 0.31), (0.18, 0.475, 0.275), (0.21, 0.455, 0.23)], 0.011),
+    ([(0.175, 0.625, 0.30), (0.205, 0.605, 0.245), (0.22, 0.585, 0.19)], 0.013),  # behind the eye
+]
+SHAPES["tiger"] = dict(
+    BIG_CAT, length=0.69, leg_stretch=0.8, body_stretch=1.2, leg_r=1.2, paw=1.05, body_tris=4700,
+    torso=((0, 0.30, 0.02), (0.105, 0.10, 0.26)), chest=((0, 0.31, 0.15), (0.11, 0.12, 0.115)),
+    haunch=((0.07, 0.30, -0.135), (0.08, 0.105, 0.10)), neck_r=(0.095, 0.105, 0.095),
+    skull=((0, 0.60, 0.19), (0.23, 0.19, 0.18)), cheek=((0.11, 0.51, 0.25), (0.12, 0.09, 0.10)),
+    tail=bent_tail(0.72, 0.3, 1.2), tail_r=[0.032, 0.032, 0.03, 0.028, 0.026, 0.024, 0.02],
+    sharp_zones={"white": (0.004, 0.0015), "black": (0.005, 0.003)},
+    zones=[("white", ("or", TIGER_WHITE,         # and a white spot on the back of each ear
+                      ("inlay", dict(line=[(0.137, 0.745, 0.10), (0.138, 0.75, 0.10)], w=(0.016, 0.016), mid=True)))),
+           ("black", ("or", ("ear_back", 0.0), ("tail_tip", 0.88, 0, 0),
+                      ("inlay", *[dict(band=(u, u + 0.05)) for u in (0.2, 0.32, 0.44, 0.56, 0.68, 0.79)]),
+                      tapered(TIGER_BANDS))),
+           ("nose", ("inlay",))],
+)
+JAGUAR_CREAM = ("or", ("bib", dict(top=0.46, curve=0.3, wchest=0.075)), BIG_CREAM)
+JAGUAR_ROSETTES = dict(seed=11, gap=0.08, r=(0.019, 0.025), lift=2.0,      # on the flanks and back only
+                       ring=dict(w=0.006, gaps=(0, 0), gap=0.0, blotches=(3, 5), dots=(1, 3)),
+                       region=("and", ("y>", 0.21), ("y<", 0.5), ("z>", -0.15), ("z<", 0.12),
+                               ("not", ("grow", JAGUAR_CREAM, 0.03))))
+SHAPES["jaguar"] = dict(
+    BIG_CAT, length=0.69, leg_stretch=0.55, body_stretch=1.2, leg_r=1.25, paw=1.15, body_tris=4300,
+    torso=((0, 0.29, 0.02), (0.105, 0.095, 0.25)), chest=((0, 0.30, 0.15), (0.11, 0.115, 0.115)),
+    haunch=((0.07, 0.29, -0.135), (0.08, 0.105, 0.10)), neck_r=(0.095, 0.105, 0.095),
+    skull=((0, 0.60, 0.19), (0.235, 0.185, 0.18)), cheek=((0.11, 0.51, 0.25), (0.125, 0.095, 0.10)),
+    muzzle=(0.6, 1.1), muzzle_tip=1.6,
+    tail=bent_tail(0.55, 0.15, 1.2), tail_r=[0.034, 0.036, 0.034, 0.032, 0.03, 0.028, 0.024],
+    sharp_zones={"cream": (0.004, 0.0015)},
+    zones=[("inside", ("inlay", dict(fill_of=JAGUAR_ROSETTES))),
+           ("cream", JAGUAR_CREAM),
+           ("black", ("or", ("tail_tip", 0.9, 0, 0),
+                      ("inlay", JAGUAR_ROSETTES,
+                       dict(seed=12, gap=0.05, r=(0.005, 0.011),             # solid spots, densest on the head
+                            region=("or", ("and", ("part", "skull", 0.01), ("y>", 0.64),
+                                           ("not", ("grow", ("ear", 0.0), 0.012))),
+                                    ("and", ("part", "cheek", 0.01), ("not", ("grow", JAGUAR_CREAM, 0.02))))),
+                       dict(seed=14, gap=0.046, r=(0.0055, 0.008),           # solid spots down the legs to the paws
+                            region=("or", ("and", ("y<", 0.21), ("y>", 0.04)), ("and", BELLY, ("y<", 0.19)))),
+                       dict(seed=15, gap=0.052, r=(0.007, 0.011),            # and on the shoulders and haunches
+                            region=("and", ("y>", 0.21), ("y<", 0.45), ("or", ("z>", 0.12), ("z<", -0.15)),
+                                    ("not", ("part", "tail", 0.004)), ("not", ("grow", JAGUAR_CREAM, 0.02)))),
+                       dict(seed=13, gap=0.045, r=(0.0065, 0.008),
+                            region=("and", ("part", "tail", 0.004), ("z<", -0.26), ("not", ("tail_band", 0.66, 1.0)))),
+                       *[dict(band=(u, u + 0.05)) for u in (0.7, 0.8)]))),
+           ("nose", ("inlay",))],
+)
+
+
 # ---------------------------------------------------------------- the design: parts, bones, zones
 
 class Design:
@@ -490,6 +618,22 @@ def design(plan, lift=0.0):
             jr = S["jaw_ruff"]
             parts.append(round_cone(f"ruff.{side}", m((0.165, 0.48, 0.23)), m((0.07, 0.40, 0.21)), 0.045 * s * jr,
                                     0.028 * s * jr, k=0.05 * s, bind={"head": 1}))
+    if S["mane"]:       # over the head, neck and chest, moving with each of them
+        mane_chain = Chain([sp[3]] + nk + [hd[1]], ["chest", "neck.1", "neck.2", "head"], 0.05 * s)
+        mane = [ellipsoid("mane", P(S["mane"][0]), R(S["mane"][1]))]
+        if S["mane_ring"]:      # a thick ring round the face: the face looks out through it
+            (cx, cy, cz), (rx, ry), rt = S["mane_ring"]
+            mane.append(tube("mane", [P((cx + rx * math.cos(a), cy + ry * math.sin(a), cz))
+                                      for a in np.linspace(0, 2 * np.pi, 25)], [rt * s] * 25))
+        if S["mane_bib"]:       # a bib tapering down the chest between the front legs
+            a, b, r0, r1 = S["mane_bib"]
+            mane.append(round_cone("mane", P(a), P(b), r0 * s, r1 * s))
+        fns = [q.fn for q in mane]      # all melted into one smooth shape
+        mane = shapes.Part("mane", lambda p: functools.reduce(lambda x, f: shapes.smin(x, f(p), 0.05 * s), fns[1:],
+                                                              fns[0](p)),
+                           (np.min([q.bbox[0] for q in mane], axis=0), np.max([q.bbox[1] for q in mane], axis=0)),
+                           k=0.012 * s, bind=mane_chain)
+        parts.append(mane)
     mt = S["muzzle_tip"]
     parts += [
         round_cone("muzzle", P((0, 0.535, 0.30)), P(mz((0, 0.505, 0.445))), 0.075 * s * Tm, 0.028 * s * Tm * mt,
@@ -526,11 +670,14 @@ def design(plan, lift=0.0):
             d.ears.append((base, tip))
             d.ear_refs.append(np.array(ref, float))
             continue
-        parts.append(round_cone(f"ear.{side}", base, tip, er0 * s, er1 * s, squash=(1.0, S["ear_squash"]),
+        # a rounded ear keeps nearly its base width to a round top, its hollow too
+        e1, h0, h1 = (er0 * 0.85, er0 * 0.55, er0 * 0.48) if S["ear_round"] else \
+            (er1, er0 * 0.625, max(0.004, er1 / 3))
+        parts.append(round_cone(f"ear.{side}", base, tip, er0 * s, e1 * s, squash=(1.0, S["ear_squash"]),
                                 ref=ref, k=0.03 * s, bind={f"ear.{side}": 1}))
         hb = base + off1 + (tip - base) * 0.32
-        hollow = round_cone(f"ear.{side}.hollow", hb, tip + off2, er0 * 0.625 * s,
-                            max(0.004, er1 / 3) * s, squash=(0.85, 0.4), ref=ref, k=0.012 * s, op="subtract")
+        hollow = round_cone(f"ear.{side}.hollow", hb, tip + off2, h0 * s,
+                            h1 * s, squash=(0.85, 0.4), ref=ref, k=0.012 * s, op="subtract")
         parts.append(hollow)
         if S["ear_tuft"]:       # a thin cone carrying on from the ear tip
             tl, tw = S["ear_tuft"]
@@ -569,6 +716,11 @@ def design(plan, lift=0.0):
         paws.append((c, r))
     parts.append(tube("tail", [P((0, 0.36, -0.17))] + tail, [0.035 * s] + tr, squash=(1.12, 1.0), k=0.04 * s,
                       bind=tail_chain))
+    if S["tail_tuft"]:          # a teardrop carrying on from the tail's tip, fattest at the end
+        tr_, tl_ = S["tail_tuft"]
+        ax = (tail[-1] - tail[-2]) / np.linalg.norm(tail[-1] - tail[-2])
+        parts.append(round_cone("tail_tuft", tail[-1] - ax * tl_ * 0.4 * s, tail[-1] + ax * tl_ * 0.6 * s,
+                                tr_ * 0.45 * s, tr_ * s, k=0.01 * s, bind={f"tail.{TAIL_BONES}": 1}))
     d.parts = parts
     d.nose = nose
 
@@ -668,7 +820,10 @@ def make_zones(d):
                                    centre to centre, radii drawn from r = (r0, r1); ring = {w, gaps, gap}: open rings
                                    (rosettes) of half-width w instead, broken by gaps = (g0, g1) gaps of half-angle gap
     ("inlay", {spots} or {line, w}, ...) is not painted: its spots, or stripes along `line` of half-width w = (w0, w1),
-    are laid on as thin pieces (inlay_meshes)."""
+    are laid on as thin pieces (inlay_meshes). There a ring may be broken blotches round dots instead (ring = {...,
+    blotches: (n0, n1), dots: (n0, n1)}: a jaguar's rosette), {fill_of: {spots}} fills another set's rings, a stripe
+    with taper=True swells to w0 and is pointed at both ends, {band: (u0, u1)} rings the tail, and `lift` raises a
+    set further off the body."""
     S, s, kl = d.S, d.s, d.S["leg_stretch"]
     tail = np.array(d.tail)
     tail_len = float(np.sum(np.linalg.norm(np.diff(tail, axis=0), axis=1)))
@@ -746,6 +901,8 @@ def make_zones(d):
             return np.maximum(-a[0] - up, np.where((p[:, 2] < tail[0][2]) & (along > 0.02), -1.0, 1.0))
         if kind in ("ear", "ear_back", "ear_front"):
             er0, er1 = S["ear_r"]
+            if S["ear_round"]:          # as wide at the round top as the ear itself
+                er1 = er0 * 0.85
             out = np.full(len(p), 1.0)
             for (base, tip), ref in zip(d.ears, d.ear_refs):
                 ax = tip - base
@@ -950,6 +1107,7 @@ def inlay_meshes(d, V, F, W, sets):
     s = d.s
     tree = BVHTree.FromPolygons([tuple(v) for v in V.tolist()], F.tolist())
     step = 0.006 * s
+    d.fill_tops = {}
     bary = np.array([[1, 1, 1], [3, 3, 0], [0, 3, 3], [3, 0, 3], [4, 1, 1], [1, 4, 1], [1, 1, 4]]) / 6.0
 
     def clearance(Vs, Fi, Ns):
@@ -959,8 +1117,8 @@ def inlay_meshes(d, V, F, W, sets):
         Nn /= np.linalg.norm(Nn, axis=1, keepdims=True)
         up, hits = np.zeros(len(P)), []
         for i, (p, n) in enumerate(zip(P, Nn)):         # a sample under the body leaves it going out
-            hit, _, _, dist = tree.ray_cast(Vector(p), Vector(n), 0.004 * s)
-            if hit is not None:
+            hit, fno, _, dist = tree.ray_cast(Vector(p), Vector(n), 0.004 * s)
+            if hit is not None and (not d.S["inlay_faces"] or fno.dot(Vector(n)) > 0):
                 hits.append((i, hit, dist))
         if hits:
             idx = np.array([h[0] for h in hits])
@@ -974,8 +1132,9 @@ def inlay_meshes(d, V, F, W, sets):
         """Points onto the body mesh along -Nc; their skin weights from the triangle hit."""
         Q, Wq = [], []
         for p, n_c in zip(P, Nc):
-            hit, _, f, _ = tree.ray_cast(Vector(p + n_c * 0.02 * s), Vector(-n_c), 0.06 * s)
-            if hit is None:             # the nearest point of the body mesh to the shape's surface
+            hit, _, f, dist = tree.ray_cast(Vector(p + n_c * 0.02 * s), Vector(-n_c), 0.06 * s)
+            if hit is None or (d.S["inlay_faces"] and dist > 0.035 * s):      # (a far hit: past an outline)
+                # the nearest point of the body mesh to the shape's surface
                 hit, _, f, _ = tree.find_nearest(Vector(shapes.project(d.parts, p[None, :], 8)[0]))
                 q = np.array(hit)
             else:
@@ -986,6 +1145,16 @@ def inlay_meshes(d, V, F, W, sets):
             Q.append(q)
             Wq.append(bw / bw.sum() @ W[F[f]])
         return np.array(Q), np.array(Wq)
+
+    def disc(c, u, v, r):
+        """A round spot: a fan from its centre c in the plane of u, v."""
+        m = max(12, int(2 * np.pi * r / step))
+        th = np.linspace(0, 2 * np.pi, m, endpoint=False)
+        pts = [c]
+        for a in th:
+            q = r * np.array([np.cos(a), np.sin(a)])
+            pts.append(c + q[0] * u + q[1] * v)
+        return np.array(pts), np.tile(np.cross(u, v), (len(pts), 1)), [(0, 1 + j, 1 + (j + 1) % m) for j in range(m)]
 
     def half_disc(c, r, e_out, e_back, i_out, i_in, pts, tris):
         """A round cap: a fan from c over the half disc of radius r between the points i_out (c + r e_out) and i_in
@@ -1059,12 +1228,15 @@ def inlay_meshes(d, V, F, W, sets):
                 sides = [line, line * [-1, 1, 1]]
             for L in sides:
                 seg = np.linalg.norm(np.diff(L, axis=0), axis=1)
-                C = shapes.project(d.parts, np.array([d.P(x) for x in resample(L, max(4, int(seg.sum() / 0.005)))]), 8)
+                every = 0.008 if o.get("taper") else 0.005      # preset metres between points along the line
+                C = shapes.project(d.parts, np.array([d.P(x) for x in resample(L, max(4, int(seg.sum() / every)))]), 8)
                 arc = np.concatenate([[0.0], np.cumsum(np.linalg.norm(np.diff(C, axis=0), axis=1))])
-                u = arc / arc[-1]
+                u = ua = arc / arc[-1]
                 if len(sides) == 1 and L is not line:       # joined: widest in the middle
                     u = np.abs(2 * u - 1)
                 wd = (w0 + (w1 - w0) * u) * s
+                if o.get("taper"):      # a band swelling to w0 and pointed at both ends
+                    wd = w0 * s * np.maximum(np.sin(np.pi * ua), 0.12) ** 0.7
                 N = shapes.normals(d.parts, C)
                 t = np.gradient(C, axis=0)
                 b = np.cross(N, t)
@@ -1073,7 +1245,13 @@ def inlay_meshes(d, V, F, W, sets):
                 pts = list(C + b * wd[:, None]) + list(C - b * wd[:, None])
                 nrm = list(N) + list(N)
                 tris = []
-                for j in range(k - 1):
+                if o.get("taper") or o.get("mid"):      # a wide band: a middle row too, to follow the surface across
+                    pts += list(C)
+                    nrm += list(N)
+                    for j in range(k - 1):
+                        a_, m_ = j, 2 * k + j
+                        tris += [(a_, a_ + 1, m_ + 1), (a_, m_ + 1, m_), (m_, m_ + 1, k + j + 1), (m_, k + j + 1, k + j)]
+                for j in range(k - 1 if not (o.get("taper") or o.get("mid")) else 0):
                     tris += [(j, j + 1, k + j + 1), (j, k + j + 1, k + j)]
                 for j, sign in ((0, -1.0), (k - 1, 1.0)):
                     n0 = len(pts)
@@ -1081,17 +1259,41 @@ def inlay_meshes(d, V, F, W, sets):
                     half_disc(C[j], wd[j], b[j], sign * tn, j, k + j, pts, tris)
                     nrm += [N[j]] * (len(pts) - n0)
                 pieces.append((np.array(pts), np.array(nrm), tris))
+        elif "fill_of" in o:    # the insides of another set's rings, reaching just under them
+            C, U, Wt, rad, w, gaps = d.spot_set(o["fill_of"])
+            pieces = [disc(C[i], U[i], Wt[i], rad[i] - 0.8 * w) for i in range(len(C))]
         else:
             C, U, Wt, rad, w, gaps = d.spot_set(o)
+            brng = np.random.default_rng(o.get("seed", 1) + 7919)
             for i in range(len(C)):
                 r, n_c = rad[i], np.cross(U[i], Wt[i])
                 to3 = lambda q: C[i] + q[0] * U[i] + q[1] * Wt[i]       # noqa: E731
                 if w is None:       # a disc: a fan from its centre
-                    m = max(12, int(2 * np.pi * r / step))
-                    th = np.linspace(0, 2 * np.pi, m, endpoint=False)
-                    pts = [C[i]] + [to3(r * np.array([np.cos(a), np.sin(a)])) for a in th]
-                    pieces.append((np.array(pts), np.tile(n_c, (len(pts), 1)),
-                                   [(0, 1 + j, 1 + (j + 1) % m) for j in range(m)]))
+                    pieces.append(disc(C[i], U[i], Wt[i], r))
+                    continue
+                if "blotches" in o["ring"]:     # a jaguar's rosette: a broken ring of blotches round 1 to 3 dots,
+                    tops = d.fill_tops.get(id(o))   # laid over its fill
+                    top = tops[i] if tops else 0.0
+                    b0, b1 = o["ring"]["blotches"]
+                    k = int(brng.integers(b0, b1 + 1))
+                    rot = brng.uniform(0, 2 * np.pi)
+                    for j in range(k):          # each an arc along the ring 2 to 3 times as long as wide, small
+                        a0 = rot + (j + brng.uniform(-0.12, 0.12)) * 2 * np.pi / k      # uneven gaps between
+                        hl = np.pi * r / k * brng.uniform(0.74, 0.9)
+                        rc, hb = r * brng.uniform(0.97, 1.03), np.clip(hl / brng.uniform(2.2, 2.9), 0.8 * w, 1.4 * w)
+                        m = max(12, int(2 * np.pi * math.sqrt((hl * hl + hb * hb) / 2) / (1.1 * step)))
+                        pts = [to3(rc * np.array([np.cos(a0), np.sin(a0)]))]
+                        for ph in np.linspace(0, 2 * np.pi, m, endpoint=False):
+                            rr, aa = rc + hb * np.sin(ph), a0 + hl * np.cos(ph) / rc
+                            pts.append(to3(rr * np.array([np.cos(aa), np.sin(aa)])))
+                        pieces.append((np.array(pts), np.tile(n_c, (m + 1, 1)),
+                                       [(0, 1 + q, 1 + (q + 1) % m) for q in range(m)], np.full(m + 1, top)))
+                    d0, d1 = o["ring"]["dots"]
+                    for _ in range(int(brng.integers(d0, d1 + 1))):
+                        rho, ang = brng.uniform(0.0, 0.45) * (r - w), brng.uniform(0, 2 * np.pi)
+                        pc = disc(to3(rho * np.array([np.cos(ang), np.sin(ang)])), U[i], Wt[i],
+                                  brng.uniform(0.13, 0.2) * r)
+                        pieces.append(pc + (np.full(len(pc[0]), top),))
                     continue
                 # a ring: arcs between its gaps, each a strip R - w .. R + w with round caps
                 g = sorted(gaps[i])
@@ -1129,12 +1331,14 @@ def inlay_meshes(d, V, F, W, sets):
             if H:
                 q = q + nq * H[0][:, None]
             up = clearance(q, f, nq)
+            if "fill_of" in o:          # how high each fill lies, for its rosette to lie over it
+                d.fill_tops.setdefault(id(o["fill_of"]), []).append(INLAY_LIFT * s + 1.25 * up.max())
             if not ({"line", "band", "pad"} & set(o)) and up.max() > 0.0015 * s:
                 dropped += 1            # a spot across a crease: left out rather than raised off the body
                 continue
             top = max(top, up.max())
             T.append(f + sum(len(x) for x in Vs))
-            Vs.append(q + nq * (INLAY_LIFT * s + 1.25 * up)[:, None])
+            Vs.append(q + nq * (INLAY_LIFT * s * o.get("lift", 1.0) + 1.25 * up)[:, None])
             Ws.append(wq)
             Ns.append(nq)
         Vs, Ws, Ns, Fi = np.concatenate(Vs), np.concatenate(Ws), np.concatenate(Ns), np.concatenate(T)
