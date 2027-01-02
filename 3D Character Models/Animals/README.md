@@ -35,6 +35,10 @@ every generator now has a built pilot.
 | Kohaku koi (*Cyprinus rubrofuscus*) | `Fish/koi.glb` | `fish` | 9,478 | 251 KB | total length 0.60 m | Swim, Idle, Dart | Swim 0.669 m/s |
 | Atlantic salmon (*Salmo salar*) | `Fish/salmon.glb` | `fish` | 7,662 | 218 KB | total length 0.74 m | Swim, Idle, Dart | Swim 1.015 m/s |
 | Rainbow trout (*Oncorhynchus mykiss*) | `Fish/trout.glb` | `fish` | 11,124 | 294 KB | total length 0.50 m | Swim, Idle, Dart | Swim 0.716 m/s |
+| Channel catfish (*Ictalurus punctatus*) | `Fish/catfish.glb` | `fish` | 11,598 | 302 KB | total length 0.50 m | Swim, Idle, Dart | Swim 0.741 m/s |
+| Red-bellied piranha (*Pygocentrus nattereri*) | `Fish/piranha.glb` | `fish` | 10,540 | 276 KB | total length 0.25 m | Swim, Idle, Dart | Swim 0.283 m/s |
+| Atlantic bluefin tuna (*Thunnus thynnus*) | `Fish/tuna.glb` | `fish` | 7,710 | 219 KB | total length 2.25 m | Swim, Idle, Dart | Swim 3.182 m/s |
+| Great barracuda (*Sphyraena barracuda*) | `Fish/barracuda.glb` | `fish` | 11,520 | 305 KB | total length 0.80 m | Swim, Idle, Dart | Swim 1.185 m/s |
 | Western honey bee (*Apis mellifera*) | `Insects and Arachnids/honeybee.glb` | `arthropod` | 10,854 | 365 KB | body 12.5 mm, wingspan 18 mm | Idle, Walk, Fly, Sting | Walk 0.0075 m/s |
 | European garden spider (*Araneus diadematus*) | `Insects and Arachnids/garden-spider.glb` | `arthropod` | 11,588 | 348 KB | body 13 mm, leg span 35 mm | Idle, Walk, Bite | Walk 0.010 m/s |
 | Sally Lightfoot crab (*Grapsus grapsus*) | `Crustaceans/crab.glb` | `arthropod` | 11,876 | 391 KB | carapace 60 mm | Idle, Walk, Pinch | Walk 0.063 m/s, sideways |
@@ -108,6 +112,11 @@ are bound fully to one bone each, so they never stretch.
   the fins a species has.
 - Goldfish and koi have one dorsal fin (`dorsal.1`, no `dorsal.2`). Salmon and trout have `spine.1` to `spine.8`,
   one dorsal fin, and an adipose fin with no bone of its own: it rides the spine. The koi's barbels ride `head`.
+- The catfish has `spine.1` to `spine.8`; its adipose fin and long anal fin ride the spine (no `anal` bone), and its
+  eight barbels ride `head`. The piranha has `spine.1` to `spine.6` and an adipose fin; its two teeth ride `jaw`.
+- The tuna has `spine.1` to `spine.8`. Its folded first dorsal fin and its twelve finlets ride the spine (no
+  `dorsal.1` bone); it has `dorsal.2`, and `keel.L` and `keel.R` on `spine.8`. The barracuda has `spine.1` to
+  `spine.8` and two dorsal fins, `dorsal.1` and `dorsal.2`.
 
 ### `arthropod` (honeybee, garden spider, crab)
 
