@@ -11,14 +11,14 @@ once a session has it in its brief, and "built, approved" once its gate passed a
 | 1 | Red fox (*Vulpes vulpes*) | `red-fox` | – | `Mammals/red-fox.glb` | built, approved |
 | 2 | African bush elephant (*Loxodonta africana*) | `african-elephant` | trunk | `Mammals/african-elephant.glb` |  |
 | 3 | African leopard (*Panthera pardus pardus*) | `leopard` | – | `Mammals/leopard.glb` | built, approved |
-| 4 | African lion (*Panthera leo*) | `lion` | – | `Mammals/lion.glb` | in progress (quadruped batch 4) |
-| 5 | African lioness (*Panthera leo*) | `lioness` | – | `Mammals/lioness.glb` | in progress (quadruped batch 4) |
+| 4 | African lion (*Panthera leo*) | `lion` | – | `Mammals/lion.glb` | built, approved |
+| 5 | African lioness (*Panthera leo*) | `lioness` | – | `Mammals/lioness.glb` | built, approved |
 | 6 | American bison (*Bison bison*) | `bison` | – | `Mammals/bison.glb` |  |
 | 7 | Arctic fox (*Vulpes lagopus*) | `arctic-fox` | – | `Mammals/arctic-fox.glb` | built, approved |
 | 8 | Asian elephant (*Elephas maximus*) | `asian-elephant` | trunk | `Mammals/asian-elephant.glb` |  |
-| 9 | Bengal tiger (*Panthera tigris tigris*) | `tiger` | – | `Mammals/tiger.glb` | in progress (quadruped batch 4) |
+| 9 | Bengal tiger (*Panthera tigris tigris*) | `tiger` | – | `Mammals/tiger.glb` | built, approved |
 | 10 | Boer goat (*Capra hircus (Boer)*) | `goat` | – | `Mammals/goat.glb` |  |
-| 11 | Brown bear (*Ursus arctos*) | `brown-bear` | – | `Mammals/brown-bear.glb` |  |
+| 11 | Brown bear (*Ursus arctos*) | `brown-bear` | – | `Mammals/brown-bear.glb` | in progress (quadruped batch 5) |
 | 12 | Brown rat (*Rattus norvegicus*) | `rat` | – | `Mammals/rat.glb` |  |
 | 13 | Capybara (*Hydrochoerus hydrochaeris*) | `capybara` | swimmer | `Mammals/capybara.glb` |  |
 | 14 | Cheetah (*Acinonyx jubatus*) | `cheetah` | – | `Mammals/cheetah.glb` | built, approved |
@@ -41,7 +41,7 @@ once a session has it in its brief, and "built, approved" once its gate passed a
 | 31 | Ferret (*Mustela furo*) | `ferret` | – | `Mammals/ferret.glb` |  |
 | 32 | German shepherd (*Canis familiaris (German Shepherd)*) | `german-shepherd` | – | `Mammals/german-shepherd.glb` | built, approved |
 | 33 | Giant anteater (*Myrmecophaga tridactyla*) | `anteater` | – | `Mammals/anteater.glb` |  |
-| 34 | Giant panda (*Ailuropoda melanoleuca*) | `giant-panda` | – | `Mammals/giant-panda.glb` |  |
+| 34 | Giant panda (*Ailuropoda melanoleuca*) | `giant-panda` | – | `Mammals/giant-panda.glb` | in progress (quadruped batch 5) |
 | 35 | Golden hamster (*Mesocricetus auratus*) | `hamster` | – | `Mammals/hamster.glb` |  |
 | 36 | Golden retriever (*Canis familiaris (Golden Retriever)*) | `golden-retriever` | – | `Mammals/golden-retriever.glb` | built, approved |
 | 37 | Grey wolf (*Canis lupus*) | `grey-wolf` | – | `Mammals/grey-wolf.glb` | built, approved |
@@ -50,20 +50,20 @@ once a session has it in its brief, and "built, approved" once its gate passed a
 | 40 | Horse (*Equus ferus caballus*) | `horse` | – | `Mammals/horse.glb` |  |
 | 41 | House mouse (*Mus musculus*) | `mouse` | – | `Mammals/mouse.glb` |  |
 | 42 | Impala (*Aepyceros melampus*) | `antelope` | – | `Mammals/antelope.glb` |  |
-| 43 | Jaguar (*Panthera onca*) | `jaguar` | – | `Mammals/jaguar.glb` | in progress (quadruped batch 4) |
+| 43 | Jaguar (*Panthera onca*) | `jaguar` | – | `Mammals/jaguar.glb` | built, approved |
 | 44 | Large White pig (*Sus domesticus (Large White)*) | `pig` | – | `Mammals/pig.glb` |  |
 | 45 | Llama (*Lama glama*) | `llama` | – | `Mammals/llama.glb` |  |
 | 46 | Moose (*Alces alces*) | `moose` | – | `Mammals/moose.glb` |  |
 | 47 | Nine-banded armadillo (*Dasypus novemcinctus*) | `armadillo` | – | `Mammals/armadillo.glb` |  |
 | 48 | North American beaver (*Castor canadensis*) | `beaver` | swimmer | `Mammals/beaver.glb` |  |
 | 49 | Plains zebra (*Equus quagga*) | `zebra` | – | `Mammals/zebra.glb` |  |
-| 50 | Polar bear (*Ursus maritimus*) | `polar-bear` | – | `Mammals/polar-bear.glb` |  |
+| 50 | Polar bear (*Ursus maritimus*) | `polar-bear` | – | `Mammals/polar-bear.glb` | in progress (quadruped batch 5) |
 | 51 | Red deer (*Cervus elaphus*) | `deer` | – | `Mammals/deer.glb` |  |
 | 52 | Red panda (*Ailurus fulgens*) | `red-panda` | – | `Mammals/red-panda.glb` |  |
 | 53 | Reindeer (*Rangifer tarandus*) | `reindeer` | – | `Mammals/reindeer.glb` |  |
 | 54 | Reticulated giraffe (*Giraffa camelopardalis reticulata*) | `giraffe` | – | `Mammals/giraffe.glb` |  |
 | 55 | Siberian husky (*Canis familiaris (Siberian Husky)*) | `siberian-husky` | – | `Mammals/siberian-husky.glb` | built, approved |
-| 56 | Snow leopard (*Panthera uncia*) | `snow-leopard` | – | `Mammals/snow-leopard.glb` |  |
+| 56 | Snow leopard (*Panthera uncia*) | `snow-leopard` | – | `Mammals/snow-leopard.glb` | in progress (quadruped batch 5) |
 | 57 | Southern white rhinoceros (*Ceratotherium simum simum*) | `rhinoceros` | – | `Mammals/rhinoceros.glb` |  |
 | 58 | Spotted hyena (*Crocuta crocuta*) | `hyena` | – | `Mammals/hyena.glb` |  |
 | 59 | Striped skunk (*Mephitis mephitis*) | `skunk` | – | `Mammals/skunk.glb` |  |
@@ -150,7 +150,7 @@ once a session has it in its brief, and "built, approved" once its gate passed a
 | # | Species | id | Options | Output file | Status |
 |---|---|---|---|---|---|
 | 127 | Ocellaris clownfish (*Amphiprion ocellaris*) | `clownfish` | – | `Fish/clownfish.glb` | built, approved |
-| 128 | Atlantic blue marlin (*Makaira nigricans*) | `marlin` | – | `Fish/marlin.glb` |  |
+| 128 | Atlantic blue marlin (*Makaira nigricans*) | `marlin` | – | `Fish/marlin.glb` | in progress (fish batch 3) |
 | 129 | Atlantic bluefin tuna (*Thunnus thynnus*) | `tuna` | – | `Fish/tuna.glb` | in progress (fish batch 2) |
 | 130 | Atlantic salmon (*Salmo salar*) | `salmon` | – | `Fish/salmon.glb` | built, approved |
 | 131 | Channel catfish (*Ictalurus punctatus*) | `catfish` | – | `Fish/catfish.glb` | in progress (fish batch 2) |
@@ -158,8 +158,8 @@ once a session has it in its brief, and "built, approved" once its gate passed a
 | 133 | Freshwater angelfish (*Pterophyllum scalare*) | `angelfish` | – | `Fish/angelfish.glb` |  |
 | 134 | Giant oceanic manta ray (*Mobula birostris*) | `manta-ray` | flat | `Fish/manta-ray.glb` |  |
 | 135 | Great barracuda (*Sphyraena barracuda*) | `barracuda` | – | `Fish/barracuda.glb` | in progress (fish batch 2) |
-| 136 | Great hammerhead (*Sphyrna mokarran*) | `hammerhead-shark` | – | `Fish/hammerhead-shark.glb` |  |
-| 137 | Great white shark (*Carcharodon carcharias*) | `great-white-shark` | – | `Fish/great-white-shark.glb` |  |
+| 136 | Great hammerhead (*Sphyrna mokarran*) | `hammerhead-shark` | – | `Fish/hammerhead-shark.glb` | in progress (fish batch 3) |
+| 137 | Great white shark (*Carcharodon carcharias*) | `great-white-shark` | – | `Fish/great-white-shark.glb` | in progress (fish batch 3) |
 | 138 | Green moray (*Gymnothorax funebris*) | `eel` | – | `Fish/eel.glb` |  |
 | 139 | Humpback anglerfish (*Melanocetus johnsonii*) | `anglerfish` | – | `Fish/anglerfish.glb` |  |
 | 140 | Kohaku koi (*Cyprinus rubrofuscus (Kohaku koi)*) | `koi` | – | `Fish/koi.glb` | built, approved |
@@ -170,7 +170,7 @@ once a session has it in its brief, and "built, approved" once its gate passed a
 | 145 | Siamese fighting fish (*Betta splendens*) | `betta` | – | `Fish/betta.glb` |  |
 | 146 | Southern stingray (*Hypanus americanus*) | `stingray` | flat | `Fish/stingray.glb` |  |
 | 147 | Swordfish (*Xiphias gladius*) | `swordfish` | – | `Fish/swordfish.glb` |  |
-| 148 | Whale shark (*Rhincodon typus*) | `whale-shark` | – | `Fish/whale-shark.glb` |  |
+| 148 | Whale shark (*Rhincodon typus*) | `whale-shark` | – | `Fish/whale-shark.glb` | in progress (fish batch 3) |
 | 149 | White-spotted puffer (*Arothron hispidus*) | `pufferfish` | – | `Fish/pufferfish.glb` |  |
 
 ## `sprawler` (17)
