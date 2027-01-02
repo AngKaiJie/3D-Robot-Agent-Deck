@@ -79,7 +79,7 @@ once a session has it in its brief, and "built, approved" once its gate passed a
 | 64 | African grey parrot (*Psittacus erithacus*) | `parrot` | – | `Birds/parrot.glb` | built, approved |
 | 65 | American flamingo (*Phoenicopterus ruber*) | `flamingo` | – | `Birds/flamingo.glb` |  |
 | 66 | Atlantic puffin (*Fratercula arctica*) | `puffin` | swimmer | `Birds/puffin.glb` |  |
-| 67 | Bald eagle (*Haliaeetus leucocephalus*) | `bald-eagle` | – | `Birds/bald-eagle.glb` |  |
+| 67 | Bald eagle (*Haliaeetus leucocephalus*) | `bald-eagle` | – | `Birds/bald-eagle.glb` | in progress (bird batch 4) |
 | 68 | Blue jay (*Cyanocitta cristata*) | `blue-jay` | – | `Birds/blue-jay.glb` | built, approved |
 | 69 | Canada goose (*Branta canadensis*) | `goose` | swimmer | `Birds/goose.glb` |  |
 | 70 | Carrion crow (*Corvus corone*) | `crow` | – | `Birds/crow.glb` | built, approved |
@@ -95,21 +95,21 @@ once a session has it in its brief, and "built, approved" once its gate passed a
 | 80 | Great spotted woodpecker (*Dendrocopos major*) | `woodpecker` | – | `Birds/woodpecker.glb` | built, approved |
 | 81 | Great white pelican (*Pelecanus onocrotalus*) | `pelican` | swimmer | `Birds/pelican.glb` |  |
 | 82 | Grey heron (*Ardea cinerea*) | `heron` | – | `Birds/heron.glb` |  |
-| 83 | Griffon vulture (*Gyps fulvus*) | `vulture` | – | `Birds/vulture.glb` |  |
+| 83 | Griffon vulture (*Gyps fulvus*) | `vulture` | – | `Birds/vulture.glb` | in progress (bird batch 4) |
 | 84 | House sparrow (*Passer domesticus*) | `sparrow` | – | `Birds/sparrow.glb` | built, approved |
 | 85 | Indian peafowl (*Pavo cristatus*) | `peacock` | – | `Birds/peacock.glb` |  |
 | 86 | Mallard (*Anas platyrhynchos*) | `duck` | swimmer | `Birds/duck.glb` |  |
 | 87 | Mute swan (*Cygnus olor*) | `swan` | swimmer | `Birds/swan.glb` |  |
 | 88 | North Island brown kiwi (*Apteryx mantelli*) | `kiwi` | flightless | `Birds/kiwi.glb` |  |
 | 89 | Northern cardinal (*Cardinalis cardinalis*) | `cardinal` | – | `Birds/cardinal.glb` | built, approved |
-| 90 | Peregrine falcon (*Falco peregrinus*) | `falcon` | – | `Birds/falcon.glb` |  |
-| 91 | Red-tailed hawk (*Buteo jamaicensis*) | `hawk` | – | `Birds/hawk.glb` |  |
+| 90 | Peregrine falcon (*Falco peregrinus*) | `falcon` | – | `Birds/falcon.glb` | in progress (bird batch 4) |
+| 91 | Red-tailed hawk (*Buteo jamaicensis*) | `hawk` | – | `Birds/hawk.glb` | in progress (bird batch 4) |
 | 92 | Ruby-throated hummingbird (*Archilochus colubris*) | `hummingbird` | – | `Birds/hummingbird.glb` |  |
-| 93 | Scarlet macaw (*Ara macao*) | `macaw` | – | `Birds/macaw.glb` | in progress (bird batch 3) |
-| 94 | Sulphur-crested cockatoo (*Cacatua galerita*) | `cockatoo` | – | `Birds/cockatoo.glb` | in progress (bird batch 3) |
-| 95 | Toco toucan (*Ramphastos toco*) | `toucan` | – | `Birds/toucan.glb` | in progress (bird batch 3) |
+| 93 | Scarlet macaw (*Ara macao*) | `macaw` | – | `Birds/macaw.glb` | built, approved |
+| 94 | Sulphur-crested cockatoo (*Cacatua galerita*) | `cockatoo` | – | `Birds/cockatoo.glb` | built, approved |
+| 95 | Toco toucan (*Ramphastos toco*) | `toucan` | – | `Birds/toucan.glb` | built, approved |
 | 96 | Wandering albatross (*Diomedea exulans*) | `albatross` | swimmer | `Birds/albatross.glb` |  |
-| 97 | Western barn owl (*Tyto alba*) | `owl` | – | `Birds/owl.glb` | in progress (bird batch 3) |
+| 97 | Western barn owl (*Tyto alba*) | `owl` | – | `Birds/owl.glb` | built, approved |
 | 98 | White stork (*Ciconia ciconia*) | `stork` | – | `Birds/stork.glb` |  |
 | 99 | Wild turkey (*Meleagris gallopavo*) | `turkey` | – | `Birds/turkey.glb` |  |
 | 100 | Common vampire bat (*Desmodus rotundus*) | `vampire-bat` | membrane-wings | `Mammals/vampire-bat.glb` |  |
