@@ -11,12 +11,12 @@ once a session has it in its brief, and "built, approved" once its gate passed a
 | 1 | Red fox (*Vulpes vulpes*) | `red-fox` | – | `Mammals/red-fox.glb` | built, approved |
 | 2 | African bush elephant (*Loxodonta africana*) | `african-elephant` | trunk | `Mammals/african-elephant.glb` |  |
 | 3 | African leopard (*Panthera pardus pardus*) | `leopard` | – | `Mammals/leopard.glb` | in progress (quadruped batch 3) |
-| 4 | African lion (*Panthera leo*) | `lion` | – | `Mammals/lion.glb` |  |
-| 5 | African lioness (*Panthera leo*) | `lioness` | – | `Mammals/lioness.glb` |  |
+| 4 | African lion (*Panthera leo*) | `lion` | – | `Mammals/lion.glb` | in progress (quadruped batch 4) |
+| 5 | African lioness (*Panthera leo*) | `lioness` | – | `Mammals/lioness.glb` | in progress (quadruped batch 4) |
 | 6 | American bison (*Bison bison*) | `bison` | – | `Mammals/bison.glb` |  |
 | 7 | Arctic fox (*Vulpes lagopus*) | `arctic-fox` | – | `Mammals/arctic-fox.glb` | built, approved |
 | 8 | Asian elephant (*Elephas maximus*) | `asian-elephant` | trunk | `Mammals/asian-elephant.glb` |  |
-| 9 | Bengal tiger (*Panthera tigris tigris*) | `tiger` | – | `Mammals/tiger.glb` |  |
+| 9 | Bengal tiger (*Panthera tigris tigris*) | `tiger` | – | `Mammals/tiger.glb` | in progress (quadruped batch 4) |
 | 10 | Boer goat (*Capra hircus (Boer)*) | `goat` | – | `Mammals/goat.glb` |  |
 | 11 | Brown bear (*Ursus arctos*) | `brown-bear` | – | `Mammals/brown-bear.glb` |  |
 | 12 | Brown rat (*Rattus norvegicus*) | `rat` | – | `Mammals/rat.glb` |  |
@@ -50,7 +50,7 @@ once a session has it in its brief, and "built, approved" once its gate passed a
 | 40 | Horse (*Equus ferus caballus*) | `horse` | – | `Mammals/horse.glb` |  |
 | 41 | House mouse (*Mus musculus*) | `mouse` | – | `Mammals/mouse.glb` |  |
 | 42 | Impala (*Aepyceros melampus*) | `antelope` | – | `Mammals/antelope.glb` |  |
-| 43 | Jaguar (*Panthera onca*) | `jaguar` | – | `Mammals/jaguar.glb` |  |
+| 43 | Jaguar (*Panthera onca*) | `jaguar` | – | `Mammals/jaguar.glb` | in progress (quadruped batch 4) |
 | 44 | Large White pig (*Sus domesticus (Large White)*) | `pig` | – | `Mammals/pig.glb` |  |
 | 45 | Llama (*Lama glama*) | `llama` | – | `Mammals/llama.glb` |  |
 | 46 | Moose (*Alces alces*) | `moose` | – | `Mammals/moose.glb` |  |
